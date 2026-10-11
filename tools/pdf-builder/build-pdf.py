@@ -203,6 +203,7 @@ def build_pdf(config_path, output_pdf, debug_html=False):
         '--disable-gpu',
         '--no-sandbox',
         '--allow-file-access-from-files',
+        '--no-pdf-header-footer',
         f'--print-to-pdf={out_pdf_path.resolve()}',
         str(temp_html_path.resolve())
     ]

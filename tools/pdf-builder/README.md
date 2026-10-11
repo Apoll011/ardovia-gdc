@@ -15,6 +15,11 @@ This directory contains the automated pipeline for generating published PDFs of 
 8. **Renders to PDF:** Compiles pages into PDF with page numbering and running headers.
 9. **Adds Bookmarks & Metadata:** Configures document title, author, and interactive navigational bookmarks.
 
+The cover uses a dedicated named A4 page with zero print margins. This keeps the
+cover artwork flush with the physical page instead of scaling it into the
+interior text margins. Tables repeat their header row when they continue across
+pages, so long reference tables remain readable.
+
 ---
 
 ## How to Run in the Terminal:
@@ -28,6 +33,11 @@ To preserve the intermediate assembled HTML for inspection:
 ```bash
 ./tools/pdf-builder/build-pdf.py --output output.pdf --keep-html
 ```
+
+If the cover appears reduced or leaves a white strip around the artwork, rebuild
+with the primary engine rather than printing the intermediate HTML from a
+browser window. The builder supplies the A4 page geometry and print settings
+itself.
 
 ### 2. Alternative Engine (Pandoc + LaTeX / XeLaTeX)
 If `xelatex` or `pdflatex` is installed on your Linux environment:
