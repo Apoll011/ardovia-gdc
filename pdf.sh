@@ -1,0 +1,1 @@
+./tools/pdf-builder/build-pdf.py --output Ardovia_World_Bible.pdf
