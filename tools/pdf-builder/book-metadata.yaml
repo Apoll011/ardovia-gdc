@@ -2,7 +2,7 @@ title: "The Kingdoms of Ardovia"
 subtitle: "World Bible — Official Setting Compendium"
 author: "World Architecture & Narrative Team"
 date: "October 2026"
-version: "v0.5"
+version: "v0.7"
 description: "The Definitive Canon Guide to the Cosmos, History, Seven Realms, Politics, Faith, Magic, and Civilizations of Ardovia."
 language: "en-US"
 toc_title: "Table of Contents"
@@ -18,7 +18,7 @@ sections:
     files:
       - "World Bible/01-Foundations/01-Introduction-to-Ardovia.md"
       - "World Bible/01-Foundations/02-Cosmology-and-Creation.md"
-      # Section 03 (Geography of Ardovia) to be added upon completion
+      - "World Bible/01-Foundations/03-Geography-of-Ardovia.md"
       - "World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md"
 
   # =========================================================================

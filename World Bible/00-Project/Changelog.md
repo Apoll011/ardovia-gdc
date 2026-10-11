@@ -4,6 +4,24 @@ This document records the version history of the Ardovia World Bible. Each entry
 
 ---
 
+## v0.8 — Section 03 (Geography of Ardovia) Completed
+
+**Date:** October 2026
+**Type:** Foundation section authoring and macro-geographic canonization
+
+**Summary:** 
+Authoring of **Section 03: Geography of Ardovia** in **PART I — Foundations of the World** fully completed:
+- `World Bible/01-Foundations/03-Geography-of-Ardovia.md` (§3.1–§3.16): Macro-geography, continental layout, islands, mountain ranges, river networks, climate zones, trade passages, and travel timelines.
+- **Key Decisions Codified:**
+  - **Northeast Island Resolved:** Established as **Insula Sanctuarii** (*Holy Sanctuary Isle*), an ancient pre-Covenant monastic haven suspected of harboring one of the seven shattered shards of the Prophecy Rune (resolving Q1-A).
+  - **Continental Mountain Spine Resolved:** Established as **The Dragon's Teeth (*Montes Serrati*)**, a treacherous alpine cordillera running from Himora southwestward into Keraunia, acting as the continental divide (resolving Q2-B).
+  - **Hydrological Network Resolved:** Established as the **Twin Fluvii System**: the broad western *Fluvium Aethelonis* (River Lethe) through Arcadia and Hesperia, and the mineral-rich eastern *Fluvium Rubrum* (Red River) through Atropatia to Portus Calda (resolving Q3-B).
+  - **Continental Travel Scale Resolved:** Standardized on realistic medieval continental distances (~1,800–2,000 km across; 2–3 weeks by sea from Portus Calda to Vallaris, 1–2 months overland on foot) (resolving Q4-A).
+  - **Natural Hazards Defined:** Confirmed as minor, realistic environmental constraints (dust-squalls, pass snowdrifts, localized lightning, coastal fogs) rather than unmanageable apocalypses (resolving Q5-Minor).
+- Updated `tools/pdf-builder/book-metadata.yaml` activating Section 03 under `part-01-foundations`.
+
+---
+
 ## v0.7 — Complete PART VII (Society, Economy and Daily Life: Sections 26–29)
 
 **Date:** October 2026
