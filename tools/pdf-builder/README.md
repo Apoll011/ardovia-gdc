@@ -15,10 +15,11 @@ This directory contains the automated pipeline for generating published PDFs of 
 8. **Renders to PDF:** Compiles pages into PDF with page numbering and running headers.
 9. **Adds Bookmarks & Metadata:** Configures document title, author, and interactive navigational bookmarks.
 
-The cover uses a dedicated named A4 page with zero print margins. This keeps the
-cover artwork flush with the physical page instead of scaling it into the
-interior text margins. Tables repeat their header row when they continue across
-pages, so long reference tables remain readable.
+The print canvas uses zero page margins and applies the interior reading margins
+to the document body. Cover and part-divider artwork explicitly bleeds through
+those body margins, keeping full-page designs flush with the physical A4 page.
+Tables repeat their header row when they continue across pages, so long
+reference tables remain readable.
 
 ---
 

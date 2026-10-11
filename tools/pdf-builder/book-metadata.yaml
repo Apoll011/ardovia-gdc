@@ -9,12 +9,20 @@ toc_title: "Table of Contents"
 
 # Book Structure & Manifest based on the Complete World Bible Master Index
 # As new parts and section files are drafted, uncomment or add their markdown paths below.
+#
+# v2 keys (all optional):
+#   epigraph: line shown on the full-page Part divider
+#   divider:  false -> skip the divider page for that Part
+#   accent:   fire|earth|water|air|weather|nature|spirit -> kingdom colour for a Part,
+#             or per file using the {path:, accent:} form
+# NOTE: the epigraphs below are placeholder in-world lines; rewrite freely.
 sections:
   # =========================================================================
   # PART I — FOUNDATIONS OF THE WORLD
   # =========================================================================
   - id: "part-01-foundations"
     title: "Part I — Foundations of the World"
+    epigraph: "Seven realms, seven Gifts, one Covenant — and a darkness that fell from the sky."
     files:
       - "World Bible/01-Foundations/01-Introduction-to-Ardovia.md"
       - "World Bible/01-Foundations/02-Cosmology-and-Creation.md"
@@ -26,6 +34,7 @@ sections:
   # =========================================================================
   - id: "part-02-history"
     title: "Part II — History and Civilizations"
+    epigraph: "The peoples of Ardovia remember in many tongues, yet they all remember the same fall."
     files:
       - "World Bible/02-History/05-History-of-Ardovia.md"
       - "World Bible/02-History/06-Peoples-and-Species.md"
@@ -36,21 +45,30 @@ sections:
   # =========================================================================
   - id: "part-03-kingdoms"
     title: "Part III — The Seven Kingdoms"
+    epigraph: "Each crown keeps one Gift, and no crown keeps the throne."
     files:
       - "World Bible/03-Kingdoms/08-Political-Geography.md"
-      - "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md"
-      # - "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md"
-      # - "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md"
-      # - "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md"
-      # - "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md"
-      # - "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md"
-      # - "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md"
+      - path: "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md"
+        accent: fire
+      # - path: "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md"
+      #   accent: earth
+      # - path: "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md"
+      #   accent: water
+      # - path: "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md"
+      #   accent: air
+      # - path: "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md"
+      #   accent: weather
+      # - path: "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md"
+      #   accent: nature
+      # - path: "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md"
+      #   accent: spirit
 
   # =========================================================================
   # PART IV — GOVERNMENT, POLITICS AND LAW
   # =========================================================================
   - id: "part-04-government"
     title: "Part IV — Government, Politics and Law"
+    epigraph: "Seven voices, four votes: so the Covenant is kept."
     files:
       - "World Bible/04-Government/16-The-High-Monarchy.md"
       - "World Bible/04-Government/17-Law-and-Justice.md"
@@ -61,6 +79,7 @@ sections:
   # =========================================================================
   - id: "part-05-religion"
     title: "Part V — Religion and the Supernatural"
+    epigraph: "The Maker gave the Gifts. The Fallen remember the giving."
     files:
       - "World Bible/05-Religion/19-The-Faith-of-the-Maker.md"
       - "World Bible/05-Religion/20-Regional-Religious-Traditions.md"
@@ -72,6 +91,7 @@ sections:
   # =========================================================================
   - id: "part-06-magic"
     title: "Part VI — Magic and Knowledge"
+    epigraph: "Magic is the Gift of a place; a stone lends it to a stranger."
     files:
       - "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md"
       - "World Bible/06-Magic/24-Magical-Institutions.md"
@@ -82,6 +102,7 @@ sections:
   # =========================================================================
   - id: "part-07-society"
     title: "Part VII — Society, Economy and Daily Life"
+    epigraph: "Even in a long war, the bread must be baked and the harbour bells rung."
     files:
       - "World Bible/07-Society/26-Society-and-Social-Structures.md"
       - "World Bible/07-Society/27-Cultures-and-Everyday-Life.md"
@@ -93,6 +114,7 @@ sections:
   # =========================================================================
   - id: "part-08-nature"
     title: "Part VIII — The Natural World"
+    epigraph: "Where the Gift is withdrawn, the land forgets its own name."
     files:
       - "World Bible/08-Nature/30-Flora-and-Vegetation.md"
       - "World Bible/08-Nature/31-Fauna-and-Bestiary.md"
@@ -102,6 +124,7 @@ sections:
   # =========================================================================
   - id: "part-09-people"
     title: "Part IX — Places, People and Organizations"
+    epigraph: "A realm is its cities, its houses, and the few who dared to stand."
     files:
       - "World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md"
       - "World Bible/09-People-Places/33-Factions-and-Organizations.md"
@@ -112,6 +135,7 @@ sections:
   # =========================================================================
   - id: "part-10-reference"
     title: "Part X — Reference and Canon"
+    epigraph: "What is written here is settled; what is not, is marked."
     files:
       # - "World Bible/10-Reference/40-Continental-Atlas-and-Gazetteer.md"
       # - "World Bible/10-Reference/41-Master-Glossary-of-Ardovian-Terms.md"
