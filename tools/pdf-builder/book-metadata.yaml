@@ -47,38 +47,35 @@ sections:
       # - "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md"
 
   # =========================================================================
-  # PART IV — GOVERNMENT, POLITICS AND LAW (Master Index Slots)
+  # PART IV — GOVERNMENT, POLITICS AND LAW
   # =========================================================================
-  - id: "part-04-politics"
+  - id: "part-04-government"
     title: "Part IV — Government, Politics and Law"
     files:
-      # - "World Bible/04-Politics/16-The-High-Monarchy-and-Basileus.md"
-      # - "World Bible/04-Politics/17-The-Council-of-Seven-Crowns.md"
-      # - "World Bible/04-Politics/18-Law-Justice-and-the-Light-Chancery.md"
-      # - "World Bible/04-Politics/19-Diplomacy-and-Inter-Kingdom-Treaties.md"
+      - "World Bible/04-Government/16-The-High-Monarchy.md"
+      - "World Bible/04-Government/17-Law-and-Justice.md"
+      - "World Bible/04-Government/18-Diplomacy-and-International-Relations.md"
 
   # =========================================================================
-  # PART V — RELIGION AND THE SUPERNATURAL (Master Index Slots)
+  # PART V — RELIGION AND THE SUPERNATURAL
   # =========================================================================
   - id: "part-05-religion"
     title: "Part V — Religion and the Supernatural"
     files:
-      # - "World Bible/05-Religion/20-The-Faith-of-the-Maker.md"
-      # - "World Bible/05-Religion/21-The-Makers-Promise-and-the-Prophecy-Rune.md"
-      # - "World Bible/05-Religion/22-The-Heralds-and-the-Angelic-Order.md"
-      # - "World Bible/05-Religion/23-The-Fallen-and-the-Cults-of-Umbra.md"
+      - "World Bible/05-Religion/19-The-Faith-of-the-Maker.md"
+      - "World Bible/05-Religion/20-Regional-Religious-Traditions.md"
+      - "World Bible/05-Religion/21-The-Makers-Promise.md"
+      - "World Bible/05-Religion/22-The-Heralds-and-the-Fallen.md"
 
   # =========================================================================
-  # PART VI — MAGIC AND KNOWLEDGE (Master Index Slots)
+  # PART VI — MAGIC AND KNOWLEDGE
   # =========================================================================
   - id: "part-06-magic"
     title: "Part VI — Magic and Knowledge"
     files:
-      # - "World Bible/06-Magic/24-The-Seven-Gifts-and-Elemental-Branches.md"
-      # - "World Bible/06-Magic/25-The-Home-Class-Law-and-Lapides.md"
-      # - "World Bible/06-Magic/26-Mana-Thermodynamics-and-Reflux.md"
-      # - "World Bible/06-Magic/27-Magical-Academies-and-Guilds.md"
-      # - "World Bible/06-Magic/28-Magical-Artifacts-and-Relics.md"
+      - "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md"
+      - "World Bible/06-Magic/24-Magical-Institutions.md"
+      - "World Bible/06-Magic/25-Science-Technology-and-Education.md"
 
   # =========================================================================
   # PART VII — SOCIETY, ECONOMY AND DAILY LIFE (Master Index Slots)
