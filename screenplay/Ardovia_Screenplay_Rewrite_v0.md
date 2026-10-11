@@ -1,4 +1,4 @@
-# Ardovia — SCREENPLAY REWRITE (v1)
+# Ardovia — SCREENPLAY REWRITE (v0)
 **Scope:** Opening Cinematic · Act I · Act II up to the contest at Vallaris · Ending Cinematic.
 **Not covered:** everything between the contest and the final events of the game (author writes).
 **Aligned with:** World Overview v0.4 · Magic System GDD v6.0 · the old draft (.sbx) · the Rewrite Brief.
