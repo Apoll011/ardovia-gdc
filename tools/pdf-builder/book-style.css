@@ -1,442 +1,687 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Cinzel+Decorative:wght@700;900&family=Eczar:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+/* ==========================================================================
+   THE KINGDOMS OF ARDOVIA — WORLD BIBLE  ·  Stylesheet v2.0 "Seven Gifts"
+   Target: HTML → PDF via headless Chrome (A4). Drop-in replacement: every
+   class from v1 is kept. New optional classes are listed at the bottom.
 
+   Architecture (3 tiers):
+     1. Primitives  — raw palette / scale values            (--ink-*, --gold-*)
+     2. Semantic    — purpose-bound tokens used by rules    (--color-*, --font-*)
+     3. Component   — scoped to cover / toc / callouts      (--cover-*, --k)
+
+   Efficiency notes: no box-shadow / text-shadow (they rasterize in PDF and
+   bloat file size), gradients only on cover + part dividers, all art is
+   vector SVG, fonts limited to the weights actually used.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Cinzel+Decorative:wght@700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* --------------------------------------------------------------------------
+   1 · TOKENS
+   -------------------------------------------------------------------------- */
+:root {
+  /* Tier 1 — primitives */
+  --ink-950: #080b11;
+  --ink-900: #0d121a;
+  --ink-800: #151c28;
+  --ink-700: #202a3a;
+  --ink-600: #324058;
+
+  --gold-100: #f6ecd2;
+  --gold-200: #ecdcb2;
+  --gold-300: #dcc38a;
+  --gold-400: #c9a762;
+  --gold-500: #b89355;
+  --gold-600: #8e6c30;
+  --gold-700: #6a4f20;
+
+  --paper-0:   #ffffff;
+  --paper-50:  #fbf9f4;
+  --paper-100: #f4efe3;
+  --paper-200: #e8e0cc;
+  --paper-300: #d6ccb2;
+
+  --slate-900: #1b222d;
+  --slate-700: #38424f;
+  --slate-500: #6b6f76;
+
+  --ember-600: #b4432a;
+
+  /* The Seven Gifts — one hue per kingdom (print-safe on white) */
+  --gift-fire:    #e2662f;
+  --gift-earth:   #a77b4f;
+  --gift-water:   #2d93ad;
+  --gift-air:     #8fb4cf;
+  --gift-weather: #7d6bc4;
+  --gift-nature:  #4e9b5f;
+  --gift-spirit:  #b9a9d6;
+
+  /* Tier 2 — semantic */
+  --color-text:        var(--slate-900);
+  --color-text-muted:  var(--slate-500);
+  --color-heading:     var(--ink-800);
+  --color-accent:      var(--gold-600);
+  --color-rule:        var(--gold-500);
+  --color-rule-soft:   var(--paper-200);
+  --color-surface:     var(--paper-50);
+  --color-surface-alt: var(--paper-100);
+  --color-alert:       var(--ember-600);
+
+  --font-display: 'Cinzel', 'Trajan Pro', Georgia, serif;
+  --font-title:   'Cinzel Decorative', 'Cinzel', Georgia, serif;
+  --font-body:    'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif;
+  --font-mono:    'JetBrains Mono', Consolas, Monaco, monospace;
+
+  --fs-body: 10pt;
+  --fs-small: 8.75pt;
+  --lh-body: 1.6;
+
+  --sp-1: 3pt;  --sp-2: 6pt;  --sp-3: 9pt;
+  --sp-4: 14pt; --sp-5: 22pt; --sp-6: 34pt;
+
+  /* Tier 3 — component: active accent (override per kingdom section) */
+  --k: var(--gold-500);
+}
+
+/* Kingdom accent scopes: <section class="k-fire"> … </section> */
+.k-fire    { --k: var(--gift-fire); }
+.k-earth   { --k: var(--gift-earth); }
+.k-water   { --k: var(--gift-water); }
+.k-air     { --k: var(--gift-air); }
+.k-weather { --k: var(--gift-weather); }
+.k-nature  { --k: var(--gift-nature); }
+.k-spirit  { --k: var(--gift-spirit); }
+
+/* --------------------------------------------------------------------------
+   2 · PAGE SETUP
+   -------------------------------------------------------------------------- */
 @page {
-    size: A4 portrait;
-    margin: 22mm 20mm 24mm 20mm;
-    @bottom-center {
-        content: counter(page);
-        font-family: 'Cinzel', serif;
-        font-size: 8.5pt;
-        color: #8c8275;
-        letter-spacing: 1px;
-    }
-    @top-right {
-        content: "THE KINGDOMS OF ARDOVIA";
-        font-family: 'Cinzel', serif;
-        font-size: 7pt;
-        letter-spacing: 2px;
-        color: #9c9284;
-    }
-    @top-left {
-        content: "WORLD BIBLE";
-        font-family: 'Cinzel', serif;
-        font-size: 7pt;
-        letter-spacing: 2px;
-        color: #9c9284;
-    }
+  size: A4 portrait;
+  margin: 24mm 22mm 24mm 22mm;
+
+  @top-left {
+    content: "WORLD BIBLE";
+    font: 600 6.5pt 'Cinzel', serif;
+    letter-spacing: 0.28em;
+    color: #9c9284;
+  }
+  @top-right {
+    content: "THE KINGDOMS OF ARDOVIA";
+    font: 600 6.5pt 'Cinzel', serif;
+    letter-spacing: 0.28em;
+    color: #9c9284;
+  }
+  @bottom-center {
+    content: counter(page);
+    font: 600 8pt 'Cinzel', serif;
+    letter-spacing: 0.12em;
+    color: #8e6c30;
+  }
 }
 
 @page cover {
-    size: A4 portrait;
-    margin: 0;
-    @top-left { content: normal; }
-    @top-right { content: normal; }
-    @bottom-center { content: normal; }
+  size: A4 portrait;
+  margin: 0;
+  @top-left { content: normal; }
+  @top-right { content: normal; }
+  @bottom-center { content: normal; }
 }
 
-* {
-    box-sizing: border-box;
+@page part {
+  size: A4 portrait;
+  margin: 0;
+  @top-left { content: normal; }
+  @top-right { content: normal; }
+  @bottom-center { content: normal; }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
 
 body {
-    font-family: 'Eczar', 'Lora', Georgia, 'Times New Roman', serif;
-    font-size: 10.5pt;
-    line-height: 1.65;
-    color: #1e1e1e;
-    background-color: #ffffff;
-    margin: 0;
-    padding: 0;
-    text-rendering: optimizeLegibility;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  background: var(--paper-0);
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-variant-numeric: oldstyle-nums;
+  orphans: 3;
+  widows: 3;
 }
 
-/* ==========================================================================
-   COVER PAGE DESIGN (Single A4 Page Fixed Layout)
-   ========================================================================== */
+/* --------------------------------------------------------------------------
+   3 · COVER  (single A4 page, full bleed)
+   Art lives in the stylesheet (vector SVG): the Seven Gifts constellation,
+   the falling meteor, a dead-zone vignette, gem corners and a sigil rule.
+   Works with the v1 markup; use the v2 markup for the two-tier title.
+   -------------------------------------------------------------------------- */
 .cover-page {
-    page: cover;
-    page-break-after: always;
-    break-after: page;
-    width: 210mm;
-    height: 297mm;
-    min-height: 297mm;
-    margin: 0;
-    padding: 13mm;
-    position: relative;
-    background: #0f141c;
-    color: #f7f4ed;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    overflow: hidden;
+  page: cover;
+  break-after: page;
+  page-break-after: always;
+  position: relative;
+  width: 210mm;
+  height: 296.6mm;
+  margin: 0;
+  padding: 13mm;
+  overflow: hidden;
+  color: var(--paper-50);
+  background: var(--ink-950);
+}
+
+/* art layer: stars + constellation + meteor + dead-zone */
+.cover-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20210%20297%22%20preserveAspectRatio=%22none%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id=%22trail%22%20gradientUnits=%22userSpaceOnUse%22%20x1=%22214%22%20y1=%22-6%22%20x2=%22141%22%20y2=%2252%22%3E%20%3Cstop%20offset=%220%22%20stop-color=%22%23e8c37a%22%20stop-opacity=%220%22/%3E%20%3Cstop%20offset=%220.7%22%20stop-color=%22%23f2c98a%22%20stop-opacity=%220.55%22/%3E%20%3Cstop%20offset=%221%22%20stop-color=%22%23fff3d6%22%20stop-opacity=%221%22/%3E%20%3C/linearGradient%3E%20%3CradialGradient%20id=%22head%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ffe9b8%22%20stop-opacity=%220.9%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23e2662f%22%20stop-opacity=%220%22/%3E%3C/radialGradient%3E%20%3CradialGradient%20id=%22scar%22%20cx=%220%22%20cy=%221%22%20r=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%236e2d58%22%20stop-opacity=%220.38%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%236e2d58%22%20stop-opacity=%220%22/%3E%3C/radialGradient%3E%20%3ClinearGradient%20id=%22dead%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%2305070b%22%20stop-opacity=%220%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%2305070b%22%20stop-opacity=%220.78%22/%3E%3C/linearGradient%3E%20%3C/defs%3E%20%3Ccircle%20cx=%2295.8%22%20cy=%22165.3%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.45%22/%3E%3Ccircle%20cx=%22173.9%22%20cy=%2261.4%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.55%22/%3E%3Ccircle%20cx=%22161.8%22%20cy=%2234.4%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.28%22/%3E%3Ccircle%20cx=%22112.5%22%20cy=%22258.2%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.53%22/%3E%3Ccircle%20cx=%2284.9%22%20cy=%22135.3%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.54%22/%3E%3Ccircle%20cx=%22169.4%22%20cy=%2225.7%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.30%22/%3E%3Ccircle%20cx=%2254.9%22%20cy=%2216.5%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.38%22/%3E%3Ccircle%20cx=%22122.6%22%20cy=%2262.9%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.55%22/%3E%3Ccircle%20cx=%22105.0%22%20cy=%22194.1%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.56%22/%3E%3Ccircle%20cx=%2286.9%22%20cy=%22162.9%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.59%22/%3E%3Ccircle%20cx=%2269.2%22%20cy=%2272.5%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.22%22/%3E%3Ccircle%20cx=%22117.2%22%20cy=%2238.3%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.67%22/%3E%3Ccircle%20cx=%2283.0%22%20cy=%22277.2%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.32%22/%3E%3Ccircle%20cx=%22187.8%22%20cy=%2222.7%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.74%22/%3E%3Ccircle%20cx=%2285.1%22%20cy=%2228.5%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.63%22/%3E%3Ccircle%20cx=%2260.3%22%20cy=%2232.5%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.21%22/%3E%3Ccircle%20cx=%2287.5%22%20cy=%22267.3%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.34%22/%3E%3Ccircle%20cx=%2227.6%22%20cy=%2224.8%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.30%22/%3E%3Ccircle%20cx=%22116.5%22%20cy=%22133.7%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.74%22/%3E%3Ccircle%20cx=%22157.3%22%20cy=%22125.8%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.26%22/%3E%3Ccircle%20cx=%2289.6%22%20cy=%2267.8%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.68%22/%3E%3Ccircle%20cx=%22197.1%22%20cy=%22174.6%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.32%22/%3E%3Ccircle%20cx=%2284.5%22%20cy=%22248.1%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.22%22/%3E%3Ccircle%20cx=%2236.4%22%20cy=%22132.1%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.62%22/%3E%3Ccircle%20cx=%2271.8%22%20cy=%2291.3%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.24%22/%3E%3Ccircle%20cx=%2248.5%22%20cy=%22186.9%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.53%22/%3E%3Ccircle%20cx=%2280.1%22%20cy=%22135.4%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.66%22/%3E%3Ccircle%20cx=%2234.3%22%20cy=%22116.5%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.37%22/%3E%3Ccircle%20cx=%2252.3%22%20cy=%22179.5%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.29%22/%3E%3Ccircle%20cx=%22130.0%22%20cy=%22163.7%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.69%22/%3E%3Ccircle%20cx=%22125.1%22%20cy=%22126.4%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.26%22/%3E%3Ccircle%20cx=%22107.4%22%20cy=%2279.7%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.34%22/%3E%3Ccircle%20cx=%22167.8%22%20cy=%22175.6%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.49%22/%3E%3Ccircle%20cx=%22188.3%22%20cy=%22282.6%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.33%22/%3E%3Ccircle%20cx=%22116.5%22%20cy=%22247.5%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.35%22/%3E%3Ccircle%20cx=%22186.0%22%20cy=%2265.3%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.24%22/%3E%3Ccircle%20cx=%2287.8%22%20cy=%2278.0%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.30%22/%3E%3Ccircle%20cx=%2279.5%22%20cy=%22168.8%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.25%22/%3E%3Ccircle%20cx=%2234.9%22%20cy=%22134.5%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.56%22/%3E%3Ccircle%20cx=%22142.1%22%20cy=%22172.2%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.52%22/%3E%3Ccircle%20cx=%22187.2%22%20cy=%22141.4%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.59%22/%3E%3Ccircle%20cx=%22194.8%22%20cy=%2214.0%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.47%22/%3E%3Ccircle%20cx=%22149.7%22%20cy=%2297.6%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.24%22/%3E%3Ccircle%20cx=%22113.9%22%20cy=%22215.1%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.64%22/%3E%3Ccircle%20cx=%22185.5%22%20cy=%22106.9%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.70%22/%3E%3Ccircle%20cx=%22177.0%22%20cy=%22125.2%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.67%22/%3E%3Ccircle%20cx=%22119.1%22%20cy=%22183.6%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.41%22/%3E%3Ccircle%20cx=%2210.4%22%20cy=%2228.3%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.55%22/%3E%3Ccircle%20cx=%22200.7%22%20cy=%22255.2%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.41%22/%3E%3Ccircle%20cx=%22150.6%22%20cy=%22171.2%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.45%22/%3E%3Ccircle%20cx=%22113.0%22%20cy=%22153.8%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.37%22/%3E%3Ccircle%20cx=%2225.0%22%20cy=%2214.3%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.47%22/%3E%3Ccircle%20cx=%22127.2%22%20cy=%22266.7%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.69%22/%3E%3Ccircle%20cx=%2279.4%22%20cy=%2248.2%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.49%22/%3E%3Ccircle%20cx=%22154.2%22%20cy=%22104.2%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.47%22/%3E%3Ccircle%20cx=%2254.8%22%20cy=%22121.7%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.31%22/%3E%3Ccircle%20cx=%2291.6%22%20cy=%22234.5%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.68%22/%3E%3Ccircle%20cx=%2282.6%22%20cy=%22171.9%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.32%22/%3E%3Ccircle%20cx=%2234.1%22%20cy=%22106.6%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.59%22/%3E%3Ccircle%20cx=%22192.3%22%20cy=%2285.8%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.26%22/%3E%3Ccircle%20cx=%2299.4%22%20cy=%22268.1%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.41%22/%3E%3Ccircle%20cx=%22108.9%22%20cy=%22196.9%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.38%22/%3E%3Ccircle%20cx=%22168.8%22%20cy=%2286.2%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.57%22/%3E%3Ccircle%20cx=%2262.5%22%20cy=%22107.5%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.55%22/%3E%3Ccircle%20cx=%2286.6%22%20cy=%2261.4%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.33%22/%3E%3Ccircle%20cx=%2235.3%22%20cy=%2221.2%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.45%22/%3E%3Ccircle%20cx=%22130.2%22%20cy=%22192.1%22%20r=%220.2%22%20fill=%22%23e9dcc0%22%20opacity=%220.73%22/%3E%3Ccircle%20cx=%22140.8%22%20cy=%2264.0%22%20r=%220.28%22%20fill=%22%23e9dcc0%22%20opacity=%220.34%22/%3E%3Ccircle%20cx=%22146.6%22%20cy=%22220.2%22%20r=%220.12%22%20fill=%22%23e9dcc0%22%20opacity=%220.30%22/%3E%3Ccircle%20cx=%2260.8%22%20cy=%22105.2%22%20r=%220.15%22%20fill=%22%23e9dcc0%22%20opacity=%220.42%22/%3E%20%3Ccircle%20cx=%22105%22%20cy=%22132%22%20r=%2264%22%20fill=%22none%22%20stroke=%22%23b89355%22%20stroke-width=%220.22%22%20stroke-dasharray=%220.8%201.6%22%20opacity=%220.45%22/%3E%20%3Ccircle%20cx=%22105%22%20cy=%22132%22%20r=%2255%22%20fill=%22none%22%20stroke=%22%23b89355%22%20stroke-width=%220.15%22%20opacity=%220.18%22/%3E%20%3Cg%20stroke=%22%23b89355%22%20stroke-width=%220.2%22%20opacity=%220.38%22%3E%3Cline%20x1=%22105.00%22%20y1=%2268.00%22%20x2=%22132.77%22%20y2=%22189.66%22/%3E%3Cline%20x1=%22155.04%22%20y1=%2292.10%22%20x2=%2277.23%22%20y2=%22189.66%22/%3E%3Cline%20x1=%22167.40%22%20y1=%22146.24%22%20x2=%2242.60%22%20y2=%22146.24%22/%3E%3Cline%20x1=%22132.77%22%20y1=%22189.66%22%20x2=%2254.96%22%20y2=%2292.10%22/%3E%3Cline%20x1=%2277.23%22%20y1=%22189.66%22%20x2=%22105.00%22%20y2=%2268.00%22/%3E%3Cline%20x1=%2242.60%22%20y1=%22146.24%22%20x2=%22155.04%22%20y2=%2292.10%22/%3E%3Cline%20x1=%2254.96%22%20y1=%2292.10%22%20x2=%22167.40%22%20y2=%22146.24%22/%3E%3C/g%3E%20%3Ccircle%20cx=%22105.00%22%20cy=%2268.00%22%20r=%224.2%22%20fill=%22%23e2662f%22%20opacity=%220.13%22/%3E%3Ccircle%20cx=%22105.00%22%20cy=%2268.00%22%20r=%222.6%22%20fill=%22none%22%20stroke=%22%23e2662f%22%20stroke-width=%220.25%22%20opacity=%220.8%22/%3E%3Ccircle%20cx=%22105.00%22%20cy=%2268.00%22%20r=%221.05%22%20fill=%22%23e2662f%22/%3E%3Ccircle%20cx=%22155.04%22%20cy=%2292.10%22%20r=%224.2%22%20fill=%22%23c08a56%22%20opacity=%220.13%22/%3E%3Ccircle%20cx=%22155.04%22%20cy=%2292.10%22%20r=%222.6%22%20fill=%22none%22%20stroke=%22%23c08a56%22%20stroke-width=%220.25%22%20opacity=%220.8%22/%3E%3Ccircle%20cx=%22155.04%22%20cy=%2292.10%22%20r=%221.05%22%20fill=%22%23c08a56%22/%3E%3Ccircle%20cx=%22167.40%22%20cy=%22146.24%22%20r=%224.2%22%20fill=%22%2335a6c4%22%20opacity=%220.13%22/%3E%3Ccircle%20cx=%22167.40%22%20cy=%22146.24%22%20r=%222.6%22%20fill=%22none%22%20stroke=%22%2335a6c4%22%20stroke-width=%220.25%22%20opacity=%220.8%22/%3E%3Ccircle%20cx=%22167.40%22%20cy=%22146.24%22%20r=%221.05%22%20fill=%22%2335a6c4%22/%3E%3Ccircle%20cx=%22132.77%22%20cy=%22189.66%22%20r=%224.2%22%20fill=%22%23a9cde6%22%20opacity=%220.13%22/%3E%3Ccircle%20cx=%22132.77%22%20cy=%22189.66%22%20r=%222.6%22%20fill=%22none%22%20stroke=%22%23a9cde6%22%20stroke-width=%220.25%22%20opacity=%220.8%22/%3E%3Ccircle%20cx=%22132.77%22%20cy=%22189.66%22%20r=%221.05%22%20fill=%22%23a9cde6%22/%3E%3Ccircle%20cx=%2277.23%22%20cy=%22189.66%22%20r=%224.2%22%20fill=%22%238f7ddb%22%20opacity=%220.13%22/%3E%3Ccircle%20cx=%2277.23%22%20cy=%22189.66%22%20r=%222.6%22%20fill=%22none%22%20stroke=%22%238f7ddb%22%20stroke-width=%220.25%22%20opacity=%220.8%22/%3E%3Ccircle%20cx=%2277.23%22%20cy=%22189.66%22%20r=%221.05%22%20fill=%22%238f7ddb%22/%3E%3Ccircle%20cx=%2242.60%22%20cy=%22146.24%22%20r=%224.2%22%20fill=%22%235db36f%22%20opacity=%220.13%22/%3E%3Ccircle%20cx=%2242.60%22%20cy=%22146.24%22%20r=%222.6%22%20fill=%22none%22%20stroke=%22%235db36f%22%20stroke-width=%220.25%22%20opacity=%220.8%22/%3E%3Ccircle%20cx=%2242.60%22%20cy=%22146.24%22%20r=%221.05%22%20fill=%22%235db36f%22/%3E%3Ccircle%20cx=%2254.96%22%20cy=%2292.10%22%20r=%224.2%22%20fill=%22%23d3c6ec%22%20opacity=%220.13%22/%3E%3Ccircle%20cx=%2254.96%22%20cy=%2292.10%22%20r=%222.6%22%20fill=%22none%22%20stroke=%22%23d3c6ec%22%20stroke-width=%220.25%22%20opacity=%220.8%22/%3E%3Ccircle%20cx=%2254.96%22%20cy=%2292.10%22%20r=%221.05%22%20fill=%22%23d3c6ec%22/%3E%20%3Cpath%20d=%22M214%20-6%20L141%2052%22%20stroke=%22url(%23trail)%22%20stroke-width=%223.2%22%20stroke-linecap=%22round%22%20opacity=%220.16%22/%3E%20%3Cpath%20d=%22M214%20-6%20L141%2052%22%20stroke=%22url(%23trail)%22%20stroke-width=%220.9%22%20stroke-linecap=%22round%22/%3E%20%3Cpath%20d=%22M196%20-4%20L150%2044%22%20stroke=%22url(%23trail)%22%20stroke-width=%220.35%22%20stroke-linecap=%22round%22%20opacity=%220.5%22%20transform=%22translate(6%20-3)%22/%3E%20%3Ccircle%20cx=%22141%22%20cy=%2252%22%20r=%228%22%20fill=%22url(%23head)%22/%3E%20%3Ccircle%20cx=%22141%22%20cy=%2252%22%20r=%221.3%22%20fill=%22%23fff6dc%22/%3E%20%3Crect%20x=%220%22%20y=%220%22%20width=%22210%22%20height=%22297%22%20fill=%22url(%23scar)%22/%3E%20%3Crect%20x=%220%22%20y=%22205%22%20width=%22210%22%20height=%2292%22%20fill=%22url(%23dead)%22/%3E%20%3C/svg%3E") center / 100% 100% no-repeat,
+    radial-gradient(ellipse 85% 60% at 50% 42%, #1d2736 0%, #0f1520 55%, #080b11 100%);
 }
 
 .cover-border-outer {
-    width: 100%;
-    height: 100%;
-    border: 1.8px solid #b89355;
-    padding: 3.5mm;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    position: relative;
-    background: radial-gradient(ellipse at center, #1b2330 0%, #0c1017 100%);
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  padding: 3.5mm;
+  border: 1.6pt solid var(--gold-500);
 }
 
 .cover-border-inner {
-    width: 100%;
-    height: 100%;
-    border: 1px solid rgba(184, 147, 85, 0.45);
-    padding: 12mm 10mm 11mm 10mm;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    text-align: center;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 14mm 12mm 12mm;
+  border: 0.5pt solid rgba(184, 147, 85, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  background:
+    url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2040%2040%22%3E%3Cg%20transform=%22translate(0%200)%20scale(1%201)%22%20fill=%22none%22%20stroke=%22%23b89355%22%20stroke-width=%221%22%3E%20%3Cpath%20d=%22M0%2012%20V0%20H12%22%20stroke-width=%222.4%22/%3E%3Cpath%20d=%22M5%2030%20V5%20H30%22%20opacity=%220.75%22/%3E%3Cpath%20d=%22M9%2022%20V9%20H22%22%20opacity=%220.4%22/%3E%20%3Cpath%20d=%22M5%205%20L9%209%22%20opacity=%220.7%22/%3E%3Crect%20x=%222.5%22%20y=%222.5%22%20width=%225%22%20height=%225%22%20fill=%22%230d121a%22%20transform=%22rotate(45%205%205)%22/%3E%20%3Ccircle%20cx=%2230%22%20cy=%225%22%20r=%221.1%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%225%22%20cy=%2230%22%20r=%221.1%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E") left top / 15mm no-repeat,
+    url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2040%2040%22%3E%3Cg%20transform=%22translate(40%200)%20scale(-1%201)%22%20fill=%22none%22%20stroke=%22%23b89355%22%20stroke-width=%221%22%3E%20%3Cpath%20d=%22M0%2012%20V0%20H12%22%20stroke-width=%222.4%22/%3E%3Cpath%20d=%22M5%2030%20V5%20H30%22%20opacity=%220.75%22/%3E%3Cpath%20d=%22M9%2022%20V9%20H22%22%20opacity=%220.4%22/%3E%20%3Cpath%20d=%22M5%205%20L9%209%22%20opacity=%220.7%22/%3E%3Crect%20x=%222.5%22%20y=%222.5%22%20width=%225%22%20height=%225%22%20fill=%22%230d121a%22%20transform=%22rotate(45%205%205)%22/%3E%20%3Ccircle%20cx=%2230%22%20cy=%225%22%20r=%221.1%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%225%22%20cy=%2230%22%20r=%221.1%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E") right top / 15mm no-repeat,
+    url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2040%2040%22%3E%3Cg%20transform=%22translate(0%2040)%20scale(1%20-1)%22%20fill=%22none%22%20stroke=%22%23b89355%22%20stroke-width=%221%22%3E%20%3Cpath%20d=%22M0%2012%20V0%20H12%22%20stroke-width=%222.4%22/%3E%3Cpath%20d=%22M5%2030%20V5%20H30%22%20opacity=%220.75%22/%3E%3Cpath%20d=%22M9%2022%20V9%20H22%22%20opacity=%220.4%22/%3E%20%3Cpath%20d=%22M5%205%20L9%209%22%20opacity=%220.7%22/%3E%3Crect%20x=%222.5%22%20y=%222.5%22%20width=%225%22%20height=%225%22%20fill=%22%230d121a%22%20transform=%22rotate(45%205%205)%22/%3E%20%3Ccircle%20cx=%2230%22%20cy=%225%22%20r=%221.1%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%225%22%20cy=%2230%22%20r=%221.1%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E") left bottom / 15mm no-repeat,
+    url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2040%2040%22%3E%3Cg%20transform=%22translate(40%2040)%20scale(-1%20-1)%22%20fill=%22none%22%20stroke=%22%23b89355%22%20stroke-width=%221%22%3E%20%3Cpath%20d=%22M0%2012%20V0%20H12%22%20stroke-width=%222.4%22/%3E%3Cpath%20d=%22M5%2030%20V5%20H30%22%20opacity=%220.75%22/%3E%3Cpath%20d=%22M9%2022%20V9%20H22%22%20opacity=%220.4%22/%3E%20%3Cpath%20d=%22M5%205%20L9%209%22%20opacity=%220.7%22/%3E%3Crect%20x=%222.5%22%20y=%222.5%22%20width=%225%22%20height=%225%22%20fill=%22%230d121a%22%20transform=%22rotate(45%205%205)%22/%3E%20%3Ccircle%20cx=%2230%22%20cy=%225%22%20r=%221.1%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%225%22%20cy=%2230%22%20r=%221.1%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E") right bottom / 15mm no-repeat;
 }
 
 .cover-header-badge {
-    font-family: 'Cinzel', serif;
-    font-size: 8pt;
-    letter-spacing: 4px;
-    color: #b89355;
-    text-transform: uppercase;
-    font-weight: 700;
-    border-top: 1px solid rgba(184, 147, 85, 0.5);
-    border-bottom: 1px solid rgba(184, 147, 85, 0.5);
-    padding: 4px 18px;
-    margin-top: 4mm;
+  font: 700 7.5pt var(--font-display);
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+  padding: 5pt 20pt 5pt 24pt;
+  border-top: 0.5pt solid rgba(184, 147, 85, 0.55);
+  border-bottom: 0.5pt solid rgba(184, 147, 85, 0.55);
 }
 
+/* ornament rule: ——— ◆ ———  (replaces the old "◊ * ◊" text) */
 .cover-sigil {
-    margin: 4mm 0 3mm 0;
-    color: #d4af37;
-    font-size: 26pt;
-    letter-spacing: 8px;
-    opacity: 0.9;
+  width: 62mm;
+  height: 6mm;
+  margin: 0 auto;
+  font-size: 0;
+  color: transparent;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20124%2012%22%20fill=%22none%22%20stroke=%22%23b89355%22%20stroke-width=%220.7%22%3E%20%3Cpath%20d=%22M0%206%20H48%22/%3E%3Cpath%20d=%22M76%206%20H124%22/%3E%3Cpath%20d=%22M48%206%20L52%206%20M72%206%20L76%206%22%20/%3E%20%3Crect%20x=%2257%22%20y=%221.5%22%20width=%229%22%20height=%229%22%20transform=%22rotate(45%2061.5%206)%22%20fill=%22%230d121a%22/%3E%20%3Crect%20x=%2259.7%22%20y=%224.2%22%20width=%223.6%22%20height=%223.6%22%20transform=%22rotate(45%2061.5%206)%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%20%3Ccircle%20cx=%2252%22%20cy=%226%22%20r=%221%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%2271%22%20cy=%226%22%20r=%221%22%20fill=%22%23b89355%22%20stroke=%22none%22/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .cover-title-group {
-    margin: 2mm 0;
+  margin: auto 0;
+  width: 100%;
 }
 
 .cover-supertitle {
-    font-family: 'Cinzel', serif;
-    font-size: 11pt;
-    font-weight: 600;
-    letter-spacing: 6px;
-    color: #c9b085;
-    text-transform: uppercase;
-    margin-bottom: 6px;
+  font: 600 9.5pt var(--font-display);
+  letter-spacing: 0.62em;
+  text-indent: 0.62em;               /* optical centering of tracked text */
+  text-transform: uppercase;
+  color: var(--gold-300);
+  margin-bottom: 14pt;
 }
 
 .cover-title {
-    font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
-    font-size: 29pt;
-    font-weight: 900;
-    letter-spacing: 3px;
-    color: #fcf9f2;
-    text-transform: uppercase;
-    line-height: 1.15;
-    margin: 0 0 10px 0;
-    text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+  /* reset the global h1 chapter style */
+  border: 0;
+  padding: 0;
+  break-before: auto;
+  page-break-before: auto;
+  margin: 0;
+  font: 900 40pt/1.1 var(--font-title);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-wrap: balance;
+  color: var(--gold-200);
+}
+
+/* v2 two-tier title: small connector line + giant name */
+.cover-title-small {
+  display: block;
+  font: 700 15pt/1 var(--font-display);
+  letter-spacing: 0.5em;
+  text-indent: 0.5em;
+  margin-bottom: 10pt;
+}
+.cover-title-big {
+  display: block;
+  font: 900 70pt/0.95 var(--font-title);
+  letter-spacing: 0.08em;
+  text-indent: 0.08em;
 }
 
 .cover-rule {
-    width: 120px;
-    height: 2px;
-    background: linear-gradient(90deg, transparent, #b89355, transparent);
-    margin: 12px auto;
+  width: 46mm;
+  height: 0.8pt;
+  margin: 18pt auto 14pt;
+  background: linear-gradient(90deg, transparent, var(--gold-500) 25%, var(--gold-300) 50%, var(--gold-500) 75%, transparent);
 }
 
 .cover-subtitle {
-    font-family: 'Cinzel', Georgia, serif;
-    font-size: 13pt;
-    font-weight: 600;
-    letter-spacing: 2.5px;
-    color: #dfcaa2;
-    text-transform: uppercase;
-    margin-top: 6px;
+  margin-top: 8pt;
+  font: 600 10.5pt var(--font-display);
+  letter-spacing: 0.3em;
+  text-indent: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold-200);
 }
 
 .cover-description {
-    font-family: 'Eczar', Georgia, serif;
-    font-size: 10pt;
-    font-style: italic;
-    color: #beb4a2;
-    max-width: 135mm;
-    margin: 6mm auto 0 auto;
-    line-height: 1.5;
+  max-width: 118mm;
+  margin: 12pt auto 0;
+  text-align: center;
+  font: italic 400 9.5pt/1.55 var(--font-body);
+  color: #b9b0a0;
+  text-wrap: balance;
 }
+
+/* v2: the seven gifts as a legend row */
+.cover-gifts {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 3.2mm;
+  margin: 0 0 9mm;
+  padding: 0;
+}
+.cover-gifts li {
+  display: flex;
+  align-items: center;
+  gap: 4pt;
+  font: 600 6pt var(--font-display);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #a79d8c;
+}
+.cover-gifts li::before {
+  content: "";
+  width: 4.5pt;
+  height: 4.5pt;
+  background: var(--g, var(--gold-500));
+  transform: rotate(45deg);
+}
+.cover-gifts li[data-gift="fire"]    { --g: var(--gift-fire); }
+.cover-gifts li[data-gift="earth"]   { --g: var(--gift-earth); }
+.cover-gifts li[data-gift="water"]   { --g: var(--gift-water); }
+.cover-gifts li[data-gift="air"]     { --g: var(--gift-air); }
+.cover-gifts li[data-gift="weather"] { --g: var(--gift-weather); }
+.cover-gifts li[data-gift="nature"]  { --g: var(--gift-nature); }
+.cover-gifts li[data-gift="spirit"]  { --g: var(--gift-spirit); }
 
 .cover-footer {
-    width: 100%;
-    margin-bottom: 2mm;
-    border-top: 1px solid rgba(184, 147, 85, 0.35);
-    padding-top: 4mm;
+  width: 100%;
+  padding-top: 5mm;
+  border-top: 0.5pt solid rgba(184, 147, 85, 0.4);
 }
-
 .cover-author {
-    font-family: 'Cinzel', serif;
-    font-size: 9.5pt;
-    font-weight: 700;
-    letter-spacing: 3px;
-    color: #e5d5be;
-    text-transform: uppercase;
-    margin-bottom: 4px;
+  margin-bottom: 4pt;
+  font: 700 8.5pt var(--font-display);
+  letter-spacing: 0.34em;
+  text-indent: 0.34em;
+  text-transform: uppercase;
+  color: #e5d5be;
 }
-
 .cover-edition {
-    font-family: 'Cinzel', serif;
-    font-size: 8pt;
-    letter-spacing: 2px;
-    color: #998c77;
-    text-transform: uppercase;
+  font: 500 7pt var(--font-display);
+  letter-spacing: 0.26em;
+  text-indent: 0.26em;
+  text-transform: uppercase;
+  color: #8f8470;
 }
 
-/* ==========================================================================
-   TABLE OF CONTENTS
-   ========================================================================== */
+/* --------------------------------------------------------------------------
+   4 · PART DIVIDERS  (optional full-bleed page before each Part)
+   <section class="part-title"> … </section>
+   -------------------------------------------------------------------------- */
+.part-title {
+  page: part;
+  break-before: page;
+  break-after: page;
+  position: relative;
+  height: 296.6mm;
+  padding: 0 30mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--paper-100);
+  background:
+    url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20200%20200%22%3E%3Cg%20fill=%22none%22%20stroke=%22%23b89355%22%20stroke-width=%220.4%22%3E%20%3Ccircle%20cx=%22100%22%20cy=%22100%22%20r=%2282%22%20stroke-dasharray=%221.5%203%22%20opacity=%220.5%22/%3E%3Ccircle%20cx=%22100%22%20cy=%22100%22%20r=%2296%22%20opacity=%220.18%22/%3E%20%3Cg%20opacity=%220.45%22%3E%3Cline%20x1=%22100.0%22%20y1=%2218.0%22%20x2=%22135.6%22%20y2=%22173.9%22/%3E%3Cline%20x1=%22164.1%22%20y1=%2248.9%22%20x2=%2264.4%22%20y2=%22173.9%22/%3E%3Cline%20x1=%22179.9%22%20y1=%22118.2%22%20x2=%2220.1%22%20y2=%22118.2%22/%3E%3Cline%20x1=%22135.6%22%20y1=%22173.9%22%20x2=%2235.9%22%20y2=%2248.9%22/%3E%3Cline%20x1=%2264.4%22%20y1=%22173.9%22%20x2=%22100.0%22%20y2=%2218.0%22/%3E%3Cline%20x1=%2220.1%22%20y1=%22118.2%22%20x2=%22164.1%22%20y2=%2248.9%22/%3E%3Cline%20x1=%2235.9%22%20y1=%2248.9%22%20x2=%22179.9%22%20y2=%22118.2%22/%3E%3C/g%3E%3C/g%3E%3Ccircle%20cx=%22100.0%22%20cy=%2218.0%22%20r=%222.2%22%20fill=%22%23e2662f%22/%3E%3Ccircle%20cx=%22164.1%22%20cy=%2248.9%22%20r=%222.2%22%20fill=%22%23c08a56%22/%3E%3Ccircle%20cx=%22179.9%22%20cy=%22118.2%22%20r=%222.2%22%20fill=%22%2335a6c4%22/%3E%3Ccircle%20cx=%22135.6%22%20cy=%22173.9%22%20r=%222.2%22%20fill=%22%23a9cde6%22/%3E%3Ccircle%20cx=%2264.4%22%20cy=%22173.9%22%20r=%222.2%22%20fill=%22%238f7ddb%22/%3E%3Ccircle%20cx=%2220.1%22%20cy=%22118.2%22%20r=%222.2%22%20fill=%22%235db36f%22/%3E%3Ccircle%20cx=%2235.9%22%20cy=%2248.9%22%20r=%222.2%22%20fill=%22%23d3c6ec%22/%3E%3C/svg%3E") center / 150mm no-repeat,
+    radial-gradient(ellipse 80% 55% at 50% 48%, #1a2332 0%, #0b0f17 100%);
+}
+.part-eyebrow {
+  font: 600 10pt var(--font-display);
+  letter-spacing: 0.7em;
+  text-indent: 0.7em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+}
+.part-name {
+  margin: 14pt 0 0;
+  font: 800 30pt/1.15 var(--font-display);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-100);
+  text-wrap: balance;
+}
+.part-rule {
+  width: 38mm;
+  height: 0.8pt;
+  margin: 22pt auto;
+  background: linear-gradient(90deg, transparent, var(--gold-500), transparent);
+}
+.part-epigraph {
+  max-width: 105mm;
+  text-align: center;
+  font: italic 400 10.5pt/1.6 var(--font-body);
+  color: #b9b0a0;
+  text-wrap: balance;
+}
+
+/* --------------------------------------------------------------------------
+   5 · TABLE OF CONTENTS  (two columns, fits on one page)
+   -------------------------------------------------------------------------- */
 .toc {
-    page-break-after: always;
-    break-after: page;
-    padding: 12mm 4mm 10mm 4mm;
+  break-after: page;
+  page-break-after: always;
+  padding: 4mm 0 0;
 }
-
 .toc-title {
-    font-family: 'Cinzel', serif;
-    font-size: 20pt;
-    font-weight: 800;
-    text-align: center;
-    color: #1a222d;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 20pt;
-    padding-bottom: 8pt;
-    border-bottom: 2px solid #b89355;
+  position: relative;
+  margin: 0 0 20pt;
+  padding-bottom: 11pt;
+  text-align: center;
+  font: 800 19pt var(--font-display);
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-heading);
+  border-bottom: 0.6pt solid var(--color-rule);
 }
-
+.toc-title::after {            /* centered diamond on the rule */
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -3.5pt;
+  width: 6pt;
+  height: 6pt;
+  background: var(--color-rule);
+  transform: translateX(-50%) rotate(45deg);
+  outline: 3pt solid var(--paper-0);
+}
 .toc-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 2;
+  column-gap: 14mm;
 }
-
 .toc-item {
-    margin: 9pt 0;
-    font-size: 10pt;
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
+  display: flex;
+  align-items: baseline;
+  gap: 6pt;
+  margin: 0 0 5.5pt;
+  font-size: 9.25pt;
+  line-height: 1.35;
+  break-inside: avoid;
 }
-
 .toc-header {
-    font-family: 'Cinzel', serif;
-    font-size: 11pt;
-    font-weight: 700;
-    color: #7a5823;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    margin-top: 16pt !important;
-    margin-bottom: 6pt !important;
-    border-bottom: 1px solid #ebdcc5;
-    padding-bottom: 3pt;
+  display: block;
+  margin: 15pt 0 7pt !important;
+  padding-bottom: 3pt;
+  font: 700 8pt var(--font-display);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  border-bottom: 0.5pt solid var(--paper-300);
+  break-after: avoid;
 }
-
+.toc-header:first-child { margin-top: 0 !important; }
 .toc-link {
-    text-decoration: none;
-    color: #242f3d;
-    font-family: 'Eczar', serif;
-    font-weight: 500;
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 500;
 }
-
 .toc-dots {
-    flex: 1;
-    border-bottom: 1px dotted #b0a594;
-    margin: 0 10px;
-    opacity: 0.7;
+  flex: 1;
+  min-width: 8pt;
+  border-bottom: 0.5pt dotted var(--paper-300);
+  transform: translateY(-2.5pt);
 }
 
-/* ==========================================================================
-   HEADINGS & TYPOGRAPHY
-   ========================================================================== */
+/* --------------------------------------------------------------------------
+   6 · HEADINGS
+   -------------------------------------------------------------------------- */
 h1, h2, h3, h4, h5, h6 {
-    font-family: 'Cinzel', Georgia, serif;
-    color: #141b24;
-    font-weight: 700;
-    page-break-after: avoid;
-    break-after: avoid;
-    line-height: 1.25;
+  font-family: var(--font-display);
+  color: var(--color-heading);
+  line-height: 1.22;
+  break-after: avoid;
+  page-break-after: avoid;
+  text-wrap: balance;
 }
 
+/* Chapter opener: starts a new page, double rule in the kingdom accent.
+   Add class "flow" to <body> to let chapters run on without page breaks. */
 h1 {
-    font-size: 21pt;
-    font-weight: 800;
-    border-bottom: 2px solid #b89355;
-    padding-bottom: 6pt;
-    margin-top: 26pt;
-    margin-bottom: 14pt;
-    letter-spacing: 1.2px;
-    text-transform: uppercase;
+  margin: 0 0 var(--sp-5);
+  padding: 14pt 0 11pt;
+  font-size: 20pt;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  border-top: 3.5pt double var(--k);
+  border-bottom: 0.5pt solid var(--color-rule-soft);
+  break-before: page;
+  page-break-before: always;
 }
+body.flow h1 { break-before: auto; page-break-before: auto; margin-top: var(--sp-6); }
 
 h2 {
-    font-size: 14.5pt;
-    font-weight: 700;
-    color: #273445;
-    border-bottom: 1px solid #ded5c3;
-    padding-bottom: 3pt;
-    margin-top: 20pt;
-    margin-bottom: 10pt;
-    letter-spacing: 0.5px;
+  margin: var(--sp-5) 0 var(--sp-3);
+  padding-bottom: 4pt;
+  font-size: 13.5pt;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--ink-700);
+  border-bottom: 0.5pt solid var(--color-rule-soft);
+}
+h2::before {                   /* vector diamond bullet in accent colour */
+  content: "";
+  display: inline-block;
+  width: 0.36em;
+  height: 0.36em;
+  margin-right: 0.7em;
+  vertical-align: 0.14em;
+  background: var(--k);
+  transform: rotate(45deg);
 }
 
 h3 {
-    font-size: 12pt;
-    font-weight: 600;
-    margin-top: 15pt;
-    margin-bottom: 6pt;
-    color: #7a5823;
+  margin: var(--sp-4) 0 var(--sp-2);
+  font-size: 11pt;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-accent);
 }
-
 h4 {
-    font-size: 10.5pt;
-    font-weight: 600;
-    margin-top: 12pt;
-    margin-bottom: 4pt;
-    color: #3b4653;
+  margin: var(--sp-3) 0 var(--sp-1);
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--slate-700);
 }
+h5, h6 { font-size: 9pt; letter-spacing: 0.08em; text-transform: uppercase; }
 
+/* --------------------------------------------------------------------------
+   7 · TEXT
+   -------------------------------------------------------------------------- */
 p {
-    margin-top: 0;
-    margin-bottom: 9pt;
-    text-align: justify;
-    text-justify: inter-word;
+  margin: 0 0 7.5pt;
+  text-align: left;
+  text-wrap: pretty;
 }
+strong { font-weight: 700; color: var(--ink-900); }
+em { font-style: italic; }
+a { color: inherit; text-decoration: none; border-bottom: 0.5pt dotted var(--gold-500); }
 
-strong {
-    font-weight: 700;
-    color: #0d1218;
-}
+/* opt-in lead paragraph under a chapter title */
+.lead { font-size: 11pt; line-height: 1.55; color: var(--ink-700); }
+.lead::first-line { font-variant-caps: all-small-caps; letter-spacing: 0.08em; }
 
-em {
-    font-style: italic;
+ul, ol { margin: 0 0 var(--sp-3); padding-left: 15pt; }
+li { margin: 0 0 2.5pt; padding-left: 2pt; }
+ul > li::marker { color: var(--k); }
+ol > li::marker {
+  font: 700 0.82em var(--font-display);
+  color: var(--color-accent);
 }
-
-/* ==========================================================================
-   METADATA BLOCKS, BLOCKQUOTES & CALLOUTS
-   ========================================================================== */
-blockquote {
-    margin: 12pt 0;
-    padding: 9pt 14pt;
-    background-color: #f7f5ef;
-    border-left: 3.5px solid #b89355;
-    border-radius: 0 3px 3px 0;
-    font-size: 9.5pt;
-    color: #333333;
-    page-break-inside: avoid;
-    break-inside: avoid;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
-}
-
-blockquote p {
-    margin: 3pt 0;
-}
-
-/* Alert boxes */
-blockquote:has(strong:contains("OPEN")),
-.callout-open {
-    border-left-color: #c0492b !important;
-    background-color: #fdf5f2 !important;
-}
-
-/* ==========================================================================
-   TABLES DESIGN
-   ========================================================================== */
-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 14pt 0;
-    font-size: 9pt;
-    table-layout: auto;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-}
-
-thead {
-    display: table-header-group;
-}
-
-tbody {
-    page-break-inside: auto;
-}
-
-th, td {
-    padding: 6pt 8pt;
-    border: 1px solid #d9d1c1;
-    text-align: left;
-    vertical-align: top;
-    overflow-wrap: anywhere;
-}
-
-th {
-    background-color: #f2ece0;
-    font-family: 'Cinzel', serif;
-    font-size: 8.5pt;
-    font-weight: 700;
-    color: #1a222d;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-}
-
-tr:nth-child(even) td {
-    background-color: #fbf9f5;
-}
-
-/* ==========================================================================
-   CODE & MONOSPACE
-   ========================================================================== */
-pre, code {
-    font-family: 'JetBrains Mono', Consolas, Monaco, monospace;
-    font-size: 8.2pt;
-}
-
-code {
-    background-color: #f2eee6;
-    padding: 1.5pt 3.5pt;
-    border-radius: 2pt;
-    color: #8c2817;
-}
-
-pre {
-    background-color: #f5f1e8;
-    border: 1px solid #ddd4c4;
-    border-radius: 3pt;
-    padding: 9pt 12pt;
-    overflow-x: auto;
-    white-space: pre-wrap;
-    word-break: break-all;
-    page-break-inside: avoid;
-    break-inside: avoid;
-}
-
-pre code {
-    background: transparent;
-    padding: 0;
-    color: #1f2730;
-}
-
-/* ==========================================================================
-   SECTION BREAKS & SEPARATORS
-   ========================================================================== */
-.section-break {
-    page-break-before: always;
-    break-before: page;
-}
+li > ul, li > ol { margin: 3pt 0 3pt; }
 
 hr {
-    border: 0;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, #b89355, transparent);
-    margin: 18pt 0;
+  height: 0.6pt;
+  margin: var(--sp-5) 0;
+  border: 0;
+  background: linear-gradient(90deg, transparent, var(--color-rule) 25%, var(--color-rule) 75%, transparent);
 }
+
+img { max-width: 100%; height: auto; }
+figure { margin: var(--sp-4) 0; break-inside: avoid; }
+figcaption {
+  margin-top: 4pt;
+  font: italic 8.5pt var(--font-body);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   8 · CALLOUTS
+   <blockquote> = note · .callout-open = unresolved · .callout-canon = locked
+   .callout-lore = in-world quotation (dark panel)
+   -------------------------------------------------------------------------- */
+blockquote {
+  margin: var(--sp-4) 0;
+  padding: 8pt 13pt;
+  font-size: 9.25pt;
+  line-height: 1.55;
+  color: var(--slate-700);
+  background: var(--color-surface-alt);
+  border-left: 2.5pt solid var(--k);
+  border-radius: 0 3pt 3pt 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+blockquote p { margin: 2pt 0; }
+blockquote > p:first-child > strong:first-child {   /* "Status:", "Note:" … */
+  font: 700 0.82em var(--font-display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.callout-open  { --k: var(--color-alert); background: #fbf1ee; }
+.callout-open > p:first-child > strong:first-child { color: var(--color-alert); }
+.callout-canon { --k: var(--gold-500); background: #f8f1df; }
+.callout-lore {
+  --k: var(--gold-500);
+  padding: 12pt 18pt;
+  color: #d8cfbd;
+  background: var(--ink-800);
+  font-style: italic;
+}
+.callout-lore strong { color: var(--gold-200); }
+
+/* --------------------------------------------------------------------------
+   9 · TABLES
+   Flat editorial look: gold rules, no vertical borders, rows never split.
+   Add class "plain" to a table to un-bold its first column.
+   -------------------------------------------------------------------------- */
+table {
+  width: 100%;
+  margin: var(--sp-3) 0 var(--sp-4);
+  border-collapse: collapse;
+  font-size: var(--fs-small);
+  line-height: 1.45;
+}
+thead { display: table-header-group; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+th {
+  padding: 6pt 8pt;
+  text-align: left;
+  vertical-align: bottom;
+  font: 700 7.25pt/1.3 var(--font-display);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-heading);
+  background: var(--color-surface-alt);
+  border-top: 1.25pt solid var(--color-rule);
+  border-bottom: 0.5pt solid var(--color-rule);
+}
+td {
+  padding: 5.5pt 8pt;
+  vertical-align: top;
+  overflow-wrap: break-word;
+  border-bottom: 0.5pt solid var(--color-rule-soft);
+}
+tbody tr:nth-child(even) td { background: var(--color-surface); }
+tbody tr:last-child td { border-bottom: 1pt solid var(--color-rule); }
+td:first-child { font-weight: 600; color: var(--ink-900); }
+table.plain td:first-child { font-weight: inherit; color: inherit; }
+
+/* --------------------------------------------------------------------------
+   10 · CODE
+   -------------------------------------------------------------------------- */
+pre, code { font-family: var(--font-mono); font-size: 8pt; }
+code {
+  padding: 1pt 3pt;
+  color: #8c2817;
+  background: #f2eee6;
+  border-radius: 2pt;
+}
+pre {
+  margin: var(--sp-3) 0;
+  padding: 9pt 12pt;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: var(--color-surface-alt);
+  border: 0.5pt solid var(--paper-300);
+  border-radius: 3pt;
+  break-inside: avoid;
+}
+pre code { padding: 0; color: var(--ink-800); background: none; }
+
+/* --------------------------------------------------------------------------
+   11 · UTILITIES  (v1 kept, plus a few helpers)
+   -------------------------------------------------------------------------- */
+.section-break { break-before: page; page-break-before: always; }
+.keep-together { break-inside: avoid; }
+.no-break-after { break-after: avoid; }
+.center { text-align: center; }
+.muted { color: var(--color-text-muted); }
