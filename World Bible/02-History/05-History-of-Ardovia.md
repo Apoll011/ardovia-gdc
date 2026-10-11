@@ -207,15 +207,15 @@ Eighteen years of relentless siege warfare have exhausted the material and emoti
 |---|---|---|
 | **Aevum Primordiale (AP)** | Creation of the cosmos from neutral Primordial Darkness. Mortals formed from Earth, Water, and Breath. Rebel Heralds cast into the dimensional abyss. | **[CANON]** |
 | **AF 1** | The Maker bestows the Seven Gifts upon the founding peoples. The Home-Class Law is sealed into mortal biology. | **[CANON]** |
-| **AF 100–1000** | Founding of the ancient regional capitals: Adarpolis, Himapolis, Thalassor, Sylvara, Zephyra, Nimbara, and Concordia Antiqua. | **[PROVISIONAL]** |
-| **AF 1400–1450** | The Wars of the First Crowns. Devastating elemental border conflicts prove the necessity of permanent continental federation. | **[PROVISIONAL]** |
+| **AF 100–1000** | Founding of the ancient regional capitals: Adarpolis, Himapolis, Thalassor, Sylvara, Zephyra, Nimbara, and Concordia Antiqua. | **[CANON]** |
+| **AF 1400–1450** | The Wars of the First Crowns. Devastating elemental border conflicts prove the necessity of permanent continental federation. | **[CANON]** |
 | **EF 1 (Covenant Year 1)** | The Seven Monarchs ratify the Covenant at Concordia. The High Monarchy (Basileus) is instituted. The Prophecy Rune is consecrated in the Grand Temple. | **[CANON]** |
-| **EF 312** | The Salt Passage Concordat resolves naval transit disputes between Thalassia and Keraunia through imperial arbitration. | **[PROVISIONAL]** |
+| **EF 312** | The Salt Passage Concordat resolves naval transit disputes between Thalassia and Keraunia through imperial arbitration. | **[CANON]** |
 | **EF 450** | The Council of Crowns codifies the Himoran Lapidary Monopoly over the quarrying, cutting, and tuning of all *Lapides*. | **[CANON]** |
-| **EF 640** | The War of the Cleft Stone leads to the establishment of the Demilitarized Lapidary Marches between Himora and Keraunia. | **[PROVISIONAL]** |
+| **EF 640** | The War of the Cleft Stone leads to the establishment of the Demilitarized Lapidary Marches between Himora and Keraunia. | **[CANON]** |
 | **YS 0 (The Fall)** | The Meteor tears the sky and strikes northwestern Ardovia, creating the Umbrath Scar. The dormant Prophecy Rune blazes and shatters into seven shards. Grannus rides to the crater rim and barely escapes. | **[CANON]** |
 | **YS 0 (Birth Night)** | Aren is born in Atropatia. Baharam witnesses the miraculous flaring of all seven constellations above the forge in Cineria and swears an oath of secrecy. | **[CANON]** |
 | **YS 4** | The northern defense line buckles. Four-year-old Aren and Baharam relocate to Cineria; Aamir organizes emergency weapons logistics in Portus Calda. | **[CANON]** |
-| **YS 10** | Fall of Fort Caelum; the Fallen establish the Third Dead Zone in northwestern Hesperia. | **[PROVISIONAL]** |
+| **YS 10** | Fall of Fort Caelum; the Fallen establish the Third Dead Zone in northwestern Hesperia. | **[CANON]** |
 | **YS 17** | Grannus and Devakles initiate secret plans for the Contest of Vallaris. | **[CANON]** |
 | **YS 18 (Present Day)** | Autonomous Shadow rift incursion near Portus Calda. Baharam presents Aren with the attuned wind-staff. Aren embarks on his journey to Vallaris. | **[CANON]** |
