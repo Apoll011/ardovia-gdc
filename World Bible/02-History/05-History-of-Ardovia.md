@@ -1,12 +1,5 @@
 # 05. History of Ardovia
 
-> **Status:** CANON (The Creation, Covenant, Long War 18 Years, Grannus at Scar, Portus Calda Rift, Vallaris Contest) / PROVISIONAL (Pre-War Chronicles, Specific King Names, Era Transitions, Ancient Treaties)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§5), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§5, §6.1, §6.3, §6.5, §7), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§1, §2, §4, §5, §6, §14), Screenplay Rewrite v0 (Prologue, Act I, Seq. A–I), Magic System GDD v6.0 (§10, §14)
-> **Canon Note:** The 18-year duration of the Long War, the meteor as the breach point of the Fallen, Grannus being the sole Great Mage riding to the crater, Baharam witnessing Blade's birth sign and moving to Cineria, the Portus Calda rift being a standard perimeter sweep, and the Contest of Vallaris being presided over by Devakles with Grannus seeking the Chosen are confirmed CANON. Historical dynasty names, ancient treaties, and institutional titles are expanded under classical Greek-Latin conventions.
-
----
-
 ## 5.1. Historical Overview
 
 The historical continuum of Ardovia spans over three millennia of recorded civilizational development, progressing from prehistoric pastoral migrations and regional warfare to a magnificent continental federation, twelve centuries of imperial peace, and ultimately an existential struggle against cosmic oblivion.
@@ -204,7 +197,7 @@ Eighteen years of relentless siege warfare have exhausted the material and emoti
 - **The Weary War Economy:** Every mine in Himora operates under double shifts; Atropatian foundries forge weapons day and night; Thalassian fleets run desperate blockades to deliver provisions. In the remote southern village of Cineria, the veteran fire-smith **Baharam** works endlessly fulfilling spearhead contracts for the northern front.
 - **Deep Penetration Raids:** The Fallen no longer battle merely along the northern front lines. Autonomous Shadow rifts manifest thousands of leagues behind the lines—such as the recent rift incursion near **Portus Calda** along the Atropatian coast.
 - **The Secret Concordat at Vallaris:** Convalescing from his ancient wounds, Grannus deciphered esoteric astrological texts indicating that the prophesied Chosen was coming of age. Working in total secrecy with **Devakles, Great Mage of Earth**, they organized the prestigious **Contest of Vallaris** in Himora. Publicly announced as a tournament to recruit elite coalition war-mages, the contest was covertly engineered as a diagnostic sieve to detect the mortal who can wield multiple Gifts without reflux.
-- **The Awakening Journey:** Having reached eighteen years of age, and armed with a custom wind-staff bestowed by Baharam, young **Aren ("Blade")** sets sail from Portus Calda toward Himora to compete in Vallaris, unaware that the eyes of prophecy are fixed upon his path.
+- **The Awakening Journey:** Having reached eighteen years of age, and armed with a custom wind-staff bestowed by Baharam, young **Aren** sets sail from Portus Calda toward Himora to compete in Vallaris, unaware that the eyes of prophecy are fixed upon his path.
 
 ---
 

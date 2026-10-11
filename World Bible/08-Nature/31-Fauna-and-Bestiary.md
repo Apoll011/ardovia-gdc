@@ -1,12 +1,5 @@
 # 31. Fauna and Bestiary
 
-> **Status:** CANON (Wyverns in Cinerian Hills, Basilisks with Petrifying Petro-Gaze, Mirror-Shield Countermeasures, Umbra Taxonomy Immune to *Fera*, Absolute Absence of Undead, Steppe Warhorses, Void Rift Corruptions) / PROVISIONAL (Specific Bestiary Taxonomies, Regional Wildlife Habits, Marine Leviathan Classes)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part VIII, §31), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§3, §4), [Magic_System_v6.0.md](../../sketches/source-drafts/Magic_System_v6.0.md) (§2.5, §3.6), [Ardovia_v1.fountain](../../screenplay/Ardovia_v1.fountain), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md), [22-The-Heralds-and-the-Fallen.md](../05-Religion/22-The-Heralds-and-the-Fallen.md)
-> **Canon Note:** This section codifies the zoology, native wildlife, domesticated livestock, war mounts, magical beasts, and monstrous aberrations of Ardovia. Native beasts are governed by the Maker's biological order and answer to Arcadian *Fera* magic, whereas the Fallen's Basilisks and void-twisted fiends belong to the alien *Umbra* taxonomy and remain immune to beast-speech. Undead creatures do not exist.
-
----
-
 ## 31.1. Fauna Overview
 
 All native fauna across Ardovia trace their lineage to the Maker's original creative act (*Creatio Animalium*). Native animals possess mortal flesh, natural instincts, and blood animated by vital breath (*Halitus Vitae*).
@@ -131,7 +124,7 @@ Wyverns are indigenous, apex reptilian predators native to the warm, craggy hill
   - They hunt wild plains hares, young stags, and unprotected livestock. When hunting, they circle high on thermal drafts before executing steep, silent dives.
 - **Hunting Tradition & Cultural Significance:**
   - In settlements like **Cineria**, hunting wild Wyverns is a recognized rite of passage for young hunters and aspiring warriors.
-  - **Young Aren (Blade) and Baharam:** As chronicled in the early days before the awakening of the Promise, Baharam took young Aren out into the tall dry grass beneath the amber skies to hunt roosting wyverns, teaching him tactical discipline, terrain awareness, and the foundational control of offensive Air magic (*Pellere* with *Aeris*).
+  - **Young Aren and Baharam:** As chronicled in the early days before the awakening of the Promise, Baharam took young Aren out into the tall dry grass beneath the amber skies to hunt roosting wyverns, teaching him tactical discipline, terrain awareness, and the foundational control of offensive Air magic (*Pellere* with *Aeris*).
 - **Combat Vulnerabilities & Tactics:**
   - *Kinetic Susceptibility:* Because Wyverns rely on light bone structures to achieve flight, offensive Air magic (*Aeris*) that hurls them against boulders or off precipitous ledges causes catastrophic skeletal fractures.
   - *Fire Resistance:* Their thick hide offers moderate resistance to ambient heat and mundane sparks; fire alone struggles to fell them on high roosts before they can dive.

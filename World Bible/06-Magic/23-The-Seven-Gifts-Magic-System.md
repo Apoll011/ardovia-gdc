@@ -1,12 +1,5 @@
 # 23. The Seven Gifts — Magic System
 
-> **Status:** CANON (The Seven Gifts and 3-Branch Taxonomy, Home-Class Law, Mana Reflux, Lapides 10% Lock, Prohibition of Mortis and Chronos, The Chosen's Universal Affinity) / PROVISIONAL (Specific Incantation Syntax, Advanced Spell Names, Theoretical Mana Equations)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§23), [Magic_System_v6.0.md](../../sketches/source-drafts/Magic_System_v6.0.md) (§1–§14), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6.1, §7), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§3, §7, §12, §13), [Canon-Rules.md](../00-Project/Canon-Rules.md)
-> **Canon Note:** The complete mechanical and cosmological architecture of the magic system—including the 21 elemental branches, the Home-Class Law tying affinity to birthplace, Himoran stone-tuning, the fatal nature of Mana Reflux, and the total ban on *Mortis* and *Chronos*—is locked CANON. Detailed lore descriptions are expanded under classical Greco-Latin academic standards.
-
----
-
 ## 23.1. Nature and Origin of Magic
 
 In Ardovia, magic is neither chaotic wizardry nor demonic manipulation; it is the **fundamental physical substrate of the universe (*Substantia Primigenia*)** spoken into existence by the Maker.
@@ -33,12 +26,12 @@ The magic system is divided into seven sovereign elemental disciplines, each gra
 
 ## 23.3. Magical Affinity and Birthplace (The Home-Class Law)
 
-> [!IMPORTANT] **LOCKED CANON: THE HOME-CLASS LAW**
-> Every mortal born on the continent is biologically and spiritually bonded to the **single Gift native to their kingdom of birth**:
-> - An infant born upon the soil of Atropatia resonates exclusively with Fire.
-> - An infant born upon the soil of Himora resonates exclusively with Earth.
-> - A mortal cannot naturally awaken or cast a foreign Gift through sheer will, bloodline inheritance, or academic study alone.
-> - Attempting to channel an unaffined foreign element without an attuned conduit results in catastrophic, fatal **Mana Reflux**.
+### The Home-Class Law
+Every mortal born on the continent is biologically and spiritually bonded to the **single Gift native to their kingdom of birth**:
+- An infant born upon the soil of Atropatia resonates exclusively with Fire.
+- An infant born upon the soil of Himora resonates exclusively with Earth.
+- A mortal cannot naturally awaken or cast a foreign Gift through sheer will, bloodline inheritance, or academic study alone.
+- Attempting to channel an unaffined foreign element without an attuned conduit results in catastrophic, fatal **Mana Reflux**.
 
 ---
 
@@ -176,7 +169,7 @@ Pronouncing incantations with precise rhythm and vocal resonance ensures the cas
 ## 23.15. Cantrips and Fundamental Magic
 
 - **Cantrips (*Cantiones Minimae*):** Minor, instinctual spells requiring negligible mana and no spoken words. Every peasant can produce a spark or cool a cup of water.
-- **Battle Cantrips:** Rapid-fire attacks used in fluid melee combat (e.g., Blade's basic *Ignis* flame-thrust or *Aer* gust-push).
+- **Battle Cantrips:** Rapid-fire attacks used in fluid melee combat (e.g., Aren's basic *Ignis* flame-thrust or *Aer* gust-push).
 
 ---
 
@@ -191,11 +184,11 @@ Magic in Ardovia operates under strict conservation laws:
 
 ## 23.17. Mana Reflux (*Refluxus Animae*)
 
-> [!CAUTION] **THE DEADLY CONSEQUENCE OF HOME-CLASS VIOLATION**
-> Mana Reflux is the physical and spiritual penalty for attempting to channel foreign elemental magic without an attuned conduit stone:
-> - **The Backlash:** The foreign current violently rejects the caster's internal mana pathways, causing the mana to reverse direction and boil within the veins.
-> - **Symptoms:** Blood ruptures from the eyes, nose, and mouth; severe arterial burning; internal organ failure; and immediate, agonizing death within heartbeats.
-> - **The Sole Exception:** The prophesied Chosen child (**Blade**) is biologically immune to Reflux.
+### Consequences of Home-Class Violation (Mana Reflux)
+Mana Reflux is the physical and spiritual penalty for attempting to channel foreign elemental magic without an attuned conduit stone:
+- **The Backlash:** The foreign current violently rejects the caster's internal mana pathways, causing the mana to reverse direction and boil within the veins.
+- **Symptoms:** Blood ruptures from the eyes, nose, and mouth; severe arterial burning; internal organ failure; and immediate, agonizing death within heartbeats.
+- **The Sole Exception:** The prophesied Chosen child (**Aren**) is biologically immune to Reflux.
 
 ---
 
@@ -205,7 +198,7 @@ To cast magic outside one's kingdom of birth without suffering fatal Reflux, mor
 
 - **Origin:** Rare, crystalline mineral nodes quarried exclusively in the deep caverns of **Himora**.
 - **The Stone-Tuning Process:** Himoran master lapidaries cut, polish, and harmonically "tune" the stone's crystalline lattice to vibrate with one of the Seven Gifts.
-- **Socketing Mechanisms:** A tuned Lapis is socketed into a weapon, ring, or staff (such as the Anemorian wind-stone Baharam socketed into Blade's custom staff).
+- **Socketing Mechanisms:** A tuned Lapis is socketed into a weapon, ring, or staff (such as the Anemorian wind-stone Baharam socketed into Aren's custom staff).
 - **The Mana Lock Penalty:** Socketing a foreign Lapis requires the caster to permanently dedicate approximately **10% of their internal mana capacity per stone** to keep the conduit stable. A warrior carrying three foreign stones loses 30% of their total mana reserve.
 
 ---
@@ -229,7 +222,7 @@ To cast magic outside one's kingdom of birth without suffering fatal Reflux, mor
 
 - **The Runestones of Extended Iter (*Lapides Itineris*):** Massive, ancient megaliths carved with geometric glyphs, enabling long-range teleportation between continental nodes.
 - **The Scepter of Concordia (*Sceptrum Foederis*):** Forged from celestial gold, housing an ancient ward that dampens violent elemental discharges within the palace of Aethelon.
-- **The Seven Shards of the Prophecy Rune:** The ultimate relics, vibrating in resonance with the awakening of Blade.
+- **The Seven Shards of the Prophecy Rune:** The ultimate relics, vibrating in resonance with the awakening of Aren.
 
 ---
 
@@ -242,13 +235,13 @@ To cast magic outside one's kingdom of birth without suffering fatal Reflux, mor
 
 ## 23.23. Mortis and Chronos (The Forbidden Arts)
 
-> [!IMPORTANT] **LOCKED CANON: PROHIBITION OF MORTIS AND CHRONOS**
-> The physical laws of Ardovia contain two absolute impossibilities:
->
-> 1. **Mortis (Necromancy):**
->    - Physical resurrection or reanimation of corpses is **impossible**. The dead cannot walk. There are no zombies, skeletons, or liches. Souls return to the Maker; corpses are mundane dust. Anyone claiming to practice necromancy is merely manipulating void parasites.
-> 2. **Chronos (Time Manipulation):**
->    - Reversing time, traveling into the past, or freezing time across space is **impossible**. Time flows unidirectionally under the Maker's divine decree. No spell or stone can undo what has occurred.
+### Absolute Prohibitions: Mortis and Chronos
+The physical laws of Ardovia contain two absolute impossibilities:
+
+1. **Mortis (Necromancy):**
+   - Physical resurrection or reanimation of corpses is **impossible**. The dead cannot walk. There are no zombies, skeletons, or liches. Souls return to the Maker; corpses are mundane dust. Anyone claiming to practice necromancy is merely manipulating void parasites.
+2. **Chronos (Time Manipulation):**
+   - Reversing time, traveling into the past, or freezing time across space is **impossible**. Time flows unidirectionally under the Maker's divine decree. No spell or stone can undo what has occurred.
 
 ---
 
@@ -259,9 +252,9 @@ To cast magic outside one's kingdom of birth without suffering fatal Reflux, mor
 
 ---
 
-## 23.25. The Chosen's Exceptional Abilities (Blade)
+## 23.25. The Chosen's Exceptional Abilities (Aren)
 
-The prophesied Chosen child (**Blade**) defies every established law of mortal magic:
+The prophesied Chosen child (**Aren**) defies every established law of mortal magic:
 - **Universal Multi-Affinity:** Capable of learning, channeling, and mastering all **Seven Gifts**.
 - **No Mana Reflux:** Foreign currents flow through his body naturally without tearing tissue or boiling blood.
 - **Zero Mana Lock:** Wields foreign elements natively without needing to sacrifice 10% mana capacity to attuned stones.

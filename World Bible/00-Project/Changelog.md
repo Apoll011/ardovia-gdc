@@ -48,7 +48,7 @@ Authoring of **PART VII — Society, Economy and Daily Life** fully completed:
    - `World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md` (§32.1–§32.20)
    - `World Bible/09-People-Places/33-Factions-and-Organizations.md` (§33.1–§33.14)
    - `World Bible/09-People-Places/34-Characters-and-Historical-Figures.md` (§34.1–§34.18)
-3. Consolidated all scattered lore on Aren ("Blade"), Baharam, Aren's mother, Grannus, Devakles, and companions into Section 34.
+3. Consolidated all scattered lore on Aren, Baharam, Aren's mother, Grannus, Devakles, and companions into Section 34.
 4. Cleaned up Section 09 so that §9.18 properly links to Section 34, preventing duplicate maintenance.
 5. Harmonized cross-references across `05-History-of-Ardovia.md`, `06-Peoples-and-Species.md`, and `21-The-Makers-Promise.md`.
 
@@ -57,7 +57,7 @@ Authoring of **PART VII — Society, Economy and Daily Life** fully completed:
   - **Section 32 (Settlements & Landmarks):** Detailed taxonomies for Concordia, Adarpolis, Himapolis, Thalassor, Zephyra, Nimbara, Sylvara, Vallaris, Portus Calda, Cineria, Fort Caelum, the Umbrath Scar, and transit corridors.
   - **Section 33 (Factions & Organizations):** Detailed dossiers on the Council of Crowns, noble houses (Ardavantes, Mithradex), religious orders (Chancery of Light, Flame-Priests), guilds (Himoran Lapidary monopoly), military legions, and cults of the Fallen.
   - **Section 34 (Master Character Dossier):** Detailed profiles for Aren, Baharam, Aren's Anemorian mother, Grannus, Devakles, companions (Reina, Aiara, Håkon, Aamir), the High Monarch (Basileus), Great Mages roster, relationship matrix, and 18-year chronological timeline.
-- **Aren Confirmed CANON:** Canonical Atropatian name **Aren** established (resolving Q1); prophetic epithet *"Blade"* (*Gladius*) retained.
+- **Aren Confirmed CANON:** Canonical Atropatian name **Aren** established (resolving Q1); resolving previous draft name.
 - **Mother Anemorian (Deceased) Confirmed CANON:** Mother confirmed as Anemorian, providing lore foundation for Baharam's *Lapis Aeris* staff (resolving Q2).
 - **Innate Talent Branch Confirmed CANON:** Aren's innate talent within Fire confirmed as **Ignis** (resolving Q3).
 - **Atropatian Response Confirmed CANON:** Split response (**B + C**): theological pride from the College of Flame-Priests vs. political suspicion of foreign imperial manipulation from the High Satrap and House of Ardavantes (resolving Q4).
@@ -85,8 +85,8 @@ Authoring of **PART VII — Society, Economy and Daily Life** fully completed:
 - **Runestone of Extended Iter introduced** as PROPOSED — rare relic allowing continental stone-road travel along geological fault lines.
 - **Nature Magic axiom codified** as PROVISIONAL — symbiotic energetic exchange; over-extraction consequences detailed.
 - **Visual Direction: Three Darknesses introduced** as PROPOSED (for future Art Bible): Primordial Dark (warm black), Dead Zone (cold grey), Umbra (absolute void black).
-- **Deprecated:** The earlier identification of Grannus as Great Mage of Earth; the earlier claim that Blade has no Fire access early in the game.
-- **Confirmed resolutions recorded:** Baharam's Gift (Fire); Blade's early cantrips; Blade's primary combat affinity (Air via staff); the Prophecy Rune terminology; the meteor's true nature; Blade's mother as deceased.
+- **Deprecated:** The earlier identification of Grannus as Great Mage of Earth; the earlier claim that Aren has no Fire access early in the game.
+- **Confirmed resolutions recorded:** Baharam's Gift (Fire); Aren's early cantrips; Aren's primary combat affinity (Air via staff); the Prophecy Rune terminology; the meteor's true nature; Aren's mother as deceased.
 
 **Sections Affected:** All newly created files in v0.5 folder structure.
 
@@ -109,7 +109,7 @@ Authoring of **PART VII — Society, Economy and Daily Life** fully completed:
 - **Religion detailed:** The Maker (Auctor); the Covenant (Foedus); the Heralds (Angeli); the seven-day rest; pilgrimage to Concordia; afterlife doctrine (souls to the Maker; Embrace as corruption of the soul).
 - **Elven culture detailed:** Lifespan (~10x human); psychology (seasonal thinking, slow decisions, rare children, long mourning); ancestor-trees; the 'thin ice' of human-elf relations; the elven variant of the Promise.
 - **The Prophecy Rune introduced:** Signum Prophetiae; kept in the Temple of the Maker in Concordia; shattered at the meteor's fall; seven shards.
-- **Blade character file created:** Age, personality, origin (Cineria, Atropatia), father (Baharam), deceased mother, the staff, the Lapis Aeris, the Chosen's nature.
+- **Aren character file created:** Age, personality, origin (Cineria, Atropatia), father (Baharam), deceased mother, the staff, the Lapis Aeris, the Chosen's nature.
 - **Open Questions §9 introduced:** 23 open questions identified for future resolution.
 
 **Sections Affected:** All sections of the World Overview v0.4.

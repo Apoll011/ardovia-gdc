@@ -1,12 +1,5 @@
 # 29. Warfare and Military Organization
 
-> **Status:** CANON (18-Year Long War Duration, Northern Bastion Line, Coalition Elemental Army, Void Siphons, Fallen Sense Mechanics) / PROVISIONAL (Legion Table of Organization, Siege Engine Schematics, Naval Formations)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part VII, §29), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§5, §6), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md), [09-Atropatia-Kingdom-of-Fire.md](../03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md), [23-The-Seven-Gifts-Magic-System.md](../06-Magic/23-The-Seven-Gifts-Magic-System.md)
-> **Canon Note:** This section documents the history of warfare, military doctrine, legion structure, siege craft, and the tactical realities of the eighteen-year existential war against the Fallen.
-
----
-
 ## 29.1. History of Warfare in Ardovia
 
 Warfare in Ardovia evolved across three major epochs:
@@ -72,10 +65,10 @@ Each realm maintains its native military establishment tuned to its elemental Gi
 
 ## 29.9. Magical Warfare and Tactical Rules
 
-> [!CAUTION] **THE CRITICAL RULE OF SHADOW ENGAGEMENT: THE FALLEN SENSE**
-> Combat against the Fallen is governed by a terrifying metaphysical vulnerability:
-> - **Magic as a Beacon:** Because the Fallen were once angelic Heralds who were cast out from the Seven Gifts, **they sense every elemental spell cast within miles**. 
-> - **The Tactical Dilemma:** The more powerful an elemental salvo a coalition mage unleashes to destroy a shadow column, the more void reinforcements and rift portals are summoned directly to that location. High-tier casting must therefore be used sparingly and decisively.
+### The Rule of Shadow Engagement: The Fallen Sense
+Combat against the Fallen is governed by a terrifying metaphysical vulnerability:
+- **Magic as a Beacon:** Because the Fallen were once angelic Heralds who were cast out from the Seven Gifts, **they sense every elemental spell cast within miles**. 
+- **The Tactical Dilemma:** The more powerful an elemental salvo a coalition mage unleashes to destroy a shadow column, the more void reinforcements and rift portals are summoned directly to that location. High-tier casting must therefore be used sparingly and decisively.
 
 ---
 

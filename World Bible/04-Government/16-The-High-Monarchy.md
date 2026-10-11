@@ -1,12 +1,5 @@
 # 16. The High Monarchy
 
-> **Status:** CANON (The Basileus Title, 4 of 7 Election Rule, Concordia at Aethelon, Keeper of the Seat, Hall of Seven Gifts) / PROVISIONAL (Historical Basileus Dynasties, Imperial Offices, Court Hierarchy)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§16), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6.1, §6.2), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§1, §4), [Canon-Rules.md](../00-Project/Canon-Rules.md)
-> **Canon Note:** The constitutional structure of the High Monarchy—elected for life from any of the seven royal houses by at least 4 of 7 votes, hosted in Concordia at the palace of Aethelon with the Hesperian sovereign as permanent Keeper of the Seat—is confirmed CANON. Historical sovereign names, court ministerial titles, and administrative bureaus are coined under Greco-Latin conventions.
-
----
-
 ## 16.1. Origins of the United Realm
 
 Following the devastating border clashes of the **Wars of the First Crowns** (*Bella Primarum Coronarum*), the monarchs of the seven mortal territories recognized that no single realm possessed the military or magical strength to conquer the continent without destroying it. In response to widespread famine and the near-collapse of regional trade, the sovereigns convened the historic **First Summit of the Seven Sovereigns** in the neutral western hills of Hesperia.

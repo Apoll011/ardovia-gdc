@@ -66,7 +66,7 @@ The World Bible should describe Ardovia as though it were a real place with its 
 - [4.7. Historical Eras and Dating Systems](../../World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md#47-historical-eras-and-dating-systems)
 - [4.8. Seasonal Cycles](../../World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md#48-seasonal-cycles)
 - [4.9. Religious and Cultural Calendars](../../World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md#49-religious-and-cultural-calendars)
-- [4.10. The Celestial Sign at Blade's Birth](../../World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md#410-the-celestial-sign-at-blades-birth)
+- [4.10. The Celestial Sign at Aren's Birth](../../World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md#410-the-celestial-sign-at-blades-birth)
 - [4.11. Astronomy in Religion and Magic](../../World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md#411-astronomy-in-religion-and-magic)
 
 ---
@@ -404,7 +404,7 @@ The World Bible should describe Ardovia as though it were a real place with its 
 21.5. The Promise-Rune
 21.6. The Seven Shards
 21.7. Historical Signs and Omens
-21.8. The Celestial Sign at Blade's Birth
+21.8. The Celestial Sign at Aren's Birth
 21.9. False Claimants
 21.10. The Elven Version of the Promise
 21.11. Political Implications
@@ -650,7 +650,7 @@ The World Bible should describe Ardovia as though it were a real place with its 
 
 ### 34. Characters and Historical Figures
 34.1. Character Directory
-34.2. Blade — The Chosen
+34.2. Aren — The Chosen
 34.3. Baharam
 34.4. Grannus — Great Mage of Earth
 34.5. Reina

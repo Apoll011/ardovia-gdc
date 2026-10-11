@@ -1,12 +1,5 @@
 # 30. Flora and Vegetation
 
-> **Status:** CANON (Arcadian Ancestor-Trees *Arbores Maiorum*, Ironwood, Scrublands of Cineria, Steppe Feather-Grass, Dead Zone Mana-Blight) / PROVISIONAL (Specific Botanical Taxonomies, Regional Herbalism, Medicinal Formulations, Agricultural Cultivars)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part VIII, §30), [01-Introduction-to-Ardovia.md](../01-Foundations/01-Introduction-to-Ardovia.md), [03-Geography-of-Ardovia.md](../01-Foundations/03-Geography-of-Ardovia.md), [23-The-Seven-Gifts-Magic-System.md](../06-Magic/23-The-Seven-Gifts-Magic-System.md), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md)
-> **Canon Note:** This section gathers the botanical, ecological, agricultural, and magical plant life of the continent of Ardovia. All botanical nomenclature reflects the classical Greco-Latin linguistic substrate of the setting, structured under the divine creation of the Maker (*Auctor*) and the ecological stresses of the eighteenth year of the Long War.
-
----
-
 ## 30.1. Botanical Overview
 
 Plant life across Ardovia is sustained by the union of mundane soil and the Maker's divine breath (*Halitus Vitae*). Plants are permeable conduits of **ambient environmental mana**: their roots drink physical moisture and dissolved minerals while absorbing subterranean telluric currents, and their leaves respire both solar light and atmospheric kinetic energy.

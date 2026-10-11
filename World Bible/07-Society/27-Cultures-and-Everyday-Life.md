@@ -1,12 +1,5 @@
 # 27. Cultures and Everyday Life
 
-> **Status:** CANON (Greco-Latin Aesthetic Substrate, Regional Variations, Common Faith with Seventh-Day Rest, Non-Salvific Maker Theology) / PROVISIONAL (Specific Cuisines, Costumes, Festival Rites, Provincial Folklore)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part VII, §27), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md), [09-Atropatia-Kingdom-of-Fire.md](../03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md)
-> **Canon Note:** This section covers cultural expressions, daily routines, etiquette, hospitality laws, cuisines, dress, and domestic traditions across the continent.
-
----
-
 ## 27.1. Cultural Overview
 
 All seven kingdoms of Ardovia rest upon a unified **classical Greco-Latin cultural and linguistic substrate** (*Substratum Ardovianum*). Architectural lines feature colonnades, pediments, and domed basilicas; administrative ranks employ terms like *archon*, *satrap*, *navarch*, and *basileus*; and personal names share classical roots. 

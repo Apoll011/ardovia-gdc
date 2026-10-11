@@ -1,12 +1,5 @@
 # 07. Languages and Writing
 
-> **Status:** CANON (Unified Greek-Latin Base, Latin Magical Lexicon, Kingdom Flavour Profiles) / PROVISIONAL (Specific Dialect Rules, Placeholder Names to Replace)
-> **Last Updated:** v0.5 — October 2026
-> **Source:** [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§2.1, §2.2, §2.4, §6.1, §6.4), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§10, §15), Screenplay Rewrite v0 (§0.1, WB-023, WB-025), Magic System GDD v6.0 (§4, §13)
-> **Canon Note:** The unified Greek-Latin naming conventions, Latin-based magical syntax (Ardovian), kingdom phonetic palettes, and the deprecation of screenplay non-Latin placeholders (Letilm, Kage lowatiom) are approved CANON. Specific dialect phonetic descriptions and vocabulary glossaries are PROVISIONAL.
-
----
-
 ## 7.1. Linguistic History of Ardovia
 
 The linguistic architecture of Ardovia is founded upon a core worldbuilding principle: **a unified classical Greek-Latin linguistic and cultural substrate**. Rather than arbitrary, disconnected fantasy jargon, all languages, personal names, civic titles, and magical incantations share coherent antique roots, giving the world a cohesive, authentic texture that feels discovered rather than invented.
@@ -160,7 +153,7 @@ Naming conventions reflect regional social structures:
 - **Thalassia:** Personal name paired with the name of one's flagship or home cove (*Kymon ex Argo*).
 - **Hesperia:** Classical tria nomina for noble patricians (*Titus Manilius Vesper*).
 - **Placeholder Replacement Queue [OQ-03]:** Screenplay draft names currently scheduled for formal re-anchoring into kingdom palettes:
-  - *Blade* (Atropatian youth → working towards an approved Persian-Greek name).
+  - *Aren* (Atropatian youth — canonical name confirmed).
   - *Baharam* (Atropatian veteran smith → candidate: Ardaspes / Vardanes / Baharam approved).
   - *Håkon* (Thalassian sea captain → candidate: Nereus / Pelagios / Hako-).
   - *Reina* (Arcadian companion → candidate: Melia / Daphnaea).

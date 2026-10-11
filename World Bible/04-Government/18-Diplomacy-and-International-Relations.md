@@ -1,12 +1,5 @@
 # 18. Diplomacy and International Relations
 
-> **Status:** CANON (The Coalition Alliance, 18-Year War Mobilization, Thin Ice Diplomacy with Elves, Portus Calda Perimeter Reality) / PROVISIONAL (Historical Treaties, Bilateral Pacts, Diplomatic Envoys, Intelligence Networks)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§18), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6.1, §6.2, §6.5), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§1, §4, §6), Screenplay Rewrite v0
-> **Canon Note:** The permanent federal alliance under the Council of Seven Crowns, the delicate human-elven "Thin Ice" relationship, the northern defensive perimeter, and the recent southern perimeter incursions are confirmed CANON. Historical treaty names, bilateral alliances, and intelligence networks are expanded under Greco-Latin conventions.
-
----
-
 ## 18.1. Relations Between the Seven Kingdoms
 
 Diplomacy across the continent of Ardovia is defined by a continuous interplay between sovereign pride, elemental interdependence, and the existential solidarity necessitated by the Long War. While the **Covenant of Concordia** established a permanent framework for peaceful dialogue twelve centuries ago, the distinctive geographic, economic, and cultural temperaments of the seven realms create intricate bilateral dynamics:

@@ -1,12 +1,5 @@
 # 26. Society and Social Structures
 
-> **Status:** CANON (Home-Class Social Law, Basileus High Monarchy, Religious Integration, War-Conscription Reality) / PROVISIONAL (Class Stratification Details, Provincial Customs, Elven Longevity Social Friction)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part VII, §26), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6), [Canon-Rules.md](../00-Project/Canon-Rules.md), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md)
-> **Canon Note:** This section codifies the social hierarchies, caste relations, family structures, and civilian social pressures across the Seven Kingdoms of Ardovia during the eighteenth year of the Long War.
-
----
-
 ## 26.1. Social Hierarchies
 
 Social order across Ardovia is fundamentally shaped by two intersecting pillars: **civic feudal-monarchical rank** and **innate magical aptitude**:

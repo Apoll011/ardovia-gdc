@@ -56,7 +56,7 @@ Because your Magic System GDD v6.0 already exists, it should eventually become a
 ## PART II — PLAYER SYSTEMS
 
 ### 4. Player Character
-4.1. Blade as the Player Character  
+4.1. Aren as the Player Character  
 4.2. Character Background  
 4.3. Character Attributes  
 4.4. Character Statistics  

@@ -1,12 +1,5 @@
 # 04. Time, Astronomy and Calendars
 
-> **Status:** CANON (The Sun, Baharam's Witness of Birth Portent, Seven-Day Sabbath, 18-Year Long War Timeline) / PROVISIONAL (Moons, Constellations, Eras, Calendar Mechanics, Astronomical Institutions)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§4), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§4, §6.1, §9, §10), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§11, §15), Screenplay Rewrite v0 (Seq. C–E, WB-019), Magic System GDD v6.0 (§10, §14)
-> **Canon Note:** The solar cycle, the seven-day sacred week with the seventh-day Sabbath, the Long War's 18-year timeline, and Baharam witnessing the celestial birth sign at Blade's birth in Cineria are confirmed CANON. Names, phases, mythological histories of the two moons, constellations, horological guilds, and calendar month nomenclature are authorially expanded under classical Greek-Latin conventions.
-
----
-
 ## 4.1. Celestial Bodies
 
 The celestial vault spanning the heavens of Ardovia is illuminated by three primary luminaries placed into the celestial sphere by the Maker at the dawn of creation: the great sovereign **Sun**, and **Two Moons** whose interweaving orbital cadences govern continental tides, agricultural seasons, nocturnal illumination, and magical stone resonances:
@@ -140,8 +133,8 @@ Ardovian historical chronologies utilize four overarching chronological systems:
    - The classical golden era lasting **1,200 years** (EF 1 to EF 1200). Initiated with the coronation of the first Basileus at Concordia, the signing of the Seven Crowns Concordat, and the enshrinement of the dormant Prophecy Rune in the Grand Temple.
 4. **The Long War / Year of the Scar (*Bellum Umbrarum* / *Annus Vulneris* — YS):**
    - The catastrophic contemporary era, beginning eighteen years ago when the meteor breached the sky and struck the northwestern frontier.
-   - **Year 0 of the Scar (YS 0):** The celestial impact, creation of the Umbrath Scar, shattering of the Prophecy Rune, and the birth of Blade in Cineria.
-   - **Year 18 of the Scar (YS 18):** The present year. Grannus and Devakles convene the Contest of Vallaris; Blade sets forth from Portus Calda.
+   - **Year 0 of the Scar (YS 0):** The celestial impact, creation of the Umbrath Scar, shattering of the Prophecy Rune, and the birth of Aren in Cineria.
+   - **Year 18 of the Scar (YS 18):** The present year. Grannus and Devakles convene the Contest of Vallaris; Aren sets forth from Portus Calda.
 
 ---
 
@@ -169,15 +162,14 @@ Given the vast latitudinal and altitudinal spread of the continent, the seasons 
 
 ---
 
-## 4.10. The Celestial Sign at Blade's Birth
+## 4.10. The Celestial Sign at Aren's Birth
 
-> [!IMPORTANT] **LOCKED CANON: BAHARAM WITNESSED; SIGN DETAILS PROVISIONAL [OQ-14 / WB-019]**
-> On the exact night when the Fallen's meteor gouged the Umbrath Scar eighteen years ago (YS 0), a miraculous celestial portent blazed across the midnight vault above the remote Atropatian forge-village of Cineria at the precise moment of Blade's birth.
->
-> - **The Sole Mortal Witness:** **Baharam** stood alone in the outer courtyard of his smithy, catching his breath as his newborn son uttered his first cry within. Looking up, Baharam witnessed an astronomical impossibility:
->   - **The Portent:** The **Seven Elemental Constellations** blazed simultaneously with blinding, saturated chromatic brilliance—crimson, granite-amber, oceanic-azure, emerald, fulgurite-violet, verdant-gold, and pure diamond-white—illuminating the midnight terrain as though it were midday.
->   - A perfect ring of golden celestial fire formed an unbroken halo around the full disc of *Selene*, while a gentle, warm wind brushed the desert sand, dispelling the freezing night air.
-> - **The Sacred Secret:** Recognizing the synchronicity with the ancient wording of the *Foedus Promissum* (The Promise) and perceiving that the apocalyptic meteor streak had simultaneously broken the sky far to the northwest, Baharam understood the terrifying weight resting upon the child. To protect Blade from premature imperial exploitation, religious inquisitions, or immediate assassination by Shadow infiltrators, **Baharam swore an oath of total silence**. He told no living soul—not even the local priest, and never Blade himself—raising the boy simply as a blacksmith's apprentice.
+On the exact night when the Fallen's meteor gouged the Umbrath Scar eighteen years ago (YS 0), a miraculous celestial portent blazed across the midnight vault above the remote Atropatian forge-village of Cineria at the precise moment of Aren's birth.
+
+- **The Sole Mortal Witness:** **Baharam** stood alone in the outer courtyard of his smithy, catching his breath as his newborn son uttered his first cry within. Looking up, Baharam witnessed an astronomical impossibility:
+  - **The Portent:** The **Seven Elemental Constellations** blazed simultaneously with blinding, saturated chromatic brilliance—crimson, granite-amber, oceanic-azure, emerald, fulgurite-violet, verdant-gold, and pure diamond-white—illuminating the midnight terrain as though it were midday.
+  - A perfect ring of golden celestial fire formed an unbroken halo around the full disc of *Selene*, while a gentle, warm wind brushed the desert sand, dispelling the freezing night air.
+- **The Sacred Secret:** Recognizing the synchronicity with the ancient wording of the *Foedus Promissum* (The Promise) and perceiving that the apocalyptic meteor streak had simultaneously broken the sky far to the northwest, Baharam understood the terrifying weight resting upon the child. To protect Aren from premature imperial exploitation, religious inquisitions, or immediate assassination by Shadow infiltrators, **Baharam swore an oath of total silence**. He told no living soul—not even the local priest, and never Aren himself—raising the boy simply as a blacksmith's apprentice.
 
 ---
 

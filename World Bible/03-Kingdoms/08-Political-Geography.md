@@ -1,12 +1,5 @@
 # 8. Political Geography
 
-> **Status:** CANON (Seven Sovereign Realms, Concordia Extraterritorial Imperial District, Seven Capitals, Montes Serrati Continental Divide, Insula Sanctuarii, Umbrath Scar Northern Loss, Demilitarized Lapidary Marches) / PROVISIONAL (Internal Provincial Satrapies/Cantons, Border Outpost Names, Regional Population Censuses, Frontier Treaty Marker Stones)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part III, §8), [01-Introduction-to-Ardovia.md](../01-Foundations/01-Introduction-to-Ardovia.md), [03-Geography-of-Ardovia.md](../01-Foundations/03-Geography-of-Ardovia.md), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md), [16-The-High-Monarchy.md](../04-Government/16-The-High-Monarchy.md), [18-Diplomacy-and-International-Relations.md](../04-Government/18-Diplomacy-and-International-Relations.md), [09-Atropatia-Kingdom-of-Fire.md](09-Atropatia-Kingdom-of-Fire.md)
-> **Canon Note:** This document establishes the geopolitical framework of the continent of Ardovia: continental borders, sovereignty boundaries, provincial administrations, contested frontiers, extraterritorial sanctuaries, demilitarized zones, and the catastrophic loss of northern sovereign territories to the Umbrath Scar and expanding Dead Zones.
-
----
-
 ## 8.1. Overview of the Seven Kingdoms
 
 The continent of Ardovia is politically organized as a confederated grand commonwealth governed by the **Covenant of Concordia (*Foedus Concordiae*)**. Under this constitutional pact, ratified twelve centuries ago following the Wars of the First Crowns (*Bella Primarum Coronarum*), seven historically sovereign kingdoms recognize a single supreme elected High Monarch (**Basileus**) while preserving complete internal legislative, legal, and cultural sovereignty:

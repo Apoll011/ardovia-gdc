@@ -1,12 +1,5 @@
 # 28. Economy and Trade
 
-> **Status:** CANON (Himoran Lapidary Monopoly, Wartime Metallurgy Economy, 10% Mana Lock Lapides Trade, Continental Trade Routes) / PROVISIONAL (Currency Denominations, Banking Guilds, Black Market Cartels)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part VII, §28), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6, §7), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md), [09-Atropatia-Kingdom-of-Fire.md](../03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md)
-> **Canon Note:** This section documents the monetary systems, Himoran lapidary monopoly, manufacturing hubs, trade routes, and the economic strain of the Long War.
-
----
-
 ## 28.1. Economic Overview
 
 Ardovia's economy is a sophisticated continental mercantile network bound by the imperial treaties of Concordia. It functions through a dual framework: **mundane physical commodities** (grain, timber, steel, cloth) and **arcane strategic goods** (raw crystalline *Lapides*, attuned conduit weapons, and catalytic oils).
@@ -44,11 +37,11 @@ Eighteen years of war against the Fallen have converted the peacetime merchant e
 
 ## 28.6. Lapides Production and the Himoran Monopoly
 
-> [!IMPORTANT] **LOCKED CANON: THE HIMORAN LAPIDARY MONOPOLY**
-> By ancient decree ratified at Concordia (EF 450), **the Kingdom of Himora holds an absolute continental monopoly** over the quarrying, faceting, and harmonic tuning of all *Lapides*:
-> - Rough stones discovered in other realms must be exported to Himoran guild enclaves in Vallaris for tuning before they are safe to use.
-> - Attempting to channel foreign magic through raw, untuned stones causes violent crystal fracture and fatal Mana Reflux.
-> - In exchange, Himora agrees to fixed treaty export quotas to the other six kingdoms. During the Long War, this monopoly grants Himora immense diplomatic leverage.
+### The Himoran Lapidary Monopoly
+By ancient decree ratified at Concordia (EF 450), **the Kingdom of Himora holds an absolute continental monopoly** over the quarrying, faceting, and harmonic tuning of all *Lapides*:
+- Rough stones discovered in other realms must be exported to Himoran guild enclaves in Vallaris for tuning before they are safe to use.
+- Attempting to channel foreign magic through raw, untuned stones causes violent crystal fracture and fatal Mana Reflux.
+- In exchange, Himora agrees to fixed treaty export quotas to the other six kingdoms. During the Long War, this monopoly grants Himora immense diplomatic leverage.
 
 ---
 

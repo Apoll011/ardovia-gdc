@@ -1,12 +1,5 @@
 # 20. Regional Religious Traditions
 
-> **Status:** CANON (Universal Monotheism of the Maker, Arcadian Ancestor-Trees, Sabbath Rest Across All Realms) / PROVISIONAL (Regional Liturgical Rites, Feasts, Local Priesthood Customs, Theological Sub-factions)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§20), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6.1, §6.2), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§1, §11), [Open-Questions.md](../00-Project/Open-Questions.md) (OQ-22)
-> **Canon Note:** While all civilized peoples strictly worship the singular Maker, each kingdom expresses their devotion through the cultural prism of their native elemental Gift. The Elven reverence of Ancestor-Trees and human theological suspicion regarding it are confirmed CANON. Specific ritual names, seasonal processions, and regional priesthood titles are expanded under Greco-Latin conventions.
-
----
-
 ## 20.1. Atropatian Fire Traditions
 
 In the sun-baked satrapies of **Atropatia**, the Faith of the Maker is expressed through the sacred theology of the **Unquenched Flame (*Ignis Inextinguibilis*)**:

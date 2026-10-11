@@ -1,20 +1,12 @@
 # 9. Atropatia — Kingdom of Fire
 
-> **Status:** CANON (Kingdom Name, Gift, Capital, Aren's Atropatian Name, Aren's Atropatian Birth, Baharam's Fire Affinity, Cineria, Portus Calda, Long War Economy, Shadow Incursion near Portus Calda, Aren's Talent Branch as *Ignis*, Mother as Anemorian Deceased, Birth Sign as Seven-Constellation Flare, Atropatia's Split Political Reaction to the Chosen) / PROVISIONAL (Satrap System, College of Flame-Priests, Cultural Detail, Historical Figures, Architecture, Mother's Name and Circumstances of Death)
-> **Last Updated:** v1.1 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§9), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§3, §6.2, §6.3, §6.4, §10), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§6, §7, §8, §9, §12), [Magic_System_v6.0.md](../../sketches/source-drafts/Magic_System_v6.0.md) (§4.2.1, §9, §10), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md) (§5.5, §5.6, §5.18), [21-The-Makers-Promise.md](../05-Religion/21-The-Makers-Promise.md) (§21.8), Screenplay Rewrite v0 (Act I — Scenes 1–6); **Author Decisions (YS 18 Session):** Aren (canonical name), *Ignis* (talent branch), Anemorian mother (deceased), Option A birth sign, B+C political split.
-> **Canon Note:** All five open decisions from the initial draft session have been confirmed by the author and locked as CANON: **Aren** is the Chosen's canonical Atropatian name (in-world epithet "Blade" derives from the prophecy text *unum gladium vibrans*); **Ignis** is his innate talent branch; his **mother was Anemorian and is deceased**; the birth-night celestial sign was the **simultaneous prismatic flaring of all seven elemental constellations** with a golden halo around *Selene*; Atropatia's political response to the Chosen is a **split between theological pride (College) and political suspicion (House of Ardavantes)**. The mother's personal name and circumstances of death remain PROVISIONAL.
-
----
-
 ## 9.1. General Overview
 
 **Atropatia** (*Atropatia* — from Old Persian *ātur-pātakān*, "guardian of the fire", as rendered through the Greek form *Atropatene*) is the **Kingdom of Fire**, sovereign realm of the first of the Seven Gifts. It occupies the largest expanse of continuous continental territory, spreading across the central-eastern interior and the eastern coastline of the continent. Its landscape is defined by open desert, red rock canyons, ancient petroleum seeps, and a warm, golden coastline that meets the Mare Ardovium at the bustling port of **Portus Calda**.
 
 Atropatia is the **hearth of the continent**: the forge from which the war-steel that equips every allied army flows, the birthplace of the oldest pyromantic traditions, and — though it does not yet know it — the homeland of the prophesied **Chosen of the Maker's Promise**.
 
-> [!NOTE]
-> **Naming Convention:** All names follow the Atropatian linguistic palette — Greek-Latin core with a faint Persian tinge. The Chosen's canonical Atropatian name is **Aren** **[CANON]**. The in-world epithet *"Blade"* (*Gladius*) derives directly from the prophecy text — *"unum gladium vibrans"* ("wielding a single blade") — and is used by those who know the Promise is fulfilled in him. Within Atropatia he is simply **Aren**, son of Baharam the smith. The name is terse and functional, fitting his upbringing: not aristocratic, not priestly. It suits a village forge.
+**Naming Convention:** All names follow the Atropatian linguistic palette — Greek-Latin core with a faint Persian tinge. The Chosen\'s canonical Atropatian name is **Aren** **[CANON]**, son of Baharam the smith. The name is terse and functional, fitting his upbringing: not aristocratic, not priestly. It suits a village forge.
 
 ---
 
@@ -65,8 +57,7 @@ Atropatia is a predominantly human realm. The population concentrates in three z
 
 The Atropatian people are described across all source documents as **formal, hospitable, proud, and honour-bound**. A broken word is a deep shame; oaths are sworn over open flame and considered binding in the eyes of the Maker.
 
-> [!NOTE]
-> **Elven Population:** Atropatia has a small transient Elven population — traders and messengers passing through Portus Calda — but no permanent Arcadian settlement. Relations with Arcadia are cordial but thin; the proximity of the northern foothills to the Arcadian forest border creates occasional land-use friction.
+**Elven Population:** Atropatia has a small transient Elven population — traders and messengers passing through Portus Calda — but no permanent Arcadian settlement. Relations with Arcadia are cordial but thin; the proximity of the northern foothills to the Arcadian forest border creates occasional land-use friction.
 
 ---
 
@@ -196,7 +187,7 @@ Atropatia's economy is defined by **metallurgy and fire-forged manufacture**:
 - **Naphtha and Pitch:** The natural petroleum products of the seeps are refined, sealed in clay amphorae, and exported as fire-accelerants used by Keraunian artillery and naval incendiary units.
 - **The Long War Economy:** Since YS 0, Atropatia has operated on a continuous war footing. Foundry output has quadrupled. The College of Flame-Priests imposes mandatory forge-hours on all registered smith-mages. Supply caravans run under armed guard from the canyon forges to the coast. Even small village smiths like **Baharam** in **Cineria** operate under military contracts.
 
-> *"The northern line broke last week. We need blades, spearheads, anything that cuts. Before the end of the month."* — **Aamir** to Baharam, Year of the Scar 18 (Screenplay, Act I, Scene 1)
+*"The northern line broke last week. We need blades, spearheads, anything that cuts. Before the end of the month."* — **Aamir** to Baharam, Year of the Scar 18 (Screenplay, Act I, Scene 1)
 
 ---
 
@@ -254,8 +245,7 @@ A small forge-village on the coastal plain south of Portus Calda. Unremarkable e
 
 Cineria appears in the historical record primarily in military logistics documents: it is a reliable small-volume producer of standardized spearheads and shield-boss fittings for the Northern Bastion Line. It relocated from its original inland position after the first four years of the Long War placed the original village site too close to shadow patrol incursion corridors.
 
-> [!NOTE]
-> **Historical Note on Cineria:** The village name (*Cineria*, from *cinis* — "ash") was assigned in v0.3 of the World Overview as part of the Greek-Latin naming revision. It replaces the earlier placeholder "Ashvere". The name is canonically fitting: Cineria is the homeland of the one who will wield *Cinis* and all other Gifts.
+**Historical Note on Cineria:** The village name (*Cineria*, from *cinis* — "ash") was assigned in v0.3 of the World Overview as part of the Greek-Latin naming revision. It replaces the earlier placeholder "Ashvere". The name is canonically fitting: Cineria is the homeland of the one who will wield *Cinis* and all other Gifts.
 
 ### Vallum Rubrum — *The Red Rampart*
 
@@ -300,14 +290,13 @@ In YS 18, **Shadow patrol rifts have penetrated as far as Portus Calda** — a f
 - **High Satrap Ardavantes the Elder (EF ~780, PROVISIONAL):** A reforming administrator who codified the satrap appointment process and established the College of Flame-Priests' judicial authority. Widely regarded as the architect of modern Atropatian governance.
 - **Great Mage of Fire — Ardavantes (*Magnus Magus Ignis*):** **[PROVISIONAL]** The current supreme fire-caster, bearing the name of the great reformer by tradition. Senior war-advisor to the southern defense garrisons and the Northern Bastion Line. Presides over the Obsidian College. His relationship with the Contest of Vallaris and his knowledge of the Chosen is **OPEN**.
 - **Baharam:** Master blacksmith of Cineria, native Fire-mage (*Fornax*), father and martial mentor of Aren. Sole mortal witness to the miraculous birth sign. *(For complete dossier, see [§34.3](../09-People-Places/34-Characters-and-Historical-Figures.md#343-baharam--the-veteran-smith-mage).)*
-- **Aren ("Blade"):** Native son of Cineria, born of Atropatian soil with native Fire (*Ignis*) and Anemorian maternal heritage; the prophesied Chosen (*Vindex*) of the Maker's Promise. *(For complete master dossier, personality, magical breakdown, and chronology, see [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
+- **Aren:** Native son of Cineria, born of Atropatian soil with native Fire (*Ignis*) and Anemorian maternal heritage; the prophesied Chosen (*Vindex*) of the Maker's Promise. *(For complete master dossier, personality, magical breakdown, and chronology, see [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
 
 ---
 
 ## 9.18.1. Atropatian Lineage of the Chosen
 
-> **Status:** CANON (Atropatian birth, Cineria origin, Fire affinity with active cantrips, Ignis talent branch)
-> **Master Reference:** Full character dossier, companions, and chronology have been migrated to [**34. Characters and Historical Figures (§34.2)**](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex) in Part IX.
+*(For master character dossier, companions, and chronology, see [**34. Characters and Historical Figures (§34.2)**](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex) in Part IX.)*
 
 Within Atropatia's domestic records and military logistics, Aren is recorded strictly as the eighteen-year-old apprentice of Baharam the smith in the village of Cineria. The kingdom's historical and theological significance in his destiny rests on three unshakeable pillars:
 1. **The Cradle of the First Flame:** Aren was born on Atropatian soil, anchoring his biological home Gift to Fire (*Ignis*) under the sacred Home-Class Law.
@@ -333,8 +322,8 @@ At the opening of the story (YS 18), Atropatia is:
 
 ## 9.20. Maps and Visual References
 
-> [!IMPORTANT] **OPEN — MAPS TO BE COMMISSIONED**
-> **Subject:** Detailed map of Atropatia including provincial borders, canyon systems, and key settlement positions.
-> **Required:** A kingdom-scale map locating Adarpolis (interior), Portus Calda (coast), Cineria (coastal plain south of Portus Calda), Vallum Rubrum (canyon province), and the northern foothills border with Arcadia.
-> **Reference:** The template map used in World Overview v0.4 establishes Atropatia as the central-east region with the east coast. Cineria is south of Portus Calda.
-> **Impact:** This map is prerequisite for finalizing §9.7 provincial borders and the Portus Calda → Vallaris sea-route description.
+### [OPEN — MAPS TO BE COMMISSIONED]
+- **Subject:** Detailed map of Atropatia including provincial borders, canyon systems, and key settlement positions.
+- **Required:** A kingdom-scale map locating Adarpolis (interior), Portus Calda (coast), Cineria (coastal plain south of Portus Calda), Vallum Rubrum (canyon province), and the northern foothills border with Arcadia.
+- **Reference:** The template map used in World Overview v0.4 establishes Atropatia as the central-east region with the east coast. Cineria is south of Portus Calda.
+- **Impact:** This map is prerequisite for finalizing §9.7 provincial borders and the Portus Calda → Vallaris sea-route description.

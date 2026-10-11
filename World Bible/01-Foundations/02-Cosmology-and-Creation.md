@@ -1,12 +1,5 @@
 # 02. Cosmology and Creation
 
-> **Status:** CANON (Cosmological Foundations, Three Elements, Fallen Rebellion, Promise) / PROVISIONAL (Theological Variations, Afterlife Dogma, Herald Specifics)
-> **Last Updated:** v0.5 — October 2026
-> **Source:** [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§2.3, §5, §6.1, §6.2, §6.5, §7), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§1, §2, §10, §11), Screenplay Rewrite v0 (Seq. A–C, WB-001, WB-002, WB-003, WB-005), Magic System GDD v6.0 (§4.3, §10, §11)
-> **Canon Note:** The neutral pre-creation dark, mortal creation from earth/water/breath, the Seven Gifts, the Fallen as rebel Heralds cast down through a planar meteor breach, the physical shattered Prophecy Rune, and the absence of undead are confirmed CANON. Individual Herald identities, detailed elven cosmological divergence, and dimensional afterlife geography are PROVISIONAL.
-
----
-
 ## 2.1. The Nature of the Universe
 
 Before time was measured, before stars were ignited or crowns forged, there existed only the **Primordial Darkness**. 

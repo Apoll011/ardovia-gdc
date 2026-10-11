@@ -1,12 +1,5 @@
 # 25. Science, Technology and Education
 
-> **Status:** CANON (Synthesis of Magic and Natural Philosophy, Metallurgical Forging, Postal Couriers, Scriptorium of Aethelon) / PROVISIONAL (Engineering Patents, Scholarly Guilds, Medical Treatises, Architectural Codes)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§25), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6.1, §7, §9), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§6, §13), Screenplay Rewrite v0
-> **Canon Note:** The classical technological substrate—combining Greco-Roman engineering, advanced metallurgy, maritime navigation, and institutional literacy with elemental magic—is confirmed CANON. Specific academic titles, mechanical inventions, and municipal engineering treatises are expanded under classical Greco-Latin conventions.
-
----
-
 ## 25.1. General Technological Development
 
 Technology in Ardovia represents a sophisticated synthesis of **classical Greco-Roman mechanical engineering** and **applied elemental magic**. Rather than relying on steam power or gunpowder (which do not exist), mortal society leverages geometric mechanics, advanced metallurgy, hydraulic engineering, and elemental resonance.

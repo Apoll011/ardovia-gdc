@@ -1,12 +1,5 @@
 # 03. Geography of Ardovia
 
-> **Status:** CANON (One Continent Ardovia, Mare Ardovium, Seven Realm Layout, Thalassia Island, Umbrath Scar Position, 400km Scale Gradient, Northeast Sanctuary Island, Montes Serrati Mountain Spine, Twin Fluvii River Systems, Realistic Continental Travel Scale) / PROVISIONAL (Specific Pass Names, Coastal Sound Names, Regional Flora Zones)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part I, §3), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§3, §4, §5), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md), [01-Introduction-to-Ardovia.md](01-Introduction-to-Ardovia.md), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md), Author Decisions (YS 18 Session: Q1-A, Q2-B, Q3-B, Q4-A, Q5-Minor Hazards)
-> **Canon Note:** This document provides the macro-geographic framework of the continent of Ardovia, detailing its continental boundaries, surrounding oceans, islands, mountain cordilleras, river networks, climate zones, trade passages, and travel timelines.
-
----
-
 ## 3.1. Geographic Overview
 
 **Ardovia** (classical: *Ardóvia*) is a singular, colossal landmass rising from the boundless expanses of the **Mare Ardovium**. Positioned within the temperate and subtropical latitudes of its planetary sphere, the continent spans roughly **1,800 to 2,000 kilometers** from the glaciated northern fjords of Himora to the wind-swept southern steppes of Anemoria, and approximately **1,600 kilometers** from the western misty plateaus of Hesperia to the warm eastern shores of Atropatia.
@@ -182,7 +175,7 @@ Ardovia is a vast continent operating on a **realistic medieval continental scal
 
 ## 3.16. Geographic Maps and Reference Material
 
-> [!IMPORTANT] **CANON MAPPING REFERENCE**
-> - **Continental Shape:** A unified landmass bounded by the Mare Ardovium, with Thalassia to the east and the Holy Sanctuary Isle (*Insula Sanctuarii*) to the northeast.
-> - **Scale Bar:** Template calibration represents a 400-kilometer scale unit across five grid divisions, confirming the ~2,000 km total continental width.
-> - **High-Resolution Production:** Full topographic relief maps, trade road itineraries, and sea-chart coordinates are scheduled for compilation in Part X (World Atlas).
+### Canon Mapping Reference
+- **Continental Shape:** A unified landmass bounded by the Mare Ardovium, with Thalassia to the east and the Holy Sanctuary Isle (*Insula Sanctuarii*) to the northeast.
+- **Scale Bar:** Template calibration represents a 400-kilometer scale unit across five grid divisions, confirming the ~2,000 km total continental width.
+- **High-Resolution Production:** Full topographic relief maps, trade road itineraries, and sea-chart coordinates are scheduled for compilation in Part X (World Atlas).

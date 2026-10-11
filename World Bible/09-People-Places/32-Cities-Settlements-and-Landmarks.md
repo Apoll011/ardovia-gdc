@@ -1,12 +1,5 @@
 # 32. Cities, Settlements and Landmarks
 
-> **Status:** CANON (Capitals Adarpolis, Himapolis, Thalassor, Zephyra, Nimbara, Sylvara, Imperial Capital Concordia; Major Sites Vallaris, Portus Calda, Cineria, Palace of Aethelon, Umbrath Scar) / PROVISIONAL (Secondary Fortresses, Roads, Regional Outposts)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part IX, §32), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§3, §4, §6), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md), [09-Atropatia-Kingdom-of-Fire.md](../03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md), Screenplay Rewrite v0
-> **Canon Note:** This section gathers the complete settlement taxonomy, capital profiles, trade ports, fortresses, sacred sites, and transit arteries of the continent of Ardovia.
-
----
-
 ## 32.1. Settlement Classification
 
 Ardovian civilization organizes its settlements according to imperial administrative and military rank:
@@ -113,7 +106,7 @@ Trade across Ardovia moves primarily through key coastal hubs and mountain gates
 - **Strategic Importance:** Deep harbor warmed by thermal sulfur springs. The primary supply embarkation point for weapons shipments heading north, and the port where Aren departs for Vallaris.
 
 ### 32.13. Cineria (The Ash Village — Atropatia)
-- **Role:** Forge-village south of Portus Calda; birthplace and formative home of **Aren ("Blade")** and the forge workshop of **Baharam**.
+- **Role:** Forge-village south of Portus Calda; birthplace and formative home of **Aren** and the forge workshop of **Baharam**.
 
 ---
 
@@ -164,5 +157,5 @@ Trade across Ardovia moves primarily through key coastal hubs and mountain gates
 
 ## 32.20. Maps and Settlement Plans
 
-> [!IMPORTANT] **OPEN — CARTOGRAPHY ASSETS**
-> High-resolution architectural maps for the Palace of Aethelon, the arena district of Vallaris, the harbor of Portus Calda, and the continental route grid are designated for production in the Art Bible.
+### [OPEN — CARTOGRAPHY ASSETS]
+High-resolution architectural maps for the Palace of Aethelon, the arena district of Vallaris, the harbor of Portus Calda, and the continental route grid are designated for production in the Art Bible.

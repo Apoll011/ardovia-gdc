@@ -1,12 +1,5 @@
 # 24. Magical Institutions
 
-> **Status:** CANON (Grannus as Great Mage of Light, Devakles as Great Mage of Earth Presiding at Vallaris, Himoran Lapidary Monopoly, Light Chancery, Contest of Vallaris Diagnostic Purpose) / PROVISIONAL (Other 5 Great Mage Names, Academy Charters, Licensing Guilds)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§24), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6.1b, §6.8, §7), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§4, §5), Screenplay Rewrite v0, [Canon-Rules.md](../00-Project/Canon-Rules.md)
-> **Canon Note:** The existence and authority of the Seven Great Mages, Grannus as Great Mage of Light riding to the Scar crater, Devakles presiding over the Contest of Vallaris, Himora's exclusive lapidary guild monopoly, and the Contest of Vallaris being covertly engineered as a diagnostic sieve to identify the multi-affinity Chosen are confirmed CANON. Academy names, guild titles, and licensing ranks are expanded under classical Greco-Latin traditions.
-
----
-
 ## 24.1. History of Magical Education
 
 In prehistoric Ardovia, the stewardship of the Seven Gifts was transmitted through informal, tribal master-apprentice bloodlines. With the signing of the Covenant and the founding of Concordia (EF 1), the Seven Crowns recognized that unregulated elemental power threatened public safety.
@@ -31,23 +24,23 @@ Each sovereign realm boasts a preeminent imperial academy dedicated to its nativ
 
 ## 24.3. The Seven Great Mages (*Septem Magni Magi*)
 
-> [!IMPORTANT] **LOCKED CANON: THE GREAT MAGES OF THE REALM**
-> The magical mastery and academic authority of Ardovia are anchored by the **Seven Great Mages**, each representing the living zenith of their respective elemental Gift. While monarchs hold political sovereignty, the Great Mages serve as the supreme magical guardians of the realm and sit as ex-officio high counselors to the Council of Seven Crowns:
->
-> 1. **Great Mage of Light (Hesperia): Grannus** *(Confirmed CANON)*
->    - Senior advisor to the Council of Crowns; keeper of the Light Chancery. The solitary Great Mage who rode directly to the crater rim at the Umbrath Scar to confront the Fallen eighteen years ago.
-> 2. **Great Mage of Earth (Himora): Devakles** *(Confirmed CANON)*
->    - Supreme master of stonecraft, geometric wards, and lapidary resonance. Organizes and presides over the martial-magical **Contest of Vallaris**.
-> 3. **Great Mage of Fire (Atropatia): Ardavantes** *(Proposed)*
->    - Master of pyromantic warfare, furnace thermodynamics, and metallurgical defenses.
-> 4. **Great Mage of Water (Thalassia): Nereon** *(Proposed)*
->    - High admiral of hydrokinesis, tidal breakwaters, and ocean currents.
-> 5. **Great Mage of Air (Anemoria): Boreon** *(Proposed)*
->    - Elder of the sky-weavers; guardian of high pass communications and wind-current relays.
-> 6. **Great Mage of Weather (Keraunia): Keraunes** *(Proposed)*
->    - Master of electrical storms, lightning dispersion, and atmospheric equilibrium.
-> 7. **Great Mage of Nature (Arcadia): Sylvandros** *(Proposed)*
->    - Preserver of the Verdant Balance, botanical warding, and ecological mana flow.
+### The Seven Great Mages of the Realm
+The magical mastery and academic authority of Ardovia are anchored by the **Seven Great Mages**, each representing the living zenith of their respective elemental Gift. While monarchs hold political sovereignty, the Great Mages serve as the supreme magical guardians of the realm and sit as ex-officio high counselors to the Council of Seven Crowns:
+
+1. **Great Mage of Light (Hesperia): Grannus** *(Confirmed CANON)*
+   - Senior advisor to the Council of Crowns; keeper of the Light Chancery. The solitary Great Mage who rode directly to the crater rim at the Umbrath Scar to confront the Fallen eighteen years ago.
+2. **Great Mage of Earth (Himora): Devakles** *(Confirmed CANON)*
+   - Supreme master of stonecraft, geometric wards, and lapidary resonance. Organizes and presides over the martial-magical **Contest of Vallaris**.
+3. **Great Mage of Fire (Atropatia): Ardavantes** *(Proposed)*
+   - Master of pyromantic warfare, furnace thermodynamics, and metallurgical defenses.
+4. **Great Mage of Water (Thalassia): Nereon** *(Proposed)*
+   - High admiral of hydrokinesis, tidal breakwaters, and ocean currents.
+5. **Great Mage of Air (Anemoria): Boreon** *(Proposed)*
+   - Elder of the sky-weavers; guardian of high pass communications and wind-current relays.
+6. **Great Mage of Weather (Keraunia): Keraunes** *(Proposed)*
+   - Master of electrical storms, lightning dispersion, and atmospheric equilibrium.
+7. **Great Mage of Nature (Arcadia): Sylvandros** *(Proposed)*
+   - Preserver of the Verdant Balance, botanical warding, and ecological mana flow.
 
 ---
 
@@ -71,12 +64,12 @@ Magical commerce is governed by chartered craft guilds (*Collegia Opificum*):
 
 ## 24.6. Himora's Stonecraft Guilds (The Lapidary Monopoly)
 
-> [!IMPORTANT] **LOCKED CANON: THE HIMORAN MONOPOLY**
-> By imperial treaty (*Edictum Lapidarium*), **Himora exercises an absolute, continental-wide monopoly over the quarrying, cutting, faceting, and tuning of all elemental Lapides**:
->
-> - **The Assembly of Guilds (*Comitia Collegiorum*):** The political governing body of Himora, dominated by the **Guild Enclaves of Vallaris**.
-> - **Exclusive Facet Technology:** Only Himoran lapidaries possess the secret geometric acoustic tools required to tune raw crystalline mineral lattices to foreign elemental vibrations without shattering the stone.
-> - **Economic Dominance:** Because every foreign soldier wishing to cast outside their birth Gift requires a Himoran stone, Himora holds immense financial and military leverage over all coalition armies.
+### The Himoran Lapidary Monopoly
+By imperial treaty (*Edictum Lapidarium*), **Himora exercises an absolute, continental-wide monopoly over the quarrying, cutting, faceting, and tuning of all elemental Lapides**:
+
+- **The Assembly of Guilds (*Comitia Collegiorum*):** The political governing body of Himora, dominated by the **Guild Enclaves of Vallaris**.
+- **Exclusive Facet Technology:** Only Himoran lapidaries possess the secret geometric acoustic tools required to tune raw crystalline mineral lattices to foreign elemental vibrations without shattering the stone.
+- **Economic Dominance:** Because every foreign soldier wishing to cast outside their birth Gift requires a Himoran stone, Himora holds immense financial and military leverage over all coalition armies.
 
 ---
 
@@ -127,10 +120,10 @@ The Church and the Chancery maintain strict censorship over dangerous esoteric k
 
 ## 24.12. The Contest at Vallaris
 
-> [!IMPORTANT] **LOCKED CANON: THE CONTEST OF VALLARIS [WB-010 / ACT II]**
-> The most pivotal magical event of the contemporary era is the prestigious **Contest of Vallaris**, held in the subterranean granite arenas of Vallaris in Himora:
->
-> - **The Public Façade:** Publicly announced by the High Monarchy and the Assembly of Guilds as an elite martial-magical tournament to recruit promising war-casters, champion gladiators, and siege-mages for the desperate northern defense lines.
-> - **The Covert Design:** Engineered in total secrecy by **Great Mage Grannus (Light)** and **Great Mage Devakles (Earth)**. Having deciphered ancient portents regarding the coming of age of the prophesied Chosen eighteen years after the meteor impact, they designed the contest's gauntlets as a **diagnostic sieve**.
-> - **The True Purpose:** The tournament trials force contestants into severe, multi-elemental combat pressures where foreign stone usage is mandatory, covertly scanning for the one mortal who can wield multiple Gifts without suffering the agony and destruction of Mana Reflux.
-> - **The Entry of Blade:** Guided by his father Baharam and bearing his custom staff, young Blade arrives in Himora to enter the arena, entirely unaware that the tournament was built to reveal him to the world.
+### The Contest of Vallaris
+The most pivotal magical event of the contemporary era is the prestigious **Contest of Vallaris**, held in the subterranean granite arenas of Vallaris in Himora:
+
+- **The Public Façade:** Publicly announced by the High Monarchy and the Assembly of Guilds as an elite martial-magical tournament to recruit promising war-casters, champion gladiators, and siege-mages for the desperate northern defense lines.
+- **The Covert Design:** Engineered in total secrecy by **Great Mage Grannus (Light)** and **Great Mage Devakles (Earth)**. Having deciphered ancient portents regarding the coming of age of the prophesied Chosen eighteen years after the meteor impact, they designed the contest's gauntlets as a **diagnostic sieve**.
+- **The True Purpose:** The tournament trials force contestants into severe, multi-elemental combat pressures where foreign stone usage is mandatory, covertly scanning for the one mortal who can wield multiple Gifts without suffering the agony and destruction of Mana Reflux.
+- **The Entry of Aren:** Guided by his father Baharam and bearing his custom staff, young Aren arrives in Himora to enter the arena, entirely unaware that the tournament was built to reveal him to the world.

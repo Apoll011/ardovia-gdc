@@ -1,19 +1,12 @@
 # 34. Characters and Historical Figures
 
-> **Status:** CANON (Aren as the Chosen, Baharam, Grannus as Great Mage of Light, Devakles as Great Mage of Earth, Aren's Origin, Staff & Anemorian Stone, Anemorian Mother Deceased, Birth Sign Option A, Basileus High Monarchy) / PROVISIONAL (Companions Reina, Aiara, Håkon, Great Mage roster, Regional Monarchs, Military Leaders)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part IX, §34), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6, §10), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§1–§15), [Magic_System_v6.0.md](../../sketches/source-drafts/Magic_System_v6.0.md) (§9, §10, §14), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md), [21-The-Makers-Promise.md](../05-Religion/21-The-Makers-Promise.md), [23-The-Seven-Gifts-Magic-System.md](../06-Magic/23-The-Seven-Gifts-Magic-System.md), Screenplay Rewrite v0
-> **Canon Note:** This document serves as the master character compendium for the Ardovia World Bible, reuniting and consolidating character dossiers previously scattered across kingdom profiles, overview drafts, and design sketches.
-
----
-
 ## 34.1. Character Directory
 
 Ardovia's narrative centers on key figures spanning the mortal kingdoms, religious orders, magical academies, and the cosmic conflict against the Fallen:
 
 | Character | Realm / Affiliation | Gift / Specialty | Role | Canon Status |
 |---|---|---|---|---|
-| **Aren ("Blade")** | Atropatia / Universal | Fire (*Ignis*) birth; Universal multi-affinity | The Chosen (*Vindex*) of the Maker's Promise | **[CANON]** |
+| **Aren** | Atropatia / Universal | Fire (*Ignis*) birth; Universal multi-affinity | The Chosen (*Vindex*) of the Maker's Promise | **[CANON]** |
 | **Baharam** | Atropatia | Fire (*Fornax*), Master Blacksmith | Father and combat mentor of Aren | **[CANON]** |
 | **Aren's Mother** | Anemoria (Deceased) | Air (*Aer*) heritage | Late wife of Baharam, source of *Lapis Aeris* | **[CANON]** |
 | **Grannus** | Hesperia | Light (*Lux, Sanatio, Veritas*) | Great Mage of Light; scarred veteran of Scar | **[CANON]** |
@@ -31,7 +24,6 @@ Ardovia's narrative centers on key figures spanning the mortal kingdoms, religio
 
 ### Dossier Overview
 - **Canonical Name:** **Aren** **[CANON]**
-- **Prophetic Title / In-World Epithet:** *"Blade"* (*Gladius*) — derived directly from the liturgical scripture of the Maker's Promise: *"septem flammis ardens, unum gladium vibrans"* ("burning with seven flames, wielding a single blade"). Used by theologians, mages, and allies who recognize his destiny. To his father and companions, he is simply **Aren**.
 - **Kingdom of Birth:** **Atropatia** (The Desert Kingdom of Fire) **[CANON]**
 - **Village of Origin:** **Cineria** (south of Portus Calda) **[CANON]**
 - **Age:** 18 (in Year of the Scar 18 / story present) **[CANON]**
@@ -203,7 +195,7 @@ Each of the Seven Gifts is represented by a preeminent academic and spiritual ma
 ## 34.11. Character Relationships Matrix
 
 ```
-       [Aren / Blade]
+       [Aren]
          /         \
    (Son) /           \ (Staff / Air Conduit)
        /               \

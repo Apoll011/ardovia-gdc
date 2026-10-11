@@ -1,12 +1,5 @@
 # 17. Law and Justice
 
-> **Status:** CANON (Home-Class Law, Total Prohibition of Mortis, Amplexus as High Treason, Lapidary Regulations) / PROVISIONAL (Codes, Court Systems, Judicial Offices, Penal Statutes)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§17), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6.1, §6.2), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§11, §14), [Canon-Rules.md](../00-Project/Canon-Rules.md)
-> **Canon Note:** The legal supremacy of the Home-Class Law, the criminalization of unbonded foreign casting, the absolute ban on necromantic practices (*Mortis*), and the summary execution of those who submit to *Amplexus* are confirmed CANON. Specific procedural codes, judicial hierarchies, and penal statutes are expanded under classical Roman-Hellenic legal jurisprudence.
-
----
-
 ## 17.1. Legal Foundations of Ardovia
 
 The legal jurisprudence of Ardovia is rooted in a tripartite foundation:

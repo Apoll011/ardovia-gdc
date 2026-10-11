@@ -1,12 +1,5 @@
 # 01. Introduction to Ardovia
 
-> **Status:** CANON (Core Premise & World Frame) / PROVISIONAL (Working Titles & Structural Details)
-> **Last Updated:** v0.5 — October 2026
-> **Source:** [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§1, §3, §6, §7), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§1, §6, §10, §12), Screenplay Rewrite v0, Magic System GDD v6.0
-> **Canon Note:** The existence and names of the seven kingdoms, the seven elemental Gifts, the Long War (18 years), the Maker (Auctor), the Covenant (Foedus), the Fallen as rebel Heralds, the Umbrath Scar, and the Maker's Promise of the Chosen are approved CANON. Titles such as Basileus and Vindex are PROVISIONAL working titles.
-
----
-
 ## 1.1. World Premise
 
 **Ardovia** (classical: *Ardóvia*) is a vast, ancient continent bordered on all shores by the boundless waters of the **Mare Ardovium**. From the primordial ages of creation, Ardovia has been shaped and sustained by the **Maker** (*Auctor*), who established seven distinct geographic and cultural realms, gifting to each founding people one fundamental elemental power known as a **Gift**. 
@@ -90,4 +83,4 @@ The existential struggle of Ardovia operates on three interlocking levels:
 
 1. **Metaphysical & Cosmic:** The holy creation of the Maker versus the rebel angels (**The Fallen**), who seek to hollow out the mortal sphere into an absolute void of Umbra, consuming the Seven Gifts they were stripped of upon their expulsion.
 2. **Geopolitical & Ideological:** The delicate balance of the Seven Crowns. Can the kingdoms maintain their sacred Covenant under the strain of an unending war, or will logistical bottlenecks, ethnic suspicion between humans and elves, and political paranoia tear the alliance apart before the Fallen are repelled?
-3. **The Personal & Prophetic:** The journey of **Blade**, an unassuming Atropatian blacksmith's apprentice raised in the remote forge-village of Cineria. Wielding only modest Fire cantrips and an attuned wind staff given to him by his veteran father Baharam, Blade travels north to the proving grounds of Vallaris seeking only to serve the coalition. Unbeknownst to him, he carries the celestial birthmark of the **Maker's Promise**—destined to awaken all Seven Gifts, mend the shattered shards of the **Prophecy Rune** (*Signum Prophetiae*), and bear the impossible mantle of continental champion.
+3. **The Personal & Prophetic:** The journey of **Aren**, an unassuming Atropatian blacksmith's apprentice raised in the remote forge-village of Cineria. Wielding only modest Fire cantrips and an attuned wind staff given to him by his veteran father Baharam, Aren travels north to the proving grounds of Vallaris seeking only to serve the coalition. Unbeknownst to him, he carries the celestial birthmark of the **Maker's Promise**—destined to awaken all Seven Gifts, mend the shattered shards of the **Prophecy Rune** (*Signum Prophetiae*), and bear the impossible mantle of continental champion.

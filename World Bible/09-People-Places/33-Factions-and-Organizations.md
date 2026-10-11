@@ -1,12 +1,5 @@
 # 33. Factions and Organizations
 
-> **Status:** CANON (Council of Crowns, High Monarchy, Chancery of Light, Himoran Lapidary Monopoly, The Fallen / Umbrae, Amplexati) / PROVISIONAL (Specific Guild Titles, Mercenary Orders, Smuggling Syndicates)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (Part IX, §33), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6, §7), [05-History-of-Ardovia.md](../02-History/05-History-of-Ardovia.md), [16-The-High-Monarchy.md](../04-Government/16-The-High-Monarchy.md), [24-Magical-Institutions.md](../06-Magic/24-Magical-Institutions.md)
-> **Canon Note:** This section provides a comprehensive breakdown of the political bodies, noble houses, guilds, monastic orders, and hostile factions operating across Ardovia.
-
----
-
 ## 33.1. Political Organizations
 
 - **The Council of the Seven Crowns (*Consilium Coronarum*):** The sovereign assembly of the seven reigning monarchs meeting in the Hall of the Seven Gifts in Concordia. Exercises legislative authority over inter-kingdom treaties, continental tariffs, and common defense.

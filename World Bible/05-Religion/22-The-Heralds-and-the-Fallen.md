@@ -1,12 +1,5 @@
 # 22. The Heralds and the Fallen
 
-> **Status:** CANON (Fallen as Rebel Angelic Heralds, Meteor as Dimensional Breach, Umbrath Scar, Grannus at Crater, Dead Zones, Amplexus, Basilisks, Three Darknesses Distinction, No Undead) / PROVISIONAL (Hierarchical Titles of the Fallen, Specific Void-Horrors, Shadow Military Formations)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§22), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§5, §6.1, §6.3, §8.5), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§2, §5, §11, §14), Screenplay Rewrite v0, [Canon-Rules.md](../00-Project/Canon-Rules.md)
-> **Canon Note:** The identity of the Shadows as primordial rebel Heralds (*Umbrae*), the meteor as their physical dimensional breakout 18 years ago, the Umbrath Scar as their dark citadel, Grannus's solo confrontation at the crater, the mechanics of *Amplexus*, stone-gazing Basilisks, and the strict absence of undead are confirmed CANON. Specific ranks of void-beings and shadow vanguard regiments are expanded under classical Greco-Latin theological nomenclature.
-
----
-
 ## 22.1. Origin and Nature of the Heralds
 
 Before the material foundation of Ardovia was spoken into existence, the Maker created the **Heralds (*Angeli* / *Praecones Caelestes*)**:
@@ -62,12 +55,12 @@ Within the void of the Scar, the Fallen operate under a despotic, militarized hi
 
 ## 22.7. The Meteor and Its Arrival
 
-> [!IMPORTANT] **LOCKED CANON: THE DIMENSIONAL ESCAPE [YS 0 / WB-002]**
-> Eighteen years ago, the dimensional wards holding the Fallen weakened. 
->
-> - **The Celestial Breakout:** The Fallen gathered their collective metaphysical power and violently shattered the fabric of their prison. Their exit into the material world manifested as a titanic, burning meteor streaking across the midnight heavens of northwestern Ardovia.
-> - **The Impact Shockwave:** The meteor smashed into the northwestern frontier near Hesperia, detonating with catastrophic kinetic and magical violence. The physical tremor was felt across all seven kingdoms, and the shockwave shattered the ancient Prophecy Rune in Concordia into seven shards.
-> - **Grannus at the Rim:** Convened nearby at Aethelon, only **Grannus, Great Mage of Light**, mounted his steed and galloped directly to the impact rim with an elite company. Confronting the emerging void-terrors, Grannus was severely wounded and his men butchered before he barely escaped through subterranean stone-ways (*Iter*).
+### The Dimensional Escape
+Eighteen years ago, the dimensional wards holding the Fallen weakened. 
+
+- **The Celestial Breakout:** The Fallen gathered their collective metaphysical power and violently shattered the fabric of their prison. Their exit into the material world manifested as a titanic, burning meteor streaking across the midnight heavens of northwestern Ardovia.
+- **The Impact Shockwave:** The meteor smashed into the northwestern frontier near Hesperia, detonating with catastrophic kinetic and magical violence. The physical tremor was felt across all seven kingdoms, and the shockwave shattered the ancient Prophecy Rune in Concordia into seven shards.
+- **Grannus at the Rim:** Convened nearby at Aethelon, only **Grannus, Great Mage of Light**, mounted his steed and galloped directly to the impact rim with an elite company. Confronting the emerging void-terrors, Grannus was severely wounded and his men butchered before he barely escaped through subterranean stone-ways (*Iter*).
 
 ---
 
@@ -114,11 +107,11 @@ The Fallen have mutated native fauna into terrifying war-beasts:
 
 ## 22.12. The Nature of Umbra (The Three Darknesses)
 
-> [!IMPORTANT] **LOCKED CANON: THE THREE DARKNESSES [WB-011]**
-> World Bible documents must clearly distinguish between the three forms of darkness:
-> 1. **The Primordial Darkness (*Tenebrae Primordiales*):** The neutral pre-creation state of "nothing yet." Not evil; raw potential.
-> 2. **Natural Shadow (*Umbra Naturalis*):** The ordinary, mundane absence of physical light (cast by trees, buildings, night). A healthy part of the Maker's created order.
-> 3. **Umbra (*Umbra Corruptrix*):** The active, malignant anti-light of the Fallen. It does not merely obscure; it **eats** light, dissolves mana, and erases memory.
+### The Three Darknesses
+World Bible documents must clearly distinguish between the three forms of darkness:
+1. **The Primordial Darkness (*Tenebrae Primordiales*):** The neutral pre-creation state of "nothing yet." Not evil; raw potential.
+2. **Natural Shadow (*Umbra Naturalis*):** The ordinary, mundane absence of physical light (cast by trees, buildings, night). A healthy part of the Maker's created order.
+3. **Umbra (*Umbra Corruptrix*):** The active, malignant anti-light of the Fallen. It does not merely obscure; it **eats** light, dissolves mana, and erases memory.
 
 ---
 

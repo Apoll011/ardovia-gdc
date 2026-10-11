@@ -48,7 +48,7 @@ A **DEPRECATED** element was once canon or provisional but has been explicitly o
 
 Known deprecated elements:
 - The earlier draft identifying Grannus as the Great Mage of Earth (DEPRECATED — Grannus is Great Mage of Light; Devakles is Great Mage of Earth).
-- Any reference to Blade having no access to Fire magic early in the game (DEPRECATED — basic Ignis cantrips are active from the start).
+- Any reference to Aren having no access to Fire magic early in the game (DEPRECATED — basic Ignis cantrips are active from the start).
 
 Use inline: **[DEPRECATED]**
 
@@ -79,15 +79,8 @@ Early draft files (e.g., `[Ardovia_World_Overview_v0.4.md](../../sketches/source
 
 ## 3. How to Mark Content
 
-### Frontmatter Block
-Every World Bible section file (all files in `01-Foundations/`, `02-History/`, `03-Kingdoms/`, `04-Characters/`, `05-Magic/`) must begin with the following frontmatter block:
-
-```
-> **Status:** [overall status for this file]
-> **Last Updated:** v[version number]
-> **Source:** [list of source documents consulted]
-> **Canon Note:** [brief note on what is confirmed vs provisional in this file]
-```
+### Document Presentation
+World Bible section files begin directly with their level-1 heading `# [Section Title]` followed immediately by content subsections (`## [X.1 ...]`). Repetitive status/source metadata header blocks have been retired to keep all documents clean, professional, and directly readable. Global change records are maintained in [`Changelog.md`](Changelog.md), while open dilemmas are catalogued in [`Open-Questions.md`](Open-Questions.md).
 
 ### Inline Markers
 Use bold-bracket markers for specific claims within a document:
@@ -97,17 +90,11 @@ Use bold-bracket markers for specific claims within a document:
 - **[PROPOSED]** — Drafted but not yet accepted.
 - **[DEPRECATED]** — Overturned; retained for record only.
 
-### Open Placeholder Blocks
-When something is deliberately unresolved, use the following callout block:
-
-```
-> [!IMPORTANT] **OPEN — AUTHOR TO DECIDE**
-> **Subject:** [what needs to be decided]
-> **Options:** [if applicable, list candidate options]
-> **Impact:** [what areas of the world this affects]
-```
-
-Do not leave open questions embedded invisibly in prose. Every unresolved decision must be surfaced explicitly.
+### Open Placeholders
+When a narrative or mechanical element is deliberately unresolved:
+1. Mark it clearly in the text using `### [OPEN — SUBJECT]` or inline `**[OPEN PLACEHOLDER: OQ-xx]**`.
+2. Do not leave open questions embedded invisibly in prose.
+3. Every unresolved question must be catalogued in [`Open-Questions.md`](Open-Questions.md) with candidate options and setting impact. Do not use blockquoted notes (`>`) for setting lore or open placeholders.
 
 ---
 
@@ -117,7 +104,7 @@ Do not leave open questions embedded invisibly in prose. Every unresolved decisi
 
 The following principle applies:
 
-> Historically-verified etymology does **not** automatically confer canon status. The project owner's approval confers canon status.
+**Principle:** Historically-verified etymology does **not** automatically confer canon status. The project owner's approval confers canon status.
 
 A name may be etymologically impeccable Latin and still require owner approval before it is used in canon documents. Conversely, a name that stretches or departs slightly from strict etymology may be approved canon if the project owner finds it tonally correct.
 
@@ -144,7 +131,7 @@ This distinction is recorded here as a canon rule because the two concepts are f
 
 The World Bible is a reference document, not an obligation engine. Not every element listed in an index entry must be fully developed. The following principle applies:
 
-> **Add detail where the story needs it. Mark gaps clearly. Do not manufacture false specificity.**
+**Principle of Selective Detail:** Add detail where the story needs it. Mark gaps clearly. Do not manufacture false specificity.
 
 A placeholder or OPEN marker is preferable to invented detail that has not been approved. If a question is genuinely open, say so. If a detail is genuinely provisional, mark it. Accurate ambiguity is more useful to the project than confident inaccuracy.
 

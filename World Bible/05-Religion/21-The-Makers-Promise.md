@@ -1,12 +1,5 @@
 # 21. The Maker's Promise
 
-> **Status:** CANON (Promise vs Prophecy Rune Distinction, The Seven Shards, Blade's Multi-Gift Destiny, Baharam's Witness at Cineria) / PROVISIONAL (Prophetic Verse Translations, False Claimant Annals, Elven Scriptural Exegesis)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§21), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6.1, §6.2, §10.5), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§1, §8, §9, §10, §15), Screenplay Rewrite v0, [Canon-Rules.md](../00-Project/Canon-Rules.md) (§5)
-> **Canon Note:** The terminological distinction between the theological Promise (*Foedus Promissum*) and the physical Prophecy Rune (*Signum Prophetiae*), the shattering of the Rune into seven shards at the meteor impact, Baharam witnessing the birth portent in Cineria, and the Chosen's ability to wield all Seven Gifts without lapides or fatal Reflux are confirmed CANON. Exact poetic scriptural phrasing, historic pretender trials, and theological commentaries are expanded under classical Greco-Latin traditions.
-
----
-
 ## 21.1. Origin of the Promise
 
 The supreme theological hope of Ardovia is the **Maker's Promise (*Foedus Promissum*)**. According to the earliest liturgical codices, the Promise was spoken directly by the Maker to the founding sovereigns and first high priests during the ratification of the Covenant at Concordia (EF 1).
@@ -19,21 +12,21 @@ Having established the Home-Class Law to prevent mortal tyranny, the Maker revea
 
 The ancient prophetic scripture, preserved in the bronze archives of the Grand Temple of Concordia, is recorded in High Liturgical Ardovian (*Prisca Ardoviana*):
 
-> *"Cum caelum scindetur igne tenebroso,*  
-> *et lapis ruerit in fines septentrionis,*  
-> *signum nostrum frangetur in septem partes.*  
-> *Tunc nascetur infans sub siderum concordia,*  
-> *non lapide vinctus, non refluxu percussus,*  
-> *septem flammis ardens, unum gladium vibrans,*  
-> *qui tenebras vorabit et pacem restituet."*  
->  
-> *(When the sky is torn with dark fire, and the stone falls upon the northern bounds, our sign shall shatter into seven pieces. Then shall a child be born beneath the harmony of the stars, bound by no stone, struck by no reflux, burning with seven flames, wielding a single blade, who shall devour the darkness and restore the peace.)*
+*"Cum caelum scindetur igne tenebroso,*  
+*et lapis ruerit in fines septentrionis,*  
+*signum nostrum frangetur in septem partes.*  
+*Tunc nascetur infans sub siderum concordia,*  
+*non lapide vinctus, non refluxu percussus,*  
+*septem flammis ardens, unum gladium vibrans,*  
+*qui tenebras vorabit et pacem restituet."*  
+ 
+*(When the sky is torn with dark fire, and the stone falls upon the northern bounds, our sign shall shatter into seven pieces. Then shall a child be born beneath the harmony of the stars, bound by no stone, struck by no reflux, burning with seven flames, wielding a single blade, who shall devour the darkness and restore the peace.)*
 
 ---
 
 ## 21.3. The Seven Gifts and the Chosen
 
-The defining miraculous characteristic of the Chosen (**Blade**) is the complete transcendence of mortal biological limitations:
+The defining miraculous characteristic of the Chosen (**Aren**) is the complete transcendence of mortal biological limitations:
 
 - **Immunity to Mana Reflux (*Immunitas Refluxus*):** Standard mortals attempting to cast outside their kingdom of birth without a tuned stone suffer fatal cellular and vascular destruction. The Chosen's internal mana pathways (*Canales Animae*) are universally conductive, allowing the seamless channeling of Fire, Earth, Water, Air, Weather, Nature, and Light directly through his physical body.
 - **No Reliance on Lapides:** While standard multi-elemental combat requires socketing foreign *Lapides* into weapons or staves (locking away 10% internal mana per stone), the Chosen casts every elemental discipline natively, with zero mana lock and zero fatigue penalty.
@@ -54,10 +47,10 @@ The cataclysm of eighteen years ago violently settled the debate: when the meteo
 
 ## 21.5. The Prophecy Rune (*Signum Prophetiae*)
 
-> [!IMPORTANT] **LOCKED CANON: PROMISE VS. PROPHECY RUNE**
-> World Bible documents must maintain the strict distinction:
-> - **The Promise (*Foedus Promissum*):** The divine theological covenant and spoken pledge of the Maker.
-> - **The Prophecy Rune (*Signum Prophetiae*):** The physical stone relic that rested on the high altar in Concordia.
+### Distinction: The Promise vs. The Prophecy Rune
+World Bible documents must maintain the strict distinction:
+- **The Promise (*Foedus Promissum*):** The divine theological covenant and spoken pledge of the Maker.
+- **The Prophecy Rune (*Signum Prophetiae*):** The physical stone relic that rested on the high altar in Concordia.
 
 - **The Relic:** Bestowed by the Maker at the coronation of the first Basileus, the Prophecy Rune was a monumental stele carved from an unknown, light-absorbent celestial mineral. Inscribed with intricate, dormant celestial glyphs, it was placed upon the bronze altar in the sanctuary of the Grand Temple.
 - **The Twelve Centuries of Silence:** For twelve hundred years (EF 1 to YS 0), the Rune remained completely dark, cold, and inert. Believers touched its smooth surface during triennial pilgrimages, treating it as an anchor of divine patience.
@@ -86,11 +79,11 @@ Throughout the centuries preceding the Long War, theological annals recorded por
 
 ## 21.8. The Celestial Sign at Aren's Birth
 
-> [!NOTE] **LOCKED CANON: BAHARAM WITNESSED; SIGN CONFIRMED (OPTION A)**
-> On the exact night when the meteor struck the northwest eighteen years ago, a miraculous celestial portent appeared over the Atropatian village of Cineria at the hour of Aren's birth.
->
-> - **Baharam's Solitary Vigil:** Exhausted from labor, Baharam stood alone in the forge courtyard. Looking upward, he witnessed the **simultaneous flaring of all seven elemental constellations**, illuminating the desert with saturated prismatic fire for seven heartbeats, while a brilliant golden halo ringed the disc of *Selene*.
-> - **The Sacred Secrecy:** Recognizing the timing and recalling the ancient prophecy, Baharam realized that his infant son was the prophesied child. Knowing that public revelation would bring imperial inquisitors, ambitious monarchs seeking a living weapon, and immediate Shadow death-squads to their door, Baharam swore an oath of eternal silence. He concealed the truth from everyone—including Aren himself—raising the boy as a simple blacksmith. *(See master character dossier in [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
+### The Celestial Portent at Aren's Birth
+On the exact night when the meteor struck the northwest eighteen years ago, a miraculous celestial portent appeared over the Atropatian village of Cineria at the hour of Aren's birth.
+
+- **Baharam's Solitary Vigil:** Exhausted from labor, Baharam stood alone in the forge courtyard. Looking upward, he witnessed the **simultaneous flaring of all seven elemental constellations**, illuminating the desert with saturated prismatic fire for seven heartbeats, while a brilliant golden halo ringed the disc of *Selene*.
+- **The Sacred Secrecy:** Recognizing the timing and recalling the ancient prophecy, Baharam realized that his infant son was the prophesied child. Knowing that public revelation would bring imperial inquisitors, ambitious monarchs seeking a living weapon, and immediate Shadow death-squads to their door, Baharam swore an oath of eternal silence. He concealed the truth from everyone—including Aren himself—raising the boy as a simple blacksmith. *(See master character dossier in [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
 
 ---
 

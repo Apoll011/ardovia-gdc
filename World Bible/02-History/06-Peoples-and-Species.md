@@ -1,12 +1,5 @@
 # 06. Peoples and Species
 
-> **Status:** CANON (Humans, Elves, Lifespans, Ancestor-Trees, Home-Class Law) / PROVISIONAL (Mixed-Origin Inheritance Rules, Cultural Sub-Ethnicities)
-> **Last Updated:** v0.5 — October 2026
-> **Source:** [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§6.1, §6.2, §6.5, §7, §9, §10), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§1, §8, §13), Screenplay Rewrite v0, Magic System GDD v6.0 (§9.6)
-> **Canon Note:** Humans and Elves as the two primary intelligent species, the ~10x elven lifespan, elven ancestor-tree communion, the Home-Class Law tying affinity to birthplace, and Blade's deceased mother are confirmed CANON. Specific mixed-origin inheritance mechanisms and candidate new friction incidents are PROVISIONAL / OPEN.
-
----
-
 ## 6.1. Overview of Intelligent Peoples
 
 The civilized population of Ardovia is comprised of two distinct, divinely created intelligent species: **Humans** (*Homines*) and **Elves** (*Hamadryades* / *Silvani*).
@@ -117,7 +110,7 @@ The relationship between biology, birthplace, and magical affinity is governed b
 - **The Standard Law:** Magic is tied to the **kingdom of birth**. A child born upon Atropatian soil resonates natively with Fire; a child born upon Himoran soil resonates with Earth.
 - **The Mixed-Origin Question [OPEN PLACEHOLDER: OQ-06 / WB-009]:** What occurs when a child is born to parents from two different kingdoms?
   - *Current Working Model:* The territorial birthplace is dominant—the soil and ambient elemental currents of the realm imprint upon the infant's soul at birth. However, individuals of mixed parentage may exhibit subtle, secondary harmonic flexibility, allowing them to tune foreign *Lapides* with slightly less physiological strain.
-- **Aren's Lineage:** **Aren ("Blade")** was born in the Atropatian village of Cineria to **Baharam** (an Atropatian fire-smith) and an **Anemorian mother** who passed away during his early childhood (**[CANON]**). While his birth on Atropatian soil firmly imprints his native Gift as Fire (*Ignis*), his maternal Anemorian heritage grants a natural resonance to the wind-magic of the *Lapis Aeris* staff he wields in his early travels. His ultimate capacity to awaken all Seven Gifts, however, stems solely from the divine covenant of the Maker's Promise (*Foedus Promissum*). *(See [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
+- **Aren's Lineage:** **Aren** was born in the Atropatian village of Cineria to **Baharam** (an Atropatian fire-smith) and an **Anemorian mother** who passed away during his early childhood (**[CANON]**). While his birth on Atropatian soil firmly imprints his native Gift as Fire (*Ignis*), his maternal Anemorian heritage grants a natural resonance to the wind-magic of the *Lapis Aeris* staff he wields in his early travels. His ultimate capacity to awaken all Seven Gifts, however, stems solely from the divine covenant of the Maker's Promise (*Foedus Promissum*). *(See [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
 
 ---
 

@@ -1,12 +1,5 @@
 # 19. The Faith of the Maker
 
-> **Status:** CANON (The Maker as Sole Creator, Neutral Primordial Darkness, Seven-Day Week and Sabbath, Absolute Ban on Necromancy, Souls in Maker's Embrace) / PROVISIONAL (Ecclesiastical Hierarchy, Sacred Liturgies, Temple Architecture, Canonical Scripture Titles)
-> **Last Updated:** v1.0 — October 2026
-> **Source:** [World Bible - Proposed Index.md](../../sketches/indexes/World%20Bible%20-%20Proposed%20Index.md) (§19), [Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md) (§4, §5, §6.1, §6.2), [Ardovia_WB_Additions.md](../../sketches/source-drafts/Ardovia_WB_Additions.md) (§1, §2, §11), [Canon-Rules.md](../00-Project/Canon-Rules.md)
-> **Canon Note:** The monotheistic theology of the Maker (*Auctor*), the neutral state of the primordial darkness, the divine bestowal of the Seven Gifts, the absolute prohibition of necromancy (*Mortis*), and the universal observance of the seventh-day Sabbath are confirmed CANON. Specific liturgical texts, priestly titles, and ecclesiastical councils are expanded under classical Judeo-Christian and Greco-Latin ecclesiastical frameworks.
-
----
-
 ## 19.1. Religious Overview
 
 The spiritual life of Ardovia is defined by a universal, monotheistic faith: **The Faith of the Maker (*Fides Auctoris*)**. Shared across all seven kingdoms and acknowledged by both humans and elves, this faith provides the moral, philosophical, and metaphysical framework uniting the civilized world.
@@ -140,11 +133,11 @@ The ecclesiastical hierarchy is structured under an elective collegial system:
 
 ## 19.13. The Seventh-Day Rest (*Sabbatum Auctoris*)
 
-> [!IMPORTANT] **LOCKED CANON: SEVENTH-DAY SABBATH**
-> The observance of the seventh day (*Dies Sabbati*) is universal, non-negotiable canon across the entire continent.
->
-> - **Cease from Labor:** On the seventh day, all physical manufacturing, commercial markets, judicial courts, and agricultural labor completely halt. Foundries damp their blast furnaces; merchant ships remain anchored; construction scaffolding is abandoned.
-> - **Spiritual Renewal:** Families gather for communal meals, attend temple liturgies, recite the creation hymns, and rest in mutual peace. The only labor permitted by scripture is emergency medical healing (*Sanatio*) and immediate defensive repulsion of enemy attacks.
+### Observance of the Seventh-Day Sabbath
+The observance of the seventh day (*Dies Sabbati*) is universal, non-negotiable canon across the entire continent.
+
+- **Cease from Labor:** On the seventh day, all physical manufacturing, commercial markets, judicial courts, and agricultural labor completely halt. Foundries damp their blast furnaces; merchant ships remain anchored; construction scaffolding is abandoned.
+- **Spiritual Renewal:** Families gather for communal meals, attend temple liturgies, recite the creation hymns, and rest in mutual peace. The only labor permitted by scripture is emergency medical healing (*Sanatio*) and immediate defensive repulsion of enemy attacks.
 
 ---
 
@@ -176,13 +169,13 @@ Orthodox theology teaches that evil is not an independent creator god, but a cor
 
 ## 19.17. Death, Burial and the Afterlife
 
-> [!IMPORTANT] **LOCKED CANON: ABSOLUTE ABSENCE OF UNDEAD & PROHIBITION OF MORTIS**
-> The doctrine of death is one of the most strictly policed theological dogmas in Ardovia:
->
-> - **The Resting Soul:** Upon biological death, the mortal soul (*Anima*) returns immediately to the Maker's presence, entering a state of eternal, blissful rest (*Requies Aeterna*) awaiting the final renewal of the world.
-> - **Corpses are Mundane Dust:** The deceased body is merely abandoned clay (*Cinereus Pulvis*). It possesses no magical lingering spark, no restless ghost, and no supernatural agency.
-> - **Burial Rites:** Bodies are anointed with frankincense and myrrh, wrapped in clean linen, and buried in stone sarcophagi (*Sarcophagi*) or simple earth graves. Cremation is reserved for victims of void-plague to cleanse the soil.
-> - **Absolute Prohibition on Necromancy (*Mortis*):** There are **no walking skeletons, zombies, vampires, or liches** in Ardovia. Any attempt to reanimate dead tissue or summon departed spirits is an impossible, blasphemous delusion that only summons void parasites (*Larvae Umbrae*). Necromancy is condemned as an unforgivable heresy, punished by fire.
+### Absence of Undead & Prohibition of Mortis
+The doctrine of death is one of the most strictly policed theological dogmas in Ardovia:
+
+- **The Resting Soul:** Upon biological death, the mortal soul (*Anima*) returns immediately to the Maker's presence, entering a state of eternal, blissful rest (*Requies Aeterna*) awaiting the final renewal of the world.
+- **Corpses are Mundane Dust:** The deceased body is merely abandoned clay (*Cinereus Pulvis*). It possesses no magical lingering spark, no restless ghost, and no supernatural agency.
+- **Burial Rites:** Bodies are anointed with frankincense and myrrh, wrapped in clean linen, and buried in stone sarcophagi (*Sarcophagi*) or simple earth graves. Cremation is reserved for victims of void-plague to cleanse the soil.
+- **Absolute Prohibition on Necromancy (*Mortis*):** There are **no walking skeletons, zombies, vampires, or liches** in Ardovia. Any attempt to reanimate dead tissue or summon departed spirits is an impossible, blasphemous delusion that only summons void parasites (*Larvae Umbrae*). Necromancy is condemned as an unforgivable heresy, punished by fire.
 
 ---
 
