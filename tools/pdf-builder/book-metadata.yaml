@@ -1,0 +1,123 @@
+title: "The Kingdoms of Ardovia"
+subtitle: "World Bible — Official Setting Compendium"
+author: "World Architecture & Narrative Team"
+date: "October 2026"
+version: "v0.5"
+description: "The Definitive Canon Guide to the Cosmos, History, Seven Realms, Politics, Faith, Magic, and Civilizations of Ardovia."
+language: "en-US"
+toc_title: "Table of Contents"
+
+# Book Structure & Manifest based on the Complete World Bible Master Index
+# As new parts and section files are drafted, uncomment or add their markdown paths below.
+sections:
+  # =========================================================================
+  # PART I — FOUNDATIONS OF THE WORLD
+  # =========================================================================
+  - id: "part-01-foundations"
+    title: "Part I — Foundations of the World"
+    files:
+      - "World Bible/01-Foundations/01-Introduction-to-Ardovia.md"
+      - "World Bible/01-Foundations/02-Cosmology-and-Creation.md"
+      # Section 03 (Geography of Ardovia) to be added upon completion
+      - "World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md"
+
+  # =========================================================================
+  # PART II — HISTORY AND CIVILIZATIONS
+  # =========================================================================
+  - id: "part-02-history"
+    title: "Part II — History and Civilizations"
+    files:
+      - "World Bible/02-History/05-History-of-Ardovia.md"
+      - "World Bible/02-History/06-Peoples-and-Species.md"
+      - "World Bible/02-History/07-Languages-and-Writing.md"
+
+  # =========================================================================
+  # PART III — THE SEVEN KINGDOMS (Master Index Slots)
+  # =========================================================================
+  - id: "part-03-kingdoms"
+    title: "Part III — The Seven Kingdoms"
+    files:
+      # - "World Bible/03-Kingdoms/08-Political-Geography.md"
+      # - "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md"
+      # - "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md"
+      # - "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md"
+      # - "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md"
+      # - "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md"
+      # - "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md"
+      # - "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md"
+
+  # =========================================================================
+  # PART IV — GOVERNMENT, POLITICS AND LAW (Master Index Slots)
+  # =========================================================================
+  - id: "part-04-politics"
+    title: "Part IV — Government, Politics and Law"
+    files:
+      # - "World Bible/04-Politics/16-The-High-Monarchy-and-Basileus.md"
+      # - "World Bible/04-Politics/17-The-Council-of-Seven-Crowns.md"
+      # - "World Bible/04-Politics/18-Law-Justice-and-the-Light-Chancery.md"
+      # - "World Bible/04-Politics/19-Diplomacy-and-Inter-Kingdom-Treaties.md"
+
+  # =========================================================================
+  # PART V — RELIGION AND THE SUPERNATURAL (Master Index Slots)
+  # =========================================================================
+  - id: "part-05-religion"
+    title: "Part V — Religion and the Supernatural"
+    files:
+      # - "World Bible/05-Religion/20-The-Faith-of-the-Maker.md"
+      # - "World Bible/05-Religion/21-The-Makers-Promise-and-the-Prophecy-Rune.md"
+      # - "World Bible/05-Religion/22-The-Heralds-and-the-Angelic-Order.md"
+      # - "World Bible/05-Religion/23-The-Fallen-and-the-Cults-of-Umbra.md"
+
+  # =========================================================================
+  # PART VI — MAGIC AND KNOWLEDGE (Master Index Slots)
+  # =========================================================================
+  - id: "part-06-magic"
+    title: "Part VI — Magic and Knowledge"
+    files:
+      # - "World Bible/06-Magic/24-The-Seven-Gifts-and-Elemental-Branches.md"
+      # - "World Bible/06-Magic/25-The-Home-Class-Law-and-Lapides.md"
+      # - "World Bible/06-Magic/26-Mana-Thermodynamics-and-Reflux.md"
+      # - "World Bible/06-Magic/27-Magical-Academies-and-Guilds.md"
+      # - "World Bible/06-Magic/28-Magical-Artifacts-and-Relics.md"
+
+  # =========================================================================
+  # PART VII — SOCIETY, ECONOMY AND DAILY LIFE (Master Index Slots)
+  # =========================================================================
+  - id: "part-07-society"
+    title: "Part VII — Society, Economy and Daily Life"
+    files:
+      # - "World Bible/07-Society/29-Social-Structures-and-Nobility.md"
+      # - "World Bible/07-Society/30-Economy-Trade-and-Himoran-Monopoly.md"
+      # - "World Bible/07-Society/31-Daily-Life-and-Customs.md"
+      # - "World Bible/07-Society/32-Warfare-and-the-Long-War-Economy.md"
+
+  # =========================================================================
+  # PART VIII — THE NATURAL WORLD (Master Index Slots)
+  # =========================================================================
+  - id: "part-08-nature"
+    title: "Part VIII — The Natural World"
+    files:
+      # - "World Bible/08-Nature/33-Flora-and-Arcane-Botany.md"
+      # - "World Bible/08-Nature/34-Bestiary-and-Creatures-of-Ardovia.md"
+      # - "World Bible/08-Nature/35-Monsters-of-the-Fallen-and-Basilisks.md"
+
+  # =========================================================================
+  # PART IX — PLACES, PEOPLE AND ORGANIZATIONS (Master Index Slots)
+  # =========================================================================
+  - id: "part-09-people"
+    title: "Part IX — Places, People and Organizations"
+    files:
+      # - "World Bible/09-People-Places/36-Major-Settlements-and-Cities.md"
+      # - "World Bible/09-People-Places/37-Factions-and-Orders.md"
+      # - "World Bible/09-People-Places/38-Important-Historical-Figures.md"
+      # - "World Bible/09-People-Places/39-Dossier-Blade-the-Chosen.md"
+
+  # =========================================================================
+  # PART X — REFERENCE AND CANON (Master Index Slots)
+  # =========================================================================
+  - id: "part-10-reference"
+    title: "Part X — Reference and Canon"
+    files:
+      # - "World Bible/10-Reference/40-Continental-Atlas-and-Gazetteer.md"
+      # - "World Bible/10-Reference/41-Master-Glossary-of-Ardovian-Terms.md"
+      # - "World Bible/10-Reference/42-Canon-Registry-and-Chronology.md"

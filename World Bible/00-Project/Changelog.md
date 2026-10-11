@@ -1,0 +1,109 @@
+# Changelog — The Kingdoms of Ardovia World Bible
+
+This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
+
+---
+
+## v0.5 — World Bible Folder Structure Created
+
+**Date:** October 2026
+**Type:** Major structural revision — first formal World Bible folder
+
+**Summary:** The scattered source documents (World Overview v0.4, WB_Additions companion document, screenplay notes) were synthesized into a formal, structured World Bible with standardized file organization, canon status tracking, and frontmatter conventions.
+
+**Major Changes:**
+
+- **New folder structure established:** `00-Project/`, `01-Foundations/`, `02-History/` created; further folders anticipated for `03-Kingdoms/`, `04-Characters/`, `05-Magic/`, `06-Factions/`, `07-Locations/`, `08-Art-and-Audio/`.
+- **[`Open-Questions.md`](../../World%20Bible/00-Project/Open-Questions.md) created** — all 23 open questions from WB v0.4 §9 catalogued; resolved questions from WB_Additions documented; seven political tensions from Architecture doc Section 3 added as a dedicated section.
+- **[`Canon-Rules.md`](../../World%20Bible/00-Project/Canon-Rules.md) created** — formal canon hierarchy (CANON / PROVISIONAL / PROPOSED / DEPRECATED) established; source-of-truth hierarchy defined; the Promise vs. Prophecy Rune terminological distinction codified.
+- **Cosmology additions integrated:** The primordial darkness as neutral pre-creation state (not Umbra); the three-element origin of mortals (earth, water, breath); the meteor as the Fallen's physical escape from dimensional imprisonment — all from WB_Additions §1–2, confirmed CANON.
+- **The Long War confirmed CANON:** 18-year duration; Dead Zone expansion; war economy in all kingdoms; Shadow patrol mechanics defined; the Portus Calda rift established as a perimeter sweep, not a targeted assault.
+- **Seven Great Mages introduced** as PROVISIONAL: Grannus (Light/Hesperia), Devakles (Earth/Himora), Ardavantes (Fire/Atropatia), Nereon (Water/Thalassia), Boreon (Air/Anemoria), Keraunes (Weather/Keraunia), Sylvandros (Nature/Arcadia).
+- **Grannus character stub introduced** as PROVISIONAL, including the Lapis Itineris (Runestone of Extended Iter) as his travel mechanism.
+- **Runestone of Extended Iter introduced** as PROPOSED — rare relic allowing continental stone-road travel along geological fault lines.
+- **Nature Magic axiom codified** as PROVISIONAL — symbiotic energetic exchange; over-extraction consequences detailed.
+- **Visual Direction: Three Darknesses introduced** as PROPOSED (for future Art Bible): Primordial Dark (warm black), Dead Zone (cold grey), Umbra (absolute void black).
+- **Deprecated:** The earlier identification of Grannus as Great Mage of Earth; the earlier claim that Blade has no Fire access early in the game.
+- **Confirmed resolutions recorded:** Baharam's Gift (Fire); Blade's early cantrips; Blade's primary combat affinity (Air via staff); the Prophecy Rune terminology; the meteor's true nature; Blade's mother as deceased.
+
+**Sections Affected:** All newly created files in v0.5 folder structure.
+
+---
+
+## v0.4 — World Overview Expansion
+
+**Date:** [Approximate — pre-October 2026]
+**Type:** Substantial content expansion
+
+**Summary:** The v0.4 World Overview document significantly expanded the world structure from v0.3. It introduced the full political and cultural profiles of all seven kingdoms, detailed the magic system branches, defined the naming conventions per kingdom, and provided the first full treatment of the Heralds, the Fallen, and the Prophecy Rune.
+
+**Major Changes:**
+
+- **Seven Kingdoms fully profiled:** Terrain, capital, secondary settlements, cultural character, government structure, and Gift branches defined for all seven kingdoms.
+- **Magic system branches defined:** All branch names established per Gift (Ignis/Fornax/Cinis; Terra/Metallum/Iter; Aqua/Glacies; Aeris/Vox/Spatium; Fulgur/Nimbus/Tempestas; Vita/Silva/Fera; Lux/Sanatio/Veritas).
+- **Lapides system detailed:** One Lapis type per kingdom; Himoran monopoly on cutting and tuning all stones; fusion slots introduced; the 10% mana-lock working figure.
+- **Naming conventions defined:** Six human kingdom palettes and one elven palette, each with distinct Greek-Latin flavour.
+- **High Monarchy defined:** Basileus as working title; four-of-seven election rule; Hesperia as Keeper of the Seat; Light Chancery as oath-keepers.
+- **Religion detailed:** The Maker (Auctor); the Covenant (Foedus); the Heralds (Angeli); the seven-day rest; pilgrimage to Concordia; afterlife doctrine (souls to the Maker; Embrace as corruption of the soul).
+- **Elven culture detailed:** Lifespan (~10x human); psychology (seasonal thinking, slow decisions, rare children, long mourning); ancestor-trees; the 'thin ice' of human-elf relations; the elven variant of the Promise.
+- **The Prophecy Rune introduced:** Signum Prophetiae; kept in the Temple of the Maker in Concordia; shattered at the meteor's fall; seven shards.
+- **Blade character file created:** Age, personality, origin (Cineria, Atropatia), father (Baharam), deceased mother, the staff, the Lapis Aeris, the Chosen's nature.
+- **Open Questions §9 introduced:** 23 open questions identified for future resolution.
+
+**Sections Affected:** All sections of the World Overview v0.4.
+
+---
+
+## v0.3 — Geographic and Faction Expansion
+
+**Date:** [Unknown]
+**Type:** Moderate expansion
+
+**Summary:** v0.3 expanded the geographic detail of the continent and introduced the Fallen (Shadow faction) with their mechanics. The Umbrath Scar was named and located. Dead Zones were defined as mana-drained regions. The Fallen's sensory ability (detecting all cast magic) was established.
+
+**Major Changes:**
+
+- **Geography expanded:** The continent name Ardóvia formalized; Mare Ardovium named; rough positions of all seven kingdoms established; Thalassia identified as the large eastern island kingdom.
+- **The Fallen introduced:** Defined as rebel Heralds (Angeli); the Umbrath Scar named as their crater-fortress; Dead Zones defined.
+- **Shadow mechanics:** Standard sweep incursions; Basilisks introduced as a Shadow creature type; portal/rift mechanic introduced.
+- **Umbra defined:** Distinct from the Seven Gifts; embraceable by mortals (Amplexus); costs: lifespan reduction, memory loss, bodily corruption, loss of home Gift.
+- **Forbidden categories established:** Mortis (necromancy) — Fallen only; Chronos — Herald relic only; consulting the dead — forbidden.
+
+**Sections Affected:** Geography, Factions/Fallen, Magic System.
+
+---
+
+## v0.2 — Kingdom and Gift Structure Established
+
+**Date:** [Unknown]
+**Type:** Foundational expansion
+
+**Summary:** v0.2 established the seven-kingdom framework and the Gift system. The one-affinity-per-birthplace rule was introduced. The home-class rule was codified. The Lapis system was sketched in preliminary form.
+
+**Major Changes:**
+
+- **Seven kingdoms named and assigned Gifts:** Atropatia (Fire), Himora (Earth), Thalassia (Water), Anemoria (Air), Keraunia (Weather), Arcadia (Nature), Hesperia (Light).
+- **Home-class rule established:** Each person's Gift affinity determined by kingdom of birth.
+- **Lapides introduced:** Stones as conduits for casting non-native Gift classes.
+- **The Chosen concept introduced:** One person born with innate access to all Seven Gifts — the Maker's Promise.
+- **Elves introduced:** Arcadia as an elven realm; Nature Gift as theirs.
+
+**Sections Affected:** Magic System, Kingdom Overviews, Foundations.
+
+---
+
+## v0.1 — Initial Concept Document
+
+**Date:** [Unknown]
+**Type:** Origin document
+
+**Summary:** The initial concept document established the core premise of Ardovia: a continent of seven kingdoms, a coming-of-age mage protagonist, a Shadow invasion, and the Maker's Promise of a Chosen hero. This was a brief premise document rather than a full World Bible.
+
+**Major Changes:**
+
+- **Core premise established:** Seven kingdoms, seven Gifts, one Chosen, Shadow invasion.
+- **Protagonist concept:** A young Fire mage from the desert kingdom who will grow to master all Gifts.
+- **Tone and genre:** Fantasy action-RPG; coming-of-age story; the world as a living, threatened place.
+- **Project name:** The Kingdoms of Ardovia.
+
+**Sections Affected:** All — first document.

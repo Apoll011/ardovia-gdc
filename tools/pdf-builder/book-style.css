@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Cinzel+Decorative:wght@700;900&family=Eczar:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@page {
+    size: A4 portrait;
+    margin: 22mm 20mm 24mm 20mm;
+    @bottom-center {
+        content: counter(page);
+        font-family: 'Cinzel', serif;
+        font-size: 8.5pt;
+        color: #8c8275;
+        letter-spacing: 1px;
+    }
+    @top-right {
+        content: "THE KINGDOMS OF ARDOVIA";
+        font-family: 'Cinzel', serif;
+        font-size: 7pt;
+        letter-spacing: 2px;
+        color: #9c9284;
+    }
+    @top-left {
+        content: "WORLD BIBLE";
+        font-family: 'Cinzel', serif;
+        font-size: 7pt;
+        letter-spacing: 2px;
+        color: #9c9284;
+    }
+}
+
+@page :first {
+    margin: 0 !important;
+    @top-left { content: normal; }
+    @top-right { content: normal; }
+    @bottom-center { content: normal; }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Eczar', 'Lora', Georgia, 'Times New Roman', serif;
+    font-size: 10.5pt;
+    line-height: 1.65;
+    color: #1e1e1e;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    text-rendering: optimizeLegibility;
+}
+
+/* ==========================================================================
+   COVER PAGE DESIGN (Single A4 Page Fixed Layout)
+   ========================================================================== */
+.cover-page {
+    page-break-after: always;
+    break-after: page;
+    width: 210mm;
+    height: 297mm;
+    max-height: 297mm;
+    margin: 0;
+    padding: 16mm;
+    position: relative;
+    background: #0f141c;
+    color: #f7f4ed;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.cover-border-outer {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #b89355;
+    padding: 4mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    background: radial-gradient(ellipse at center, #1b2330 0%, #0c1017 100%);
+}
+
+.cover-border-inner {
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(184, 147, 85, 0.45);
+    padding: 14mm 10mm 12mm 10mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.cover-header-badge {
+    font-family: 'Cinzel', serif;
+    font-size: 8.5pt;
+    letter-spacing: 5px;
+    color: #b89355;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-top: 1px solid rgba(184, 147, 85, 0.5);
+    border-bottom: 1px solid rgba(184, 147, 85, 0.5);
+    padding: 4px 18px;
+    margin-top: 4mm;
+}
+
+.cover-sigil {
+    margin: 6mm 0 4mm 0;
+    color: #d4af37;
+    font-size: 26pt;
+    letter-spacing: 8px;
+    opacity: 0.9;
+}
+
+.cover-title-group {
+    margin: 2mm 0;
+}
+
+.cover-supertitle {
+    font-family: 'Cinzel', serif;
+    font-size: 11pt;
+    font-weight: 600;
+    letter-spacing: 6px;
+    color: #c9b085;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.cover-title {
+    font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
+    font-size: 27pt;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: #fcf9f2;
+    text-transform: uppercase;
+    line-height: 1.15;
+    margin: 0 0 10px 0;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+.cover-rule {
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #b89355, transparent);
+    margin: 12px auto;
+}
+
+.cover-subtitle {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 13pt;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    color: #dfcaa2;
+    text-transform: uppercase;
+    margin-top: 6px;
+}
+
+.cover-description {
+    font-family: 'Eczar', Georgia, serif;
+    font-size: 10pt;
+    font-style: italic;
+    color: #beb4a2;
+    max-width: 130mm;
+    margin: 6mm auto 0 auto;
+    line-height: 1.5;
+}
+
+.cover-footer {
+    width: 100%;
+    margin-bottom: 2mm;
+    border-top: 1px solid rgba(184, 147, 85, 0.35);
+    padding-top: 5mm;
+}
+
+.cover-author {
+    font-family: 'Cinzel', serif;
+    font-size: 9.5pt;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #e5d5be;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.cover-edition {
+    font-family: 'Cinzel', serif;
+    font-size: 8pt;
+    letter-spacing: 2px;
+    color: #998c77;
+    text-transform: uppercase;
+}
+
+/* ==========================================================================
+   TABLE OF CONTENTS
+   ========================================================================== */
+.toc {
+    page-break-after: always;
+    break-after: page;
+    padding: 12mm 4mm 10mm 4mm;
+}
+
+.toc-title {
+    font-family: 'Cinzel', serif;
+    font-size: 20pt;
+    font-weight: 800;
+    text-align: center;
+    color: #1a222d;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20pt;
+    padding-bottom: 8pt;
+    border-bottom: 2px solid #b89355;
+}
+
+.toc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.toc-item {
+    margin: 9pt 0;
+    font-size: 10pt;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.toc-header {
+    font-family: 'Cinzel', serif;
+    font-size: 11pt;
+    font-weight: 700;
+    color: #7a5823;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-top: 16pt !important;
+    margin-bottom: 6pt !important;
+    border-bottom: 1px solid #ebdcc5;
+    padding-bottom: 3pt;
+}
+
+.toc-link {
+    text-decoration: none;
+    color: #242f3d;
+    font-family: 'Eczar', serif;
+    font-weight: 500;
+}
+
+.toc-dots {
+    flex: 1;
+    border-bottom: 1px dotted #b0a594;
+    margin: 0 10px;
+    opacity: 0.7;
+}
+
+/* ==========================================================================
+   HEADINGS & TYPOGRAPHY
+   ========================================================================== */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', Georgia, serif;
+    color: #141b24;
+    font-weight: 700;
+    page-break-after: avoid;
+    break-after: avoid;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 21pt;
+    font-weight: 800;
+    border-bottom: 2px solid #b89355;
+    padding-bottom: 6pt;
+    margin-top: 26pt;
+    margin-bottom: 14pt;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 14.5pt;
+    font-weight: 700;
+    color: #273445;
+    border-bottom: 1px solid #ded5c3;
+    padding-bottom: 3pt;
+    margin-top: 20pt;
+    margin-bottom: 10pt;
+    letter-spacing: 0.5px;
+}
+
+h3 {
+    font-size: 12pt;
+    font-weight: 600;
+    margin-top: 15pt;
+    margin-bottom: 6pt;
+    color: #7a5823;
+}
+
+h4 {
+    font-size: 10.5pt;
+    font-weight: 600;
+    margin-top: 12pt;
+    margin-bottom: 4pt;
+    color: #3b4653;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 9pt;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+strong {
+    font-weight: 700;
+    color: #0d1218;
+}
+
+em {
+    font-style: italic;
+}
+
+/* ==========================================================================
+   METADATA BLOCKS, BLOCKQUOTES & CALLOUTS
+   ========================================================================== */
+blockquote {
+    margin: 12pt 0;
+    padding: 9pt 14pt;
+    background-color: #f7f5ef;
+    border-left: 3.5px solid #b89355;
+    border-radius: 0 3px 3px 0;
+    font-size: 9.5pt;
+    color: #333333;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+}
+
+blockquote p {
+    margin: 3pt 0;
+}
+
+/* Alert boxes */
+blockquote:has(strong:contains("OPEN")),
+.callout-open {
+    border-left-color: #c0492b !important;
+    background-color: #fdf5f2 !important;
+}
+
+/* ==========================================================================
+   TABLES DESIGN
+   ========================================================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14pt 0;
+    font-size: 9pt;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+th, td {
+    padding: 7pt 9pt;
+    border: 1px solid #d9d1c1;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #f2ece0;
+    font-family: 'Cinzel', serif;
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: #1a222d;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) td {
+    background-color: #fbf9f5;
+}
+
+/* ==========================================================================
+   CODE & MONOSPACE
+   ========================================================================== */
+pre, code {
+    font-family: 'JetBrains Mono', Consolas, Monaco, monospace;
+    font-size: 8.2pt;
+}
+
+code {
+    background-color: #f2eee6;
+    padding: 1.5pt 3.5pt;
+    border-radius: 2pt;
+    color: #8c2817;
+}
+
+pre {
+    background-color: #f5f1e8;
+    border: 1px solid #ddd4c4;
+    border-radius: 3pt;
+    padding: 9pt 12pt;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-all;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+pre code {
+    background: transparent;
+    padding: 0;
+    color: #1f2730;
+}
+
+/* ==========================================================================
+   SECTION BREAKS & SEPARATORS
+   ========================================================================== */
+.section-break {
+    page-break-before: always;
+    break-before: page;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #b89355, transparent);
+    margin: 18pt 0;
+}
