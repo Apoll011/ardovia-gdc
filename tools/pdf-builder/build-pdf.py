@@ -171,7 +171,7 @@ def build_pdf(config_path, output_pdf, debug_html=False):
                 "\n\n" + generate_part_divider_html(sec_title, sec_id, section.get('epigraph', '')) + "\n\n"
             )
 
-        for file_rel, file_accent in valid:
+        for file_idx, (file_rel, file_accent) in enumerate(valid):
             file_path = root_dir / file_rel
             with open(file_path, 'r', encoding='utf-8') as f:
                 content = f.read()
@@ -193,13 +193,16 @@ def build_pdf(config_path, output_pdf, debug_html=False):
             # page, so we must NOT emit a ".section-break" block here (it would
             # create a blank page before each chapter).
             anchor = f'<span id="{doc_anchor}"></span>'
+            chapter_break = ''
+            if file_idx > 0 or not want_divider:
+                chapter_break = '<div class="chapter-break" aria-hidden="true"></div>\n'
 
             accent = file_accent or sec_accent
             if accent in ACCENTS:
-                section_md = (f"\n\n{anchor}\n\n<div class=\"k-{accent}\">\n\n"
+                section_md = (f"\n\n{chapter_break}{anchor}\n\n<div class=\"k-{accent}\">\n\n"
                               f"{processed_content}\n\n</div>\n\n")
             else:
-                section_md = f"\n\n{anchor}\n\n" + processed_content
+                section_md = f"\n\n{chapter_break}{anchor}\n\n" + processed_content
             collected_md.append(section_md)
 
     combined_markdown = "\n\n".join(collected_md)
@@ -257,8 +260,10 @@ def build_pdf(config_path, output_pdf, debug_html=False):
 </head>
 <body>
 {cover_html}
+<main class="book-content">
 {toc_html}
 {body_html}
+</main>
 </body>
 </html>
 """

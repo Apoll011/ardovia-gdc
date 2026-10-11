@@ -15,11 +15,11 @@ This directory contains the automated pipeline for generating published PDFs of 
 8. **Renders to PDF:** Compiles pages into PDF with page numbering and running headers.
 9. **Adds Bookmarks & Metadata:** Configures document title, author, and interactive navigational bookmarks.
 
-The print canvas uses zero page margins and applies the interior reading margins
-to the document body. Cover and part-divider artwork explicitly bleeds through
-those body margins, keeping full-page designs flush with the physical A4 page.
-Tables repeat their header row when they continue across pages, so long
-reference tables remain readable.
+Interior pages use explicit A4 print margins. Cover and part-divider artwork
+bleeds through those margins, keeping full-page designs flush with the physical
+page while preserving a comfortable reading area for the book content. Tables
+repeat their header row when they continue across pages, so long reference
+tables remain readable.
 
 ---
 
