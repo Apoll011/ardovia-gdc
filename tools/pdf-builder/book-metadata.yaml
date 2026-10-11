@@ -104,8 +104,8 @@ sections:
   - id: "part-09-people"
     title: "Part IX — Places, People and Organizations"
     files:
-      # - "World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md"
-      # - "World Bible/09-People-Places/33-Factions-and-Organizations.md"
+      - "World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md"
+      - "World Bible/09-People-Places/33-Factions-and-Organizations.md"
       - "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md"
 
   # =========================================================================

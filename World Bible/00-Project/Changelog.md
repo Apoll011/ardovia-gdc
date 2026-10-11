@@ -4,27 +4,32 @@ This document records the version history of the Ardovia World Bible. Each entry
 
 ---
 
-## v0.6 — Section 09 (Atropatia), Section 34 (Part IX Character Master Dossier) & Aren Canon
+## v0.6 — Section 09 (Atropatia) & Full PART IX (Sections 32, 33, 34)
 
 **Date:** October 2026
-**Type:** Kingdom file creation, Part IX master character dossier creation, and canon harmonization
+**Type:** Kingdom file creation, complete Part IX authoring, and canon harmonization
 
 **Summary:** 
 1. Created `World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md` fulfilling Section 9 (subsections 9.1–9.20).
-2. Created `World Bible/09-People-Places/34-Characters-and-Historical-Figures.md` fulfilling Part IX (§34).
-3. Consolidated all scattered lore on Aren ("Blade"), Baharam, Aren's mother, Grannus, Devakles, and companions from across the World Overview, screenplay notes, and history files into Section 34.
+2. Authoring of **PART IX — Places, People and Organizations** fully completed:
+   - `World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md` (§32.1–§32.20)
+   - `World Bible/09-People-Places/33-Factions-and-Organizations.md` (§33.1–§33.14)
+   - `World Bible/09-People-Places/34-Characters-and-Historical-Figures.md` (§34.1–§34.18)
+3. Consolidated all scattered lore on Aren ("Blade"), Baharam, Aren's mother, Grannus, Devakles, and companions into Section 34.
 4. Cleaned up Section 09 so that §9.18 properly links to Section 34, preventing duplicate maintenance.
 5. Harmonized cross-references across `05-History-of-Ardovia.md`, `06-Peoples-and-Species.md`, and `21-The-Makers-Promise.md`.
 
 **Major Changes:**
-- **Section 34 (Master Character Dossier) Created in Part IX:** Detailed profiles for Aren, Baharam, Aren's Anemorian mother, Grannus, Devakles, companions (Reina, Aiara, Håkon, Aamir), the High Monarch (Basileus), Great Mages roster, character relationship matrix, and full 18-year chronological timeline for Aren.
-- **Section 09 Refined:** 20 subsections on Atropatia, with §9.18 referencing the master dossier in Section 34.
+- **Full Part IX Established:** 
+  - **Section 32 (Settlements & Landmarks):** Detailed taxonomies for Concordia, Adarpolis, Himapolis, Thalassor, Zephyra, Nimbara, Sylvara, Vallaris, Portus Calda, Cineria, Fort Caelum, the Umbrath Scar, and transit corridors.
+  - **Section 33 (Factions & Organizations):** Detailed dossiers on the Council of Crowns, noble houses (Ardavantes, Mithradex), religious orders (Chancery of Light, Flame-Priests), guilds (Himoran Lapidary monopoly), military legions, and cults of the Fallen.
+  - **Section 34 (Master Character Dossier):** Detailed profiles for Aren, Baharam, Aren's Anemorian mother, Grannus, Devakles, companions (Reina, Aiara, Håkon, Aamir), the High Monarch (Basileus), Great Mages roster, relationship matrix, and 18-year chronological timeline.
 - **Aren Confirmed CANON:** Canonical Atropatian name **Aren** established (resolving Q1); prophetic epithet *"Blade"* (*Gladius*) retained.
 - **Mother Anemorian (Deceased) Confirmed CANON:** Mother confirmed as Anemorian, providing lore foundation for Baharam's *Lapis Aeris* staff (resolving Q2).
 - **Innate Talent Branch Confirmed CANON:** Aren's innate talent within Fire confirmed as **Ignis** (resolving Q3).
 - **Atropatian Response Confirmed CANON:** Split response (**B + C**): theological pride from the College of Flame-Priests vs. political suspicion of foreign imperial manipulation from the High Satrap and House of Ardavantes (resolving Q4).
 - **Birth-Night Portent Confirmed CANON:** Locked as **Option A**: simultaneous prismatic flare of all seven elemental constellations for seven heartbeats with golden halo around *Selene* (resolving Q5).
-- **PDF Builder Manifest Updated:** `book-metadata.yaml` updated to register both Section 9 and Section 34 in Part IX.
+- **PDF Builder Manifest Updated:** `book-metadata.yaml` updated to register Section 9 in Part III and Sections 32, 33, and 34 in Part IX.
 
 ---
 
