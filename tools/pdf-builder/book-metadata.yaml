@@ -83,10 +83,10 @@ sections:
   - id: "part-07-society"
     title: "Part VII — Society, Economy and Daily Life"
     files:
-      # - "World Bible/07-Society/29-Social-Structures-and-Nobility.md"
-      # - "World Bible/07-Society/30-Economy-Trade-and-Himoran-Monopoly.md"
-      # - "World Bible/07-Society/31-Daily-Life-and-Customs.md"
-      # - "World Bible/07-Society/32-Warfare-and-the-Long-War-Economy.md"
+      - "World Bible/07-Society/26-Society-and-Social-Structures.md"
+      - "World Bible/07-Society/27-Cultures-and-Everyday-Life.md"
+      - "World Bible/07-Society/28-Economy-and-Trade.md"
+      - "World Bible/07-Society/29-Warfare-and-Military-Organization.md"
 
   # =========================================================================
   # PART VIII — THE NATURAL WORLD (Master Index Slots)

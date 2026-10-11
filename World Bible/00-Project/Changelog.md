@@ -4,6 +4,21 @@ This document records the version history of the Ardovia World Bible. Each entry
 
 ---
 
+## v0.7 — Complete PART VII (Society, Economy and Daily Life: Sections 26–29)
+
+**Date:** October 2026
+**Type:** Complete Part authoring and canon expansion
+
+**Summary:** 
+Authoring of **PART VII — Society, Economy and Daily Life** fully completed:
+- `World Bible/07-Society/26-Society-and-Social-Structures.md` (§26.1–§26.15): Castes, nobility, commoners, mages, family, kinship, gender equality, and social stigma of Amplexus.
+- `World Bible/07-Society/27-Cultures-and-Everyday-Life.md` (§27.1–§27.15): Regional identities, hospitality law (*Lex Foci*), cuisines, costumes, architecture, seven-note musical motifs, and funerary beliefs.
+- `World Bible/07-Society/28-Economy-and-Trade.md` (§28.1–§28.17): Monetary system (Aureus, Argenteus, Aes), Himoran lapidary monopoly, manufacturing hubs, banking, debt, and the Long War economy.
+- `World Bible/07-Society/29-Warfare-and-Military-Organization.md` (§29.1–§29.17): Coalition legion organizations, combined-arms doctrine, Northern Bastion Line, the critical tactical dilemma of the "Fallen Sense", and major historical battles.
+- Updated `tools/pdf-builder/book-metadata.yaml` activating Sections 26–29 under `part-07-society`.
+
+---
+
 ## v0.6 — Section 09 (Atropatia) & Full PART IX (Sections 32, 33, 34)
 
 **Date:** October 2026
