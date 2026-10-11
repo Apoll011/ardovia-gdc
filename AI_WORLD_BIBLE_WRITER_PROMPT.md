@@ -33,6 +33,9 @@ Before writing any section or paragraph:
   - You are authorized to invent details (e.g., moon names, constellations, myths, cultural customs).
   - **Requirement of Consistency:** Every invented element must remain strictly harmonious with the established setting—adhering to the Greek-Latin aesthetic substrate, the 18-year Long War timeline, the Home-Class Law, and the monotheistic Maker theology.
 
+## Post creation
+After creating all the md or editing. go on tools/pdf-builder/book-metadata.yaml and add the corresponded file in the correct path and 
+
 ---
 
 ## 2. SETTING FOUNDATIONS & AXIOMS (LOCKED CANON)
