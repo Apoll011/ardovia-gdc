@@ -14,7 +14,7 @@ This companion document compiles all lore additions, rule adjustments, terminolo
 | 4 | The Seven Great Mages | NEW SECTION | §6.1b or §6.8 | Proposals Complete (Names to confirm) |
 | 5 | Grannus — Character File | NEW CHARACTER STUB | §10 / §11 (Character Files) | Ready for Integration (Minor Open Lore) |
 | 6 | The Long War's Impact (18 Years) | ADDITION | §5 / §5.5 (The Long War) | Ready for Integration |
-| 7 | Baharam's Staff & Anemorian Stone | ADDITION | §6.3, §10.4 (Blade) | Ready for Integration (Staff #2 Open) |
+| 7 | Baharam's Staff & Anemorian Stone | ADDITION | §6.3, §10.4 (Blade) | Ready for Integration (Singular Staff) |
 | 8 | Blade's Mother (Deceased) | CHANGE | §10.3, §6.6 | Status Confirmed (Origin/Death Open) |
 | 9 | Who Suspects the Birth Sign (Baharam) | CHANGE | §10.5, §6.3, §6.6 | Reassigned to Baharam |
 | 10 | Prophecy Rune (*Signum Prophetiae*) | NAME CHANGE | §6.1, §6.2, §6.6, §7, §10.5 | Ready for Global Replace |
@@ -184,7 +184,7 @@ This companion document compiles all lore additions, rule adjustments, terminolo
 > ### The Dual-Element Staff of Baharam
 > 
 > - **Baharam's Native Gift:** **Fire (*Ignis*)** (Atropatia native). Baharam is a seasoned smith-mage who combines metallurgy with heat manipulation.
-> - **Forging of the Staff:** Baharam spent years forging a masterwork quarterstaff—balancing dense, resonance-treated metals with heat-tempered wood. It is one of **only two such staves ever forged** in this configuration. (The existence and owner of the second twin staff remains **OPEN: a story for another day**).
+> - **Forging of the Staff:** Baharam spent years forging a masterwork quarterstaff—balancing dense, resonance-treated metals with heat-tempered wood. It is a singular, masterwork quarterstaff—the only one ever forged in this configuration.
 > - **The Inset Gem (*Lapis Aeris*):** In his earlier travels, Baharam procured a rare, attuned Anemorian Wind Stone (*Lapis Aeris*) from highland stonesmiths of Anemoria. He engineered a specialized receiving socket in the head of the staff, locking the stone into the conductive frame.
 > - **Mechanics & Combat Integration:**
 >   - The staff acts as an elemental conduit. By channeling internal mana through the *Lapis Aeris*, an attuned bearer can manipulate **Air** magic without possessing native Anemorian blood.

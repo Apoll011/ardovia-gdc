@@ -233,15 +233,13 @@ To cast magic outside one's kingdom of birth without suffering fatal Reflux, mor
 
 ---
 
-## 23.23. Mortis and Chronos (The Forbidden Arts)
+## 23.23. Mortis (The Forbidden Art)
 
-### Absolute Prohibitions: Mortis and Chronos
-The physical laws of Ardovia contain two absolute impossibilities:
+### Absolute Prohibition: Mortis
+The physical laws of Ardovia contain one absolute, non-negotiable impossibility:
 
-1. **Mortis (Necromancy):**
-   - Physical resurrection or reanimation of corpses is **impossible**. The dead cannot walk. There are no zombies, skeletons, or liches. Souls return to the Maker; corpses are mundane dust. Anyone claiming to practice necromancy is merely manipulating void parasites.
-2. **Chronos (Time Manipulation):**
-   - Reversing time, traveling into the past, or freezing time across space is **impossible**. Time flows unidirectionally under the Maker's divine decree. No spell or stone can undo what has occurred.
+- **Mortis (Necromancy):**
+  - Physical resurrection or reanimation of corpses is **strictly impossible** under the Maker's divine order (**[CANON]**). The dead cannot walk. There are no zombies, skeletons, vampires, or liches anywhere in Ardovia. Departed souls return immediately to the Maker; abandoned flesh is mundane dust. Anyone claiming to practice necromancy is merely manipulating extra-dimensional void parasites (*Larvae Umbrae*). Attempts to perform necromantic rites are punishable by fire across all seven realms.
 
 ---
 

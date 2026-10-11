@@ -17,7 +17,7 @@
 4. **Cantrips** replace the script's "Normal" class (§12).
 5. **The Chosen's Awakening** — Blade only (§10).
 6. **The Embrace and Corruption** — mortals who embrace Umbra (§11).
-7. Undead removed. Umbra, Mortis and Chronos are no longer ordinary Mediums (§4.3). Shape `[Nimbus]` renamed `[Nebula]`.
+7. Undead removed. Umbra and Mortis are forbidden/enemy Mediums (§4.3); Chronos eliminated from setting. Shape `[Nimbus]` renamed `[Nebula]`.
 8. Reaction matrix and botany updated; catalysts get stone sockets.
 
 ---
@@ -225,7 +225,7 @@ Each class is one of the **Seven Gifts** of the Maker and belongs to one kingdom
 These Mediums exist in the engine but belong to no kingdom and cannot be slotted by ordinary Gift-holders.
 - **`[Umbra]` (Shadow) — the Fallen's own.** The absence of Light. Bypasses physical armor reduction; applies `[Fear]` (forces enemy AI to flee). Extinguishes light sources, drastically boosting stealth. **Available only to the Fallen and to the Embraced** (§11). The **Lux + Umbra Annihilation** reaction remains (§5.1).
 - **`[Mortis]` (Death) — forbidden necromancy, Fallen only.** Applies `[Necrosis]` (permanently reduces target's max HP for the fight's duration). Cast on corpses to trigger volatile corpse-explosions. Never available to the player, Embraced included [TUNE]. Consulting the dead is forbidden in the faith. **Undead do not exist in the game.**
-- **`[Chronos]` (Time) — Herald relics only (late game) [LOCKED].** Modifies local frame-data — `[Haste]` on the player, `[Slow]` on enemies. Freezes collapsing structures mid-air at Arcane Anchor Points. Only castable by activating a **Herald relic** (single-use or long-cooldown, never a Grimoire word). *Its role in the story is [FLAG]: undecided.*
+- **`[Chronos]` (Time) — REMOVED [LOCKED]:** Chronos and time manipulation have been completely eliminated from the world setting and magic system. Time flows unidirectionally under the Maker's divine decree; no relics, spells, or stones can alter or reverse time.
 
 ## **4.4 Shapes (Spatial Geometry)**
 - **`[Sagitta]` (Arrow / Bolt):** Small-radius capsule, high velocity. Linear projectile; high precision, high crit multiplier.
@@ -282,7 +282,7 @@ When two spell Mediums collide in the physical world (player-, enemy-, or weathe
 ### **5.2 Arcane Botany & Harvesting**
 Casting magic near mundane map flora forces genetic mutations, enabling harvesting for the Alchemy crafting system.
 - **Ember-Weed:** `[Ignis]` cast on tall grass → brewed into Potions of Thermal Resistance.
-- **Cryo-Root:** `[Glacies]` cast on marsh reeds → brewed into Potions of Quickness (cooling the body's internal clock). *Renamed from "Potions of Haste": Haste is a Chronos effect and Chronos is relic-only; this potion is a mundane physiological buff.*
+- **Cryo-Root:** `[Glacies]` cast on marsh reeds → brewed into Potions of Quickness (cooling the body's internal clock). *Renamed from "Potions of Haste": this potion is a mundane physiological buff.*
 - **Ash-Cap** *(was Void-Cap)*: **`[Cinis]`** cast on cave mushrooms → brewed into Elixirs of Stealth (muffles footsteps). **[FLAG]** The v5.0 recipe used Umbra, which is now Fallen-only. Cinis is proposed as the replacement because it already muffles footsteps (§4.2.1).
 - **Storm-Thistle:** `[Fulgur]` cast on hillside thistles → brewed into Potions of Stun Resistance.
 - **Heartwood Sap:** `[Vita]` cast on an old tree → brewed into Potions of Fortitude (temporary max HP).
@@ -305,7 +305,6 @@ Casting magic near mundane map flora forces genetic mutations, enabling harvesti
 ### **6.3 Arcane Anchor Points (Level Design Constraint)**
 While combat spells interact with systemic physics anywhere, **puzzle and traversal geometry** only functions at pre-defined **Arcane Anchor Points (AAPs)**. Level designers place visually distinct AAPs on critical-path objects to prevent sequence-breaking the main campaign or glitching outside map bounds.
 - `[Iter]` through level-critical stone and `[Spatium]` Return Marks across level borders only work at AAPs.
-- Herald-relic `[Chronos]` (e.g., freezing a collapsing bridge) only works at AAPs.
 - Each AAP is tagged with the **class** it responds to, so a Himoran stone door can be a puzzle for Earth (Iter) and an Atropatian forge-door can be one for Fire (Fornax). Puzzles are designed so that **every critical-path puzzle has at least two solutions in different classes** (so players without a given stone are never blocked) [PROPOSAL].
 
 ---

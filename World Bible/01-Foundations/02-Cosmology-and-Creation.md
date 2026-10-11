@@ -48,7 +48,7 @@ To administer the divine architecture and serve as intermediaries between transc
 
 - **Nature of the Heralds:** Luminous, non-corporeal spiritual entities composed of pure celestial authority and unmediated divine light. They are immortal, ageless, and endowed with profound cosmic comprehension.
 - **Cosmic Functions:** In the primordial era, the Heralds guided the currents of the firmament, carried the divine decrees across the cosmos, and stood as witnesses when mortal life was brought forth.
-- **The Question of Presiding Heralds:** Whether each of the Seven Gifts was originally overseen by a specific presiding Arch-Herald is an unresolved theological debate within the academies (**[OPEN PLACEHOLDER: OQ-09]**). In popular orthodoxy, high priests venerate the Heralds collectively as guardians of the divine throne.
+- **Nature of the Heralds:** Orthodox theology establishes that the unfallen Heralds serve collectively as guardians of the divine throne and witnesses of creation (**[CANON]**), rather than individually presiding over separate elemental Gifts.
 
 ---
 
@@ -73,7 +73,7 @@ As mortal populations expanded across the diverse landscapes of Ardovia, the Mak
 Upon the distribution of the Seven Gifts, the Maker established the sacred **Covenant** (*Foedus*) with mortal kind:
 
 1. **The Fundamental Law:** Each kingdom and bloodline must cherish and master its assigned Gift without envy or covetousness toward foreign powers.
-2. **The Prohibition Against Desecration:** Mortal magic must never be turned toward necromantic perversion (*Mortis*) or cosmic temporal unraveling (*Chronos*).
+2. **The Prohibition Against Desecration:** Mortal magic must never be turned toward necromantic perversion (*Mortis*).
 3. **The Maker's Promise (*Foedus Promissum*):** At the foundation of the world, the Maker issued a holy prophecy: if ever a supreme darkness should arise to corrupt creation, **one champion shall be born carrying the divine authority to master all Seven Gifts**, ending the catastrophe and restoring the realm.
 4. **The Prophecy Rune (*Signum Prophetiae*):** As a physical testament to this eternal pledge, the Maker placed a sacred inscribed monolith in the Grand Temple of Concordia—the **Prophecy Rune**. Kept dormant and dark for millennia, it stood as silent proof that the Maker would never abandon Ardovia in its darkest hour.
 
@@ -84,7 +84,7 @@ Upon the distribution of the Seven Gifts, the Maker established the sacred **Cov
 In the ancient mythic era, long before the rise of the historical kingdoms, a catastrophic rupture tore through the celestial hierarchy:
 
 - **The Angelic Rebellion:** A faction of the Heralds, driven by spiritual pride, refused to bow before the Maker's cosmic order and rejected their role as servants to frail, clay-born mortals. Rebelled against the Maker, they sought to usurp divine authority and warp creation to their own dominion.
-- **The Expulsion and Stripping of the Gifts:** Led by an arrogant arch-rebel (**[OPEN PLACEHOLDER: OQ-09 / WB-014]**), the rebels were defeated by the heavenly host. As divine judgment, the Maker cast them down, irrevocably **stripping them of their holy celestial status and severing them from the Seven Gifts of creation**.
+- **The Expulsion and Stripping of the Gifts:** Led by the proud arch-rebel **Phobos** (**[CANON]**), the rebels were defeated by the heavenly host. As divine judgment, the Maker cast them down, irrevocably **stripping them of their holy celestial status and severing them from the Seven Gifts of creation**.
 - **The Dimensional Prison:** Bound in metaphysical chains, the rebel angels—now named **The Fallen** (classical: *Umbrae*)—were banished into a sealed, void-like dimensional abyss completely outside the mortal universe.
 - **The Birth of Umbra:** Starved of the divine light and denied the elemental Gifts of life, the Fallen coalesced into the living antithesis of reality: **Umbra**—the ravenous, parasitic darkness born from the deliberate negation and rejection of Light. For uncounted ages, they festered in the void, their cosmic hunger growing as they plotted their return.
 
@@ -136,5 +136,5 @@ A cornerstone of Ardovian theology is that **the Maker does not govern the morta
 Despite millennia of liturgical scholarship, several cosmic enigmas remain unresolved:
 
 1. **The Breach of the Prison Dimension:** How the Fallen acquired the collective force to crack their eternal prison after eras of containment remains a terrifying mystery. Did mortal sins or magical misuse weaken the dimensional barrier from within?
-2. **The Nature of Chronos:** Time manipulation (*Chronos*) does not belong to any of the Seven Gifts and is strictly forbidden to mortal magic. Ancient relics bearing Chronos exist, believed to be instruments left behind by Heralds during the Age of Creation (**[OPEN PLACEHOLDER: OQ-12]**).
+2. **The Extent of the Mare Ardovium:** Beyond the charted archipelagos of Thalassia, the boundless sea remains completely impassable, with all navigation swallowed by perpetual mists.
 3. **The True Voice of the Maker:** Since the sealing of the Covenant and the placing of the Prophecy Rune, the Maker has not spoken directly to mortal ears. Prophetic insight is gleaned exclusively through celestial signs, sacred scriptures, and the unfolding mystery of the Promise.

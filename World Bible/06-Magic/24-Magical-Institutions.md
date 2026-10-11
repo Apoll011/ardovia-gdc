@@ -28,7 +28,7 @@ Each sovereign realm boasts a preeminent imperial academy dedicated to its nativ
 The magical mastery and academic authority of Ardovia are anchored by the **Seven Great Mages**, each representing the living zenith of their respective elemental Gift. While monarchs hold political sovereignty, the Great Mages serve as the supreme magical guardians of the realm and sit as ex-officio high counselors to the Council of Seven Crowns:
 
 1. **Great Mage of Light (Hesperia): Grannus** *(Confirmed CANON)*
-   - Senior advisor to the Council of Crowns; keeper of the Light Chancery. The solitary Great Mage who rode directly to the crater rim at the Umbrath Scar to confront the Fallen eighteen years ago.
+   - Senior advisor to the Council of Crowns; keeper of the Light Chancery. On the night of the impact eighteen years ago, while the other Great Mages could not identify the strike coordinates in the darkness, Grannus alone pinpointed the northwest impact zone and rode directly to the crater rim to confront the Fallen.
 2. **Great Mage of Earth (Himora): Devakles** *(Confirmed CANON)*
    - Supreme master of stonecraft, geometric wards, and lapidary resonance. Organizes and presides over the martial-magical **Contest of Vallaris**.
 3. **Great Mage of Fire (Atropatia): Ardavantes** *(Proposed)*
@@ -106,7 +106,7 @@ Research is coordinated through the **Scriptorium of Aethelon** and the **Guild 
 ## 24.10. Magical Knowledge and Restricted Texts
 
 The Church and the Chancery maintain strict censorship over dangerous esoteric knowledge:
-- **The Index Librorum Prohibitorum:** Codices detailing *Mortis* (necromantic reanimation), *Chronos* (time manipulation), and void communion are locked in the subterranean iron vaults of Aethelon (*Arcana Clausa*).
+- **The Index Librorum Prohibitorum:** Codices detailing *Mortis* (necromantic reanimation) and void communion are locked in the subterranean iron vaults of Aethelon (*Arcana Clausa*).
 - **Penalties for Possession:** Owning an illicit grimoire concerning *Amplexus* carries immediate execution and confiscation of estates.
 
 ---

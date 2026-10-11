@@ -22,7 +22,7 @@ sections:
   # =========================================================================
   - id: "part-01-foundations"
     title: "Part I — Foundations of the World"
-    epigraph: "Seven realms, seven Gifts, one Covenant — and a darkness that fell from the sky."
+    epigraph: "Seven elements he spoke into the deep, and by seven seals the firmament was bound."
     files:
       - "World Bible/01-Foundations/01-Introduction-to-Ardovia.md"
       - "World Bible/01-Foundations/02-Cosmology-and-Creation.md"
@@ -34,7 +34,7 @@ sections:
   # =========================================================================
   - id: "part-02-history"
     title: "Part II — History and Civilizations"
-    epigraph: "The peoples of Ardovia remember in many tongues, yet they all remember the same fall."
+    epigraph: "From the First Partition through eighteen years of war, every stone bears the chronicle of our blood."
     files:
       - "World Bible/02-History/05-History-of-Ardovia.md"
       - "World Bible/02-History/06-Peoples-and-Species.md"
@@ -45,7 +45,7 @@ sections:
   # =========================================================================
   - id: "part-03-kingdoms"
     title: "Part III — The Seven Kingdoms"
-    epigraph: "Each crown keeps one Gift, and no crown keeps the throne."
+    epigraph: "Seven sovereign thrones under Selene, each holding its native soil by the grace of its birthright Gift."
     files:
       - "World Bible/03-Kingdoms/08-Political-Geography.md"
       - path: "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md"
@@ -68,7 +68,7 @@ sections:
   # =========================================================================
   - id: "part-04-government"
     title: "Part IV — Government, Politics and Law"
-    epigraph: "Seven voices, four votes: so the Covenant is kept."
+    epigraph: "In the Council of Crowns, four scepters decide the realm; but under the Home-Class Law, no throne crosses another's domain."
     files:
       - "World Bible/04-Government/16-The-High-Monarchy.md"
       - "World Bible/04-Government/17-Law-and-Justice.md"
@@ -79,7 +79,7 @@ sections:
   # =========================================================================
   - id: "part-05-religion"
     title: "Part V — Religion and the Supernatural"
-    epigraph: "The Maker gave the Gifts. The Fallen remember the giving."
+    epigraph: "Cum caelum scindetur: when the sky is torn and the Abyssal Host rises, the Maker's Promise shall endure."
     files:
       - "World Bible/05-Religion/19-The-Faith-of-the-Maker.md"
       - "World Bible/05-Religion/20-Regional-Religious-Traditions.md"
@@ -91,7 +91,7 @@ sections:
   # =========================================================================
   - id: "part-06-magic"
     title: "Part VI — Magic and Knowledge"
-    epigraph: "Magic is the Gift of a place; a stone lends it to a stranger."
+    epigraph: "One Gift flows in the veins; foreign powers yield only to cut Lapides, bought in sweat, focus, and Reflux."
     files:
       - "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md"
       - "World Bible/06-Magic/24-Magical-Institutions.md"
@@ -102,7 +102,7 @@ sections:
   # =========================================================================
   - id: "part-07-society"
     title: "Part VII — Society, Economy and Daily Life"
-    epigraph: "Even in a long war, the bread must be baked and the harbour bells rung."
+    epigraph: "Between Himoran coin, Thalassian tides, and the frontlines of the Long War, everyday lives sustain the continent."
     files:
       - "World Bible/07-Society/26-Society-and-Social-Structures.md"
       - "World Bible/07-Society/27-Cultures-and-Everyday-Life.md"
@@ -114,7 +114,7 @@ sections:
   # =========================================================================
   - id: "part-08-nature"
     title: "Part VIII — The Natural World"
-    epigraph: "Where the Gift is withdrawn, the land forgets its own name."
+    epigraph: "From the incandescent beasts of the caldera to the whispering boughs of Arcadia, the earth teems with elemental vitality."
     files:
       - "World Bible/08-Nature/30-Flora-and-Vegetation.md"
       - "World Bible/08-Nature/31-Fauna-and-Bestiary.md"
@@ -124,7 +124,7 @@ sections:
   # =========================================================================
   - id: "part-09-people"
     title: "Part IX — Places, People and Organizations"
-    epigraph: "A realm is its cities, its houses, and the few who dared to stand."
+    epigraph: "From the sands of Cineria to the fortress cities of Vallaris, the fate of the seven kingdoms rests upon the few who stand against the Umbra."
     files:
       - "World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md"
       - "World Bible/09-People-Places/33-Factions-and-Organizations.md"
@@ -135,7 +135,7 @@ sections:
   # =========================================================================
   - id: "part-10-reference"
     title: "Part X — Reference and Canon"
-    epigraph: "What is written here is settled; what is not, is marked."
+    epigraph: "Let every lineage, boundary, and canon law be inscribed, lest the memory of Ardovia be darkened."
     files:
       # - "World Bible/10-Reference/40-Continental-Atlas-and-Gazetteer.md"
       # - "World Bible/10-Reference/41-Master-Glossary-of-Ardovian-Terms.md"

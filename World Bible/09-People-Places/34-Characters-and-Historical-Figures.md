@@ -8,7 +8,7 @@ Ardovia's narrative centers on key figures spanning the mortal kingdoms, religio
 |---|---|---|---|---|
 | **Aren** | Atropatia / Universal | Fire (*Ignis*) birth; Universal multi-affinity | The Chosen (*Vindex*) of the Maker's Promise | **[CANON]** |
 | **Baharam** | Atropatia | Fire (*Fornax*), Master Blacksmith | Father and combat mentor of Aren | **[CANON]** |
-| **Aren's Mother** | Anemoria (Deceased) | Air (*Aer*) heritage | Late wife of Baharam, source of *Lapis Aeris* | **[CANON]** |
+| **Auraea** | Anemoria (Deceased) | Air (*Aer*) heritage | Late wife of Baharam, slain by Shadow scouts; source of *Lapis Aeris* | **[CANON]** |
 | **Grannus** | Hesperia | Light (*Lux, Sanatio, Veritas*) | Great Mage of Light; scarred veteran of Scar | **[CANON]** |
 | **Devakles** | Himora | Earth (*Terra, Metallum, Iter*) | Great Mage of Earth; presider of Vallaris Contest | **[CANON]** |
 | **Aamir** | Atropatia / Northern Front | Logistics / Non-mage administrator | War-contract liaison in Portus Calda | **[CANON]** |
@@ -52,10 +52,10 @@ Aren is the sole mortal exempt from the physiological constraints of Ardovia's m
 ### Childhood, Training, and Gear
 - **The Forge Apprenticeship:** Trained by Baharam in metallurgy, endurance, and strike mechanics. He can assess the heat of molten iron by color and fold steel with steady precision.
 - **Hand-to-Hand & Staff Combat:** Sparred against Baharam daily; by age eighteen, Aren can outmaneuver his veteran father in speed and improvisation.
-- **Baharam's Quarterstaff:** Aren's primary weapon—one of only two such custom masterworks ever created. Constructed from heat-tempered hardwood and conductive resonance metals. It contains a recessed socket holding an attuned **Anemorian Wind Stone (*Lapis Aeris*)**, granting Aren combat wind-slashes (*Aeris*), acoustic communication (*Vox* / *Voces coniunge*), and short-range return marks (*Spatium* / *Signa locum*, *Redi*).
+- **Baharam's Quarterstaff:** Aren's primary weapon—a singular, custom masterwork crafted by Baharam. Constructed from heat-tempered hardwood and conductive resonance metals. It contains a recessed socket holding an attuned **Anemorian Wind Stone (*Lapis Aeris*)**, granting Aren combat wind-slashes (*Aeris*), acoustic communication (*Vox* / *Voces coniunge*), and short-range return marks (*Spatium* / *Signa locum*, *Redi*).
 
 ### Major Story Beats & Progression
-- **Departure from Portus Calda:** Boards the vessel *Caelum Caldum* bound for Himora to enter the Contest of Vallaris.
+- **Departure from Portus Calda:** Driven by the desire to confront the void forces that slew his mother Auraea and defend the realm, Aren boards the vessel *Caelum Caldum* bound for Himora to enter the Contest of Vallaris.
 - **The Contest of Vallaris:** Competes in the arena, where Great Mages Grannus and Devakles observe him demonstrating uncanny elemental conductivity.
 - **Corruption Infection (Mid-Game):** Temporarily infected by Fallen void-blight (*Corruptio Umbrarum*); requires an emergency cure via *Lumen Draught* distilled from Light-mutated flora.
 - **The Single Umbra Cast:** In an extreme crisis, Aren temporarily channels raw Umbra to save a companion from void consumption, experiencing firsthand the chilling spiritual cost of the dark.
@@ -79,23 +79,24 @@ Baharam is a broad, quiet, weathered man carrying the physical and mental scars 
 
 - **Status Clarification (Canonical Revision):** Early screenplay sketches drafted Baharam as being captured by void forces or acting as an intimate friend of the Great Mages. **Both ideas were formally deprecated.** In canon, Baharam is an independent, proud blacksmith who has never met Grannus or Devakles, and he is **not captured** during the opening act.
 - **The Sole Witness of the Portent:** On the night of the meteor impact eighteen years ago, Baharam stood alone in his courtyard in Cineria when all seven elemental constellations flared in saturated prismatic fire for seven heartbeats, ringed by a golden lunar halo. Recognizing the fulfillment of the Maker's Promise, Baharam made the terrifying choice to bury the truth. He swore an inviolable personal vow of silence, raising Aren as a humble smith's apprentice to prevent kings from weaponizing the boy and Shadows from assassinating him.
-- **The Twin Staves:** Baharam spent years forging two identical masterwork quarterstaves balanced for high-stress kinetic combat. The location and owner of the second staff remains one of Ardovia's great open mysteries.
-- **Marriage & Grief:** Baharam married a woman of Anemoria during his early travels. Her death during Aren's toddler years left an indelible sorrow in his life, softening his martial edge into quiet stoicism.
+- **The Masterwork Quarterstaff:** Baharam spent years forging a singular, custom masterwork quarterstaff balanced for high-stress kinetic combat. Socketed with the Anemorian wind-stone left by his late wife Auraea, he bestowed the weapon upon Aren before his departure.
+- **Marriage & Grief:** Baharam married **Auraea**, a woman of Anemoria, during his early travels. Her death at the hands of Shadow scouts during Aren's toddler years left an indelible sorrow in his life, softening his martial edge into quiet stoicism and forging his fierce resolve to protect their son.
 
 ---
 
-## 34.4. Aren's Mother — The Anemorian Wind-Singer
+## 34.4. Auraea — The Late Anemorian Matriarch
 
 ### Dossier Overview
-- **Name:** **OPEN — AUTHOR TO DECIDE** (Provisional: *Auraea / Zephyria*)
+- **Name:** **Auraea** **[CANON]**
 - **Kingdom of Origin:** **Anemoria** (Kingdom of Air) **[CANON]**
-- **Status:** **Deceased** (passed during Aren's early childhood) **[CANON]**
-- **Lineage Significance:** Anemorian bloodline **[CANON]**
+- **Status:** **Deceased** (slain by Shadow scouts during Aren's early childhood) **[CANON]**
+- **Lineage Significance:** Anemorian bloodline conferring Lineage Resonance with Air magic **[CANON]**
 
 ### Lore & Narrative Function
-Aren's mother represents a poignant memory woven into the physical objects of the household:
-- **Origin of the Wind Stone:** Her Anemorian family connections explain how Baharam obtained the rare, high-grade *Lapis Aeris* socketed into Aren's staff. It was not purchased at an impersonal military bazaar, but gifted through familial bond.
-- **Poetic Lineage Resonance:** While the Home-Class Law strictly dictates that Aren's native birth gift is Fire (due to his birth upon the soil of Cineria in Atropatia), his mother's Anemorian heritage explains his natural affinity and fluid comfort when wielding Air combat techniques during his youth.
+Auraea represents a poignant memory and the primary emotional driving force behind Aren's journey:
+- **Origin of the Wind Stone:** Her Anemorian family connections explain how Baharam obtained the rare, high-grade *Lapis Aeris* socketed into Aren's staff. It was an heirloom gifted through familial bond.
+- **Lineage Resonance:** Under the Home-Class Law, Aren's birthplace imprints his native Gift as Fire, but Auraea's heritage grants him instinctive harmonic resonance when wielding Air combat techniques through the *Lapis Aeris*.
+- **The Core Catalyst for the Contest:** Auraea was slain during an early penetration raid by Shadow scouts into the southern scrublands. Her death is Baharam's deepest sorrow and the central personal motivation propelling Aren to leave Cineria and enter the Contest of Vallaris—determined to prove himself against the darkness and avenge her sacrifice.
 
 ---
 
@@ -186,7 +187,7 @@ Each of the Seven Gifts is represented by a preeminent academic and spiritual ma
 
 ## 34.10. Leaders and Entities of the Fallen
 
-- **The Archon of the Abyss:** The ancient prideful Herald who led the pre-creation rebellion against the Maker; sealed into the cosmic void before breaching into Ardovia via the meteor cataclysm eighteen years ago.
+- **The Archon of the Abyss — Phobos:** The ancient prideful Herald who led the pre-creation rebellion against the Maker; sealed into the cosmic void before breaching into Ardovia via the meteor cataclysm eighteen years ago (**[CANON]**).
 - **The Shadow Marshals:** Faceless void commanders garbed in light-consuming abyssal plate, wielding distorted anti-magic that extinguishes elemental incantations.
 - **The Embraced Apostates (*Amplexati*):** Former mortal war-casters and nobles who accepted the Fallen's dark bargain, trading their memories and lifespan for void sorcery and relief from pain.
 
@@ -199,7 +200,7 @@ Each of the Seven Gifts is represented by a preeminent academic and spiritual ma
          /         \
    (Son) /           \ (Staff / Air Conduit)
        /               \
-   [Baharam] <======> [Late Anemorian Mother]
+   [Baharam] <======> [Auraea (Mother)]
       |   (Grief / Memory)
       | (War Contracts)
       v

@@ -150,7 +150,7 @@ Because your Magic System GDD v6.0 already exists, it should eventually become a
 8.23. Magical Artifacts  
 8.24. Umbra and the Embrace  
 8.25. Corruption Mechanics  
-8.26. Mortis and Chronos  
+8.26. Mortis (The Forbidden Art)  
 8.27. The Chosen's Exceptional Abilities  
 8.28. Magic Progression and Unlocks  
 8.29. Magic Balancing  

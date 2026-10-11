@@ -459,7 +459,7 @@ The World Bible should describe Ardovia as though it were a real place with its 
 23.20. Magical Catalysts
 23.21. Magical Artifacts and Relics
 23.22. Umbra and Forbidden Magic
-23.23. Mortis and Chronos
+23.23. Mortis (The Forbidden Art)
 23.24. Magical Anomalies
 23.25. The Chosen's Exceptional Abilities
 

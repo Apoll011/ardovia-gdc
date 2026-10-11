@@ -290,7 +290,7 @@ In YS 18, **Shadow patrol rifts have penetrated as far as Portus Calda** — a f
 - **High Satrap Ardavantes the Elder (EF ~780, PROVISIONAL):** A reforming administrator who codified the satrap appointment process and established the College of Flame-Priests' judicial authority. Widely regarded as the architect of modern Atropatian governance.
 - **Great Mage of Fire — Ardavantes (*Magnus Magus Ignis*):** **[PROVISIONAL]** The current supreme fire-caster, bearing the name of the great reformer by tradition. Senior war-advisor to the southern defense garrisons and the Northern Bastion Line. Presides over the Obsidian College. His relationship with the Contest of Vallaris and his knowledge of the Chosen is **OPEN**.
 - **Baharam:** Master blacksmith of Cineria, native Fire-mage (*Fornax*), father and martial mentor of Aren. Sole mortal witness to the miraculous birth sign. *(For complete dossier, see [§34.3](../09-People-Places/34-Characters-and-Historical-Figures.md#343-baharam--the-veteran-smith-mage).)*
-- **Aren:** Native son of Cineria, born of Atropatian soil with native Fire (*Ignis*) and Anemorian maternal heritage; the prophesied Chosen (*Vindex*) of the Maker's Promise. *(For complete master dossier, personality, magical breakdown, and chronology, see [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
+- **Aren:** Native son of Cineria, born of Atropatian soil with native Fire (*Ignis*) and Anemorian maternal heritage (son of the late Auraea); the prophesied Chosen (*Vindex*) of the Maker's Promise. *(For complete master dossier, personality, magical breakdown, and chronology, see [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
 
 ---
 

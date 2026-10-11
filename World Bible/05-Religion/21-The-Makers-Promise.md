@@ -100,7 +100,9 @@ Over twelve centuries, ambitious sorcerers, fanatical cultists, and mentally uns
 
 In Arcadia, the Elves preserve an ancient botanical rendition of the Promise:
 
-- **The Root-Song of the Return (*Canticum Radicum*):** The Elven scripture frames the Chosen not as a conqueror or military warlord, but as the **Great Harmonizer (*Harmonistes Magnus*)**—a soul capable of restoring the shattered biological and magical equilibrium of the continent.
+- **The Root-Song of the Return (*Canticum Radicum*):** The Elven scripture frames the Chosen not as a military conqueror wielding iron, but as the **Great Harmonizer (*Harmonistes Magnus*)**—a soul whose spirit takes root across all seven soils, restoring the shattered biological and magical equilibrium of the continent:
+  *"Quando caelum scinditur umbra, et radix arida gemit, septem stellae in uno semine convenient: non ferro armatus, sed vita plenus, qui tenebras devorabit et terram reviviscet."*
+  *(When the sky is torn with shadow, and the dry root groans, seven stars shall gather in a single seed: armed not with cold iron, but overflowing with life, who shall devour the darkness and make the earth live again.)*
 - **The Seed of Seven Saplings:** Arcadian sages believe that the Chosen's awakening will rejuvenate the withering ancestor-trees and heal the blighted deadwood spreading outward from the Dead Zones.
 
 ---

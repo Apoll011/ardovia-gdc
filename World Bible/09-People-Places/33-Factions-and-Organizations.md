@@ -83,7 +83,7 @@ Power flows through ancient elemental dynasties across the realms:
 ## 33.12. Organizations Associated with the Fallen
 
 - **The Cult of the Dark Dawn (*Cultus Aurorae Obscurae*):** Secret mortal cells within war-weary border towns that proselytize the void, encouraging desperate citizens and wounded soldiers to accept *Amplexus* (The Embrace).
-- **The Abyssal Host:** The organized void army comprising shadow soldiers, void-beasts, petrifying Basilisks, and mutated fiends spilling out from the Umbrath Scar.
+- **The Abyssal Host:** The organized void army commanded by the Prime Fallen **Phobos**, comprising shadow soldiers, void-beasts, petrifying Basilisks, and mutated fiends spilling out from the Umbrath Scar (**[CANON]**).
 
 ---
 

@@ -109,7 +109,7 @@ Roman province names are often Latinized Greek (Lycia, Arcadia, Boeotia, Achaea)
   - **The Fallen sense Umbra casting like any other magic.**
   - A mage who is fully consumed becomes a servant of the Fallen.
   - **Corruption infection:** separately, a person can be infected by the Fallen's corruption (for example Blade, later in the story) and cured by an antidote made from Light-cleansed herbs.
-  - *Mortis* (necromancy) is forbidden and Fallen-only; *Chronos* belongs to Herald relics only. **There are no undead in Ardóvia.**
+  - *Mortis* (necromancy) is strictly forbidden and Fallen-only. **There are no undead in Ardóvia.**
 
 ---
 
@@ -264,7 +264,7 @@ Town-level maps and adjacency, daily life in each capital, laws of the faith in 
 
 ### 6.7 Consistency flags (not silently resolved)
 **Resolved in v0.4**
-- ~~Magic classes:~~ **Resolved.** The script has seven classes plus a "Normal" class; the GDD has 8 elements plus 4 essences. **Resolution:** seven Gifts (Fire, Water, Earth, Air, Weather, Nature, Light), each with branches. "Normal" magic is the lowest tier of each class's cantrips, not a class. Umbra is Fallen-only; Mortis is forbidden; Chronos is Herald-relic only.
+- ~~Magic classes:~~ **Resolved.** The script has seven classes plus a "Normal" class; the GDD has 8 elements plus 4 essences. **Resolution:** seven Gifts (Fire, Water, Earth, Air, Weather, Nature, Light), each with branches. "Normal" magic is the lowest tier of each class's cantrips, not a class. Umbra is Fallen-only; Mortis is forbidden.
 - ~~Grannus and Baharam:~~ **Resolved.** Grannus (Earth) uses *Iter*; Baharam's Air comes from the Anemorian stone, with *Vox* and *Spatium* as the spells.
 - ~~Blade and Baharam:~~ **Resolved.** Blade's Air is the stone; his native Fire stays latent. Baharam's script spells are moot in the rewrite.
 - ~~Lux/Umbra proposal:~~ **Resolved.** Lux is part of Light (Hesperia's Gift); Umbra belongs to the Fallen. The Lux + Umbra Annihilation reaction is kept.
@@ -316,7 +316,7 @@ Town-level maps and adjacency, daily life in each capital, laws of the faith in 
 - **Cantrips [Tiago]:** the script's "Normal" magic (lighting candles, levitating light objects) is **not a class.** It is the **lowest tier of each class's cantrips**, available without stones.
 - **The Chosen [Tiago]:** the Maker's Promise lets one person, **Blade**, master all seven classes. It is an **innate power**, not stones. It **awakens gradually** as he grows, matures and learns. He is Fire by birth (latent until late), and starts with Air through his father's staff stone.
 - **The Embrace (Umbra) [Tiago]:** mortals can embrace the darkness to cast Umbra at the cost of **lifespan and memories**, with the corruption visible in the body (see §5). They lose their home class. The Fallen sense it like any other cast.
-- **Not Gifts:** *Umbra* (Fallen only), *Mortis* (forbidden necromancy, Fallen only), *Chronos* (Herald relics only, late game).
+- **Not Gifts:** *Umbra* (Fallen only), *Mortis* (forbidden necromancy, Fallen only).
 - **Dead Zones** (mana-drained land) are used visually around the Umbrath Scar, and are where the Gift is withdrawn (§5).
 - **Learning [I, proposal]:** words are found on tablets; tablets of foreign classes are collected as "Sealed" and unlock once you hold the class; other branches of your own class are opened by a Primer or a master. See GDD v6.0 §8.
 
@@ -340,7 +340,7 @@ Town-level maps and adjacency, daily life in each capital, laws of the faith in 
 9. **Do the Heralds appear in the game, and does each Gift have a presiding Herald?** Does the Fallen's leader have a name (for example a Morning-Star link to Hesperus)?
 10. **Exact numbers for stones** (wear, mana cost, weakness of foreign casting, the 10% lock), and the visuals and design of Mana Reflux.
 11. The contest at Vallaris as a stone-tuning rite **and as a search for the Chosen:** design of the scenes.
-12. **The role of *Chronos* relics** in the story.
+12. ~~**Chronos relics**~~ — Removed: Chronos completely eliminated from world setting.
 13. **Blade's mother:** who she is, whether she is alive (Tiago: "maybe we can leave her alive"), and which kingdom she is from.
 14. **The sign in the sky on Blade's birth** (constellations that lit up, or something else), and how it makes him suspect.
 15. **The Promise-Rune:** its exact form, its name in Ardovian, where the seven shards lie, and how each returns.
