@@ -134,16 +134,17 @@ The World Bible should describe Ardovia as though it were a real place with its 
 
 ## PART III — THE SEVEN KINGDOMS
 
-### 8. Political Geography
-8.1. Overview of the Seven Kingdoms
-8.2. Political Map of Ardovia
-8.3. Territorial Borders
-8.4. Administrative Divisions
-8.5. Disputed Territories
-8.6. Independent Territories and Special Jurisdictions
-8.7. Population Distribution
-8.8. Strategic Geographic Locations
-8.9. Historical Territorial Changes
+### [8. Political Geography](../../World Bible/03-Kingdoms/08-Political-Geography.md)
+- [8.1. Overview of the Seven Kingdoms](../../World Bible/03-Kingdoms/08-Political-Geography.md#81-overview-of-the-seven-kingdoms)
+- [8.2. Political Map of Ardovia](../../World Bible/03-Kingdoms/08-Political-Geography.md#82-political-map-of-ardovia)
+- [8.3. Territorial Borders](../../World Bible/03-Kingdoms/08-Political-Geography.md#83-territorial-borders)
+- [8.4. Administrative Divisions](../../World Bible/03-Kingdoms/08-Political-Geography.md#84-administrative-divisions)
+- [8.5. Disputed Territories](../../World Bible/03-Kingdoms/08-Political-Geography.md#85-disputed-territories)
+- [8.6. Independent Territories and Special Jurisdictions](../../World Bible/03-Kingdoms/08-Political-Geography.md#86-independent-territories-and-special-jurisdictions)
+- [8.7. Population Distribution](../../World Bible/03-Kingdoms/08-Political-Geography.md#87-population-distribution)
+- [8.8. Strategic Geographic Locations](../../World Bible/03-Kingdoms/08-Political-Geography.md#88-strategic-geographic-locations)
+- [8.9. Historical Territorial Changes](../../World Bible/03-Kingdoms/08-Political-Geography.md#89-historical-territorial-changes)
+
 
 ### 9. Atropatia — Kingdom of Fire
 9.1. General Overview
@@ -573,36 +574,37 @@ The World Bible should describe Ardovia as though it were a real place with its 
 
 ## PART VIII — THE NATURAL WORLD
 
-### 30. Flora and Vegetation
-30.1. Botanical Overview
-30.2. Regional Vegetation
-30.3. Forest Ecosystems
-30.4. Desert Vegetation
-30.5. Mountain and Alpine Vegetation
-30.6. Wetland and Aquatic Plants
-30.7. Medicinal Plants
-30.8. Poisonous Plants
-30.9. Magical Flora
-30.10. Agricultural Crops
-30.11. Sacred and Culturally Significant Plants
-30.12. Plants Affected by the Dead Zones
+### [30. Flora and Vegetation](../../World Bible/08-Nature/30-Flora-and-Vegetation.md)
+- [30.1. Botanical Overview](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#301-botanical-overview)
+- [30.2. Regional Vegetation](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#302-regional-vegetation)
+- [30.3. Forest Ecosystems](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#303-forest-ecosystems)
+- [30.4. Desert Vegetation](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#304-desert-vegetation)
+- [30.5. Mountain and Alpine Vegetation](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#305-mountain-and-alpine-vegetation)
+- [30.6. Wetland and Aquatic Plants](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#306-wetland-and-aquatic-plants)
+- [30.7. Medicinal Plants](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#307-medicinal-plants)
+- [30.8. Poisonous Plants](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#308-poisonous-plants)
+- [30.9. Magical Flora](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#309-magical-flora)
+- [30.10. Agricultural Crops](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#3010-agricultural-crops)
+- [30.11. Sacred and Culturally Significant Plants](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#3011-sacred-and-culturally-significant-plants)
+- [30.12. Plants Affected by the Dead Zones](../../World Bible/08-Nature/30-Flora-and-Vegetation.md#3012-plants-affected-by-the-dead-zones)
 
-### 31. Fauna and Bestiary
-31.1. Fauna Overview
-31.2. Common Wildlife
-31.3. Domesticated Animals
-31.4. Mounts and Beasts of Burden
-31.5. Predators
-31.6. Aquatic Creatures
-31.7. Flying Creatures
-31.8. Magical Creatures
-31.9. Wyverns
-31.10. Basilisks
-31.11. Corrupted Creatures
-31.12. Regional Ecosystems
-31.13. Animal Behaviour and Ecology
-31.14. Human and Elven Relationships with Wildlife
-31.15. Creature Classification and Bestiary Entries
+### [31. Fauna and Bestiary](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md)
+- [31.1. Fauna Overview](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#311-fauna-overview)
+- [31.2. Common Wildlife](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#312-common-wildlife)
+- [31.3. Domesticated Animals](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#313-domesticated-animals)
+- [31.4. Mounts and Beasts of Burden](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#314-mounts-and-beasts-of-burden)
+- [31.5. Predators](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#315-predators)
+- [31.6. Aquatic Creatures](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#316-aquatic-creatures)
+- [31.7. Flying Creatures](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#317-flying-creatures)
+- [31.8. Magical Creatures](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#318-magical-creatures)
+- [31.9. Wyverns](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#319-wyverns-viverrae)
+- [31.10. Basilisks](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#3110-basilisks-basilisci-umbrae)
+- [31.11. Corrupted Creatures](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#3111-corrupted-creatures)
+- [31.12. Regional Ecosystems](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#3112-regional-ecosystems)
+- [31.13. Animal Behaviour and Ecology](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#3113-animal-behaviour-and-ecology)
+- [31.14. Human and Elven Relationships with Wildlife](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#3114-human-and-elven-relationships-with-wildlife)
+- [31.15. Creature Classification and Bestiary Entries](../../World Bible/08-Nature/31-Fauna-and-Bestiary.md#3115-creature-classification-and-bestiary-entries)
+
 
 ---
 

@@ -37,7 +37,7 @@ sections:
   - id: "part-03-kingdoms"
     title: "Part III — The Seven Kingdoms"
     files:
-      # - "World Bible/03-Kingdoms/08-Political-Geography.md"
+      - "World Bible/03-Kingdoms/08-Political-Geography.md"
       - "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md"
       # - "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md"
       # - "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md"
@@ -94,9 +94,8 @@ sections:
   - id: "part-08-nature"
     title: "Part VIII — The Natural World"
     files:
-      # - "World Bible/08-Nature/33-Flora-and-Arcane-Botany.md"
-      # - "World Bible/08-Nature/34-Bestiary-and-Creatures-of-Ardovia.md"
-      # - "World Bible/08-Nature/35-Monsters-of-the-Fallen-and-Basilisks.md"
+      - "World Bible/08-Nature/30-Flora-and-Vegetation.md"
+      - "World Bible/08-Nature/31-Fauna-and-Bestiary.md"
 
   # =========================================================================
   # PART IX — PLACES, PEOPLE AND ORGANIZATIONS (Master Index Slots)
