@@ -294,114 +294,28 @@ In YS 18, **Shadow patrol rifts have penetrated as far as Portus Calda** — a f
 
 ## 9.18. Important Historical Figures
 
-**[PROVISIONAL — all historical figures below; CANON (Baharam's affinity, Blade's origin and identity) — see §9.18.1 Character File**]
+**[PROVISIONAL — all historical figures below; CANON (Baharam's affinity, Aren's origin and identity) — see master dossier in [34. Characters and Historical Figures](../09-People-Places/34-Characters-and-Historical-Figures.md)]**
 
 - **Satrap Adarkhan (AF ~1):** The legendary founder of Adarpolis. A figure of near-mythological status whose historical existence is widely accepted but whose biographical details are theological interpolation. Said to have sworn the first oath over the Eternal Witness.
 - **High Satrap Ardavantes the Elder (EF ~780, PROVISIONAL):** A reforming administrator who codified the satrap appointment process and established the College of Flame-Priests' judicial authority. Widely regarded as the architect of modern Atropatian governance.
 - **Great Mage of Fire — Ardavantes (*Magnus Magus Ignis*):** **[PROVISIONAL]** The current supreme fire-caster, bearing the name of the great reformer by tradition. Senior war-advisor to the southern defense garrisons and the Northern Bastion Line. Presides over the Obsidian College. His relationship with the Contest of Vallaris and his knowledge of the Chosen is **OPEN**.
+- **Baharam:** Master blacksmith of Cineria, native Fire-mage (*Fornax*), father and martial mentor of Aren. Sole mortal witness to the miraculous birth sign. *(For complete dossier, see [§34.3](../09-People-Places/34-Characters-and-Historical-Figures.md#343-baharam--the-veteran-smith-mage).)*
+- **Aren ("Blade"):** Native son of Cineria, born of Atropatian soil with native Fire (*Ignis*) and Anemorian maternal heritage; the prophesied Chosen (*Vindex*) of the Maker's Promise. *(For complete master dossier, personality, magical breakdown, and chronology, see [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
 
 ---
 
-## 9.18.1. Character File — Aren, the Chosen (*Vindex*)
+## 9.18.1. Atropatian Lineage of the Chosen
 
-> **Status:** CANON (Canonical name Aren, Atropatian birth, Ignis talent branch, Fire cantrips active from birth, Air through Anemorian stone, Baharam as father, mother Anemorian and deceased, Baharam as sole witness of birth-portent, birth sign as seven-constellation prismatic flare with golden moon-halo, Chosen identity via the Maker's Promise) / PROVISIONAL (companion names, training timeline specifics, mother's personal name and death circumstances)
-> **Cross-references:** [§21 — The Maker's Promise](../05-Religion/21-The-Makers-Promise.md), [§23.25 — The Chosen's Exceptional Abilities](../06-Magic/23-The-Seven-Gifts-Magic-System.md), [§5.18 — The Eighteenth Year](../02-History/05-History-of-Ardovia.md), §34.2 (Character Directory — pending)
+> **Status:** CANON (Atropatian birth, Cineria origin, Fire affinity with active cantrips, Ignis talent branch)
+> **Master Reference:** Full character dossier, companions, and chronology have been migrated to [**34. Characters and Historical Figures (§34.2)**](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex) in Part IX.
 
-### Identity
-
-**Canonical Name:** **Aren** **[CANON]**
-**In-world Epithet:** *"Blade"* (*Gladius*) — derived from the prophecy text *unum gladium vibrans* ("wielding a single blade"); used by those who recognise his destiny. Within Atropatia and to everyone who knows him, he is simply **Aren**.
-**Kingdom of Birth:** Atropatia **[CANON]**
-**Village of Origin:** Cineria **[CANON]**
-**Native Gift:** Fire (*Ignis*) — cantrips active from birth; full battle-grade multi-affinity awakening is the progressive story event **[CANON]**
-**Innate Talent Branch:** *Ignis* (raw flame) **[CANON]**
-**Current Age (YS 18):** Approximately 18 years old **[CANON]**
-**Role in the Story:** The prophesied Chosen of the Maker's Promise (*Foedus Promissum*); the *Vindex* — Champion and Protector **[CANON]**
+Within Atropatia's domestic records and military logistics, Aren is recorded strictly as the eighteen-year-old apprentice of Baharam the smith in the village of Cineria. The kingdom's historical and theological significance in his destiny rests on three unshakeable pillars:
+1. **The Cradle of the First Flame:** Aren was born on Atropatian soil, anchoring his biological home Gift to Fire (*Ignis*) under the sacred Home-Class Law.
+2. **The Forge Heritage:** His formative upbringing in Baharam's workshop instilled supreme physical conditioning, practical metallurgical mastery, and grounding in real-world combat rather than cloistered academy theory.
+3. **The Eternal Secret:** Cineria remains the sacred geographic site where the celestial portent flared over the desert night, initiating eighteen years of watchful secrecy.
 
 
 
-
-### Family
-
-**Father: Baharam** **[CANON]**
-
-A veteran fire-smith of Atropatia, formerly of fighting age during the opening of the Long War. Now in his late thirties (approximately 37 at the story's opening), Baharam combines seasoned physical prowess — he trained Aren in unarmed combat from infancy and still matches him in sparring until Aren surpasses him — with a quiet interior life shaped by grief, kept secrets, and an overwhelming love for his son.
-
-- **Native Gift:** Fire (*Ignis*) — Baharam is a seasoned smith-mage with primary talent in *Fornax* (forge-heat), allowing him to manipulate metal temperature with surgical precision. **[CANON]**
-- **The Staff:** Baharam spent years forging a masterwork quarterstaff — dense resonance-treated metals balanced with heat-tempered hardwood. It is **one of only two such staves ever crafted** in this configuration. (The existence and current owner of the second twin staff remains **OPEN**.) Into the head of the staff, he engineered a specialized receiving socket and locked a rare, attuned **Anemorian Wind Stone (*Lapis Aeris*)** procured from highland stonesmiths of Anemoria through personal ties with his late wife's family. When this staff is handed to Aren, it grants Aren access to **Air magic** as his primary combat affinity during the story's opening acts, while his native Fire remains at cantrip level. **[CANON]**
-- **The Secret:** On the night of Aren's birth, Baharam stood alone in the forge courtyard of Cineria and witnessed a **miraculous celestial event** in the sky above the village — the simultaneous flaring of all seven elemental constellations in prismatic fire, accompanied by a golden halo around the disc of *Selene*, lasting seven heartbeats. Recognising the timing against the ancient wording of the Maker's Promise, Baharam understood that his infant son was the prophesied Chosen. He swore an oath of total silence and has maintained it for eighteen years, concealing the truth from everyone — including Aren — to protect the boy from imperial inquisitors, ambitious monarchs, and Shadow death-squads. **[CANON]**
-- **Occupation:** Military-contract blacksmith operating from Cineria. In YS 18, working under war-levy contracts to produce spearheads and blades for the northern front, coordinating with logistics officer **Aamir** in Portus Calda. **[CANON from Screenplay]**
-
-**Mother: Anemorian (Deceased)** **[CANON — Anemorian origin and deceased; PROVISIONAL — personal name and death circumstances]**
-
-Aren's mother was a woman of **Anemoria**, Kingdom of Air. She passed away during Aren's early childhood in Cineria, leaving Aren with only fragmented sensory memories of her — warmth, a humming voice like a prairie wind, a gentle touch. Her absence remains an enduring quiet presence in Baharam's forge-home through small kept tokens and reflective silence. 
-
-Crucially, her Anemorian heritage provides the canonical explanation for **Baharam's possession of the attuned Anemorian Wind Stone (*Lapis Aeris*)**: Baharam acquired the stone through personal and familial ties to highland Anemorian stone-crafters during his time with her, rather than via impersonal commercial transactions. Furthermore, while the Home-Class Law dictates that birthplace determines native affinity (giving Aren Fire by virtue of being born on Atropatian soil in Cineria), her Anemorian bloodline lends a poetic resonance to the staff's Air affinity being the first weapon he masters in Act I.
-
-> [!NOTE]
-> **Open Provisional Detail:** The mother's personal given name and the specific tragedy of her passing (e.g. succumbed to harsh illness during wartime medicine shortages or early skirmish disruptions) remain open for fine-tuning by the author.
-
----
-
-### Personality
-
-**[PROVISIONAL — from Screenplay v0]**
-
-As a child (YS 4): curious, deeply attentive, protective of his loved ones, a strong sense of responsibility toward those who matter to him. Constantly seeking to explore, always asking questions, noticing small details — the gull on a railing, the stitching on a stranger's sleeve.
-
-As a young man (YS 18): playful in his relationship with Baharam (sarcastic humour, affectionate sparring), eager to prove himself, carrying an unexamined hunger for something larger than Cineria. He says to a shipmate on the voyage to Vallaris: *"I think I'll be picked"* — with no knowledge of what it will mean. **[Screenplay, revised from original "chosen ones" to avoid loaded phrasing before the Promise is dramatically relevant.]**
-
-He lacks the faint Ardovian incantation accent that marks long-trained mages — his training has been practical, self-taught, and forge-focused, not academic. Experienced mages identify him instantly as an untrained provincial mage.
-
----
-
-### Magic at the Story's Opening
-
-**[CANON]**
-
-| Gift | State | Mechanism | Notes |
-|---|---|---|---|
-| **Fire (*Ignis*)** | Active at cantrip level | Native, biological | Basic domestic and smithing cantrips (*Ignis* sparks, *Fornax* heat-touches) functional from birth. Full combat *Ignis* is NOT locked — it simply lacks trained development. The late-game awakening is of his **multi-affinity mastery**, not basic fire. **[CANON — corrected from earlier drafts that stated Fire was entirely dormant]** |
-| **Air (*Aer*)** | Active via stone conduit | *Lapis Aeris* in Baharam's staff | Primary combat affinity in Act I–II. Uses *Aeris* (wind force), *Vox* (far-speech / *Voces coniunge*), *Spatium* (return mark / *Signa locum*, *Redi*). Foreign-class penalties apply: +50% mana cost, −30% output, +3 frames wind-up. Stone has 100 Integrity points, degrading with each cast. |
-| **All other Gifts** | Dormant / will Stir and Awaken progressively | Innate power of the Chosen (not stones) | Awakened sequentially through story beats, shard recovery, and personal growth. Order is **OPEN**. Each Awakening allows full home-class casting for that Gift without stones, locks, or Reflux risk. |
-
-**The Chosen's Exception to All Magic Rules:**
-- **No fatal Mana Reflux:** The Maker's Promise grants Aren internal mana pathways (*Canales Animae*) that are universally conductive. He cannot die from attempting foreign casting of classes that are Stirring or Awakened.
-- **No Mana Lock:** Foreign classes that Awaken natively require no stones and consume no mana lock.
-- **Progressive Awakening:** He does not receive all Gifts simultaneously. Each Gift unlocks through narrative milestones and recovery of the seven shards of the Prophecy Rune (*Signum Prophetiae*). **[CANON]**
-
----
-
-### Aren's Journey — Act I
-
-**[CANON from Screenplay and World Overview]**
-
-At age 18, Aren has trained his whole life in the forge alongside Baharam, hunted Wyverns under his father's supervision in the scrublands above Cineria, and learned Air combat through the *Lapis Aeris* stone in the staff Baharam presents to him. He has never attended a formal mage academy.
-
-**The Departure from Portus Calda:** Aren boards a ship at Portus Calda bound for **Vallaris** in Himora to compete in the prestigious **Contest of Vallaris** — a grand tournament publicly announced as a search for elite war-mage apprentices. In reality, it has been designed by **Grannus** (Great Mage of Light) and **Devakles** (Great Mage of Earth) as a deliberate diagnostic sieve to identify the Chosen.
-
-**Companions met on the journey (PROVISIONAL — placeholder names):**
-- **Reina** (16, from Arcadia): Curious, extroverted; knows magic through her father. First met aboard ship or at Vallaris. Placeholder name.
-- **Aiara** (19, athletic archer): Met at the Vallaris guild on arrival. Placeholder name.
-- **Håkon** (25, ship captain): Commander of the vessel from Portus Calda to Vallaris. Placeholder name.
-
-**Identifying markers:** He is recognized immediately by experienced mages as an untrained provincial — wrong bearing, no Ardovian incantation accent, village clothes. He is assumed to be a novice from the interior with delusions of competing. This is the first dramatic irony of his story.
-
----
-
-### Open Points on Aren
-
-**[Status of Character Decisions]**
-
-1. **Canonical Ardovian Name:** **Aren** **[CANON — Resolved]**. Epithet "Blade" (*Gladius*) retained as prophetic title.
-2. **Talent Branch within Fire:** **Ignis** (raw thermal flame) **[CANON — Resolved]**. Highly kinetic and offensive burst casting.
-3. **Mother's Origin:** **Anemoria (deceased)** **[CANON — Resolved]**. Explains Baharam's acquisition of the *Lapis Aeris*. Personal name and exact death circumstances remain PROVISIONAL.
-4. **The Sign in the Sky Detail:** **Option A** **[CANON — Resolved]**. Simultaneous flaring of all seven elemental constellations in prismatic fire for seven heartbeats, accompanied by a golden halo encircling *Selene*.
-5. **Political Reaction to Discovery:** **Split B & C** **[CANON — Resolved]**. Fervent theological pride by the College of Flame-Priests; intense political suspicion and resistance by the High Satrap and satrapic administrators against foreign manipulation.
-6. **Order of Gift Awakening:** Which Gift awakens after Air? (Air is already active via stone conduit — the first true awakening without a stone is OPEN).
-7. **The Corruption Infection:** Later in the story, Aren is temporarily infected by Fallen corruption (*Corruptio Umbrarum*) and requires the antidote (*Lumen Draught*, brewed from *Sanatio*-mutated bog moss). The specific scene and circumstances are OPEN.
-8. **The Single Umbra Cast:** Aren may cast Umbra once during the climax/mid-story to save someone. The identity of the person, circumstances, and spiritual cost remain OPEN.
-9. **Why Aren Leaves Home:** While entering the Contest of Vallaris is Aren's primary public goal, any deeper personal longing or omen driving his departure remains OPEN.
 
 ---
 

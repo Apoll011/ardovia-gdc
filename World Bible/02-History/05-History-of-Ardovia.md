@@ -204,7 +204,7 @@ Eighteen years of relentless siege warfare have exhausted the material and emoti
 - **The Weary War Economy:** Every mine in Himora operates under double shifts; Atropatian foundries forge weapons day and night; Thalassian fleets run desperate blockades to deliver provisions. In the remote southern village of Cineria, the veteran fire-smith **Baharam** works endlessly fulfilling spearhead contracts for the northern front.
 - **Deep Penetration Raids:** The Fallen no longer battle merely along the northern front lines. Autonomous Shadow rifts manifest thousands of leagues behind the lines—such as the recent rift incursion near **Portus Calda** along the Atropatian coast.
 - **The Secret Concordat at Vallaris:** Convalescing from his ancient wounds, Grannus deciphered esoteric astrological texts indicating that the prophesied Chosen was coming of age. Working in total secrecy with **Devakles, Great Mage of Earth**, they organized the prestigious **Contest of Vallaris** in Himora. Publicly announced as a tournament to recruit elite coalition war-mages, the contest was covertly engineered as a diagnostic sieve to detect the mortal who can wield multiple Gifts without reflux.
-- **The Awakening Journey:** Having reached eighteen years of age, and armed with a custom wind-staff bestowed by Baharam, young **Blade** sets sail from Portus Calda toward Himora to compete in Vallaris, unaware that the eyes of prophecy are fixed upon his path.
+- **The Awakening Journey:** Having reached eighteen years of age, and armed with a custom wind-staff bestowed by Baharam, young **Aren ("Blade")** sets sail from Portus Calda toward Himora to compete in Vallaris, unaware that the eyes of prophecy are fixed upon his path.
 
 ---
 
@@ -221,8 +221,8 @@ Eighteen years of relentless siege warfare have exhausted the material and emoti
 | **EF 450** | The Council of Crowns codifies the Himoran Lapidary Monopoly over the quarrying, cutting, and tuning of all *Lapides*. | **[CANON]** |
 | **EF 640** | The War of the Cleft Stone leads to the establishment of the Demilitarized Lapidary Marches between Himora and Keraunia. | **[PROVISIONAL]** |
 | **YS 0 (The Fall)** | The Meteor tears the sky and strikes northwestern Ardovia, creating the Umbrath Scar. The dormant Prophecy Rune blazes and shatters into seven shards. Grannus rides to the crater rim and barely escapes. | **[CANON]** |
-| **YS 0 (Birth Night)** | Blade is born in Atropatia. Baharam witnesses the miraculous flaring of all seven constellations above the forge in Cineria and swears an oath of secrecy. | **[CANON]** |
-| **YS 4** | The northern defense line buckles. Four-year-old Blade and Baharam relocate to Cineria; Aamir organizes emergency weapons logistics in Portus Calda. | **[CANON]** |
+| **YS 0 (Birth Night)** | Aren is born in Atropatia. Baharam witnesses the miraculous flaring of all seven constellations above the forge in Cineria and swears an oath of secrecy. | **[CANON]** |
+| **YS 4** | The northern defense line buckles. Four-year-old Aren and Baharam relocate to Cineria; Aamir organizes emergency weapons logistics in Portus Calda. | **[CANON]** |
 | **YS 10** | Fall of Fort Caelum; the Fallen establish the Third Dead Zone in northwestern Hesperia. | **[PROVISIONAL]** |
 | **YS 17** | Grannus and Devakles initiate secret plans for the Contest of Vallaris. | **[CANON]** |
-| **YS 18 (Present Day)** | Autonomous Shadow rift incursion near Portus Calda. Baharam presents Blade with the attuned wind-staff. Blade embarks on his journey to Vallaris. | **[CANON]** |
+| **YS 18 (Present Day)** | Autonomous Shadow rift incursion near Portus Calda. Baharam presents Aren with the attuned wind-staff. Aren embarks on his journey to Vallaris. | **[CANON]** |

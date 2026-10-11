@@ -84,13 +84,13 @@ Throughout the centuries preceding the Long War, theological annals recorded por
 
 ---
 
-## 21.8. The Celestial Sign at Blade's Birth
+## 21.8. The Celestial Sign at Aren's Birth
 
-> [!IMPORTANT] **LOCKED CANON: BAHARAM WITNESSED; SIGN DETAILS PROVISIONAL [OQ-14 / WB-019]**
-> On the exact night when the meteor struck the northwest eighteen years ago, a miraculous celestial portent appeared over the Atropatian village of Cineria at the hour of Blade's birth.
+> [!NOTE] **LOCKED CANON: BAHARAM WITNESSED; SIGN CONFIRMED (OPTION A)**
+> On the exact night when the meteor struck the northwest eighteen years ago, a miraculous celestial portent appeared over the Atropatian village of Cineria at the hour of Aren's birth.
 >
 > - **Baharam's Solitary Vigil:** Exhausted from labor, Baharam stood alone in the forge courtyard. Looking upward, he witnessed the **simultaneous flaring of all seven elemental constellations**, illuminating the desert with saturated prismatic fire for seven heartbeats, while a brilliant golden halo ringed the disc of *Selene*.
-> - **The Sacred Secrecy:** Recognizing the timing and recalling the ancient prophecy, Baharam realized that his infant son was the prophesied child. Knowing that public revelation would bring imperial inquisitors, ambitious monarchs seeking a living weapon, and immediate Shadow death-squads to their door, Baharam swore an oath of eternal silence. He concealed the truth from everyone—including Blade himself—raising the boy as a simple blacksmith.
+> - **The Sacred Secrecy:** Recognizing the timing and recalling the ancient prophecy, Baharam realized that his infant son was the prophesied child. Knowing that public revelation would bring imperial inquisitors, ambitious monarchs seeking a living weapon, and immediate Shadow death-squads to their door, Baharam swore an oath of eternal silence. He concealed the truth from everyone—including Aren himself—raising the boy as a simple blacksmith. *(See master character dossier in [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
 
 ---
 

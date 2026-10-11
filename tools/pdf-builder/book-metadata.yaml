@@ -104,10 +104,9 @@ sections:
   - id: "part-09-people"
     title: "Part IX — Places, People and Organizations"
     files:
-      # - "World Bible/09-People-Places/36-Major-Settlements-and-Cities.md"
-      # - "World Bible/09-People-Places/37-Factions-and-Orders.md"
-      # - "World Bible/09-People-Places/38-Important-Historical-Figures.md"
-      # - "World Bible/09-People-Places/39-Dossier-Blade-the-Chosen.md"
+      # - "World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md"
+      # - "World Bible/09-People-Places/33-Factions-and-Organizations.md"
+      - "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md"
 
   # =========================================================================
   # PART X — REFERENCE AND CANON (Master Index Slots)

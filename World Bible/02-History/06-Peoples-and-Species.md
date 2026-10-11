@@ -117,7 +117,7 @@ The relationship between biology, birthplace, and magical affinity is governed b
 - **The Standard Law:** Magic is tied to the **kingdom of birth**. A child born upon Atropatian soil resonates natively with Fire; a child born upon Himoran soil resonates with Earth.
 - **The Mixed-Origin Question [OPEN PLACEHOLDER: OQ-06 / WB-009]:** What occurs when a child is born to parents from two different kingdoms?
   - *Current Working Model:* The territorial birthplace is dominant—the soil and ambient elemental currents of the realm imprint upon the infant's soul at birth. However, individuals of mixed parentage may exhibit subtle, secondary harmonic flexibility, allowing them to tune foreign *Lapides* with slightly less physiological strain.
-- **Blade's Lineage:** Blade was born in the Atropatian village of Cineria to **Baharam** (an Atropatian fire-smith). Blade's mother died in his early childhood (**[CANON]**); her kingdom of origin and lineage remain **[OPEN PLACEHOLDER: OQ-13]**, carrying potential narrative significance for his unprecedented multi-affinity potential.
+- **Aren's Lineage:** **Aren ("Blade")** was born in the Atropatian village of Cineria to **Baharam** (an Atropatian fire-smith) and an **Anemorian mother** who passed away during his early childhood (**[CANON]**). While his birth on Atropatian soil firmly imprints his native Gift as Fire (*Ignis*), his maternal Anemorian heritage grants a natural resonance to the wind-magic of the *Lapis Aeris* staff he wields in his early travels. His ultimate capacity to awaken all Seven Gifts, however, stems solely from the divine covenant of the Maker's Promise (*Foedus Promissum*). *(See [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
 
 ---
 
