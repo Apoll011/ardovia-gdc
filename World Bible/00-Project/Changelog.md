@@ -4,6 +4,24 @@ This document records the version history of the Ardovia World Bible. Each entry
 
 ---
 
+## v0.6 — Section 09 (Atropatia) & Aren Canonical Decisions
+
+**Date:** October 2026
+**Type:** Kingdom file creation and major character resolution
+
+**Summary:** Created `World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md` fulfilling Section 9 (subsections 9.1–9.20). Consolidated all scattered lore on Atropatia, Baharam, and the Chosen from across drafts, overview files, and screenplays. Formally resolved five major open decisions for the Chosen and Atropatia.
+
+**Major Changes:**
+- **Section 09 Created:** Full 20-subsection entry for Atropatia, covering geography, history, the satrapy system, College of Flame-Priests, metallurgy, Damascus steel, the Long War economy, and major cities (Adarpolis, Portus Calda, Cineria, Vallum Rubrum).
+- **Aren Confirmed CANON:** Canonical Atropatian name for the protagonist/Chosen is **Aren** (resolving Q1). Epithet *"Blade"* (*Gladius*) retained in-world from the prophecy verse *"unum gladium vibrans"*.
+- **Mother Anemorian (Deceased) Confirmed CANON:** Aren's deceased mother established as hailing from Anemoria (resolving Q2), providing personal lore grounding for Baharam's acquisition of the *Lapis Aeris* (Wind Stone) socketed into Aren's staff.
+- **Innate Talent Branch Confirmed CANON:** Aren's innate talent within Fire is **Ignis** (raw thermal flame burst casting) (resolving Q3).
+- **Atropatian Response to Chosen Confirmed CANON:** Mixed reaction established (**B + C**): religious pride and vindication from the College of Flame-Priests versus political skepticism and defiance against foreign manipulation from the High Satrap and House of Ardavantes (resolving Q4).
+- **Birth-Night Portent Confirmed CANON:** Visual detail locked as **Option A**: the simultaneous flaring of all seven elemental constellations in prismatic fire for seven heartbeats, with a golden halo around *Selene* (resolving Q5).
+- **PDF Builder Manifest Updated:** `book-metadata.yaml` updated to include `09-Atropatia-Kingdom-of-Fire.md`.
+
+---
+
 ## v0.5 — World Bible Folder Structure Created
 
 **Date:** October 2026
