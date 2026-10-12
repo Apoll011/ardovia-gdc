@@ -1,20 +1,25 @@
-Title: The Kingdoms Of Ardovia
+Title: _**THE KINGDOMS OF ARDOVIA**_
 Credit: Written by Tiago Inês
+Author: Tiago Inês
 Format: Fountain Screenplay
 Draft date: October 2026
 Version: 1.0
 
+===
+
 # PART 1 — OPENING CINEMATIC
+= The creation of Ardovia, the seven Gifts of magic, and the fateful night Grannus discovers the Shadow invasion.
 
 ## SEQ. A — BEFORE THE WORLD
+= Out of primordial dark, the Maker kindles the first light with Prima Lux.
 
-FADE IN:
+> FADE IN:
 
 EXT. THE VOID - BEFORE TIME
 
 BLACK.
 
-Visual direction note: The primordial darkness is a warm black and deep umber tone of neutral primordial emptiness before creation.
+[[VISUAL NOTE: The primordial darkness is a warm black and deep umber tone of neutral primordial emptiness before creation.]]
 
 Silence for three seconds. Then a very low tone, held, with no instrument you can name. Under it, almost inaudible, something like breathing that is not breathing.
 
@@ -28,10 +33,9 @@ there was only the dark.
 The tone holds.
 
 OLD MAN (V.O.)
-(softer)
+(softly)
 And then...
-(Pause...)
-(Deep Voice)
+(beat, dropping into deep resonance)
 _**PRIMA LUX.**_
 
 Nothing, for a beat. Then a single point of warm light appears in the black. It lights nothing around it. It is simply there.
@@ -39,6 +43,9 @@ Nothing, for a beat. Then a single point of warm light appears in the black. It 
 The first note of the seven-note musical motif sounds.
 
 ## SEQ. B — THE MAKING OF PEOPLE
+= The Maker shapes the first mortals from earth and water, breathing life into creation.
+
+.EXT. THE VOID - CONTINUOUS
 
 The point of light does not grow. Instead, around it, the black gains depth: a faint horizon line, fine grains drifting together into ground, a pool of water gathering and catching the light, a slow breath of wind moving mist.
 
@@ -46,7 +53,7 @@ Out of the mist, silhouettes stand up: a handful at first, then a few more, arou
 
 OLD MAN (V.O.)
 The Maker made the first of us from what there was.
-Earth. Water. Then gave then Breath.
+Earth. Water. Then gave them Breath.
 At first, there were only a handful of us.
 
 One silhouette lifts a child onto its shoulders. The child reaches for the light above and the light, for an instant, leans toward the small hand.
@@ -56,6 +63,9 @@ And the Maker looked on his creation...
 and gave it more than life.
 
 ## SEQ. C — THE SEVEN GIFTS
+= The Maker bestows the seven elemental Gifts upon the people through a mysterious cloaked figure.
+
+.EXT. THE VOID - CONTINUOUS
 
 One unified sequence. The same unidentified figure performs all seven. We see hands, forearms and the shape of a back, always in darkness, lit only by the magic itself. The face is never lit. Age and gender are not readable.
 
@@ -104,6 +114,9 @@ The darkness around the figure recedes in a widening ring, *Lux*. Where it passe
 The seven effects—flame, water, stone, wind, cloud, seed and glow—rise together from the figure's hands and ascend like seven small lights. The figure turns away. We never see the face.
 
 ## SEQ. D — THE PASSAGE OF TIME
+= Centuries pass as the sparks seed seven realms across the continent of Ardovia.
+
+.EXT. CONTINENT OF ARDOVIA - CONTINUOUS
 
 The seven lights fall slowly as sparks. They do not die. They land on a darkness that is now, quietly, ground: a hand-painted continent seen from above, in ink-and-wash, alive. Footprints become paths. Paths join into roads. Villages become walled towns. Ports open and tiny ships leave white lines on the sea.
 
@@ -118,8 +131,9 @@ Centuries went by like seasons.
 The motif plays softly on a single instrument, fading toward something warmer: a hearth, a voice close by.
 
 ## SEQ. E — THE OLD MAN AND THE CHILDREN
+= In a quiet village, the storyteller Old Man tends the hearth fire and answers the children's questions.
 
-_Production note: This scene is set after the game's events — the Shadows are destroyed — but this is never revealed to the player._
+[[PRODUCTION NOTE: This scene is set after the game's events — the Shadows are destroyed — but this is never revealed to the player.]]
 
 The glow of the painted map matches into firelight. The camera pulls back from a child's wide, wet eyes. The map was the flames reflected in them.
 
@@ -144,10 +158,11 @@ Wizards. Smiths. Shepherds. And plenty who thought they were none of those.
 
 He sets down the poker.
 
-OLD MAN
+OLD MAN (CONT'D)
 Now. Where was I?
 
 ## SEQ. F — TRANSITION TO THE PALACE
+= The spark carries our gaze across the continent to the palace of Aethelon where Master Grannus studies late into the night.
 
 OLD MAN (V.O.)
 Roads turned into kingdoms. Kingdoms learned to speak to one another. And in the palace of Aethelon, the wisest minds of the realm studied the Gifts and guarded the peace...
@@ -174,6 +189,9 @@ The narration stops mid-breath.
 The music cuts. Three seconds of dead room tone: a ticking pendulum, wind rattling the leaded glass, the dry scratch of vellum. The cinematic has entered the living present.
 
 ## SEQ. G — THE SCOUT'S REPORT AND THE METEOR
+= A dire scout dispatch arrives seconds before a calamitous emerald-black meteor strikes the realm.
+
+.INT. AETHELON - GRANNUS'S STUDY - CONTINUOUS
 
 The air above Grannus's desk ripples. A sealed parchment—a scout's urgent field report—materialises from the ether, hovers a fraction of a second, and drops onto the polished wood.
 
@@ -207,6 +225,7 @@ He drives his palm downward against the polished marble floor.
 The stone floor liquefies into dark, cool depth. Grannus sinks straight into the stone, travelling alone through the bedrock at terrifying speed.
 
 ## SEQ. H — THE SHADOWS
+= Grannus investigates the impact crater, confronting the terrifying swarm of Shadow beasts and an ancient entity.
 
 EXT. IMPACT CRATER - TWILIGHT
 
@@ -244,6 +263,7 @@ For a terrifying second, the blighted ground refuses to answer. The shadow creat
 At the very last instant, the stone yields. Grannus drops through the seam just as dark claws rake the empty air.
 
 ## SEQ. I — THE PROPHECY RUNE
+= Bloodied and battered, Grannus escapes back to the Great Hall where a young mage brings news of the Prophecy Rune.
 
 INT. AETHELON - GREAT HALL - NIGHT
 
@@ -254,9 +274,9 @@ Servants and guards cry out in shock across the chamber.
 The towering double doors bang open. A YOUNG LIGHT-MAGE of the chancery rushes in, pale robes flying, barefoot and gasping for air. He ignores the blood on the floor, his eyes wide with awe and terror.
 
 YOUNG LIGHT-MAGE
-Master Grannus! The Prophecy Rune...
+Master Grannus! The Prophecy Rune--
 
-CUT TO BLACK.
+> CUT TO BLACK.
 
 Every sound cuts dead. Total silence.
 
@@ -264,11 +284,15 @@ After two seconds of absolute quiet, one lone, clear note of the motif sounds.
 
 > SUPER: "Ardovia" <
 
-FADE TO BLACK.
+> FADE TO BLACK.
+
+===
 
 # PART 2 — ACT I: WELCOME TO ARDOVIA
+= Four years into the Shadow War, young Blade trains under his father Baharam before facing a Shadow patrol on the plain.
 
 ## SCENE 1 — PORTUS CALDA STREET — DAY
+= Baharam and young Blade walk the sunlit port streets of Atropatia and meet Aamir with news of the front lines.
 
 > SUPER: "Four years later." <
 
@@ -336,11 +360,12 @@ BAHARAM
 (a small smile)
 Then we'll go the long way.
 
-FADE IN:
+> FADE OUT.
 
 [[GAME: Control passes to the player as Baharam, Blade following. Objective: Go home to Cineria. The home is on the minimap. Tutorial 1: walk, run, interact with NPCs.]]
 
 ## SCENE 2 — THE ROAD TO CINERIA — LATE AFTERNOON
+= Baharam and Blade encounter a Shadow Guard patrol on the scrubland road home.
 
 EXT. THE ROAD TO CINERIA - LATE AFTERNOON
 
@@ -357,6 +382,7 @@ Stay behind me. No magic. Not a word, not a spark. They feel it.
 Once the Shadow Guard is eliminated or bypassed, Baharam and Blade proceed to their homestead.
 
 ## SCENE 3 — BAHARAM'S FORGE — EVENING
+= Baharam works at the hearth forge, remembers Blade's mother, and plans the boy's combat training.
 
 INT. BAHARAM'S FORGE - EVENING
 
@@ -368,9 +394,9 @@ Baharam's eyes pass quietly over the portrait for a long, tender beat before he 
 
 [[GAME: Baharam, as a blacksmith, receives crafting quests for the weapons Aamir requested. Tutorial 3: craft, dismantle, loot, sell, discard and analyse items.]]
 
-If the player finishes all quests early:
+[[BRANCH A: If the player finishes all quests early]]
 
-INT. FORGE - EVENING
+.INT. BAHARAM'S FORGE - LATER THAT EVENING
 
 Blade wanders into the workshop, rubbing sleep from his eyes.
 
@@ -393,9 +419,9 @@ BAHARAM
 (smiling)
 Let's put you to bed first.
 
-If the player finishes late (Blade is already asleep):
+[[BRANCH B: If the player finishes late (Blade is already asleep)]]
 
-INT. KITCHEN - MORNING
+INT. BAHARAM'S HOUSE - KITCHEN - MORNING
 
 Baharam pours freshly brewed coffee. Blade stumbles in, hair dishevelled.
 
@@ -426,6 +452,7 @@ Camera pushes in on Baharam's coat.
 CUT TO:
 
 ## SCENE 4 — THE YARD, YEARS LATER — DAY
+= Fourteen years later, an eighteen-year-old Blade bests his father in a sparring duel.
 
 > SUPER: "Fourteen years later." <
 
@@ -444,7 +471,7 @@ Sure you did.
 
 Blade extends a hand to his father.
 
-BLADE
+BLADE (CONT'D)
 Do you need help up?
 
 Baharam clasps his hand and pulls himself up.
@@ -455,9 +482,10 @@ You're ready. Tomorrow, we hunt wyverns.
 BLADE
 A wyvern hunt? That's going to be fun.
 
-FADE TO BLACK.
+> FADE TO BLACK.
 
 ## SCENE 5 — THE PLAIN BEFORE THE HILL — DUSK
+= Baharam gifts Blade an Anemorian wind staff and teaches him Spatium, Vox, and cantrips.
 
 EXT. PLAIN IN FRONT OF THE HILL NEAR PORTUS CALDA - DUSK
 
@@ -492,7 +520,7 @@ A staff is only wood. What matters is what's seated in it. This is an Anemorian 
 
 He holds the staff out to Blade. Blade takes it in his hands.
 
-BAHARAM
+BAHARAM (CONT'D)
 Fusing a stone is a bargain with your own strength. While it's yours, a tenth of what you have is locked inside it. Hold the staff. Breathe. Let it warm to your blood.
 
 [[GAME: The fusion ritual (about 30 s of calm). The Crucible shows a dimmed 10% arc locked. The Grimoire is introduced: the world pauses, drafting, the Quick-Wheel with its slots.]]
@@ -505,12 +533,12 @@ Good.
 
 Baharam looks closely at Blade.
 
-BAHARAM
+BAHARAM (CONT'D)
 You were born with the Gift of Fire—our homeland's flame. Show me your cantrip.
 
 Baharam drops a pinch of dry tinder onto a flat rock.
 
-BAHARAM
+BAHARAM (CONT'D)
 Any mage can light a candle. Warm it.
 
 Blade extends two fingers toward the dry moss. He focuses his breath.
@@ -527,7 +555,7 @@ Clean. Good heat. But on this hill, against wyverns on high perches, fire alone 
 
 [[GAME: Blade is now under the player's control. Baharam sits in the tall grass near the foot of the hill.]]
 
-BAHARAM
+BAHARAM (CONT'D)
 Mark where you are first. Then go.
 
 [[GAME: Blade learns Spatium: place a Return Mark (*Signa locum*). The game displays a "new word learned" prompt.]]
@@ -558,13 +586,17 @@ Then climb. I'll guide you from down here.
 
 Blade begins ascending the rocky slope.
 
-[[Production note: The "respect for nature" principle relates to the delicate equilibrium between the caster's body and the environment during mana transaction. Concept to be refined in the World Bible.]]
+[[PRODUCTION NOTE: The "respect for nature" principle relates to the delicate equilibrium between the caster's body and the environment during mana transaction. Concept to be refined in the World Bible.]]
 
 BAHARAM (V.O.)
 It is important to understand how magic works in Ardovia. There are seven Gifts: Fire, Water, Earth, Air, Weather, Nature and Light. Each belongs to one of the seven lands, and you cast the Gift of the land you were born in.
 
+Blade scrambles over a ridge, the wind tugging at his cloak. The blue stone pulses warm against his palm.
+
 BAHARAM (V.O.)
 A stone from another land can lend you its Gift. That's what you hold. It is weaker than a Gift you were born with, and it costs more. Stones wear down over time. Use it as you would spend your own coin.
+
+Ahead, high on the jagged crags, the roosting wyverns screech, wings beating the dusk air. Blade tightens his grip on the staff.
 
 BAHARAM (V.O.)
 Air commands motion, voice and distance. It doesn't cut, my son. It throws. Let the world do the cutting.
@@ -574,6 +606,7 @@ Air commands motion, voice and distance. It doesn't cut, my son. It throws. Let 
 CUT TO:
 
 ## SCENE 6 — THE HILL — NIGHTFALL
+= Blade defeats the wyverns, but a Shadow portal opens with a deadly Basilisk patrol.
 
 EXT. THE HILL AROUND PORTUS CALDA - NIGHT
 
@@ -584,7 +617,7 @@ Very impressive, my son.
 
 BLADE
 (grinning)
-You're welcome. I—
+You're welcome. I--
 
 A subterranean groan tears through the bedrock—a deep, jarring sonic crack.
 
@@ -605,6 +638,8 @@ Dad.
 BAHARAM (V.O.)
 (low, urgent)
 Do you see the Basilisk? Don't look at its eyes. Stay where you are. Do not come down.
+
+Blade freezes, his hand trembling around the humming staff.
 
 BAHARAM (V.O.)
 And stop casting! Everything you do, they feel.
@@ -675,6 +710,7 @@ BAHARAM
 Nothing. A father's memory.
 
 ## SCENE 7 — CINERIA — THE NEXT DAY
+= Aamir brings news of the Grand Guild contest at Vallaris; Blade decides to seek Master Grannus's mentorship.
 
 INT. BAHARAM'S HOUSE - MORNING
 
@@ -728,11 +764,15 @@ I'll ride with him down to the docks myself.
 
 Blade takes the staff. Baharam pulls his son into a fierce, wordless embrace.
 
-FADE OUT.
+> FADE OUT.
+
+===
 
 # PART 3 — ACT II: WELCOME TO VALLARIS
+= Blade journeys north to the icy fjords of Vallaris and enters the Grand Guild apprenticeship trials.
 
 ## SCENE 8 — DOCK OF PORTUS CALDA — DAY
+= Blade buys passage aboard Håkon's ship sailing for the northern kingdom of Vallaris.
 
 > SUPER: "Three days later." <
 
@@ -813,10 +853,14 @@ CUT TO:
 [[GAME: Mission: Help Håkon load cargo crates and barrels onto the ship.]]
 
 ## SCENE 9 — VOYAGE TO VALLARIS
+= Blade endures the perilous sea voyage north across treacherous waters.
+
+EXT. CARGO COG - AT SEA - DAY
 
 [[GAME: The sea voyage to Vallaris. Author to write this scene.]]
 
 ## SCENE 10 — DOCK OF VALLARIS — DAWN
+= Arriving in frozen Vallaris, Håkon directs Blade through the winding streets to the Grand Guild.
 
 EXT. VALLARIS DOCK - DAWN
 
@@ -831,7 +875,7 @@ Hey, Håkon.
 
 Håkon glances up from his task.
 
-BLADE
+BLADE (CONT'D)
 Need another hand before I go?
 
 HÅKON
@@ -867,8 +911,9 @@ Thanks, Håkon. Fair winds.
 [[GAME: The player navigates through Vallaris following Håkon's directions, guided by waypoint markers on the map.]]
 
 ## SCENE 11 — THE GUILD OF VALLARIS — DAY
+= Blade enters the massive Guild hall and collides with Aiara, a spirited archer from the eastern forests.
 
-EXT./INT. GUILD OF VALLARIS - DAY
+INT./EXT. GUILD OF VALLARIS - DAY
 
 Blade's snow-dusted boots step firmly across the massive granite threshold.
 
@@ -904,6 +949,7 @@ Was about to ask you the same thing.
 They scan the hall. At the far dais under the Guild heraldry, a massive queue snakes before a heavy timber desk. Behind it sits MIA, a tired registrar with ink-stained cuffs.
 
 ## SCENE 12 — THE REGISTRATION DESK — DAY
+= Registrar Mia inspects Blade's dual magical aptitude and issues his contestant token.
 
 INT. GUILD HALL - REGISTRATION DESK - CONTINUOUS
 
@@ -934,10 +980,11 @@ Many walk through these doors carrying stones from foreign realms. The contest p
 
 She stamps a carved wooden contestant token and pushes it across.
 
-MIA
+MIA (CONT'D)
 Next.
 
 ## SCENE 13 — THE GREAT HALL OF THE GUILD — LATER
+= Great Mage Grannus addresses the gathered aspirants and announces the seven trials.
 
 INT. THE GREAT HALL OF THE GUILD - DAY
 
@@ -958,18 +1005,22 @@ Welcome to Vallaris. Seven kingdoms. Seven Gifts. I will select seven apprentice
 
 His gaze sweeps deliberately across the assembled ranks, pausing on no single face.
 
-GRANNUS
+GRANNUS (CONT'D)
 Rest. You will have need of your strength.
 
-FADE OUT.
+> FADE OUT.
 
 [[END OF WRITTEN STORY. The author continues from this point — contest scenes through final events.]]
 
+===
+
 # PART 4 — ENDING CINEMATIC
+= The post-war epilogue: the Old Man returns to the void and the cycle of creation begins anew.
 
 ## SEQ. 1 — RETURN TO THE HEARTH
+= In the quiet aftermath of the war, the Old Man completes his tale and prepares to depart.
 
-[[Production note: Plays after the game's final events and the credits-free epilogue. Set after the destruction of the Shadows.]]
+[[PRODUCTION NOTE: Plays after the game's final events and the credits-free epilogue. Set after the destruction of the Shadows.]]
 
 The game's last image fades to black.
 
@@ -1027,6 +1078,7 @@ He sets the poker down on the hearth.
 He reaches to the wooden table, picks up the plain leather cord, and ties it securely around his left wrist.
 
 ## SEQ. 2 — THE WALK
+= The Old Man steps out into the night as reality dissolves away behind his footsteps.
 
 EXT. A HILLSIDE ABOVE THE VILLAGE - NIGHT
 
@@ -1040,7 +1092,7 @@ The village sounds fade away: the crackle of the hearth, the soft murmur of the 
 
 As he ascends, the landscape begins to alter.
 
-Visual direction note: The surrounding void transforms into warm black and deep umber tones, distinct from the cold grey blight of a Dead Zone.
+[[VISUAL NOTE: The surrounding void transforms into warm black and deep umber tones, distinct from the cold grey blight of a Dead Zone.]]
 
 The stars blink out one by one. The tall grass thins, dissolving into ground that becomes completely smooth, pale, and featureless. The rolling hills melt into a flat horizon. The wind falls completely still.
 
@@ -1049,6 +1101,7 @@ The faint amber light of the village shrinks to a solitary pinpoint in the dista
 The seven-note motif returns, note by slow note, one tone for each star that disappears from the sky.
 
 ## SEQ. 3 — THE DARK
+= Standing in the boundless timeless void, the Old Man speaks the ancient words once more.
 
 EXT. THE VOID - TIMELESS
 
@@ -1069,13 +1122,16 @@ He opens his palm.
 
 A single point of warm golden light forms in his palm, casting light upon nothing around it, exactly as in the dawn of time.
 
-OLD MAN
+OLD MAN (CONT'D)
 (softly)
 And then... something stirred in it.
 
 The first note of the motif chimes, clear and pure.
 
 ## SEQ. 4 — THE HANDS
+= The Maker's hands summon the seven elemental manifestations in eternal harmony.
+
+.EXT. THE VOID - CONTINUOUS
 
 The camera glides behind his shoulder, recreating the opening cinematic's framing: a figure from behind, hands and forearms illuminated solely by what they bring forth.
 
@@ -1092,6 +1148,9 @@ The full seven-note musical motif swells without pause or interruption, rich and
 The seven lights hover in ascending brilliance. His face remains unseen. He is the figure in the dark.
 
 ## SEQ. 5 — THE TITLE
+= The lights fade until only the seed of creation remains, closing into eternity.
+
+.EXT. THE VOID - CONTINUOUS
 
 The seven lights drift apart one by one into the vast warmth of the void, fading gently until only the single point of light remains within his palm.
 
@@ -1103,4 +1162,4 @@ One final note holds in the silence, then gently fades.
 
 > SUPER: "The Kingdoms of Ardovia" <
 
-FADE TO BLACK.
+> FADE TO BLACK.

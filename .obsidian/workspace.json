@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "faf992a61c78e37f",
+        "id": "5bdff5392bf501b1",
         "type": "tabs",
         "children": [
           {
-            "id": "93e386feb83cfbb4",
+            "id": "6062de10724bbba0",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "The_Kingdoms_Of_Ardovia_v1.fountain"
             }
           }
         ]
@@ -51,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Cinis",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -171,6 +178,16 @@
               "state": {},
               "icon": "git-pull-request",
               "title": "Source Control"
+            }
+          },
+          {
+            "id": "e97e786d3ae4c4e8",
+            "type": "leaf",
+            "state": {
+              "type": "antigravity-hub-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Antigravity hub"
             }
           }
         ],
@@ -190,17 +207,20 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "antigravity:Antigravity": false
     }
   },
-  "active": "93e386feb83cfbb4",
+  "active": "ffbe667fcfabd824",
   "lastOpenFiles": [
+    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
+    "World Bible/00-Project/Open-Questions.md",
+    "screenplay/Ardovia_Screenplay_Rewrite_v0.md",
     "Index.md",
     "World Bible/00-Index.md",
     "World Bible.base",
     "Ardovia.base",
     "Ardovia_World_Bible.pdf",
-    "screenplay/Ardovia_Screenplay_Rewrite_v0.md",
     "Untitled.base",
     "Untitled.canvas",
     "2026-10-12.md",
