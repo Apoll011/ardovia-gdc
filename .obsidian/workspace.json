@@ -11,10 +11,12 @@
             "id": "189da6b7db91cdfa",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "The_Kingdoms_of_Ardovia_Screenplay"
             }
           }
         ]
@@ -95,6 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +116,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -194,7 +199,7 @@
       "antigravity:Antigravity": false
     }
   },
-  "active": "6ac09e1eee804017",
+  "active": "189da6b7db91cdfa",
   "lastOpenFiles": [
     "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "docs/screenplay-cli.md",

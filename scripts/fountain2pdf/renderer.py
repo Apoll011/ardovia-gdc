@@ -12,6 +12,39 @@ from .parser import (
     TitlePage, Section, Slug, Action, Dialog, Transition, PageBreak
 )
 
+import re as _re
+
+# ---------------------------------------------------------------------------
+# Load cover background from book-style.css (single source of truth)
+# ---------------------------------------------------------------------------
+
+def _load_cover_bg_from_book_style() -> str:
+    """
+    Read the .cover-page::before background value directly from
+    configs/book-style.css so both the world-bible and screenplay
+    covers stay in sync automatically.
+    Returns the full 'background: url(...) ...' declaration string,
+    or an empty string if the file is not found.
+    """
+    pkg_dir = os.path.dirname(__file__)
+    css_path = os.path.normpath(os.path.join(pkg_dir, "..", "..", "configs", "book-style.css"))
+    if not os.path.isfile(css_path):
+        return ""
+    with open(css_path, encoding="utf-8") as fh:
+        css = fh.read()
+    # Extract the ::before block
+    m = _re.search(r'\.cover-page::before\s*\{([^}]*)\}', css, _re.DOTALL)
+    if not m:
+        return ""
+    block = m.group(1)
+    # Pull out just the background property value (url(...) + radial-gradient)
+    bg_m = _re.search(r'background:\s*(.*?);', block, _re.DOTALL)
+    if not bg_m:
+        return ""
+    return bg_m.group(1).strip()
+
+_COVER_BG_CSS = _load_cover_bg_from_book_style()
+
 # ---------------------------------------------------------------------------
 # SVG assets (inlined — no external dependencies)
 # ---------------------------------------------------------------------------
@@ -259,23 +292,23 @@ html, body {{
 .cover-page {{
     page: cover;
     page-break-after: always;
-    box-sizing: border-box;
+    break-after: page;
     position: relative;
-    width: 100%;
     height: 297mm;
     margin: 0;
     padding: 11mm;
     overflow: hidden;
     color: #f4efe3;
-    /* Background applied directly (not via ::before) so WeasyPrint renders it
-       full-bleed across the entire element box including padding — ::before with
-       inset:0 can be clipped to the content area in WeasyPrint. */
-    background:
-        url("{_SVG_COVER_BG}") center / 100% 100% no-repeat,
-        radial-gradient(ellipse 85% 60% at 50% 42%, #1d2736 0%, #0f1520 55%, #080b11 100%);
-    background-color: #080b11;
-    -weasy-background-clip: border-box;
-    background-clip: border-box;
+    background: #080b11;
+}}
+
+/* art layer — copied from book-style.css ::before (single source of truth) */
+.cover-page::before {{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: {_COVER_BG_CSS if _COVER_BG_CSS else
+        'radial-gradient(ellipse 85% 60% at 50% 42%, #1d2736 0%, #0f1520 55%, #080b11 100%)'};
 }}
 
 .cover-outer {{
