@@ -1,32 +1,16 @@
 #!/usr/bin/env python3
 """
-Ardovia Book & World Bible PDF Builder Pipeline  (v2 — "Seven Gifts" design)
+Ardovia Book & World Bible PDF Builder Pipeline (v2.1 — Seven Gifts design)
 
 Pipeline steps:
-1. Reads book-metadata.yaml.
+1. Reads configs/book-metadata.yaml.
 2. Collects Markdown files in specified canonical order.
 3. Resolves internal references, file links, and image asset paths.
 4. Generates a Table of Contents.
-5. Inserts a full-page PART DIVIDER before every section (new in v2).
+5. Inserts a full-page PART DIVIDER before every section.
 6. Converts Markdown to HTML using Pandoc.
-7. Injects the book's CSS styling and the v2 cover page.
-8. Renders the styled pages into PDF via Headless Chrome.
-
-Optional keys in book-metadata.yaml (all backwards compatible):
-
-  sections:
-    - title: "Part III — The Seven Kingdoms"   # split on " — " into eyebrow + name
-      id: part-3
-      epigraph: "Seven realms, seven Gifts, one Covenant."   # shown on the divider
-      accent: fire        # fire|earth|water|air|weather|nature|spirit -> tints this
-                          # section's chapter rules and bullets (CSS class k-<accent>)
-      divider: true       # set false to skip the divider page for one section
-      files: [...]
-
-  Per-file accent is also supported: use a mapping instead of a plain path:
-      files:
-        - path: kingdoms/atropatia.md
-          accent: fire
+7. Injects the book's CSS styling (configs/book-style.css) and the v2 cover page.
+8. Renders the styled pages into PDF via Headless Chrome to dist/Ardovia_World_Bible.pdf.
 """
 
 import os
@@ -73,7 +57,7 @@ def generate_cover_html(meta):
     title = meta.get('title', 'The Kingdoms of Ardovia')
     subtitle = meta.get('subtitle', 'World Bible')
     author = meta.get('author', 'World Architecture & Narrative Team')
-    version = meta.get('version', 'v0.5')
+    version = meta.get('version', 'v0.7')
     date = meta.get('date', 'October 2026')
     desc = meta.get('description', 'The Official Setting Guide, Cosmology, Chronology, and Peoples of the Seven Realms.')
     supertitle = meta.get('supertitle', 'Chronicles of the Realm')
@@ -135,15 +119,31 @@ def normalise_file_entry(entry):
     return entry, None
 
 
+def find_default_config():
+    candidates = [
+        Path('configs/book-metadata.yaml'),
+        Path('config/book-metadata.yaml'),
+        Path('tools/pdf-builder/book-metadata.yaml')
+    ]
+    for c in candidates:
+        if c.is_file():
+            return str(c)
+    return 'configs/book-metadata.yaml'
+
+
 def build_pdf(config_path, output_pdf, debug_html=False):
     root_dir = Path(os.getcwd())
     config_file = Path(config_path)
 
     if not config_file.is_file():
-        print(f"Error: Config file not found at {config_path}", file=sys.stderr)
-        sys.exit(1)
+        # Try relative to repo root
+        if (root_dir / config_path).is_file():
+            config_file = root_dir / config_path
+        else:
+            print(f"Error: Config file not found at {config_path}", file=sys.stderr)
+            sys.exit(1)
 
-    print(f"[*] Reading book metadata from {config_path}...")
+    print(f"[*] Reading book metadata from {config_file}...")
     with open(config_file, 'r', encoding='utf-8') as f:
         meta = yaml.safe_load(f)
 
@@ -165,10 +165,6 @@ def build_pdf(config_path, output_pdf, debug_html=False):
 
         toc_entries.append({'title': sec_title, 'id': sec_id, 'is_header': True})
 
-        # Full-page divider before the section (new in v2).
-        # We prepend a zero-height .chapter-break div so Chrome always
-        # starts a fresh page, then the .part-title element handles its
-        # own page-named CSS rule from there.
         if want_divider:
             collected_md.append(
                 '\n\n<div class="chapter-break" aria-hidden="true"></div>\n\n'
@@ -194,9 +190,6 @@ def build_pdf(config_path, output_pdf, debug_html=False):
 
             processed_content = resolve_markdown_links(content, root_dir)
 
-            # Zero-height anchor: the v2 CSS already starts every <h1> on a new
-            # page, so we must NOT emit a ".section-break" block here (it would
-            # create a blank page before each chapter).
             anchor = f'<span id="{doc_anchor}"></span>'
             chapter_break = ''
             if file_idx > 0 or not want_divider:
@@ -214,9 +207,17 @@ def build_pdf(config_path, output_pdf, debug_html=False):
 
     # Step: Markdown -> HTML via Pandoc
     print("[*] Converting Markdown to HTML via Pandoc...")
-    css_path = config_file.parent / 'book-style.css'
-    if not css_path.is_file():
-        css_path = root_dir / 'tools' / 'pdf-builder' / 'book-style.css'
+    css_candidates = [
+        config_file.parent / 'book-style.css',
+        root_dir / 'configs' / 'book-style.css',
+        root_dir / 'config' / 'book-style.css',
+        root_dir / 'tools' / 'pdf-builder' / 'book-style.css'
+    ]
+    css_path = None
+    for cand in css_candidates:
+        if cand.is_file():
+            css_path = cand
+            break
 
     pandoc_cmd = [
         'pandoc',
@@ -233,7 +234,7 @@ def build_pdf(config_path, output_pdf, debug_html=False):
 
     body_html = proc.stdout
 
-    # Step: Table of Contents (v2 classes: .toc-header for Part lines)
+    # Step: Table of Contents
     print("[*] Generating Table of Contents...")
     toc_html = "<div class=\"toc\">\n"
     toc_html += f"<div class=\"toc-title\">{html.escape(meta.get('toc_title', 'Table of Contents'))}</div>\n"
@@ -250,7 +251,7 @@ def build_pdf(config_path, output_pdf, debug_html=False):
     # Step: assemble standalone HTML
     cover_html = generate_cover_html(meta)
     css_content = ""
-    if css_path.is_file():
+    if css_path and css_path.is_file():
         with open(css_path, 'r', encoding='utf-8') as f:
             css_content = f.read()
 
@@ -273,13 +274,16 @@ def build_pdf(config_path, output_pdf, debug_html=False):
 </html>
 """
 
-    temp_html_path = root_dir / 'tools' / 'pdf-builder' / 'assembled_book.html'
+    out_pdf_path = Path(output_pdf)
+    if not out_pdf_path.is_absolute():
+        out_pdf_path = root_dir / out_pdf_path
+    out_pdf_path.parent.mkdir(parents=True, exist_ok=True)
+
+    temp_html_path = out_pdf_path.parent / '.assembled_book.html'
     with open(temp_html_path, 'w', encoding='utf-8') as f:
         f.write(full_html)
     print(f"[+] Assembled HTML output written to {temp_html_path}")
 
-    # Step: render to PDF
-    out_pdf_path = Path(output_pdf)
     print(f"[*] Rendering PDF to {out_pdf_path} using Headless Engine...")
 
     chrome_cmd = [
@@ -310,9 +314,10 @@ def build_pdf(config_path, output_pdf, debug_html=False):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description="Ardovia PDF Publication Builder")
-    parser.add_argument('--config', default='tools/pdf-builder/book-metadata.yaml', help="Path to book-metadata.yaml")
-    parser.add_argument('--output', default='Ardovia_World_Bible_v0.5.pdf', help="Target output PDF filename")
+    default_cfg = find_default_config()
+    parser = argparse.ArgumentParser(description="Ardovia World Bible PDF Builder")
+    parser.add_argument('--config', default=default_cfg, help="Path to book-metadata.yaml")
+    parser.add_argument('--output', default='dist/Ardovia_World_Bible.pdf', help="Target output PDF filename (default: dist/Ardovia_World_Bible.pdf)")
     parser.add_argument('--keep-html', action='store_true', help="Keep intermediate HTML file for debugging")
     args = parser.parse_args()
 

@@ -1,0 +1,22 @@
+{
+  "print_profile": "a4",
+  "font_family": "CourierPrime",
+  "print_title_page": true,
+  "print_sections": false,
+  "print_synopsis": false,
+  "print_notes": false,
+  "print_headers": true,
+  "print_actions": true,
+  "print_dialogues": true,
+  "split_dialogue": true,
+  "use_dual_dialogue": true,
+  "double_space_between_scenes": false,
+  "each_scene_on_new_page": false,
+  "scenes_numbers": "both",
+  "scene_continuation_bottom": false,
+  "scene_continuation_top": false,
+  "merge_empty_lines": true,
+  "text_more": "(MORE)",
+  "text_contd": "(CONT'D)",
+  "text_scene_continued": "CONTINUED"
+}

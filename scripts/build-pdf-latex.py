@@ -3,7 +3,7 @@
 Ardovia Pandoc + LaTeX PDF Builder (Alternative Engine)
 
 Usage:
-    ./build-pdf-latex.py --output Ardovia_World_Bible_LaTeX.pdf
+    ./scripts/build-pdf-latex.py --output dist/Ardovia_World_Bible_LaTeX.pdf
 Requires pdflatex or xelatex installed on the system.
 """
 
@@ -19,8 +19,11 @@ def build_latex_pdf(config_path, output_pdf):
     config_file = Path(config_path)
 
     if not config_file.is_file():
-        print(f"Error: Config file not found at {config_path}", file=sys.stderr)
-        sys.exit(1)
+        if (root_dir / config_path).is_file():
+            config_file = root_dir / config_path
+        else:
+            print(f"Error: Config file not found at {config_path}", file=sys.stderr)
+            sys.exit(1)
 
     with open(config_file, 'r', encoding='utf-8') as f:
         meta = yaml.safe_load(f)
@@ -40,10 +43,15 @@ def build_latex_pdf(config_path, output_pdf):
 
     print(f"[*] Building LaTeX PDF with {len(collected_files)} files...")
     
+    out_pdf_path = Path(output_pdf)
+    if not out_pdf_path.is_absolute():
+        out_pdf_path = root_dir / out_pdf_path
+    out_pdf_path.parent.mkdir(parents=True, exist_ok=True)
+
     pandoc_cmd = [
         'pandoc',
         *collected_files,
-        '-o', output_pdf,
+        '-o', str(out_pdf_path),
         '--toc',
         '--toc-depth=2',
         '--number-sections',
@@ -59,14 +67,14 @@ def build_latex_pdf(config_path, output_pdf):
     res = subprocess.run(pandoc_cmd, capture_output=True, text=True)
     if res.returncode != 0:
         print(f"[!] LaTeX build failed: {res.stderr}", file=sys.stderr)
-        print("[*] Note: If xelatex/pdflatex is not installed on this system, use the primary HTML/Chrome pipeline: ./tools/pdf-builder/build-pdf.py")
+        print("[*] Note: If xelatex/pdflatex is not installed on this system, use the primary HTML/Chrome pipeline: ./scripts/build-pdf.py")
         sys.exit(res.returncode)
 
-    print(f"[SUCCESS] LaTeX PDF generated: {output_pdf}")
+    print(f"[SUCCESS] LaTeX PDF generated: {out_pdf_path}")
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description="Pandoc + LaTeX Builder")
-    parser.add_argument('--config', default='tools/pdf-builder/book-metadata.yaml')
-    parser.add_argument('--output', default='Ardovia_World_Bible_LaTeX.pdf')
+    parser.add_argument('--config', default='configs/book-metadata.yaml')
+    parser.add_argument('--output', default='dist/Ardovia_World_Bible_LaTeX.pdf')
     args = parser.parse_args()
     build_latex_pdf(args.config, args.output)

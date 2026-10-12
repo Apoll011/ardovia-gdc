@@ -1,0 +1,207 @@
+#!/usr/bin/env node
+
+/**
+ * Screenplay CLI - Professional Fountain-to-PDF compiler for Ardovia
+ * Supports:
+ *   screenplay build <file.fountain.md> [--output <dest.pdf>] [--paper <a4|letter>]
+ *   screenplay watch <file.fountain.md> [--output <dest.pdf>] [--paper <a4|letter>]
+ *   screenplay --help
+ */
+
+const fs = require('fs');
+const path = require('path');
+const { spawnSync } = require('child_process');
+
+function showHelp() {
+  console.log(`
+Screenplay CLI - Fountain to Screenplay PDF Converter
+
+USAGE:
+  screenplay build <input-file> [options]
+  screenplay watch <input-file> [options]
+  screenplay --help
+
+COMMANDS:
+  build <file>    Compile a .fountain or .fountain.md screenplay into a PDF.
+  watch <file>    Watch the screenplay file and recompile automatically on save.
+
+OPTIONS:
+  -o, --output <path>    Specify output PDF path.
+                         Default: dist/<input-basename>.pdf
+  -p, --paper <size>     Specify page size: 'a4' or 'letter' (or 'usletter').
+                         Default: from configs/screenplay.json or 'a4'.
+  -c, --config <path>    Path to config JSON.
+                         Default: configs/screenplay.json (if present).
+  -h, --help             Display this help message.
+
+EXAMPLES:
+  screenplay build screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md
+  screenplay build screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md --output dist/The_Kingdoms_of_Ardovia_Screenplay.pdf
+  screenplay build opening.fountain.md --paper a4
+  screenplay watch screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md
+`);
+}
+
+function parseArgs(args) {
+  const result = {
+    command: null,
+    file: null,
+    output: null,
+    paper: null,
+    config: null,
+    help: false
+  };
+
+  for (let i = 0; i < args.length; i++) {
+    const arg = args[i];
+    if (arg === '--help' || arg === '-h') {
+      result.help = true;
+    } else if (arg === '--output' || arg === '-o') {
+      result.output = args[++i];
+    } else if (arg === '--paper' || arg === '-p') {
+      result.paper = args[++i];
+    } else if (arg === '--config' || arg === '-c') {
+      result.config = args[++i];
+    } else if (!result.command && (arg === 'build' || arg === 'watch')) {
+      result.command = arg;
+    } else if (!result.file && !arg.startsWith('-')) {
+      result.file = arg;
+    }
+  }
+
+  return result;
+}
+
+function resolveConfig(customConfigPath) {
+  if (customConfigPath) {
+    const resolved = path.resolve(customConfigPath);
+    if (!fs.existsSync(resolved)) {
+      console.error(`[Error] Specified config file not found: ${customConfigPath}`);
+      process.exit(1);
+    }
+    return resolved;
+  }
+
+  const candidates = [
+    path.resolve(process.cwd(), 'configs', 'screenplay.json'),
+    path.resolve(__dirname, '..', 'configs', 'screenplay.json'),
+    path.resolve(process.cwd(), 'config', 'screenplay.json'),
+    path.resolve(__dirname, '..', 'config', 'screenplay.json')
+  ];
+
+  for (const c of candidates) {
+    if (fs.existsSync(c)) {
+      return c;
+    }
+  }
+
+  return null;
+}
+
+function runAfterwriting(sourceFile, outputFile, configPath, paperSize) {
+  if (!fs.existsSync(sourceFile)) {
+    console.error(`[Error] Input file not found: ${sourceFile}`);
+    process.exit(1);
+  }
+
+  const outDir = path.dirname(path.resolve(outputFile));
+  if (!fs.existsSync(outDir)) {
+    fs.mkdirSync(outDir, { recursive: true });
+  }
+
+  let bin = 'afterwriting';
+  let prefixArgs = [];
+
+  const checkBin = spawnSync('which', ['afterwriting'], { stdio: 'ignore' });
+  if (checkBin.status !== 0) {
+    bin = 'npx';
+    prefixArgs = ['--yes', 'afterwriting'];
+  }
+
+  const cliArgs = [...prefixArgs, '--source', sourceFile, '--pdf', outputFile, '--overwrite'];
+
+  if (configPath) {
+    cliArgs.push('--config', configPath);
+  }
+
+  if (paperSize) {
+    const normPaper = paperSize.toLowerCase() === 'letter' ? 'usletter' : paperSize.toLowerCase();
+    cliArgs.push('--setting', `print_profile=${normPaper}`);
+  }
+
+  console.log(`[Screenplay] Compiling: ${sourceFile}`);
+  console.log(`[Screenplay] Output:    ${outputFile}`);
+
+  const res = spawnSync(bin, cliArgs, { stdio: 'inherit' });
+
+  if (res.status !== 0) {
+    console.error(`[Error] Screenplay generation failed with exit code ${res.status}`);
+    return false;
+  }
+
+  if (fs.existsSync(outputFile)) {
+    const stats = fs.statSync(outputFile);
+    console.log(`[Success] Screenplay PDF generated: ${outputFile} (${(stats.size / 1024).toFixed(1)} KB)`);
+    return true;
+  } else {
+    console.error(`[Error] Expected output file was not created: ${outputFile}`);
+    return false;
+  }
+}
+
+function main() {
+  const args = process.argv.slice(2);
+  const parsed = parseArgs(args);
+
+  if (parsed.help || args.length === 0) {
+    showHelp();
+    process.exit(0);
+  }
+
+  if (!parsed.command) {
+    if (parsed.file) {
+      parsed.command = 'build';
+    } else {
+      showHelp();
+      process.exit(1);
+    }
+  }
+
+  if (!parsed.file) {
+    console.error('[Error] Missing required input screenplay file.');
+    showHelp();
+    process.exit(1);
+  }
+
+  const resolvedSource = path.resolve(parsed.file);
+  const configPath = resolveConfig(parsed.config);
+
+  let defaultOutput;
+  const parsedPath = path.parse(parsed.file);
+  let baseName = parsedPath.name;
+  if (baseName.endsWith('.fountain')) {
+    baseName = baseName.slice(0, -'.fountain'.length);
+  }
+  defaultOutput = path.join(process.cwd(), 'dist', `${baseName}.pdf`);
+
+  const outputFile = parsed.output ? path.resolve(parsed.output) : defaultOutput;
+
+  if (parsed.command === 'build') {
+    const ok = runAfterwriting(resolvedSource, outputFile, configPath, parsed.paper);
+    process.exit(ok ? 0 : 1);
+  } else if (parsed.command === 'watch') {
+    console.log(`[Screenplay] Watching ${resolvedSource} for changes... (Press Ctrl+C to stop)`);
+    runAfterwriting(resolvedSource, outputFile, configPath, parsed.paper);
+
+    let debounceTimer = null;
+    fs.watch(resolvedSource, (eventType) => {
+      if (debounceTimer) clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(() => {
+        console.log(`\n[Screenplay] Detected change in ${parsed.file}. Rebuilding...`);
+        runAfterwriting(resolvedSource, outputFile, configPath, parsed.paper);
+      }, 300);
+    });
+  }
+}
+
+main();
