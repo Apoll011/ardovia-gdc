@@ -2,6 +2,22 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v0.9 — Canonization of the First Word (Prima Lux)
+
+**Date:** October 2026
+**Type:** Cosmogony canonization and scriptural opening establishment
+
+**Summary:**
+- Codified **«Prima Lux»** (*First Light*) as the canonical First Word (*Verbum Primum*) spoken by the Maker (*Auctor*) into the Primordial Darkness (*Tenebrae Primordiales*).
+- Integrated *«Prima Lux»* as the opening sentence of the World Bible in `01-Foundations/01-Introduction-to-Ardovia.md` (§1.1).
+- Harmonized cosmology, history, and religious doctrine across:
+  - `01-Foundations/02-Cosmology-and-Creation.md` (§2.1, §2.3)
+  - `02-History/05-History-of-Ardovia.md` (§5.2)
+  - `05-Religion/19-The-Faith-of-the-Maker.md` (§19.3)
+  - `05-Religion/21-The-Makers-Promise.md` (§21.12)
+  - `07-Society/26-Society-and-Social-Structures.md` (§26.7 — *Festum Primae Lucis*)
+- Resolved and catalogued under **RQ-26** in `World Bible/00-Project/Open-Questions.md`.
+
 ---
 
 ## v0.8 — Section 03 (Geography of Ardovia) Completed

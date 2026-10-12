@@ -25,7 +25,7 @@ Creation theology forms the doctrinal bedrock of mortal existence:
 - **The Primordial Darkness (*Tenebrae Primordiales*):**
   - Before creation, there was only primordial darkness. The faith firmly teaches that this pre-creation state was **neutral**—it was neither evil nor Umbra. It was simply the unformed potential of "nothing yet," awaiting divine purpose.
 - **The Act of Creation:**
-  - The Maker spoke the First Word (*Verbum Primum*), calling forth Light, separating the dry land from the oceans, and weaving the physical cosmos.
+  - The Maker spoke the First Word (*Verbum Primum*—*«Prima Lux»* / "First Light"), calling forth Light, separating the dry land from the oceans, and weaving the physical cosmos.
 - **The Shaping of Mortals:**
   - Mortals—both Humans and Elves—were brought forth from three primordial ingredients: **Earth, Water, and Divine Breath**. Mortals were placed upon Ardovia to be rational stewards, cultivating the wilderness and reflecting divine wisdom.
 

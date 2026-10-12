@@ -122,7 +122,7 @@ The Awakening is not an instantaneous flash of divine omnipotence, but an agoniz
 
 - **Phase I (Birth to Age 18):** Dormant existence; native Fire Gift active; basic smithing and combat cantrips learned through disciplined labor under Baharam.
 - **Phase II (The Threshold of Vallaris):** First exposure to foreign elemental catalysts (the Anemorian wind-staff presented by Baharam); the discovery that foreign mana does not burn or tear his veins.
-- **Phase III (The Shard Conjunction):** Recovering the shattered shards of the Prophecy Rune, unlocking deeper elemental tiers and ancient memories of the Maker's First Word.
+- **Phase III (The Shard Conjunction):** Recovering the shattered shards of the Prophecy Rune, unlocking deeper elemental tiers and ancient memories of the Maker's First Word (*Prima Lux*).
 
 ---
 

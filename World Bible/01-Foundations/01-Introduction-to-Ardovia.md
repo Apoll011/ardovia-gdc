@@ -2,7 +2,9 @@
 
 ## 1.1. World Premise
 
-**Ardovia** (classical: *Ardóvia*) is a vast, ancient continent bordered on all shores by the boundless waters of the **Mare Ardovium**. From the primordial ages of creation, Ardovia has been shaped and sustained by the **Maker** (*Auctor*), who established seven distinct geographic and cultural realms, gifting to each founding people one fundamental elemental power known as a **Gift**. 
+*«Prima Lux.»* Spoken into the tranquil stillness of the primordial darkness, this was the First Word of the Maker (*Auctor*), summoning light from the void and calling the world into being.
+
+From that first divine dawn arose **Ardovia** (classical: *Ardóvia*)—a vast, ancient continent bordered on all shores by the boundless waters of the **Mare Ardovium**. From the primordial ages of creation, Ardovia has been shaped and sustained by the **Maker** (*Auctor*), who established seven distinct geographic and cultural realms, gifting to each founding people one fundamental elemental power known as a **Gift**. 
 
 For generations, these seven realms existed as separate sovereign crowns that eventually federated into one grand, enduring commonwealth under the **Covenant** (*Foedus*): the **Seven Crowns under One High Monarchy**, convened at the sacred imperial city of **Concordia** in Hesperia.
 

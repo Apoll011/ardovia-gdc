@@ -4,9 +4,9 @@
 
 Before time was measured, before stars were ignited or crowns forged, there existed only the **Primordial Darkness**. 
 
-Cosmologically, this original void was completely it was neither malevolent nor corrupting. The primordial dark was the tranquil, womb-like condition of *nihil adhuc*—"nothing yet"—an infinite expanse of unformed, latent potential awaiting divine will.
+Cosmologically, this original void was completely neutral—it was neither malevolent nor corrupting. The primordial dark was the tranquil, womb-like condition of *nihil adhuc*—"nothing yet"—an infinite expanse of unformed, latent potential awaiting divine will.
 
-Through this profound stillness, the cosmos was summoned into material reality. The material universe of Ardovia is finite, sacred, and divinely ordered, held in suspended harmony between the physical plane of the continent and the transcendent metaphysical heights from which divine will radiates.
+Through this profound stillness, the Maker spoke the First Word (*Verbum Primum*): *«Prima Lux»* (**[CANON]**)—summoning the cosmos into material reality. The material universe of Ardovia is finite, sacred, and divinely ordered, held in suspended harmony between the physical plane of the continent and the transcendent metaphysical heights from which divine will radiates.
 
 ---
 
@@ -22,7 +22,7 @@ At the apex of reality stands the singular creator deity: **The Maker** (classic
 
 ## 2.3. The Creation of the World
 
-When the Maker stirred within the primordial stillness, divine will spoke reality into existence:
+When the Maker stirred within the primordial stillness, divine will spoke the First Word—*«Prima Lux»* (*First Light*)—and called reality into existence:
 
 1. **The Separation of the Spheres:** The formless dark was ordered. The firmament was arched above, the celestial bodies were hung in the skies, and the waters of the **Mare Ardovium** gathered together to reveal the dry land of the continent of **Ardovia**.
 2. **The Seven Elemental Pillars:** To give enduring stability to the newly created world, the Maker wove seven elemental currents through the tectonic bedrock, the sky, the seas, and the flora. These currents formed the foundational resonant frequencies of the world: Heat, Density, Fluidity, Motion, Storm, Vitality, and Radiance.

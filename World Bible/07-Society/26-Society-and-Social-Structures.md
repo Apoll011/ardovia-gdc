@@ -54,7 +54,7 @@ The vast majority of Ardovia's population lives outside major cities in agricult
 
 ## 26.7. Family and Kinship
 
-- **The Sacred Hearth:** Across human realms, the nuclear and extended family is organized around the domestic hearth, which is blessed annually during the Festival of the First Word.
+- **The Sacred Hearth:** Across human realms, the nuclear and extended family is organized around the domestic hearth, which is blessed annually during the Festival of the First Word (*Festum Primae Lucis*).
 - **Elven Seasonal Kinship:** In Arcadia, Elves conceive children rarely (often centuries apart), treating child-rearing as an extended communal endeavor spanning multiple generations of clan guardians.
 
 ---
