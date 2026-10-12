@@ -1,28 +1,80 @@
 {
-  "options": {
-    "print_profile": "letter",
-    "font_family": "CourierPrime",
-    "print_title_page": true,
-    "print_sections": false,
-    "print_synopsis": false,
-    "print_notes": false,
-    "print_headers": true,
-    "print_actions": true,
-    "print_dialogues": true,
-    "split_dialogue": true,
-    "use_dual_dialogue": true,
-    "each_scene_on_new_page": false,
-    "scenes_numbers": "both",
-    "scene_continuation_bottom": false,
-    "scene_continuation_top": false,
-    "text_more": "(MORE)",
-    "text_contd": "(CONT'D)",
-    "text_scene_continued": "CONTINUED",
+  "_comment": "Screenplay configuration for The Kingdoms of Ardóvia — fountain2pdf engine",
+  "paper": "A4",
+  "style": "cinematic",
+  "font": "Courier Prime",
+  "fontFallback": "Courier",
+  "fontSize": 12,
+  "sceneNumbers": true,
+  "showSections": true,
+  "showSynopses": true,
+  "showNotes": false,
+  "titlePage": true,
 
-    "font_size": 11,
-    "line_spacing": 1.2,
-    "merge_empty_lines": false,
-    "double_space_between_scenes": true
-  }
+  "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 37,
+    "right": 25
+  },
+
+  "spacing": {
+    "action":           { "before": 0,  "after": 12 },
+    "sceneHeading":     { "before": 24, "after": 10 },
+    "character":        { "before": 18, "after": 0  },
+    "parenthetical":    { "before": 0,  "after": 0  },
+    "dialogue":         { "before": 0,  "after": 14 },
+    "transition":       { "before": 18, "after": 12 },
+    "pageBreak":        { "before": 0,  "after": 0  },
+    "section1":         { "before": 40, "after": 18 },
+    "section2":         { "before": 28, "after": 12 },
+    "section3":         { "before": 20, "after": 8  },
+    "synopsis":         { "before": 2,  "after": 20 }
+  },
+
+  "elementSizes": {
+    "section1":    "1.35em",
+    "section2":    "1.15em",
+    "section3":    "1.05em",
+    "synopsis":    "0.9em",
+    "sceneHeading": "1.0em",
+    "character":   "1.0em",
+    "dialogue":    "1.0em",
+    "action":      "1.0em",
+    "transition":  "1.0em"
+  },
+
+  "colours": {
+    "section1":       "#1a1a2e",
+    "section2":       "#16213e",
+    "section3":       "#0f3460",
+    "sectionDivider": "#c8a96e",
+    "synopsis":       "#5c5c7a",
+    "synopsisBorder": "#c8a96e",
+    "sceneHeading":   "#000000",
+    "action":         "#000000",
+    "character":      "#000000",
+    "dialogue":       "#000000",
+    "transition":     "#000000",
+    "pageNumber":     "#666666",
+    "titleAccent":    "#c8a96e",
+    "background":     "#ffffff"
+  },
+
+  "sectionDivider":   true,
+  "sectionNumbered":  false,
+
+  "dialogueLayout": {
+    "characterIndent":    0.30,
+    "dialogueLeft":       0.17,
+    "dialogueRight":      0.75,
+    "parentheticalLeft":  0.22,
+    "parentheticalRight": 0.70
+  },
+
+  "continuationText": "(CONT'D)",
+  "moreText":         "(MORE)",
+  "textSceneContinued": "CONTINUED",
+  "splitDialogue": true,
+  "eachSceneNewPage": false
 }
-

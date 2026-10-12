@@ -1,207 +1,198 @@
-#!/usr/bin/env node
+#!/usr/bin/env python3
+"""
+screenplay — Fountain-to-PDF CLI for The Kingdoms of Ardóvia
+============================================================
 
-/**
- * Screenplay CLI - Professional Fountain-to-PDF compiler for Ardovia
- * Supports:
- *   screenplay build <file.fountain.md> [--output <dest.pdf>] [--paper <a4|letter>]
- *   screenplay watch <file.fountain.md> [--output <dest.pdf>] [--paper <a4|letter>]
- *   screenplay --help
- */
+Commands:
+    screenplay build <file>  [--output <path>] [--paper <a4|letter>]
+                             [--style <cinematic|traditional>] [--config <path>]
+    screenplay watch <file>  [same options]
+    screenplay --help
 
-const fs = require('fs');
-const path = require('path');
-const { spawnSync } = require('child_process');
+This script replaces the previous Afterwriting-based pipeline.
+"""
+from __future__ import annotations
 
-function showHelp() {
-  console.log(`
-Screenplay CLI - Fountain to Screenplay PDF Converter
+import argparse
+import os
+import sys
+import time
 
-USAGE:
-  screenplay build <input-file> [options]
-  screenplay watch <input-file> [options]
-  screenplay --help
+# ---------------------------------------------------------------------------
+# Path setup: ensure the fountain2pdf package is importable from this script
+# ---------------------------------------------------------------------------
+_SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
+_ARDOVIA_DIR = os.path.dirname(_SCRIPTS_DIR)
+sys.path.insert(0, _SCRIPTS_DIR)
 
-COMMANDS:
-  build <file>    Compile a .fountain or .fountain.md screenplay into a PDF.
-  watch <file>    Watch the screenplay file and recompile automatically on save.
+from fountain2pdf.config   import load_config
+from fountain2pdf.parser   import parse_file
+from fountain2pdf.pdf      import generate_pdf
 
-OPTIONS:
-  -o, --output <path>    Specify output PDF path.
-                         Default: dist/<input-basename>.pdf
-  -p, --paper <size>     Specify page size: 'a4' or 'letter' (or 'usletter').
-                         Default: from configs/screenplay.json or 'a4'.
-  -c, --config <path>    Path to config JSON.
-                         Default: configs/screenplay.json (if present).
-  -h, --help             Display this help message.
 
-EXAMPLES:
+# ---------------------------------------------------------------------------
+# Build helpers
+# ---------------------------------------------------------------------------
+
+def _default_output(input_path: str) -> str:
+    """Derive default output PDF path from input filename."""
+    base = os.path.basename(input_path)
+    # Strip .fountain.md or .fountain or .md extensions
+    for ext in (".fountain.md", ".fountain", ".md"):
+        if base.lower().endswith(ext):
+            base = base[: -len(ext)]
+            break
+    return os.path.join(_ARDOVIA_DIR, "dist", base + ".pdf")
+
+
+def _find_config() -> str | None:
+    """Search for screenplay.json in standard locations."""
+    candidates = [
+        os.path.join(_ARDOVIA_DIR, "configs", "screenplay.json"),
+        os.path.join(_ARDOVIA_DIR, "config",  "screenplay.json"),
+        os.path.join(os.getcwd(),  "configs", "screenplay.json"),
+        os.path.join(os.getcwd(),  "config",  "screenplay.json"),
+        os.path.join(os.getcwd(),  "screenplay.json"),
+    ]
+    for path in candidates:
+        if os.path.isfile(path):
+            return path
+    return None
+
+
+def build(args: argparse.Namespace) -> bool:
+    """
+    Parse a Fountain screenplay and generate a PDF.
+    Returns True on success.
+    """
+    input_path = os.path.abspath(args.file)
+    if not os.path.isfile(input_path):
+        print(f"[Error] Input file not found: {input_path}", file=sys.stderr)
+        return False
+
+    output_path = os.path.abspath(
+        args.output if args.output else _default_output(input_path)
+    )
+
+    # Resolve config
+    config_path = args.config or _find_config()
+    config = load_config(config_path, style_override=args.style)
+
+    # CLI overrides
+    if args.paper:
+        config["paper"] = args.paper.upper()
+
+    print(f"[Screenplay] Building:  {input_path}")
+    if config_path:
+        print(f"[Screenplay] Config:    {config_path}")
+    print(f"[Screenplay] Style:     {config.get('style', 'cinematic')}")
+    print(f"[Screenplay] Output:    {output_path}")
+
+    try:
+        elements = parse_file(input_path, config)
+        generate_pdf(elements, output_path, config)
+    except Exception as exc:
+        print(f"[Error] {exc}", file=sys.stderr)
+        import traceback
+        traceback.print_exc()
+        return False
+
+    if os.path.isfile(output_path):
+        size_kb = os.path.getsize(output_path) / 1024
+        print(f"[Success] PDF generated: {output_path} ({size_kb:.1f} KB)")
+        return True
+    else:
+        print(f"[Error] Expected output file was not created.", file=sys.stderr)
+        return False
+
+
+def watch(args: argparse.Namespace) -> None:
+    """Watch a file and rebuild on change."""
+    input_path = os.path.abspath(args.file)
+    print(f"[Screenplay] Watching {input_path} for changes... (Ctrl+C to stop)")
+
+    build(args)
+
+    last_mtime = os.path.getmtime(input_path) if os.path.isfile(input_path) else 0
+
+    try:
+        while True:
+            time.sleep(0.4)
+            try:
+                mtime = os.path.getmtime(input_path)
+            except FileNotFoundError:
+                continue
+            if mtime != last_mtime:
+                last_mtime = mtime
+                print(f"\n[Screenplay] Detected change. Rebuilding...")
+                build(args)
+    except KeyboardInterrupt:
+        print("\n[Screenplay] Watch stopped.")
+
+
+# ---------------------------------------------------------------------------
+# CLI parser
+# ---------------------------------------------------------------------------
+
+def make_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="screenplay",
+        description=(
+            "Fountain-to-PDF CLI — Professional screenplay compiler\n"
+            "for The Kingdoms of Ardóvia.\n"
+            "Does NOT use Afterwriting."
+        ),
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog="""
+Examples:
   screenplay build screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md
-  screenplay build screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md --output dist/The_Kingdoms_of_Ardovia_Screenplay.pdf
-  screenplay build opening.fountain.md --paper a4
-  screenplay watch screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md
-`);
-}
+  screenplay build opening.fountain.md --output dist/opening.pdf
+  screenplay build opening.fountain.md --paper a4 --style cinematic
+  screenplay build opening.fountain.md --style traditional
+  screenplay watch opening.fountain.md
+        """,
+    )
 
-function parseArgs(args) {
-  const result = {
-    command: null,
-    file: null,
-    output: null,
-    paper: null,
-    config: null,
-    help: false
-  };
+    sub = parser.add_subparsers(dest="command")
 
-  for (let i = 0; i < args.length; i++) {
-    const arg = args[i];
-    if (arg === '--help' || arg === '-h') {
-      result.help = true;
-    } else if (arg === '--output' || arg === '-o') {
-      result.output = args[++i];
-    } else if (arg === '--paper' || arg === '-p') {
-      result.paper = args[++i];
-    } else if (arg === '--config' || arg === '-c') {
-      result.config = args[++i];
-    } else if (!result.command && (arg === 'build' || arg === 'watch')) {
-      result.command = arg;
-    } else if (!result.file && !arg.startsWith('-')) {
-      result.file = arg;
-    }
-  }
+    # ── build ────────────────────────────────────────────────────────────────
+    build_p = sub.add_parser("build", help="Compile a Fountain screenplay to PDF.")
+    build_p.add_argument("file",   help="Input .fountain or .fountain.md file.")
+    build_p.add_argument("-o", "--output", help="Output PDF path.")
+    build_p.add_argument("-p", "--paper",  help="Paper size: a4 or letter.",
+                         choices=["a4", "A4", "letter", "Letter", "usletter"])
+    build_p.add_argument("-s", "--style",  help="Style preset: cinematic or traditional.",
+                         choices=["cinematic", "traditional"])
+    build_p.add_argument("-c", "--config", help="Path to config JSON file.")
 
-  return result;
-}
+    # ── watch ────────────────────────────────────────────────────────────────
+    watch_p = sub.add_parser("watch", help="Watch and auto-rebuild on file change.")
+    watch_p.add_argument("file",   help="Input .fountain or .fountain.md file.")
+    watch_p.add_argument("-o", "--output", help="Output PDF path.")
+    watch_p.add_argument("-p", "--paper",  help="Paper size: a4 or letter.",
+                         choices=["a4", "A4", "letter", "Letter", "usletter"])
+    watch_p.add_argument("-s", "--style",  help="Style preset: cinematic or traditional.",
+                         choices=["cinematic", "traditional"])
+    watch_p.add_argument("-c", "--config", help="Path to config JSON file.")
 
-function resolveConfig(customConfigPath) {
-  if (customConfigPath) {
-    const resolved = path.resolve(customConfigPath);
-    if (!fs.existsSync(resolved)) {
-      console.error(`[Error] Specified config file not found: ${customConfigPath}`);
-      process.exit(1);
-    }
-    return resolved;
-  }
+    return parser
 
-  const candidates = [
-    path.resolve(process.cwd(), 'configs', 'screenplay.json'),
-    path.resolve(__dirname, '..', 'configs', 'screenplay.json'),
-    path.resolve(process.cwd(), 'config', 'screenplay.json'),
-    path.resolve(__dirname, '..', 'config', 'screenplay.json')
-  ];
 
-  for (const c of candidates) {
-    if (fs.existsSync(c)) {
-      return c;
-    }
-  }
+def main() -> None:
+    parser = make_parser()
+    args = parser.parse_args()
 
-  return null;
-}
+    if not args.command:
+        parser.print_help()
+        sys.exit(0)
 
-function runAfterwriting(sourceFile, outputFile, configPath, paperSize) {
-  if (!fs.existsSync(sourceFile)) {
-    console.error(`[Error] Input file not found: ${sourceFile}`);
-    process.exit(1);
-  }
+    if args.command == "build":
+        ok = build(args)
+        sys.exit(0 if ok else 1)
 
-  const outDir = path.dirname(path.resolve(outputFile));
-  if (!fs.existsSync(outDir)) {
-    fs.mkdirSync(outDir, { recursive: true });
-  }
+    elif args.command == "watch":
+        watch(args)
 
-  let bin = 'afterwriting';
-  let prefixArgs = [];
 
-  const checkBin = spawnSync('which', ['afterwriting'], { stdio: 'ignore' });
-  if (checkBin.status !== 0) {
-    bin = 'npx';
-    prefixArgs = ['--yes', 'afterwriting'];
-  }
-
-  const cliArgs = [...prefixArgs, '--source', sourceFile, '--pdf', outputFile, '--overwrite'];
-
-  if (configPath) {
-    cliArgs.push('--config', configPath);
-  }
-
-  if (paperSize) {
-    const normPaper = paperSize.toLowerCase() === 'letter' ? 'usletter' : paperSize.toLowerCase();
-    cliArgs.push('--setting', `print_profile=${normPaper}`);
-  }
-
-  console.log(`[Screenplay] Compiling: ${sourceFile}`);
-  console.log(`[Screenplay] Output:    ${outputFile}`);
-
-  const res = spawnSync(bin, cliArgs, { stdio: 'inherit' });
-
-  if (res.status !== 0) {
-    console.error(`[Error] Screenplay generation failed with exit code ${res.status}`);
-    return false;
-  }
-
-  if (fs.existsSync(outputFile)) {
-    const stats = fs.statSync(outputFile);
-    console.log(`[Success] Screenplay PDF generated: ${outputFile} (${(stats.size / 1024).toFixed(1)} KB)`);
-    return true;
-  } else {
-    console.error(`[Error] Expected output file was not created: ${outputFile}`);
-    return false;
-  }
-}
-
-function main() {
-  const args = process.argv.slice(2);
-  const parsed = parseArgs(args);
-
-  if (parsed.help || args.length === 0) {
-    showHelp();
-    process.exit(0);
-  }
-
-  if (!parsed.command) {
-    if (parsed.file) {
-      parsed.command = 'build';
-    } else {
-      showHelp();
-      process.exit(1);
-    }
-  }
-
-  if (!parsed.file) {
-    console.error('[Error] Missing required input screenplay file.');
-    showHelp();
-    process.exit(1);
-  }
-
-  const resolvedSource = path.resolve(parsed.file);
-  const configPath = resolveConfig(parsed.config);
-
-  let defaultOutput;
-  const parsedPath = path.parse(parsed.file);
-  let baseName = parsedPath.name;
-  if (baseName.endsWith('.fountain')) {
-    baseName = baseName.slice(0, -'.fountain'.length);
-  }
-  defaultOutput = path.join(process.cwd(), 'dist', `${baseName}.pdf`);
-
-  const outputFile = parsed.output ? path.resolve(parsed.output) : defaultOutput;
-
-  if (parsed.command === 'build') {
-    const ok = runAfterwriting(resolvedSource, outputFile, configPath, parsed.paper);
-    process.exit(ok ? 0 : 1);
-  } else if (parsed.command === 'watch') {
-    console.log(`[Screenplay] Watching ${resolvedSource} for changes... (Press Ctrl+C to stop)`);
-    runAfterwriting(resolvedSource, outputFile, configPath, parsed.paper);
-
-    let debounceTimer = null;
-    fs.watch(resolvedSource, (eventType) => {
-      if (debounceTimer) clearTimeout(debounceTimer);
-      debounceTimer = setTimeout(() => {
-        console.log(`\n[Screenplay] Detected change in ${parsed.file}. Rebuilding...`);
-        runAfterwriting(resolvedSource, outputFile, configPath, parsed.paper);
-      }, 300);
-    });
-  }
-}
-
-main();
+if __name__ == "__main__":
+    main()
