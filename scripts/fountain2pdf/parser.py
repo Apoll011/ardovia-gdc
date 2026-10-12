@@ -119,8 +119,9 @@ def parse_file(path: str, config: dict[str, Any]) -> list[Any]:
     # Title page
     if result.title_page:
         elements.append(TitlePage(result.title_page))
-
-    elements.append(PageBreak())  # force page break after title page
+    # NOTE: No explicit PageBreak here — the Fountain "===" separator already
+    # produces a PageBreak via screenplain, and render_html()'s skip_next_pb
+    # mechanism suppresses it so the cover's own page-break-after handles paging.
 
     # Body elements
     show_sections = config.get("showSections", True)

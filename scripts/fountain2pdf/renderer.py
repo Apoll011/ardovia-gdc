@@ -259,6 +259,7 @@ html, body {{
 .cover-page {{
     page: cover;
     page-break-after: always;
+    box-sizing: border-box;
     position: relative;
     width: 100%;
     height: 297mm;
@@ -266,21 +267,21 @@ html, body {{
     padding: 11mm;
     overflow: hidden;
     color: #f4efe3;
-    background: #080b11;
-}}
-
-.cover-page::before {{
-    content: "";
-    position: absolute;
-    inset: 0;
+    /* Background applied directly (not via ::before) so WeasyPrint renders it
+       full-bleed across the entire element box including padding — ::before with
+       inset:0 can be clipped to the content area in WeasyPrint. */
     background:
         url("{_SVG_COVER_BG}") center / 100% 100% no-repeat,
         radial-gradient(ellipse 85% 60% at 50% 42%, #1d2736 0%, #0f1520 55%, #080b11 100%);
+    background-color: #080b11;
+    -weasy-background-clip: border-box;
+    background-clip: border-box;
 }}
 
 .cover-outer {{
     position: relative;
     z-index: 1;
+    box-sizing: border-box;
     width: 100%;
     height: 100%;
     padding: 3.5mm;
@@ -289,6 +290,7 @@ html, body {{
 
 .cover-inner {{
     position: relative;
+    box-sizing: border-box;
     width: 100%;
     height: 100%;
     padding: 12mm 10mm 10mm;
