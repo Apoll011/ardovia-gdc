@@ -136,7 +136,7 @@ Complete chapter and subsection planning trees:
 ## 🎬 PART III — SCREENPLAY & MEDIA
 
 - [[screenplay/Ardovia_Screenplay_Rewrite_v0|Screenplay Rewrite v0]] — Scene restructuring notes, character arc adjustments (Baharam & Aren), and dialogue passes.
-- [[screenplay/Ardovia_v1.fountain|Ardovia v1 Screenplay (Fountain)]] — Full original screenplay written in standard Fountain screenplay format.
+- [[The_Kingdoms_Of_Ardovia_v1.fountain|Ardovia v1 Screenplay (Fountain)]] — Full original screenplay written in standard Fountain screenplay format.
 
 ---
 

@@ -14,7 +14,7 @@ EXT. THE VOID - BEFORE TIME
 
 BLACK.
 
-[[Visual direction note: The primordial darkness is not cold grey or Umbra blight, but a warm black and deep umber tone of neutral primordial emptiness before creation.]]
+Visual direction note: The primordial darkness is a warm black and deep umber tone of neutral primordial emptiness before creation.
 
 Silence for three seconds. Then a very low tone, held, with no instrument you can name. Under it, almost inaudible, something like breathing that is not breathing.
 
@@ -29,9 +29,12 @@ The tone holds.
 
 OLD MAN (V.O.)
 (softer)
-And then... something stirred in it.
+And then...
+(Pause...)
+(Deep Voice)
+_**PRIMA LUX.**_
 
-Nothing, for a beat. Then a single point of warm light appears in the black. It does not come from anywhere. It lights nothing around it. It is simply there.
+Nothing, for a beat. Then a single point of warm light appears in the black. It lights nothing around it. It is simply there.
 
 The first note of the seven-note musical motif sounds.
 
@@ -43,13 +46,13 @@ Out of the mist, silhouettes stand up: a handful at first, then a few more, arou
 
 OLD MAN (V.O.)
 The Maker made the first of us from what there was.
-Earth. Water. Breath.
-Few at first. Few enough to count by firelight.
+Earth. Water. Then gave then Breath.
+At first, there were only a handful of us.
 
 One silhouette lifts a child onto its shoulders. The child reaches for the light above and the light, for an instant, leans toward the small hand.
 
 OLD MAN (V.O.)
-And the Maker looked on what had been made...
+And the Maker looked on his creation...
 and gave it more than life.
 
 ## SEQ. C — THE SEVEN GIFTS
@@ -60,14 +63,13 @@ Around the figure's left wrist is tied a plain, worn leather cord.
 
 OLD MAN (V.O.)
 And to the people the Maker gave seven Gifts.
-One for each of the seven lands.
 
 The silhouettes fade. We are in a dark space with only the figure's hands. The motif's note rises.
 
 OLD MAN (V.O.)
 Fire. To warm the hand. To forge the blade. To witness an oath.
 
-A palm opens. A flame stands on it, *Ignis*. The flame sinks into a glowing iron bar that swells orange as if in a forge, *Fornax*. A drift of ash lifts off the bar and hangs in the air, *Cinis*. Low brass note, crackle.
+A palm opens. A flame stands on it, *Ignis*. The flame sinks into a glowing iron bar that swells orange as if in a forge, *Fornax*. Low brass note, crackle.
 
 OLD MAN (V.O.)
 Water. The tide that carries. The frost that holds.
@@ -111,14 +113,13 @@ OLD MAN (V.O.)
 And the people grew.
 They raised walls, then cities, then crowns.
 Seven lands, seven crowns...
-and one city where all seven could sit at a single table.
 Centuries went by like seasons.
 
 The motif plays softly on a single instrument, fading toward something warmer: a hearth, a voice close by.
 
 ## SEQ. E — THE OLD MAN AND THE CHILDREN
 
-[[Production note: This scene is set after the game's events — the Shadows are destroyed — but this is never revealed to the player.]]
+_Production note: This scene is set after the game's events — the Shadows are destroyed — but this is never revealed to the player._
 
 The glow of the painted map matches into firelight. The camera pulls back from a child's wide, wet eyes. The map was the flames reflected in them.
 
