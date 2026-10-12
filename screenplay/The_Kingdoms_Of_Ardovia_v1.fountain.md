@@ -3,7 +3,7 @@ Credit: Written by Tiago Inês
 Author: Tiago Inês
 Format: Fountain Screenplay
 Draft date: October 2026
-Version: 1.0
+Version: 1.1
 
 ===
 
