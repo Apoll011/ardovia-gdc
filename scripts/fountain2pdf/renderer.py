@@ -2,21 +2,21 @@
 fountain2pdf/renderer.py
 HTML generation from structured screenplay elements.
 """
+
 from __future__ import annotations
 
 import html
 import os
 from typing import Any
 
-from .parser import (
-    TitlePage, Section, Slug, Action, Dialog, Transition, PageBreak
-)
+from .parser import TitlePage, Section, Slug, Action, Dialog, Transition, PageBreak
 
 import re as _re
 
 # ---------------------------------------------------------------------------
 # Load cover background from book-style.css (single source of truth)
 # ---------------------------------------------------------------------------
+
 
 def _load_cover_bg_from_book_style() -> str:
     """
@@ -27,21 +27,24 @@ def _load_cover_bg_from_book_style() -> str:
     or an empty string if the file is not found.
     """
     pkg_dir = os.path.dirname(__file__)
-    css_path = os.path.normpath(os.path.join(pkg_dir, "..", "..", "configs", "book-style.css"))
+    css_path = os.path.normpath(
+        os.path.join(pkg_dir, "..", "..", "configs", "book-style.css")
+    )
     if not os.path.isfile(css_path):
         return ""
     with open(css_path, encoding="utf-8") as fh:
         css = fh.read()
     # Extract the ::before block
-    m = _re.search(r'\.cover-page::before\s*\{([^}]*)\}', css, _re.DOTALL)
+    m = _re.search(r"\.cover-page::before\s*\{([^}]*)\}", css, _re.DOTALL)
     if not m:
         return ""
     block = m.group(1)
     # Pull out just the background property value (url(...) + radial-gradient)
-    bg_m = _re.search(r'background:\s*(.*?);', block, _re.DOTALL)
+    bg_m = _re.search(r"background:\s*(.*?);", block, _re.DOTALL)
     if not bg_m:
         return ""
     return bg_m.group(1).strip()
+
 
 _COVER_BG_CSS = _load_cover_bg_from_book_style()
 
@@ -180,6 +183,7 @@ _SVG_SIGIL = (
 # Font face CSS
 # ---------------------------------------------------------------------------
 
+
 def _font_face_css(config: dict[str, Any]) -> str:
     pkg_dir = os.path.dirname(__file__)
     fonts_dir = os.path.normpath(os.path.join(pkg_dir, "..", "fonts"))
@@ -187,21 +191,21 @@ def _font_face_css(config: dict[str, Any]) -> str:
 
     declarations: list[str] = []
     variants = [
-        ("CourierPrime-Regular.ttf",    "normal", "normal"),
-        ("CourierPrime-Bold.ttf",       "bold",   "normal"),
-        ("CourierPrime-Italic.ttf",     "normal", "italic"),
-        ("CourierPrime-BoldItalic.ttf", "bold",   "italic"),
+        ("CourierPrime-Regular.ttf", "normal", "normal"),
+        ("CourierPrime-Bold.ttf", "bold", "normal"),
+        ("CourierPrime-Italic.ttf", "normal", "italic"),
+        ("CourierPrime-BoldItalic.ttf", "bold", "italic"),
     ]
     for filename, weight, style in variants:
         path = os.path.join(fonts_dir, filename)
         if os.path.isfile(path):
             declarations.append(
-                f'@font-face {{\n'
+                f"@font-face {{\n"
                 f'  font-family: "{font_name}";\n'
                 f'  src: url("file://{path}") format("truetype");\n'
-                f'  font-weight: {weight};\n'
-                f'  font-style: {style};\n'
-                f'}}\n'
+                f"  font-weight: {weight};\n"
+                f"  font-style: {style};\n"
+                f"}}\n"
             )
     return "\n".join(declarations)
 
@@ -214,33 +218,39 @@ def _pt(val: float | int) -> str:
 # CSS
 # ---------------------------------------------------------------------------
 
+
 def build_css(config: dict[str, Any]) -> str:
-    sp   = config.get("spacing", {})
-    sz   = config.get("elementSizes", {})
-    col  = config.get("colours", {})
+    sp = config.get("spacing", {})
+    sz = config.get("elementSizes", {})
+    col = config.get("colours", {})
     font = config.get("font", "Courier Prime")
-    fb   = config.get("fontFallback", "Courier")
+    fb = config.get("fontFallback", "Courier")
     fsize = config.get("fontSize", 12)
     margins = config.get("margins", {"top": 25, "bottom": 25, "left": 37, "right": 25})
-    style   = config.get("style", "cinematic")
-    paper   = config.get("paper", "A4").lower()
+    style = config.get("style", "cinematic")
+    paper = config.get("paper", "A4").lower()
 
     page_size = "8.5in 11in" if paper in ("letter", "usletter") else "210mm 297mm"
     font_faces = _font_face_css(config)
 
     dl = config.get("dialogueLayout", {})
     char_left = f"{dl.get('characterIndent', 0.30) * 100:.1f}%"
-    dia_left  = f"{dl.get('dialogueLeft',  0.17) * 100:.1f}%"
+    dia_left = f"{dl.get('dialogueLeft', 0.17) * 100:.1f}%"
     dia_right = f"{dl.get('dialogueRight', 0.75) * 100:.1f}%"
-    par_left  = f"{dl.get('parentheticalLeft',  0.22) * 100:.1f}%"
+    par_left = f"{dl.get('parentheticalLeft', 0.22) * 100:.1f}%"
     par_right = f"{dl.get('parentheticalRight', 0.70) * 100:.1f}%"
 
-    def sa(key, d=12): return _pt(sp.get(key, {}).get("after",  d))
-    def sb(key, d=0):  return _pt(sp.get(key, {}).get("before", d))
+    def sa(key, d=12):
+        return _pt(sp.get(key, {}).get("after", d))
+
+    def sb(key, d=0):
+        return _pt(sp.get(key, {}).get("before", d))
 
     divider_rule = ""
     if config.get("sectionDivider", True) and style == "cinematic":
-        divider_rule = f'border-bottom: 1.5pt solid {col.get("sectionDivider", "#c8a96e")};'
+        divider_rule = (
+            f"border-bottom: 1.5pt solid {col.get('sectionDivider', '#c8a96e')};"
+        )
 
     return f"""
 {font_faces}
@@ -248,15 +258,15 @@ def build_css(config: dict[str, Any]) -> str:
 /* ── Page ─────────────────────────────────────────────────── */
 @page {{
     size: {page_size};
-    margin-top:    {margins['top']}mm;
-    margin-bottom: {margins['bottom']}mm;
-    margin-left:   {margins['left']}mm;
-    margin-right:  {margins['right']}mm;
+    margin-top:    {margins["top"]}mm;
+    margin-bottom: {margins["bottom"]}mm;
+    margin-left:   {margins["left"]}mm;
+    margin-right:  {margins["right"]}mm;
     @top-right {{
         content: counter(page) ".";
         font-family: "{font}", {fb}, monospace;
         font-size: 10pt;
-        color: {col.get('pageNumber','#666')};
+        color: {col.get("pageNumber", "#666")};
         padding-top: 6pt;
     }}
 }}
@@ -281,8 +291,8 @@ html, body {{
     font-family: "{font}", {fb}, monospace;
     font-size: {fsize}pt;
     line-height: 1.0;
-    color: {col.get('action','#000')};
-    background: {col.get('background','#fff')};
+    color: {col.get("action", "#000")};
+    background: {col.get("background", "#fff")};
     margin: 0; padding: 0;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
@@ -294,7 +304,7 @@ html, body {{
     page-break-after: always;
     break-after: page;
     position: relative;
-    height: 297mm;
+    height: 275mm;
     margin: 0;
     padding: 11mm;
     overflow: hidden;
@@ -307,8 +317,11 @@ html, body {{
     content: "";
     position: absolute;
     inset: 0;
-    background: {_COVER_BG_CSS if _COVER_BG_CSS else
-        'radial-gradient(ellipse 85% 60% at 50% 42%, #1d2736 0%, #0f1520 55%, #080b11 100%)'};
+    background: {
+        _COVER_BG_CSS
+        if _COVER_BG_CSS
+        else "radial-gradient(ellipse 85% 60% at 50% 42%, #1d2736 0%, #0f1520 55%, #080b11 100%)"
+    };
 }}
 
 .cover-outer {{
@@ -465,10 +478,10 @@ html, body {{
 .scene-heading {{
     font-weight: bold;
     text-transform: uppercase;
-    font-size: {sz.get('sceneHeading','1.0em')};
-    color: {col.get('sceneHeading','#000')};
-    margin-top:    {sb('sceneHeading', 24)};
-    margin-bottom: {sa('sceneHeading', 10)};
+    font-size: {sz.get("sceneHeading", "1.0em")};
+    color: {col.get("sceneHeading", "#000")};
+    margin-top:    {sb("sceneHeading", 24)};
+    margin-bottom: {sa("sceneHeading", 10)};
     page-break-after: avoid;
     letter-spacing: 0.02em;
 }}
@@ -476,10 +489,10 @@ html, body {{
 
 /* ── Action ────────────────────────────────────────────────── */
 .action {{
-    font-size: {sz.get('action','1.0em')};
-    color: {col.get('action','#000')};
+    font-size: {sz.get("action", "1.0em")};
+    color: {col.get("action", "#000")};
     margin-top: 0;
-    margin-bottom: {sa('action', 12)};
+    margin-bottom: {sa("action", 12)};
     white-space: pre-wrap;
     word-wrap: break-word;
 }}
@@ -487,29 +500,29 @@ html, body {{
 
 /* ── Dialogue ──────────────────────────────────────────────── */
 .dialogue-block {{
-    margin-top:    {sb('character', 18)};
-    margin-bottom: {sa('dialogue', 14)};
+    margin-top:    {sb("character", 18)};
+    margin-bottom: {sa("dialogue", 14)};
     page-break-inside: avoid;
 }}
 .character {{
     text-transform: uppercase;
     font-weight: bold;
-    font-size: {sz.get('character','1.0em')};
-    color: {col.get('character','#000')};
+    font-size: {sz.get("character", "1.0em")};
+    color: {col.get("character", "#000")};
     margin-left: {char_left};
     page-break-after: avoid;
 }}
 .dialogue {{
-    font-size: {sz.get('dialogue','1.0em')};
-    color: {col.get('dialogue','#000')};
+    font-size: {sz.get("dialogue", "1.0em")};
+    color: {col.get("dialogue", "#000")};
     margin-left: {dia_left};
     margin-right: calc(100% - {dia_right});
     white-space: pre-wrap;
 }}
 .parenthetical {{
     font-style: italic;
-    font-size: {sz.get('dialogue','1.0em')};
-    color: {col.get('dialogue','#000')};
+    font-size: {sz.get("dialogue", "1.0em")};
+    color: {col.get("dialogue", "#000")};
     margin-left: {par_left};
     margin-right: calc(100% - {par_right});
 }}
@@ -519,10 +532,10 @@ html, body {{
     text-align: right;
     text-transform: uppercase;
     font-weight: bold;
-    font-size: {sz.get('transition','1.0em')};
-    color: {col.get('transition','#000')};
-    margin-top:    {sb('transition', 18)};
-    margin-bottom: {sa('transition', 12)};
+    font-size: {sz.get("transition", "1.0em")};
+    color: {col.get("transition", "#000")};
+    margin-top:    {sb("transition", 18)};
+    margin-bottom: {sa("transition", 12)};
     page-break-before: avoid;
 }}
 
@@ -530,42 +543,42 @@ html, body {{
 .section {{ page-break-inside: avoid; page-break-after: avoid; }}
 
 .section-1 {{
-    font-size: {sz.get('section1','1.35em')};
+    font-size: {sz.get("section1", "1.35em")};
     font-weight: bold;
     text-transform: uppercase;
     letter-spacing: 0.06em;
-    color: {col.get('section1','#1a1a2e')};
-    margin-top:    {sb('section1', 40)};
+    color: {col.get("section1", "#1a1a2e")};
+    margin-top:    {sb("section1", 40)};
     margin-bottom: 6pt;
     padding-bottom: 6pt;
     {divider_rule}
 }}
 .section-2 {{
-    font-size: {sz.get('section2','1.15em')};
+    font-size: {sz.get("section2", "1.15em")};
     font-weight: bold;
     text-transform: uppercase;
     letter-spacing: 0.04em;
-    color: {col.get('section2','#16213e')};
-    margin-top:    {sb('section2', 28)};
-    margin-bottom: {sa('section2', 12)};
+    color: {col.get("section2", "#16213e")};
+    margin-top:    {sb("section2", 28)};
+    margin-bottom: {sa("section2", 12)};
 }}
 .section-3 {{
-    font-size: {sz.get('section3','1.05em')};
+    font-size: {sz.get("section3", "1.05em")};
     font-weight: bold;
-    color: {col.get('section3','#0f3460')};
-    margin-top:    {sb('section3', 20)};
-    margin-bottom: {sa('section3', 8)};
+    color: {col.get("section3", "#0f3460")};
+    margin-top:    {sb("section3", 20)};
+    margin-bottom: {sa("section3", 8)};
 }}
 
 /* ── Synopsis ──────────────────────────────────────────────── */
 .synopsis {{
     font-style: italic;
-    font-size: {sz.get('synopsis','0.9em')};
-    color: {col.get('synopsis','#5c5c7a')};
-    margin-top:    {sb('synopsis', 2)};
-    margin-bottom: {sa('synopsis', 20)};
+    font-size: {sz.get("synopsis", "0.9em")};
+    color: {col.get("synopsis", "#5c5c7a")};
+    margin-top:    {sb("synopsis", 2)};
+    margin-bottom: {sa("synopsis", 20)};
     padding-left: 12pt;
-    border-left: 2pt solid {col.get('synopsisBorder','#c8a96e')};
+    border-left: 2pt solid {col.get("synopsisBorder", "#c8a96e")};
     page-break-before: avoid;
 }}
 
@@ -578,47 +591,47 @@ html, body {{
 # HTML helpers
 # ---------------------------------------------------------------------------
 
+
 def _e(s: str) -> str:
     return html.escape(s, quote=False)
 
 
 def _title_page_html(tp: TitlePage, config: dict[str, Any]) -> str:
     import re
+
     meta = tp.metadata
 
     title_raw = meta.get("Title", ["Untitled"])[0]
-    title_clean = re.sub(r'[_*]+', '', title_raw).strip()
+    title_clean = re.sub(r"[_*]+", "", title_raw).strip()
 
     # Split "THE KINGDOMS OF ARDOVIA" → supertitle: "THE KINGDOMS OF" + title: "ARDOVIA"
     # Heuristic: last word becomes the big title if multi-word
     words = title_clean.split()
     if len(words) >= 2:
         supertitle = " ".join(words[:-1])
-        big_title  = words[-1]
+        big_title = words[-1]
     else:
         supertitle = ""
-        big_title  = title_clean
+        big_title = title_clean
 
-    credit  = meta.get("Credit", [""])[0]
-    author  = meta.get("Author", [""])[0]
-    draft   = meta.get("Draft date", meta.get("Draft", [""]))[0]
+    credit = meta.get("Credit", [""])[0]
+    author = meta.get("Author", [""])[0]
+    draft = meta.get("Draft date", meta.get("Draft", [""]))[0]
     version = meta.get("Version", [""])[0]
 
     edition_parts = [p for p in [draft, f"Version {version}" if version else ""] if p]
     edition = "  ·  ".join(edition_parts)
 
     gifts = [
-        ("g-fire",    "Fire"),
-        ("g-earth",   "Earth"),
-        ("g-water",   "Water"),
-        ("g-air",     "Air"),
+        ("g-fire", "Fire"),
+        ("g-earth", "Earth"),
+        ("g-water", "Water"),
+        ("g-air", "Air"),
         ("g-weather", "Weather"),
-        ("g-nature",  "Nature"),
-        ("g-light",   "Light"),
+        ("g-nature", "Nature"),
+        ("g-light", "Light"),
     ]
-    gifts_html = "\n".join(
-        f'<li class="{cls}">{name}</li>' for cls, name in gifts
-    )
+    gifts_html = "\n".join(f'<li class="{cls}">{name}</li>' for cls, name in gifts)
 
     return f"""<div class="cover-page">
   <div class="cover-outer">
@@ -627,7 +640,7 @@ def _title_page_html(tp: TitlePage, config: dict[str, Any]) -> str:
       <div class="cover-badge">Cinematic Screenplay</div>
 
       <div class="cover-title-group">
-        {f'<div class="cover-supertitle">{_e(supertitle)}</div>' if supertitle else ''}
+        {f'<div class="cover-supertitle">{_e(supertitle)}</div>' if supertitle else ""}
         <div class="cover-title">{_e(big_title)}</div>
         <div class="cover-rule"></div>
         <div class="cover-subtitle">The Kingdoms of Ardóvia</div>
@@ -636,8 +649,8 @@ def _title_page_html(tp: TitlePage, config: dict[str, Any]) -> str:
       </div>
 
       <div class="cover-footer">
-        {f'<div class="cover-author">{_e(author or credit)}</div>' if (author or credit) else ''}
-        {f'<div class="cover-edition">{_e(edition)}</div>' if edition else ''}
+        {f'<div class="cover-author">{_e(author or credit)}</div>' if (author or credit) else ""}
+        {f'<div class="cover-edition">{_e(edition)}</div>' if edition else ""}
       </div>
 
     </div>
@@ -646,15 +659,15 @@ def _title_page_html(tp: TitlePage, config: dict[str, Any]) -> str:
 
 
 def _section_html(sec: Section, config: dict[str, Any]) -> str:
-    lvl     = min(sec.level, 3)
+    lvl = min(sec.level, 3)
     heading = _e(sec.text)
-    parts   = [
+    parts = [
         '<div class="section">',
         f'  <div class="section-{lvl}">{heading}</div>',
     ]
     if sec.synopsis and config.get("showSynopses", True):
         parts.append(f'  <div class="synopsis">{_e(sec.synopsis)}</div>')
-    parts.append('</div>')
+    parts.append("</div>")
     return "\n".join(parts)
 
 
@@ -666,18 +679,20 @@ def _slug_html(slug: Slug, config: dict[str, Any]) -> str:
 
 
 def _action_html(action: Action) -> str:
-    cls   = "action centered" if action.centered else "action"
+    cls = "action centered" if action.centered else "action"
     lines = "<br>".join(action.lines_html)
     return f'<div class="{cls}">{lines}</div>'
 
 
 def _dialog_html(dialog: Dialog) -> str:
-    parts = ['<div class="dialogue-block">',
-             f'  <div class="character">{dialog.character_html}</div>']
+    parts = [
+        '<div class="dialogue-block">',
+        f'  <div class="character">{dialog.character_html}</div>',
+    ]
     for is_paren, text_html in dialog.blocks:
         cls = "parenthetical" if is_paren else "dialogue"
         parts.append(f'  <div class="{cls}">{text_html}</div>')
-    parts.append('</div>')
+    parts.append("</div>")
     return "\n".join(parts)
 
 
@@ -689,17 +704,17 @@ def _transition_html(trans: Transition) -> str:
 # Main render
 # ---------------------------------------------------------------------------
 
+
 def render_html(elements: list, config: dict[str, Any]) -> str:
-    css        = build_css(config)
+    css = build_css(config)
     show_title = config.get("titlePage", True)
-    font       = config.get("font", "Courier Prime")
-    fb         = config.get("fontFallback", "Courier")
+    font = config.get("font", "Courier Prime")
+    fb = config.get("fontFallback", "Courier")
 
     body: list[str] = []
-    skip_next_pb    = False  # suppress the PageBreak emitted by screenplain for "==="
+    skip_next_pb = False  # suppress the PageBreak emitted by screenplain for "==="
 
     for element in elements:
-
         if isinstance(element, TitlePage):
             if show_title:
                 body.append(_title_page_html(element, config))

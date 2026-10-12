@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "f36a541f42a55387",
+        "id": "ab7dce0197bc3f62",
         "type": "tabs",
         "children": [
           {
-            "id": "189da6b7db91cdfa",
+            "id": "beaeb7d182b97198",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "The_Kingdoms_of_Ardovia_Screenplay"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -39,7 +37,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true,
+                "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -199,10 +197,12 @@
       "antigravity:Antigravity": false
     }
   },
-  "active": "189da6b7db91cdfa",
+  "active": "beaeb7d182b97198",
   "lastOpenFiles": [
-    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "docs/screenplay-cli.md",
+    "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
+    "scripts/fountain2pdf/renderer.py~",
+    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "docs",
     "dist/The_Kingdoms_of_Ardovia_Traditional.pdf",
     "dist/sample.pdf",
@@ -212,8 +212,6 @@
     "scripts/fountain2pdf/__pycache__/pdf.cpython-314.pyc",
     "scripts/fountain2pdf/__pycache__/richtext.cpython-314.pyc",
     "scripts/fountain2pdf/__pycache__/parser.cpython-314.pyc",
-    "scripts/fountain2pdf/__pycache__/config.cpython-314.pyc",
-    "scripts/fountain2pdf/__pycache__/__init__.cpython-314.pyc",
     "screenplay/test.fountain.md",
     "p09-09.png",
     "test_p03-03.png",
