@@ -1,6 +1,6 @@
 title: "The Kingdoms of Ardovia"
 subtitle: "World Bible — Official Setting Compendium"
-author: "World Architecture & Narrative Team"
+author: "Tiago dos Reis Inês"
 date: "October 2026"
 version: "v0.7"
 description: "The Definitive Canon Guide to the Cosmos, History, Seven Realms, Politics, Faith, Magic, and Civilizations of Ardovia."
@@ -61,7 +61,7 @@ sections:
       # - path: "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md"
       #   accent: nature
       # - path: "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md"
-      #   accent: spirit
+      #   accent: light
 
   # =========================================================================
   # PART IV — GOVERNMENT, POLITICS AND LAW

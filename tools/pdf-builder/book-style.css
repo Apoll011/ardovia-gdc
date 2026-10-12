@@ -53,7 +53,8 @@
   --gift-air:     #8fb4cf;
   --gift-weather: #7d6bc4;
   --gift-nature:  #4e9b5f;
-  --gift-spirit:  #b9a9d6;
+  --gift-spirit:  #b9a9d6;   /* kept for backward compat — alias of light */
+  --gift-light:   #f0e8d0;
 
   /* Tier 2 — semantic */
   --color-text:        var(--slate-900);
@@ -89,7 +90,8 @@
 .k-air     { --k: var(--gift-air); }
 .k-weather { --k: var(--gift-weather); }
 .k-nature  { --k: var(--gift-nature); }
-.k-spirit  { --k: var(--gift-spirit); }
+.k-spirit  { --k: var(--gift-spirit); }   /* legacy alias */
+.k-light   { --k: var(--gift-light); }
 
 /* --------------------------------------------------------------------------
    2 · PAGE SETUP
@@ -176,9 +178,11 @@ body {
   break-after: page;
   page-break-after: always;
   position: relative;
-  width: 210mm;
-  height: 333mm;
-  margin: -24mm -22mm 0;
+  /* @page cover has margin: 0 — content area IS the full 210×297mm page.
+     No negative margins needed; they would push the element off-page. */
+  width: 100%;
+  height: 334mm;
+  margin: 0;
   padding: 13mm;
   overflow: hidden;
   color: var(--paper-50);
@@ -316,7 +320,7 @@ body {
   display: flex;
   justify-content: center;
   gap: 3.2mm;
-  margin: 0 0 9mm;
+  margin: 9mm 0 9mm;
   padding: 0;
 }
 .cover-gifts li {
@@ -341,7 +345,8 @@ body {
 .cover-gifts li[data-gift="air"]     { --g: var(--gift-air); }
 .cover-gifts li[data-gift="weather"] { --g: var(--gift-weather); }
 .cover-gifts li[data-gift="nature"]  { --g: var(--gift-nature); }
-.cover-gifts li[data-gift="spirit"]  { --g: var(--gift-spirit); }
+.cover-gifts li[data-gift="light"]   { --g: var(--gift-light); }
+.cover-gifts li[data-gift="spirit"]  { --g: var(--gift-spirit); } /* legacy */
 
 .cover-footer {
   width: 100%;
@@ -371,12 +376,15 @@ body {
 .part-title {
   page: part;
   break-before: page;
-  break-after: auto;
+  break-after: page;
+  page-break-before: always;
+  page-break-after: always;
   position: relative;
-  width: calc(100% + 44mm);
-  height: 321mm;
-  margin: -24mm -22mm -24mm;
-  box-shadow: 0 24mm 0 #0b0f17;
+  /* @page part has margin: 0 — content area IS the full 210×297mm page.
+     No negative margins needed; they would push the element off-page. */
+  width: 100%;
+  height: 334mm;
+  margin: 0;
   padding: 0 30mm;
   display: flex;
   flex-direction: column;
@@ -385,7 +393,7 @@ body {
   text-align: center;
   color: var(--paper-100);
   background:
-    url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20200%20200%22%3E%3Cg%20fill=%22none%22%20stroke=%22%23b89355%22%20stroke-width=%220.4%22%3E%20%3Ccircle%20cx=%22100%22%20cy=%22100%22%20r=%2282%22%20stroke-dasharray=%221.5%203%22%20opacity=%220.5%22/%3E%3Ccircle%20cx=%22100%22%20cy=%22100%22%20r=%2296%22%20opacity=%220.18%22/%3E%20%3Cg%20opacity=%220.45%22%3E%3Cline%20x1=%22100.0%22%20y1=%2218.0%22%20x2=%22135.6%22%20y2=%22173.9%22/%3E%3Cline%20x1=%22164.1%22%20y1=%2248.9%22%20x2=%2264.4%22%20y2=%22173.9%22/%3E%3Cline%20x1=%22179.9%22%20y1=%22118.2%22%20x2=%2220.1%22%20y2=%22118.2%22/%3E%3Cline%20x1=%22135.6%22%20y1=%22173.9%22%20x2=%2235.9%22%20y2=%2248.9%22/%3E%3Cline%20x1=%2264.4%22%20y1=%22173.9%22%20x2=%22100.0%22%20y2=%2218.0%22/%3E%3Cline%20x1=%2220.1%22%20y1=%22118.2%22%20x2=%22164.1%22%20y2=%2248.9%22/%3E%3Cline%20x1=%2235.9%22%20y1=%2248.9%22%20x2=%22179.9%22%20y2=%22118.2%22/%3E%3C/g%3E%3C/g%3E%3Ccircle%20cx=%22100.0%22%20cy=%2218.0%22%20r=%222.2%22%20fill=%22%23e2662f%22/%3E%3Ccircle%20cx=%22164.1%22%20cy=%2248.9%22%20r=%222.2%22%20fill=%22%23c08a56%22/%3E%3Ccircle%20cx=%22179.9%22%20cy=%22118.2%22%20r=%222.2%22%20fill=%22%2335a6c4%22/%3E%3Ccircle%20cx=%22135.6%22%20cy=%22173.9%22%20r=%222.2%22%20fill=%22%23a9cde6%22/%3E%3Ccircle%20cx=%2264.4%22%20cy=%22173.9%22%20r=%222.2%22%20fill=%22%238f7ddb%22/%3E%3Ccircle%20cx=%2220.1%22%20cy=%22118.2%22%20r=%222.2%22%20fill=%22%235db36f%22/%3E%3Ccircle%20cx=%2235.9%22%20cy=%2248.9%22%20r=%222.2%22%20fill=%22%23d3c6ec%22/%3E%3C/svg%3E") center / 150mm no-repeat,
+    url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20200%20200%22%3E%3Cg%20fill=%22none%22%20stroke=%22%23b89355%22%20stroke-width=%220.4%22%3E%20%3Ccircle%20cx=%22100%22%20cy=%22100%22%20r=%2282%22%20stroke-dasharray=%221.5%203%22%20opacity=%220.5%22/%3E%3Ccircle%20cx=%22100%22%20cy=%22100%22%20r=%2296%22%20opacity=%220.18%22/%3E%20%3Cg%20opacity=%220.45%22%3E%3Cline%20x1=%22100.0%22%20y1=%2218.0%22%20x2=%22135.6%22%20y2=%22173.9%22/%3E%3Cline%20x1=%22164.1%22%20y1=%2248.9%22%20x2=%2264.4%22%20y2=%22173.9%22/%3E%3Cline%20x1=%22179.9%22%20y1=%22118.2%22%20x2=%2220.1%22%20y2=%22118.2%22/%3E%3Cline%20x1=%22135.6%22%20y1=%22173.9%22%20x2=%2235.9%22%20y2=%2248.9%22/%3E%3Cline%20x1=%2264.4%22%20y1=%22173.9%22%20x2=%22100.0%22%20y2=%2218.0%22/%3E%3Cline%20x1=%2220.1%22%20y1=%22118.2%22%20x2=%22164.1%22%20y2=%2248.9%22/%3E%3Cline%20x1=%2235.9%22%20y1=%2248.9%22%20x2=%22179.9%22%20y2=%22118.2%22/%3E%3C/g%3E%3C/g%3E%3Ccircle%20cx=%22100.0%22%20cy=%2218.0%22%20r=%222.2%22%20fill=%22%23e2662f%22/%3E%3Ccircle%20cx=%22164.1%22%20cy=%2248.9%22%20r=%222.2%22%20fill=%22%23c08a56%22/%3E%3Ccircle%20cx=%22179.9%22%20cy=%22118.2%22%20r=%222.2%22%20fill=%22%2335a6c4%22/%3E%3Ccircle%20cx=%22135.6%22%20cy=%22173.9%22%20r=%222.2%22%20fill=%22%23a9cde6%22/%3E%3Ccircle%20cx=%2264.4%22%20cy=%22173.9%22%20r=%222.2%22%20fill=%22%238f7ddb%22/%3E%3Ccircle%20cx=%2220.1%22%20cy=%22118.2%22%20r=%222.2%22%20fill=%22%235db36f%22/%3E%3Ccircle%20cx=%2235.9%22%20cy=%2248.9%22%20r=%222.2%22%20fill=%22%23f0e8d0%22/%3E%3C/svg%3E") center / 150mm no-repeat,
     radial-gradient(ellipse 80% 55% at 50% 48%, #1a2332 0%, #0b0f17 100%);
 }
 

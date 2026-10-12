@@ -38,8 +38,8 @@ import subprocess
 import argparse
 from pathlib import Path
 
-ACCENTS = {'fire', 'earth', 'water', 'air', 'weather', 'nature', 'spirit'}
-GIFTS = ['fire', 'earth', 'water', 'air', 'weather', 'nature', 'spirit']
+ACCENTS = {'fire', 'earth', 'water', 'air', 'weather', 'nature', 'light'}
+GIFTS = ['fire', 'earth', 'water', 'air', 'weather', 'nature', 'light']
 
 
 def resolve_markdown_links(content, base_dir):
@@ -165,10 +165,15 @@ def build_pdf(config_path, output_pdf, debug_html=False):
 
         toc_entries.append({'title': sec_title, 'id': sec_id, 'is_header': True})
 
-        # Full-page divider before the section (new in v2)
+        # Full-page divider before the section (new in v2).
+        # We prepend a zero-height .chapter-break div so Chrome always
+        # starts a fresh page, then the .part-title element handles its
+        # own page-named CSS rule from there.
         if want_divider:
             collected_md.append(
-                "\n\n" + generate_part_divider_html(sec_title, sec_id, section.get('epigraph', '')) + "\n\n"
+                '\n\n<div class="chapter-break" aria-hidden="true"></div>\n\n'
+                + generate_part_divider_html(sec_title, sec_id, section.get('epigraph', ''))
+                + "\n\n"
             )
 
         for file_idx, (file_rel, file_accent) in enumerate(valid):
