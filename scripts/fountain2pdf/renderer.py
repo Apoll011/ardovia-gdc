@@ -18,35 +18,39 @@ import re as _re
 # ---------------------------------------------------------------------------
 
 
-def _load_cover_bg_from_book_style() -> str:
-    """
-    Read the .cover-page::before background value directly from
-    configs/book-style.css so both the world-bible and screenplay
-    covers stay in sync automatically.
-    Returns the full 'background: url(...) ...' declaration string,
-    or an empty string if the file is not found.
-    """
+def _load_book_cover_css() -> str:
     pkg_dir = os.path.dirname(__file__)
-    css_path = os.path.normpath(
-        os.path.join(pkg_dir, "..", "..", "configs", "book-style.css")
-    )
-    if not os.path.isfile(css_path):
-        return ""
-    with open(css_path, encoding="utf-8") as fh:
-        css = fh.read()
-    # Extract the ::before block
-    m = _re.search(r"\.cover-page::before\s*\{([^}]*)\}", css, _re.DOTALL)
-    if not m:
-        return ""
-    block = m.group(1)
-    # Pull out just the background property value (url(...) + radial-gradient)
-    bg_m = _re.search(r"background:\s*(.*?);", block, _re.DOTALL)
-    if not bg_m:
-        return ""
-    return bg_m.group(1).strip()
+    candidates = [
+        os.path.normpath(os.path.join(pkg_dir, "..", "..", "configs", "book-style.css")),
+        os.path.normpath(os.path.join(pkg_dir, "..", "configs", "book-style.css")),
+        os.path.normpath(os.path.join(os.getcwd(), "configs", "book-style.css")),
+    ]
+    for c in candidates:
+        if os.path.isfile(c):
+            with open(c, encoding="utf-8") as fh:
+                return fh.read()
+    return ""
 
 
-_COVER_BG_CSS = _load_cover_bg_from_book_style()
+def _get_cover_css() -> str:
+    css = _load_book_cover_css()
+    if not css:
+        return ""
+    m_import = _re.search(r"(@import\s+url\([^)]+\);)", css)
+    m_root = _re.search(r"(:root\s*\{[^}]+\})", css)
+    m_page_cover = _re.search(r"(@page\s+cover\s*\{[^}]+\})", css)
+    m_cover = _re.search(r"(\.cover-page\s*\{.*?\.cover-edition\s*\{[^}]+\})", css, _re.DOTALL)
+    parts = []
+    if m_import:
+        parts.append(m_import.group(1))
+    if m_root:
+        parts.append(m_root.group(1))
+    if m_page_cover:
+        parts.append(m_page_cover.group(1))
+    if m_cover:
+        parts.append(m_cover.group(1))
+    return "\n\n".join(parts)
+
 
 # ---------------------------------------------------------------------------
 # SVG assets (inlined — no external dependencies)
@@ -219,7 +223,7 @@ def _pt(val: float | int) -> str:
 # ---------------------------------------------------------------------------
 
 
-def build_css(config: dict[str, Any]) -> str:
+def build_body_css(config: dict[str, Any]) -> str:
     sp = config.get("spacing", {})
     sz = config.get("elementSizes", {})
     col = config.get("colours", {})
@@ -271,19 +275,8 @@ def build_css(config: dict[str, Any]) -> str:
     }}
 }}
 
-/* Cover page: full-bleed, no header/footer, no body margins */
-@page cover {{
-    size: {page_size};
-    margin: 0;
-    @top-right   {{ content: normal; }}
-    @bottom-center {{ content: normal; }}
-}}
-
 @page :first {{
-    size: {page_size};
-    margin: 0;
-    @top-right   {{ content: normal; }}
-    @bottom-center {{ content: normal; }}
+    @top-right {{ content: normal; }}
 }}
 
 /* ── Base ──────────────────────────────────────────────────── */
@@ -296,182 +289,6 @@ html, body {{
     margin: 0; padding: 0;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
-}}
-
-/* ── Cover page ────────────────────────────────────────────── */
-.cover-page {{
-    page: cover;
-    page-break-after: always;
-    break-after: page;
-    position: relative;
-    height: 275mm;
-    margin: 0;
-    padding: 11mm;
-    overflow: hidden;
-    color: #f4efe3;
-    background: #080b11;
-}}
-
-/* art layer — copied from book-style.css ::before (single source of truth) */
-.cover-page::before {{
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: {
-        _COVER_BG_CSS
-        if _COVER_BG_CSS
-        else "radial-gradient(ellipse 85% 60% at 50% 42%, #1d2736 0%, #0f1520 55%, #080b11 100%)"
-    };
-}}
-
-.cover-outer {{
-    position: relative;
-    z-index: 1;
-    box-sizing: border-box;
-    width: 100%;
-    height: 100%;
-    padding: 3.5mm;
-    border: 1.6pt solid #b89355;
-}}
-
-.cover-inner {{
-    position: relative;
-    box-sizing: border-box;
-    width: 100%;
-    height: 100%;
-    padding: 12mm 10mm 10mm;
-    border: 0.5pt solid rgba(184,147,85,0.5);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    text-align: center;
-    background:
-        url("{_SVG_CORNER_TL}") left  top    / 15mm no-repeat,
-        url("{_SVG_CORNER_TR}") right top    / 15mm no-repeat,
-        url("{_SVG_CORNER_BL}") left  bottom / 15mm no-repeat,
-        url("{_SVG_CORNER_BR}") right bottom / 15mm no-repeat;
-}}
-
-.cover-badge {{
-    font-size: 7.5pt;
-    font-weight: bold;
-    letter-spacing: 0.42em;
-    text-indent: 0.42em;
-    text-transform: uppercase;
-    color: #c9a762;
-    padding: 4pt 18pt;
-    border-top: 0.5pt solid rgba(184,147,85,0.55);
-    border-bottom: 0.5pt solid rgba(184,147,85,0.55);
-}}
-
-.cover-title-group {{
-    margin: auto 0;
-    width: 100%;
-}}
-
-.cover-supertitle {{
-    font-size: 9pt;
-    font-weight: bold;
-    letter-spacing: 0.62em;
-    text-indent: 0.62em;
-    text-transform: uppercase;
-    color: #dcc38a;
-    margin-bottom: 12pt;
-}}
-
-.cover-title {{
-    font-size: 42pt;
-    font-weight: bold;
-    letter-spacing: 0.06em;
-    text-indent: 0.06em;
-    text-transform: uppercase;
-    color: #ecdcb2;
-    line-height: 1.05;
-    margin: 0;
-    padding: 0;
-}}
-
-.cover-rule {{
-    width: 44mm;
-    height: 0.8pt;
-    margin: 16pt auto 14pt;
-    background: linear-gradient(90deg, transparent, #b89355 25%, #dcc38a 50%, #b89355 75%, transparent);
-}}
-
-.cover-subtitle {{
-    font-size: 9.5pt;
-    font-weight: bold;
-    letter-spacing: 0.32em;
-    text-indent: 0.32em;
-    text-transform: uppercase;
-    color: #ecdcb2;
-    margin-top: 6pt;
-}}
-
-.cover-sigil {{
-    width: 62mm;
-    height: 6mm;
-    margin: 8pt auto 10pt;
-    background: url("{_SVG_SIGIL}") center / contain no-repeat;
-}}
-
-.cover-gifts {{
-    list-style: none;
-    display: flex;
-    justify-content: center;
-    gap: 8pt;
-    margin: 8pt 0;
-    padding: 0;
-    flex-wrap: wrap;
-}}
-.cover-gifts li {{
-    display: flex;
-    align-items: center;
-    gap: 4pt;
-    font-size: 6pt;
-    font-weight: bold;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: #a79d8c;
-}}
-.cover-gifts li::before {{
-    content: "";
-    width: 4.5pt;
-    height: 4.5pt;
-    background: var(--g, #b89355);
-    transform: rotate(45deg);
-    display: inline-block;
-}}
-.g-fire    {{ --g: #e2662f; }}
-.g-earth   {{ --g: #c08a56; }}
-.g-water   {{ --g: #35a6c4; }}
-.g-air     {{ --g: #a9cde6; }}
-.g-weather {{ --g: #8f7ddb; }}
-.g-nature  {{ --g: #5db36f; }}
-.g-light   {{ --g: #d3c6ec; }}
-
-.cover-footer {{
-    width: 100%;
-    padding-top: 5mm;
-    border-top: 0.5pt solid rgba(184,147,85,0.4);
-    text-align: center;
-}}
-.cover-author {{
-    font-size: 8.5pt;
-    font-weight: bold;
-    letter-spacing: 0.34em;
-    text-indent: 0.34em;
-    text-transform: uppercase;
-    color: #e5d5be;
-    margin-bottom: 4pt;
-}}
-.cover-edition {{
-    font-size: 7pt;
-    letter-spacing: 0.26em;
-    text-indent: 0.26em;
-    text-transform: uppercase;
-    color: #8f8470;
 }}
 
 /* ── Scene heading ─────────────────────────────────────────── */
@@ -587,6 +404,25 @@ html, body {{
 """
 
 
+def build_css(config: dict[str, Any]) -> str:
+    cover_css = _get_cover_css()
+    body_css = build_body_css(config)
+    cover_page_rule = """
+@page cover {
+    margin: 0;
+    @top-right { content: normal; }
+    @bottom-center { content: normal; }
+}
+@page :first {
+    margin: 0;
+    @top-right { content: normal; }
+    @bottom-center { content: normal; }
+}
+"""
+    return f"{cover_css}\n\n{cover_page_rule}\n\n{body_css}"
+
+
+
 # ---------------------------------------------------------------------------
 # HTML helpers
 # ---------------------------------------------------------------------------
@@ -596,66 +432,136 @@ def _e(s: str) -> str:
     return html.escape(s, quote=False)
 
 
+GIFTS = ['fire', 'earth', 'water', 'air', 'weather', 'nature', 'light']
+
+
 def _title_page_html(tp: TitlePage, config: dict[str, Any]) -> str:
-    import re
-
     meta = tp.metadata
+    cover_cfg = config.get("cover", {})
 
-    title_raw = meta.get("Title", ["Untitled"])[0]
-    title_clean = re.sub(r"[_*]+", "", title_raw).strip()
+    title_raw = meta.get("Title", ["THE KINGDOMS OF ARDOVIA"])[0]
+    title_clean = _re.sub(r"[_*]+", "", title_raw).strip()
 
-    # Split "THE KINGDOMS OF ARDOVIA" → supertitle: "THE KINGDOMS OF" + title: "ARDOVIA"
-    # Heuristic: last word becomes the big title if multi-word
+    # Split "THE KINGDOMS OF ARDOVIA" → small: "THE KINGDOMS OF", big: "ARDOVIA"
     words = title_clean.split()
     if len(words) >= 2:
-        supertitle = " ".join(words[:-1])
-        big_title = words[-1]
+        small = _e(" ".join(words[:-1]))
+        big = _e(words[-1])
     else:
-        supertitle = ""
-        big_title = title_clean
+        small = ""
+        big = _e(title_clean)
+    title_html = (f'<span class="cover-title-small">{small}</span>' if small else "") + \
+                 f'<span class="cover-title-big">{big}</span>'
 
-    credit = meta.get("Credit", [""])[0]
-    author = meta.get("Author", [""])[0]
-    draft = meta.get("Draft date", meta.get("Draft", [""]))[0]
-    version = meta.get("Version", [""])[0]
+    badge = meta.get("Badge", [cover_cfg.get("headerBadge", "OFFICIALLY APPROVED CANON • SCREENPLAY EDITION")])[0]
+    supertitle = meta.get("Supertitle", [cover_cfg.get("supertitle", "CHRONICLES OF THE REALM")])[0]
+    subtitle = meta.get("Subtitle", [cover_cfg.get("subtitle", "CINEMATIC SCREENPLAY — OFFICIAL DRAMATIC CANON")])[0]
+    desc = meta.get("Description", [cover_cfg.get("description", "The Feature Screenplay of the Seven Realms, Magic, and Destiny.")])[0]
 
-    edition_parts = [p for p in [draft, f"Version {version}" if version else ""] if p]
-    edition = "  ·  ".join(edition_parts)
+    author_raw = meta.get("Author", meta.get("Credit", [cover_cfg.get("author", "Tiago Inês")]))[0]
+    author_clean = _re.sub(r"^(written by|by)\s+", "", author_raw, flags=_re.I).strip()
 
-    gifts = [
-        ("g-fire", "Fire"),
-        ("g-earth", "Earth"),
-        ("g-water", "Water"),
-        ("g-air", "Air"),
-        ("g-weather", "Weather"),
-        ("g-nature", "Nature"),
-        ("g-light", "Light"),
-    ]
-    gifts_html = "\n".join(f'<li class="{cls}">{name}</li>' for cls, name in gifts)
+    version = meta.get("Version", [cover_cfg.get("version", "v1.1")])[0]
+    version_str = f"v{version}" if not str(version).lower().startswith("v") else str(version)
+
+    date = meta.get("Draft date", meta.get("Draft", [cover_cfg.get("date", "October 2026")]))[0]
+    registry = cover_cfg.get("registry", "CONCORDIA REGISTRY")
+    edition_str = f"{version_str} &bull; {date} &bull; {registry}"
+
+    gifts_html = "".join(f'<li data-gift="{g}">{g.title()}</li>' for g in GIFTS)
 
     return f"""<div class="cover-page">
-  <div class="cover-outer">
-    <div class="cover-inner">
-
-      <div class="cover-badge">Cinematic Screenplay</div>
+  <div class="cover-border-outer">
+    <div class="cover-border-inner">
+      <div class="cover-header-badge">{_e(badge)}</div>
 
       <div class="cover-title-group">
-        {f'<div class="cover-supertitle">{_e(supertitle)}</div>' if supertitle else ""}
-        <div class="cover-title">{_e(big_title)}</div>
+        <div class="cover-supertitle">{_e(supertitle)}</div>
+        <h1 class="cover-title">{title_html}</h1>
         <div class="cover-rule"></div>
-        <div class="cover-subtitle">The Kingdoms of Ardóvia</div>
-        <div class="cover-sigil"></div>
-        <ul class="cover-gifts">{gifts_html}</ul>
+        <div class="cover-subtitle">{_e(subtitle)}</div>
+        <p class="cover-description">{_e(desc)}</p>
       </div>
+
+      <div class="cover-sigil">&loz; &lowast; &loz;</div>
+      <ul class="cover-gifts">{gifts_html}</ul>
 
       <div class="cover-footer">
-        {f'<div class="cover-author">{_e(author or credit)}</div>' if (author or credit) else ""}
-        {f'<div class="cover-edition">{_e(edition)}</div>' if edition else ""}
+        <div class="cover-author">{_e(author_clean)}</div>
+        <div class="cover-edition">{edition_str}</div>
       </div>
-
     </div>
   </div>
 </div>"""
+
+
+def render_cover_html(tp: TitlePage, config: dict[str, Any]) -> str:
+    cover_html = _title_page_html(tp, config)
+    book_css = _load_book_cover_css()
+
+    meta = tp.metadata
+    title_raw = meta.get("Title", ["THE KINGDOMS OF ARDOVIA"])[0]
+    title_clean = _re.sub(r"[_*]+", "", title_raw).strip()
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>{_e(title_clean)} — Screenplay</title>
+<style>
+{book_css}
+</style>
+</head>
+<body>
+{cover_html}
+</body>
+</html>"""
+
+
+def render_body_html(elements: list, config: dict[str, Any]) -> str:
+    css = build_body_css(config)
+    body: list[str] = []
+    skip_next_pb = False
+
+    for element in elements:
+        if isinstance(element, PageBreak):
+            if skip_next_pb:
+                skip_next_pb = False
+                continue
+            body.append('<div class="page-break"></div>')
+            skip_next_pb = False
+        elif isinstance(element, Section):
+            body.append(_section_html(element, config))
+            skip_next_pb = False
+        elif isinstance(element, Slug):
+            body.append(_slug_html(element, config))
+            skip_next_pb = False
+        elif isinstance(element, Action):
+            body.append(_action_html(element))
+            skip_next_pb = False
+        elif isinstance(element, Dialog):
+            body.append(_dialog_html(element))
+            skip_next_pb = False
+        elif isinstance(element, Transition):
+            body.append(_transition_html(element))
+            skip_next_pb = False
+
+    body_html = "\n".join(body)
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Screenplay</title>
+<style>
+{css}
+</style>
+</head>
+<body>
+{body_html}
+</body>
+</html>"""
+
 
 
 def _section_html(sec: Section, config: dict[str, Any]) -> str:

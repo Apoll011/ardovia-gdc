@@ -11,6 +11,14 @@
   "showNotes": false,
   "titlePage": true,
 
+  "cover": {
+    "headerBadge": "OFFICIALLY APPROVED CANON • SCREENPLAY EDITION",
+    "supertitle": "CHRONICLES OF THE REALM",
+    "subtitle": "CINEMATIC SCREENPLAY — OFFICIAL DRAMATIC CANON",
+    "description": "The Feature Screenplay of the Seven Realms, Magic, and Destiny.",
+    "registry": "CONCORDIA REGISTRY"
+  },
+
   "margins": {
     "top": 25,
     "bottom": 25,

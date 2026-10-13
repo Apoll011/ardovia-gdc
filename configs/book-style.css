@@ -298,10 +298,11 @@ body {
 
 .cover-subtitle {
   margin-top: 8pt;
-  font: 600 10.5pt var(--font-display);
-  letter-spacing: 0.3em;
-  text-indent: 0.3em;
+  font: 600 9.5pt var(--font-display);
+  letter-spacing: 0.25em;
+  text-indent: 0.25em;
   text-transform: uppercase;
+  white-space: nowrap;
   color: var(--gold-200);
 }
 

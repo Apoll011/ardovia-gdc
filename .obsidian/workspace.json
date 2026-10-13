@@ -20,18 +20,6 @@
             }
           },
           {
-            "id": "bf124dbed7246c00",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "dist/Ardovia_World_Bible.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Ardovia_World_Bible"
-            }
-          },
-          {
             "id": "036407b9f8fc90af",
             "type": "leaf",
             "state": {
@@ -209,7 +197,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 346.58984375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -234,6 +222,7 @@
   },
   "active": "31cbd33c45360053",
   "lastOpenFiles": [
+    "World Bible/00-Project/TODO.md",
     "dist/Ardovia_World_Bible.pdf",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
     "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
@@ -241,7 +230,6 @@
     "main.py",
     "World Bible/05-Religion/20-Regional-Religious-Traditions.md",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
-    "World Bible/00-Project/TODO.md",
     "World Bible/05-Religion/19-The-Faith-of-the-Maker.md",
     "World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md",
     "World Bible/04-Government/18-Diplomacy-and-International-Relations.md",
@@ -269,7 +257,6 @@
     "dist/sample.pdf",
     "dist/The_Kingdoms_Of_Ardovia_test1.pdf",
     "scripts/fountain2pdf/__pycache__/renderer.cpython-314.pyc",
-    "scripts/fountain2pdf/__pycache__/pdf.cpython-314.pyc",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",

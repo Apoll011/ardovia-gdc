@@ -22,6 +22,13 @@ _STYLE_CINEMATIC: dict[str, Any] = {
     "showSynopses": True,
     "showNotes": False,
     "titlePage": True,
+    "cover": {
+        "headerBadge": "OFFICIALLY APPROVED CANON • SCREENPLAY EDITION",
+        "supertitle": "CHRONICLES OF THE REALM",
+        "subtitle": "CINEMATIC SCREENPLAY — OFFICIAL DRAMATIC CANON",
+        "description": "The Feature Screenplay of the Seven Realms, Magic, and Destiny.",
+        "registry": "CONCORDIA REGISTRY"
+    },
     # Margins in mm
     "margins": {
         "top": 25,
