@@ -1,0 +1,6 @@
+- Improve 5.12. Major Wars and Conflicts, add the **Wars of the First Crowns** and explain it there moving it from were it was and were it was leaving just the reference....
+- Basileus election - Now its unanimous... with means needs do be explainend in the 16 how its done what happens when there isent a concensus etc
+- Explain and detail more this section 16.16. Current Political Tensions (The Eighteenth Year of the Scar) ... 18.12. The Seven Crowns During the Shadow Crisis (YS 18)
+- since the year of the scar what happens to the 19.14. Pilgrimages 
+- 19.20. Religious Divisions and Doctrinal Disputes the ones in here are not very interesting can be more nicelly done and more story and somting better.... not to be removedd just improved on and ad others... also at (20.9. Religious Conflicts and Controversies)
+- To be worked on 21.2. The Original Prophecy... changed its kinda of clihyis and not very nice...

@@ -28,7 +28,7 @@ The ancient prophetic scripture, preserved in the bronze archives of the Grand T
 
 The defining miraculous characteristic of the Chosen (**Aren**) is the complete transcendence of mortal biological limitations:
 
-- **Immunity to Mana Reflux (*Immunitas Refluxus*):** Standard mortals attempting to cast outside their kingdom of birth without a tuned stone suffer fatal cellular and vascular destruction. The Chosen's internal mana pathways (*Canales Animae*) are universally conductive, allowing the seamless channeling of Fire, Earth, Water, Air, Weather, Nature, and Light directly through his physical body.
+- **Immunity to Mana Reflux:** Standard mortals attempting to cast outside their kingdom of birth without a tuned stone suffer fatal cellular and vascular destruction. The Chosen's internal mana pathways (*Canales Animae*) are universally conductive, allowing the seamless channeling of Fire, Earth, Water, Air, Weather, Nature, and Light directly through his physical body.
 - **No Reliance on Lapides:** While standard multi-elemental combat requires socketing foreign *Lapides* into weapons or staves (locking away 10% internal mana per stone), the Chosen casts every elemental discipline natively, with zero mana lock and zero fatigue penalty.
 - **The Crucible of Awakening:** The Chosen does not awaken all seven powers simultaneously as an infant. Rather, he begins with his native birth Gift (Fire), unlocking foreign affinities progressively as his internal mana matures and connects with ancient catalysts.
 

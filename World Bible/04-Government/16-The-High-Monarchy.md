@@ -40,7 +40,7 @@ The succession of the High Monarchy is strictly **elective**, preventing dynasti
 
 - **The Electorate:** Only the reigning sovereigns of the **Seven Crowns** possess voting franchise. Neither noble houses, great guilds, nor academic colleges cast ballots.
 - **The Eligibility:** Any reigning sovereign of the Seven Crowns is eligible for nomination. Commoners, non-royal aristocrats, and foreign potentates are constitutionally excluded.
-- **The Super-Majority Rule:** To be confirmed, a candidate must secure **a minimum of four out of seven votes (4/7)** in the sovereign conclave.
+- **The Super-Majority Rule:** To be confirmed, a candidate must secure **unanimous** vote in the sovereign conclave.
 - **The Conclave of Light (*Conclave Lucis*):** Elections occur behind closed doors within the Hall of the Seven Gifts. Voting is presided over by the Great Mage of Light and the Chancellor of the Light Chancery. To prevent deceit, all electors place their hands upon the *Mensa Veritatis* (Table of Truth), where minor Light incantations expose coercion or counterfeit pledges.
 
 ---
@@ -161,7 +161,7 @@ The grand federation survives through a delicate balance of regional interdepend
 
 ## 16.15. Historical Political Crises
 
-- **The Standoff of the Three Conclaves (EF 410):** A protracted nine-month succession crisis wherein no candidate could secure four votes. Resolved when the candidates from Atropatia and Thalassia stepped aside to elect the compromise candidate, *Basileus Gregorius of Himora*.
+- **The Standoff of the Three Conclaves (EF 410):** A protracted nine-month succession crisis wherein no candidate could secure unanimity. Resolved when the candidates from Atropatia and Thalassia stepped aside to elect the compromise candidate, *Basileus Gregorius of Himora*.
 - **The Lapidary Embargo Crisis (EF 785):** A tense diplomatic dispute wherein Himoran mining guilds threatened to withhold stone shipments over proposed maritime tariffs, defused when the Basileus established the *Pax Metallurgica* guaranteeing free passage for mineral barges.
 
 ---

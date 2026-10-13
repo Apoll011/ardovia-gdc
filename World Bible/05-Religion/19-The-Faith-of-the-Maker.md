@@ -4,7 +4,7 @@
 
 The spiritual life of Ardovia is defined by a universal, monotheistic faith: **The Faith of the Maker (*Fides Auctoris*)**. Shared across all seven kingdoms and acknowledged by both humans and elves, this faith provides the moral, philosophical, and metaphysical framework uniting the civilized world.
 
-The faith teaches that the physical universe, mortal life, and the magical currents of reality were intentionally spoken into existence by a singular, transcendent, benevolent Creator: **The Maker (*Auctor Universi*)**. Religion in Ardovia is not polytheistic or animistic; there are no competing regional pantheons or petty nature gods. The seven elements are understood not as autonomous deities, but as physical manifestations of the Maker's creative power entrusted to mortals.
+The faith teaches that the physical universe, mortal life, and the magical currents of reality were intentionally spoken into existence by a singular, transcendent, benevolent Creator: **The Maker (*Auctor Universi*)**. Religion in Ardovia is not polytheistic; there are no competing regional pantheons or petty nature gods. The seven elements are understood not as autonomous deities, but as physical manifestations of the Maker's creative power entrusted to mortals.
 
 ---
 
@@ -23,7 +23,7 @@ The central object of adoration is the **Maker** (*Auctor*, *Demiurgus*, or *Cre
 Creation theology forms the doctrinal bedrock of mortal existence:
 
 - **The Primordial Darkness (*Tenebrae Primordiales*):**
-  - Before creation, there was only primordial darkness. The faith firmly teaches that this pre-creation state was **neutral**—it was neither evil nor Umbra. It was simply the unformed potential of "nothing yet," awaiting divine purpose.
+  - Before creation, there was only primordial darkness. The faith firmly teaches that this pre-creation state was **neutral**. It was the unformed potential of "nothing," awaiting divine purpose.
 - **The Act of Creation:**
   - The Maker spoke the First Word (*Verbum Primum*—*«Prima Lux»* / "First Light"), calling forth Light, separating the dry land from the oceans, and weaving the physical cosmos.
 - **The Shaping of Mortals:**
@@ -136,7 +136,7 @@ The ecclesiastical hierarchy is structured under an elective collegial system:
 ### Observance of the Seventh-Day Sabbath
 The observance of the seventh day (*Dies Sabbati*) is universal, non-negotiable canon across the entire continent.
 
-- **Cease from Labor:** On the seventh day, all physical manufacturing, commercial markets, judicial courts, and agricultural labor completely halt. Foundries damp their blast furnaces; merchant ships remain anchored; construction scaffolding is abandoned.
+- **Cease from Labor:** On the seventh day, all physical manufacturing, commercial markets, judicial courts, and agricultural labor mostly halt. Foundries damp their blast furnaces; merchant ships remain anchored; construction scaffolding is abandoned.
 - **Spiritual Renewal:** Families gather for communal meals, attend temple liturgies, recite the creation hymns, and rest in mutual peace. The only labor permitted by scripture is emergency medical healing (*Sanatio*) and immediate defensive repulsion of enemy attacks.
 
 ---

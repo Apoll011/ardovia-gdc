@@ -44,7 +44,7 @@ Aren embodies the classical tragic-heroic archetype: a provincial blacksmith's s
 Aren is the sole mortal exempt from the physiological constraints of Ardovia's magic system:
 
 1. **Universal Multi-Affinity Mastery:** The Maker's Promise grants Aren conductive mana pathways (*Canales Animae*). He is capable of awakening and commanding all **Seven Gifts** natively.
-2. **Absolute Immunity to Mana Reflux (*Immunitas Refluxus*):** Attempting to cast foreign elements without conduits kills ordinary mortals within seconds. Aren's channels do not rupture; foreign currents circulate through him naturally as they awaken.
+2. **Immunity to Mana Reflux:** Attempting to cast foreign elements without conduits kills ordinary mortals within seconds. Aren's channels do not rupture; foreign currents circulate through him naturally as they awaken.
 3. **No Mana Lock Penalty for Awakened Gifts:** Mortals socketing foreign stones sacrifice 10% of their mana capacity per stone. Aren's natively awakened gifts require zero stones and impose zero mana lock.
 4. **Early Fire Capabilities (Clarification):** While earlier project notes incorrectly implied Aren had no fire magic early on, it is locked **CANON** that his domestic and utility Fire cantrips (*Cantiones Minimae*) have been functional since childhood (lighting forges, heating rivets, casting sparks). What remains locked until later story beats is his **combat-tier battle magic and multi-elemental synthesis**.
 5. **Progressive Awakening Crucible:** Aren does not start as an omnipotent demigod. Each of the remaining five gifts stirs and awakens sequentially through deep personal trauma, physical trials, and harmonic resonance with the **Seven Shards of the Prophecy Rune**.

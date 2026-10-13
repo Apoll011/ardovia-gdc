@@ -1038,7 +1038,7 @@ The OLD MAN sits upon the worn stool with the same iron poker in hand, stirring 
 
 On the small table beside his stool rests the plain, worn leather cord.
 
-He is quiet. He offers no summary of the grand battles. He utters no famous names.
+He is quiet.
 
 The SMALL GIRL peeks out from her blanket, rubbing her eyes.
 
@@ -1124,7 +1124,9 @@ A single point of warm golden light forms in his palm, casting light upon nothin
 
 OLD MAN (CONT'D)
 (softly)
-And then... something stirred in it.
+And then...
+(beat, dropping into deep resonance)
+**ULTIMA LUX**
 
 The first note of the motif chimes, clear and pure.
 

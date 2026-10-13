@@ -93,7 +93,7 @@ The Church maintains theological unity while accommodating regional cultural exp
 
 Beneath institutional unity lie real historical frictions:
 
-- **The Ancestor-Tree Accord [CANON]:**
+- **The Ancestor-Tree Accord:**
   - Zealous human orthodox theologians from Concordia and Adarpolis historically accused Arcadian Elves of practicing subtle necromancy and spirit-worship beneath their ancestor-trees.
   - The dispute was formally codified under the **Edict of Concordia (EF 620)**: the Chancery of Light officially recognized the groves as biological sanctuaries (*Sanctuaria Vitalia*) functioning under natural *Vita* memory rather than forbidden *Mortis* reanimation. Regular joint pastoral delegations maintain mutual respect and verify that no dark rites occur.
 - **The Stone-Tithe Resistance:** Peripheral kingdoms often grumble that local parish collections send substantial silver bullion directly to the Grand Temple in Concordia, arguing that funds should remain in war-torn border villages to support refugees.

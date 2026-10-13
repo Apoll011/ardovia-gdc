@@ -16,7 +16,7 @@ Throughout this arc, mortal destiny has been shaped by the sacred **Home-Class L
 
 ## 5.2. Mythological and Prehistoric Periods
 
-Before the bestowing of magic, the mortal peoples—both Humans (*Homines*) and Elves (*Silvani*)—wandered as fragmented, vulnerable nomadic kin-groups across an untamed, primeval continent. 
+Before the bestowing of magic, the mortal peoples—both Humans (*Homines*) and Elves (*Silvani*), wandered as fragmented, vulnerable nomadic kin-groups across an untamed, primeval continent. 
 
 - **The Era of the Great Cold (*Aetas Algida*):** Oral chants preserved in Arcadian ancestor-trees and the mountain cairns of Himora recall a harsh wilderness dominated by monstrous beasts, catastrophic landslides, and brutal winters. Mortals possessed no magical manipulation over the physical elements, surviving purely on primitive flint tools, bronze spears, and communal shelter.
 - **The Primordial Darkness:** In orthodox theological understanding, the pre-creation state was not evil, but a neutral, formless void (*Tenebrae Primordiales*). The Maker shaped the cosmos by speaking the First Word (*Verbum Primum*—*«Prima Lux»*), separating Light from Void, carving the mountains, filling the seas, and breathing life (*Halitus*) into shaped clay.
@@ -46,7 +46,7 @@ The formal bestowing of the Gifts occurred at the dawn of the *Aevum Fundationis
   - To **Keraunia**, the mastery of Weather (*Fulgor*).
   - To **Arcadia**, the mastery of Nature (*Vita*).
   - To **Hesperia**, the mastery of Light (*Lux*).
-- **The Warning Against Hubris:** The Maker declared that any mortal attempting to cast a foreign Gift without a harmonic conduit would suffer **Mana Reflux** (*Refluxus Animae*)—a catastrophic backlash wherein internal mana burns out the caster's vital arteries.
+- **The Warning Against Hubris:** The Maker declared that any mortal attempting to cast a foreign Gift without a harmonic conduit would suffer **Mana Reflux** (*Refluxus Animae*), a catastrophic backlash wherein internal mana burns out the caster's vital arteries.
 
 ---
 
@@ -110,7 +110,7 @@ To host the new continental order, the monarchs selected the neutral plateau of 
 Recognizing that a council of seven equal monarchs risked diplomatic gridlock during emergencies, the founders instituted the office of the **High Monarchy**:
 
 - **The Imperial Title:** The High Monarch (classical title: **Basileus Megas** / **Imperator Foederatus**).
-- **The Constitutional Election Rule:** The Basileus is **elected for life by the seven monarchs from any of the seven royal houses**. To prevent sectional tyranny, an election requires a super-majority of **at least four of the seven sovereign votes**.
+- **The Constitutional Election Rule:** The Basileus is **elected for life by the seven monarchs from any of the seven royal houses**. To prevent sectional tyranny, an election requires a unanimous vote, with the vote being repeated until unanimity is achieved.
 - **The Keeper of the Seat:** The sovereign of Hesperia serves as the permanent host, supreme judicial arbiter, and Chancellor of the Election (*Custos Sedis*).
 - **The Oath of Light:** Coronations are consecrated by the **Chancery of Light (*Cancellaria Lucis*)**, whose high liturgists administer binding oaths using the *Veritas* branch of Light magic, ensuring that the chosen Basileus acts with complete impartiality for the common welfare of Ardovia.
 
@@ -163,7 +163,7 @@ Magical knowledge moved from cloistered master-apprentice traditions into formal
 
 Relations between humanity and the Elves of Arcadia have endured for centuries under a diplomatic doctrine known as **"The Thin Ice" (*Glacies Tenuis*)**:
 
-- **The Temporal Chasm:** With Elves living 700 to 900 years, a single Elven Wood-Monarch outlives dozens of human Basileus reigns. While human diplomats operate with urgency and shifting ambition, Elven ambassadors negotiate with glacial patience, often taking decades to ratify simple trade amendments.
+- **The Temporal Chasm:** With Elves living 300 to 400 years, a single Elven Wood-Monarch outlives dozens of human Basileus reigns. While human diplomats operate with urgency and shifting ambition, Elven ambassadors negotiate with glacial patience, often taking decades to ratify simple trade amendments.
 - **The Ancestor-Tree Suspicion:** Human orthodox theologians from the Grand Temple of Concordia have repeatedly expressed nervous theological anxiety regarding the Elves' sacred communion with **Ancestor-Trees** (*Arbores Maiorum*). Fearing that the singing of tree-memories skirted dangerously close to forbidden necromancy (*Mortis*), human clerics conducted numerous inquisitions, all concluding with uneasy formal compromises.
 - **Mutual Need:** Despite cultural wariness, the alliance has never fractured. Arcadian botanical medicine saves thousands of human lives annually, while human manufactured steel and trade goods supply the woodland realms.
 
@@ -176,7 +176,6 @@ Eighteen years before the present day (YS 0), the twelve centuries of peaceful f
 - **The Celestial Breach:** A terrifying, jagged streak of violet-black fire tore across the midnight heavens above northwestern Ardovia. It was not a natural meteor, but the violent physical rupture of the ancient dimensional prison holding **The Fallen**—the primordial rebel Heralds escaping the abyss.
 - **The Impact at the Umbrath Scar:** The meteor smashed into the northwestern mountain rim of Hesperia with catastrophic kinetic and magical violence, excavating a titanic, smoking abyss that became known as the **Umbrath Scar**. The shockwave collapsed towers in Concordia a hundred leagues away and was felt as a sharp tremor in every mine in Himora and forge in Atropatia.
 - **The Fracturing of the Prophecy Rune:** At the precise second of impact, the ancient, dormant Prophecy Rune resting upon the high altar in Concordia **blazed with blinding, celestial radiance and violently shattered into seven distinct shards**. The shards scattered across the continent, vibrating with silent resonance—an unmistakable cosmic sign that the trial of the Promise had begun.
-- **Grannus at the Crater:** When the cataclysm struck, all seven Great Mages were convened near Aethelon. In the ensuing panic, **only Grannus, Great Mage of Light**, mounted his charger and rode directly toward the burning crater rim accompanied by an elite vanguard. Confronting the newly emerged void-terrors, Grannus and his warriors were savagely ambushed. Gravely wounded and watching his vanguard fall, Grannus barely escaped through the subterranean stone-ways (*Iter*), carrying the horrifying realization that the enemy possessed cosmic, light-consuming power.
 
 ---
 
@@ -203,19 +202,19 @@ Eighteen years of relentless siege warfare have exhausted the material and emoti
 
 ## 5.19. Complete Historical Timeline
 
-| Era / Date | Milestone Historical Event | Canon Status |
-|---|---|---|
-| **Aevum Primordiale (AP)** | Creation of the cosmos from neutral Primordial Darkness. Mortals formed from Earth, Water, and Breath. Rebel Heralds cast into the dimensional abyss. | **[CANON]** |
-| **AF 1** | The Maker bestows the Seven Gifts upon the founding peoples. The Home-Class Law is sealed into mortal biology. | **[CANON]** |
-| **AF 100–1000** | Founding of the ancient regional capitals: Adarpolis, Himapolis, Thalassor, Sylvara, Zephyra, Nimbara, and Concordia Antiqua. | **[CANON]** |
-| **AF 1400–1450** | The Wars of the First Crowns. Devastating elemental border conflicts prove the necessity of permanent continental federation. | **[CANON]** |
-| **EF 1 (Covenant Year 1)** | The Seven Monarchs ratify the Covenant at Concordia. The High Monarchy (Basileus) is instituted. The Prophecy Rune is consecrated in the Grand Temple. | **[CANON]** |
-| **EF 312** | The Salt Passage Concordat resolves naval transit disputes between Thalassia and Keraunia through imperial arbitration. | **[CANON]** |
-| **EF 450** | The Council of Crowns codifies the Himoran Lapidary Monopoly over the quarrying, cutting, and tuning of all *Lapides*. | **[CANON]** |
-| **EF 640** | The War of the Cleft Stone leads to the establishment of the Demilitarized Lapidary Marches between Himora and Keraunia. | **[CANON]** |
-| **YS 0 (The Fall)** | The Meteor tears the sky and strikes northwestern Ardovia, creating the Umbrath Scar. The dormant Prophecy Rune blazes and shatters into seven shards. Grannus rides to the crater rim and barely escapes. | **[CANON]** |
-| **YS 0 (Birth Night)** | Aren is born in Atropatia. Baharam witnesses the miraculous flaring of all seven constellations above the forge in Cineria and swears an oath of secrecy. | **[CANON]** |
-| **YS 4** | The northern defense line buckles. Four-year-old Aren and Baharam relocate to Cineria; Aamir organizes emergency weapons logistics in Portus Calda. | **[CANON]** |
-| **YS 10** | Fall of Fort Caelum; the Fallen establish the Third Dead Zone in northwestern Hesperia. | **[CANON]** |
-| **YS 17** | Grannus and Devakles initiate secret plans for the Contest of Vallaris. | **[CANON]** |
-| **YS 18 (Present Day)** | Autonomous Shadow rift incursion near Portus Calda. Baharam presents Aren with the attuned wind-staff. Aren embarks on his journey to Vallaris. | **[CANON]** |
+| Era / Date                 | Milestone Historical Event                                                                                                                                                                                 |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Aevum Primordiale (AP)** | Creation of the cosmos from neutral Primordial Darkness. Mortals formed from Earth, Water, and Breath. Rebel Heralds cast into the dimensional abyss.                                                      |
+| **AF 1**                   | The Maker bestows the Seven Gifts upon the founding peoples. The Home-Class Law is sealed into mortal biology.                                                                                             |
+| **AF 100–1000**            | Founding of the ancient regional capitals: Adarpolis, Himapolis, Thalassor, Sylvara, Zephyra, Nimbara, and Concordia Antiqua.                                                                              |
+| **AF 1400–1450**           | The Wars of the First Crowns. Devastating elemental border conflicts prove the necessity of permanent continental federation.                                                                              |
+| **EF 1 (Covenant Year 1)** | The Seven Monarchs ratify the Covenant at Concordia. The High Monarchy (Basileus) is instituted. The Prophecy Rune is consecrated in the Grand Temple.                                                     |
+| **EF 312**                 | The Salt Passage Concordat resolves naval transit disputes between Thalassia and Keraunia through imperial arbitration.                                                                                    |
+| **EF 450**                 | The Council of Crowns codifies the Himoran Lapidary Monopoly over the quarrying, cutting, and tuning of all *Lapides*.                                                                                     |
+| **EF 640**                 | The War of the Cleft Stone leads to the establishment of the Demilitarized Lapidary Marches between Himora and Keraunia.                                                                                   |
+| **YS 0 (The Fall)**        | The Meteor tears the sky and strikes northwestern Ardovia, creating the Umbrath Scar. The dormant Prophecy Rune blazes and shatters into seven shards. Grannus rides to the crater rim and barely escapes. |
+| **YS 0 (Birth Night)**     | Aren is born in Atropatia. Baharam witnesses the miraculous flaring of all seven constellations above the forge in Cineria and swears an oath of secrecy.                                                  |
+| **YS 4**                   | The northern defense line buckles. Four-year-old Aren and Baharam relocate to Cineria; Aamir organizes emergency weapons logistics in Portus Calda.                                                        |
+| **YS 10**                  | Fall of Fort Caelum; the Fallen establish the Third Dead Zone in northwestern Hesperia.                                                                                                                    |
+| **YS 17**                  | Grannus and Devakles initiate secret plans for the Contest of Vallaris.                                                                                                                                    |
+| **YS 18 (Present Day)**    | Autonomous Shadow rift incursion near Portus Calda. Baharam presents Aren with the attuned wind-staff. Aren embarks on his journey to Vallaris.                                                            |

@@ -4,17 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "ab7dce0197bc3f62",
+        "id": "00dd75e68dac9299",
         "type": "tabs",
         "children": [
           {
-            "id": "beaeb7d182b97198",
+            "id": "31cbd33c45360053",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "World Bible/05-Religion/21-The-Makers-Promise.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "21-The-Makers-Promise"
+            }
+          },
+          {
+            "id": "036407b9f8fc90af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World Bible/00-Project/TODO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TODO"
             }
           }
         ]
@@ -51,7 +69,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Cinis",
+                "query": "Immunitas",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -181,7 +199,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 277.63671875
+    "width": 384.86328125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -194,35 +212,57 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "antigravity:Antigravity": false
+      "antigravity:Antigravity": false,
+      "gnome-terminal-loader:Gnome Terminal": false,
+      "gnome-terminal-loader:main.py (Gnome Terminal)": false,
+      "obsidian-shellcommands:Shell commands: Custom variables": false,
+      "audio-recorder:Start/stop recording": false,
+      "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "beaeb7d182b97198",
+  "active": "ffbe667fcfabd824",
   "lastOpenFiles": [
-    "docs/screenplay-cli.md",
+    "main.py",
+    "World Bible/05-Religion/20-Regional-Religious-Traditions.md",
+    "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
+    "World Bible/05-Religion/21-The-Makers-Promise.md",
+    "World Bible/00-Project/TODO.md",
+    "World Bible/05-Religion/19-The-Faith-of-the-Maker.md",
+    "World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md",
+    "World Bible/04-Government/18-Diplomacy-and-International-Relations.md",
+    "World Bible/04-Government/17-Law-and-Justice.md",
+    "World Bible/04-Government/16-The-High-Monarchy.md",
+    "World Bible/07-Society/27-Cultures-and-Everyday-Life.md",
+    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
+    "World Bible/03-Kingdoms/08-Political-Geography.md",
+    "World Bible/02-History/05-History-of-Ardovia.md",
+    "World Bible/02-History/07-Languages-and-Writing.md",
+    "World Bible/02-History/06-Peoples-and-Species.md",
+    "screenplay/sample.fountain.md",
+    "World Bible/01-Foundations/03-Geography-of-Ardovia.md",
+    "World Bible/01-Foundations/02-Cosmology-and-Creation.md",
+    "World Bible/05-Religion/22-The-Heralds-and-the-Fallen.md",
+    "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
+    "World Bible/00-Project/Open-Questions.md",
+    "sketches/source-drafts/Ardovia_World_Overview_v0.4.md",
+    "AI_WORLD_BIBLE_WRITER_PROMPT.md",
+    "config/book-metadata.yaml.md",
+    "config",
+    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
     "scripts/fountain2pdf/renderer.py~",
-    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "docs",
     "dist/The_Kingdoms_of_Ardovia_Traditional.pdf",
     "dist/sample.pdf",
-    "screenplay/sample.fountain.md",
     "dist/The_Kingdoms_Of_Ardovia_test1.pdf",
     "scripts/fountain2pdf/__pycache__/renderer.cpython-314.pyc",
     "scripts/fountain2pdf/__pycache__/pdf.cpython-314.pyc",
     "scripts/fountain2pdf/__pycache__/richtext.cpython-314.pyc",
-    "scripts/fountain2pdf/__pycache__/parser.cpython-314.pyc",
-    "screenplay/test.fountain.md",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",
     "test_p-01.png",
-    "World Bible/00-Project/Open-Questions.md",
-    "screenplay/Ardovia_Screenplay_Rewrite_v0.md",
-    "Index.md",
-    "World Bible/00-Index.md",
     "Untitled.canvas",
-    "2026-10-12.md",
     "sketches/maps/mapa.jpeg"
   ]
 }

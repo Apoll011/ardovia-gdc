@@ -24,7 +24,7 @@ Humans constitute the vast majority of the continental population, inhabiting si
 The Elves are the sole non-human intelligent species of Ardovia, native to the ancient, primordial forest realm of **Arcadia**.
 
 - **Classical Aesthetic:** Inspired by a synthesis of classical Greek nymphs (*Hamadryades*, *Meliae*, *Daphnaiai*) and noble high-fantasy archetypes, Arcadian Elves are tall, graceful, physically resilient, and profoundly attuned to biological ecosystems.
-- **Longevity and Temporality:** An Elf's lifespan is approximately **ten times that of a human** (averaging 700 to 900 years). They do not suffer mortal frailty or rapid senescence; rather, their aging manifests as a gradual, quiet crystallization of wisdom, physical refinement, and deepening spiritual stillness.
+- **Longevity and Temporality:** An Elf's lifespan is approximately **four times that of a human** (averaging 300 to 400 years). They do not suffer mortal frailty or rapid senescence; rather, their aging manifests as a gradual, quiet crystallization of wisdom, physical refinement, and deepening spiritual stillness.
 - **Psychology of the Seasons:** Because they perceive time across centuries, Elves think in seasonal and generational arcs. They make decisions through prolonged council deliberations, treat artisan crafts (such as living-wood singing or botanical metallurgy) as multi-decade research projects, form personal bonds slowly, and mourn the loss of loved ones for generations. Children are exceptionally rare, celebrated as sacred gifts across an entire grove.
 
 ---
@@ -46,13 +46,13 @@ The Elves are the sole non-human intelligent species of Ardovia, native to the a
 
 The profound disparity in lifespan between Humans and Elves is one of the most critical sociological dynamics in continental politics:
 
-| Metric | Humans | Elves |
-|---|---|---|
-| **Average Lifespan** | 70 – 85 years | 700 – 900 years (~10x human) |
-| **Age of Majority** | 16 – 18 years | 80 – 100 years |
-| **Reproductive Rate** | High (multiple children per family) | Very Low (1–2 per lifetime; centuries apart) |
-| **Generational Shift** | Rapid (~25 years) | Glacial (~250 years) |
-| **Memory Horizon** | Relies on written chronicles & archives | Living personal memory of ancient treaties & monarchs |
+| Metric                 | Humans                                  | Elves                                                 |
+| ---------------------- | --------------------------------------- | ----------------------------------------------------- |
+| **Average Lifespan**   | 70 – 85 years                           | 300 – 400 years (~4x human)                           |
+| **Age of Majority**    | 16 – 18 years                           | 26 – 32 years                                         |
+| **Reproductive Rate**  | High (multiple children per family)     | Very Low (2–3 per lifetime; decades apart)            |
+| **Generational Shift** | Rapid (~25 years)                       | Glacial (~150 years)                                  |
+| **Memory Horizon**     | Relies on written chronicles & archives | Living personal memory of ancient treaties & monarchs |
 
 ---
 
@@ -99,7 +99,7 @@ Inter-kingdom relations balance deep, formal respect with historical wariness:
 
 Intercultural marriages between different human kingdoms are relatively common, particularly among merchants, scholars, and diplomats in Concordia and major trading hubs. 
 
-Marriages between Humans and Elves, while legally recognized under the Covenant, are exceptionally rare due to the tragic disparity in lifespan—an Elf must endure seeing their human spouse and mortal children grow old and perish in what feels to an Elf like a single passing season.
+Marriages between Humans and Elves, while legally recognized under the Covenant, are exceptionally rare due to the tragic disparity in lifespan—an Elf must endure seeing their human spouse grow old and perish in what feels to an Elf like a single passing season.
 
 ---
 
@@ -108,8 +108,8 @@ Marriages between Humans and Elves, while legally recognized under the Covenant,
 The relationship between biology, birthplace, and magical affinity is governed by the sacred **Home-Class Law**:
 
 - **The Standard Law:** Magic is tied to the **kingdom of birth**. A child born upon Atropatian soil resonates natively with Fire; a child born upon Himoran soil resonates with Earth.
-- **The Mixed-Origin Law [CANON]:** Under the Covenant, territorial birthplace strictly determines a mortal's sole native castable Gift. However, mixed parentage confers **Lineage Resonance**: an individual born of parents from different realms experiences significantly lower resistance and higher harmonic stability when channeling through a socketed foreign *Lapis* aligned with their non-native parent's Gift.
-- **Aren's Lineage:** **Aren** was born in the Atropatian village of Cineria to **Baharam** (an Atropatian fire-smith) and **Auraea** (an Anemorian mother slain by Shadow scouts during his early childhood) (**[CANON]**). While his birth on Atropatian soil firmly imprints his native Gift as Fire (*Ignis*), his maternal Anemorian heritage grants him natural lineage resonance with the wind-magic of the *Lapis Aeris* staff he wields in his early travels. His ultimate capacity to awaken all Seven Gifts, however, stems solely from the divine covenant of the Maker's Promise (*Foedus Promissum*). *(See [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex) and [§34.4](../09-People-Places/34-Characters-and-Historical-Figures.md#344-arens-mother--the-late-anemorian-matriarch).)*
+- **The Mixed-Origin Law:** Under the Covenant, territorial birthplace strictly determines a mortal's sole native castable Gift. However, mixed parentage confers **Lineage Resonance**: an individual born of parents from different realms experiences significantly lower resistance and higher harmonic stability when channeling through a socketed foreign *Lapis* aligned with their non-native parent's Gift.
+- **Aren's Lineage:** **Aren** was born in the Atropatian village of Cineria to **Baharam** (an Atropatian fire-smith) and **Auraea** (an Anemorian mother slain by Shadow scouts during his early childhood). While his birth on Atropatian soil firmly imprints his native Gift as Fire (*Ignis*), his maternal Anemorian heritage grants him natural lineage resonance with the wind-magic of the *Lapis Aeris* staff he wields in his early travels. His ultimate capacity to awaken all Seven Gifts, however, stems solely from the divine covenant of the Maker's Promise (*Foedus Promissum*). *(See [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex) and [§34.4](../09-People-Places/34-Characters-and-Historical-Figures.md#344-arens-mother--the-late-anemorian-matriarch).)*
 
 ---
 
@@ -117,6 +117,6 @@ The relationship between biology, birthplace, and magical affinity is governed b
 
 While all civilized peoples worship the Maker and honor the Covenant, theological and cultural tensions periodically flare:
 
-1. **The Ancestor-Tree Accord [CANON]:** The Maker's faith strictly condemns necromancy and consulting the dead (*Mortis*). Elves revere and commune with their ancestors at sacred living **Ancestor-Trees** (*Arbores Maiorum*). While zealous human orthodox theologians historically raised accusations of borderline necromantic heresy, the issue was formally settled by the **Edict of Concordia (EF 620)**: the High Monarchy and Chancery of Light officially recognized the trees as botanical sanctuaries (*Sanctuaria Vitalia*) functioning under natural *Vita* and *Silva* memory, completely separate from forbidden *Mortis* reanimation.
+1. **The Ancestor-Tree Accord: The Maker's faith strictly condemns necromancy and consulting the dead. Elves revere and commune with their ancestors at sacred living **Ancestor-Trees** (*Arbores Maiorum*). While zealous human orthodox theologians historically raised accusations of borderline necromantic heresy, the issue was formally settled by the **Edict of Concordia (EF 620)**: the High Monarchy and Chancery of Light officially recognized the trees as botanical sanctuaries (*Sanctuaria Vitalia*) functioning under natural *Vita* and *Silva* memory, completely separate from forbidden *Mortis* reanimation.
 2. **The Economic Chokepoint:** Non-Himoran kingdoms frequently harbor deep resentment toward Himora's absolute monopoly over stone-tuning. In wartime, Himoran lapidary guilds hold the power to dictate the magical combat readiness of every coalition army.
 3. **The Scourge of Amplexus:** The desperate temptation among war-ravaged populations to embrace the forbidden void of **Umbra** creates profound suspicion. Any individual displaying pale skin, dark veins, or memory loss is viewed with immediate horror, risking localized witch-hunts and severe religious purges.

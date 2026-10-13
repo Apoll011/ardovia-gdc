@@ -25,10 +25,9 @@ To conduct diplomacy, imperial trade, and military coalition command across the 
 - **Syntax & Grammar:** Spells are constructed using precise imperative verbs (**Actions**), elemental targets (**Mediums**), spatial boundaries (**Shapes**), and energetic modulations (**Modifiers**).
 - **The Latin Incantations:** Spoken spell words must adhere strictly to established branch terminology:
   - *Redi* ("Go back" — Air / *Spatium* recall spell; replaces old script placeholder *Letilm*).
-  - *Signa locum* ("Mark the place" — Air / *Spatium* spatial anchor; replaces old script *Kage lowatiom*).
-  - *Voces coniunge* ("Join the voices" — Air / *Vox* mental/sonic relay; replaces old script gibberish).
+  - *Signa locum* ("Mark the place" — Air / *Spatium* spatial anchor;).
+  - *Voces coniunge* ("Join the voices" — Air / *Vox* mental/sonic relay;).
   - *Per saxa* ("Through the stones" — Earth / *Iter* subterranean traversal).
-- **The Wizard's Cadence:** Long years of rigorous vocal chanting in Ardovian permanently alter a mage's speech patterns, leaving a subtle, distinctive classical resonance even when conversing in everyday vernacular.
 
 ---
 
@@ -153,7 +152,7 @@ Naming conventions reflect regional social structures:
 - **Thalassia:** Personal name paired with the name of one's flagship or home cove (*Kymon ex Argo*).
 - **Hesperia:** Classical tria nomina for noble patricians (*Titus Manilius Vesper*).
 - **Placeholder Replacement Queue [OQ-03]:** Screenplay draft names currently scheduled for formal re-anchoring into kingdom palettes:
-  - *Aren* (Atropatian youth — canonical name confirmed).
+  - *Aren* (Atropatian youth).
   - *Baharam* (Atropatian veteran smith → candidate: Ardaspes / Vardanes / Baharam approved).
   - *Håkon* (Thalassian sea captain → candidate: Nereus / Pelagios / Hako-).
   - *Reina* (Arcadian companion → candidate: Melia / Daphnaea).
@@ -181,18 +180,18 @@ Twelve centuries of continental trade have fostered rich loanword exchanges:
 
 ## 7.18. Glossary of Ardovian Terminology
 
-| Term | Language / Origin | Meaning & Context |
-|---|---|---|
-| **Auctor** | Classical Latin | The Maker; supreme creator deity of Ardovia. |
-| **Foedus** | Classical Latin | The Covenant; both the political treaty of the Seven Crowns and the theological Promise. |
-| **Signum Prophetiae** | Classical Latin | The Prophecy Rune; the holy stone in Concordia shattered into seven shards. |
-| **Basileus** | Classical Greek | The High Monarch elected for life by the Seven Crowns. |
-| **Vindex** | Classical Latin | The Champion / Avenger; working liturgical title for the prophesied Chosen. |
-| **Lapis (pl. Lapides)**| Classical Latin | Elemental conduit stones mined, cut, and tuned exclusively by Himora. |
-| **Amplexus** | Classical Latin | "The Embrace"; the act of surrendering one's soul to Umbra. |
-| **Umbra** | Classical Latin | The light-consuming, corrupting darkness of the Fallen. |
-| **Sanatio** | Classical Latin | Light magic branch; purification of curses and Dead Zone blight. |
-| **Veritas** | Classical Latin | Light magic branch; absolute truth, oaths, and vision through deception. |
-| **Iter** | Classical Latin | Earth magic branch; subterranean travel along geological fault lines. |
-| **Spatium** | Classical Latin | Air magic branch; spatial repositioning and mark-and-return. |
-| **Refluxus Manae** | Classical Latin | Mana Reflux; physiological destruction caused by casting foreign magic without a tuned Lapis. |
+| Term                    | Language / Origin | Meaning & Context                                                                             |
+| ----------------------- | ----------------- | --------------------------------------------------------------------------------------------- |
+| **Auctor**              | Classical Latin   | The Maker; supreme creator deity of Ardovia.                                                  |
+| **Foedus**              | Classical Latin   | The Covenant; both the political treaty of the Seven Crowns and the theological Promise.      |
+| **Signum Prophetiae**   | Classical Latin   | The Prophecy Rune; the holy stone in Concordia shattered into seven shards.                   |
+| **Basileus**            | Classical Greek   | The High Monarch elected for life by the Seven Crowns.                                        |
+| **Vindex**              | Classical Latin   | The Champion / Avenger; working liturgical title for the prophesied Chosen.                   |
+| **Lapis (pl. Lapides)** | Classical Latin   | Elemental conduit stones mined, cut, and tuned exclusively by Himora.                         |
+| **Amplexus**            | Classical Latin   | "The Embrace"; the act of surrendering one's soul to Umbra.                                   |
+| **Umbra**               | Classical Latin   | The light-consuming, corrupting darkness of the Fallen.                                       |
+| **Sanatio**             | Classical Latin   | Light magic branch; purification of curses and Dead Zone blight.                              |
+| **Veritas**             | Classical Latin   | Light magic branch; absolute truth, oaths, and vision through deception.                      |
+| **Iter**                | Classical Latin   | Earth magic branch; subterranean travel along geological fault lines.                         |
+| **Spatium**             | Classical Latin   | Air magic branch; spatial repositioning and mark-and-return.                                  |
+| **Refluxus Manae**      | Classical Latin   | Mana Reflux; physiological destruction caused by casting foreign magic without a tuned Lapis. |

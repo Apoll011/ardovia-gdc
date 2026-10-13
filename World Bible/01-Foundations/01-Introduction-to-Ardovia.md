@@ -4,7 +4,7 @@
 
 *«Prima Lux.»* Spoken into the tranquil stillness of the primordial darkness, this was the First Word of the Maker (*Auctor*), summoning light from the void and calling the world into being.
 
-From that first divine dawn arose **Ardovia** (classical: *Ardóvia*)—a vast, ancient continent bordered on all shores by the boundless waters of the **Mare Ardovium**. From the primordial ages of creation, Ardovia has been shaped and sustained by the **Maker** (*Auctor*), who established seven distinct geographic and cultural realms, gifting to each founding people one fundamental elemental power known as a **Gift**. 
+From that first divine dawn arose **Ardovia**, a vast, ancient continent bordered on all shores by the boundless waters of the **Mare Ardovium**. From the primordial ages of creation, Ardovia has been shaped and sustained by the **Maker** (*Auctor*), who established seven distinct geographic and cultural realms, gifting to each founding people one fundamental elemental power known as a **Gift**. 
 
 For generations, these seven realms existed as separate sovereign crowns that eventually federated into one grand, enduring commonwealth under the **Covenant** (*Foedus*): the **Seven Crowns under One High Monarchy**, convened at the sacred imperial city of **Concordia** in Hesperia.
 
@@ -38,7 +38,7 @@ Ardovia is defined by a distinct synthesis of classical antique grandeur, theolo
 
 ---
 
-## 1.4. The Seven Kingdoms — General Introduction
+## 1.4. The Seven Kingdoms
 
 Ardovia is partitioned into seven historic realms, each founded upon the geographic domain of its native Gift:
 
@@ -54,7 +54,7 @@ Ardovia is partitioned into seven historic realms, each founded upon the geograp
 
 ---
 
-## 1.5. The Seven Gifts — General Introduction
+## 1.5. The Seven Gifts
 
 The **Seven Gifts** represent the fundamental primordial manifestations of magic granted to mortals by the Maker. Magic in Ardovia is codified through formal action verbs, forms, and elemental branches:
 

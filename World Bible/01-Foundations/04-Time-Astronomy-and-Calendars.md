@@ -24,7 +24,7 @@ The celestial vault spanning the heavens of Ardovia is illuminated by three prim
 
 In Ardovian natural philosophy, the firmament is not an empty cosmic vacuum, but a living, mathematically harmonious structure (*Musica Universalis*) woven by the Maker to anchor mortal existence.
 
-- **The Five Wanderers (*Planetae*):** Tracing visible looping trajectories against the backdrop of the fixed stars, five classical planetary wanderers are recognized across all collegiate observatories, each named after a primordial civic virtue:
+- **The Five Wanderers (*Planets*):** Tracing visible looping trajectories against the backdrop of the fixed stars, five classical planetary wanderers are recognized across all collegiate observatories, each named after a primordial civic virtue:
   1. *Fortitudo* (The Red Wanderer): Coppery-crimson in aspect; associated in Atropatia and Keraunia with martial courage, the heat of the forge, and sudden tempestuous passion.
   2. *Sapientia* (The Golden Wanderer): A steady amber luminary; associated in Himora with endurance, deep mineral geometry, and scholarly architecture.
   3. *Aequitas* (The Cerulean Wanderer): Radiant sapphire-blue; associated in Thalassia with tidal justice, oceanic commerce, and maritime balance.
@@ -75,9 +75,9 @@ Imperial cartographers at Concordia map the nocturnal vault into forty-eight for
 Civil, military, and religious life across the seven realms is synchronized under a standardized solar-lunar calendar promulgated during the First Council of Concordia:
 
 - **The Year of the Crowns (*Annus Coronae*):**
-  - Exactly **364 days**, mathematically structured into **52 perfect weeks of seven days**.
-  - Divided into **twelve civil months of thirty days each** (360 days total).
-  - The remaining **four intercalary days** are celebrated between the twelfth month and the new year as the sacred **Days of the Covenant (*Dies Foederis*)**.
+  - Exactly **350 days**, mathematically structured into **50 perfect weeks of seven days**.
+  - Divided into **twelve civil months of 29 days each** (348 days total).
+  - The remaining **two intercalary days** are celebrated between the twelfth month and the new year as the sacred **Days of the Covenant (*Dies Foederis*)**.
 - **The Sacred Week (*Hebdomada Sacra*):**
   - A universal seven-day cycle mirroring the Seven Gifts and the cosmic acts of creation. Each day is dedicated to an elemental manifestation:
     1. *Dies Ignis* (Day of Fire / Forge-Day): Dedicated to labor, metallurgy, and domestic hearths.
@@ -107,11 +107,11 @@ Civil, military, and religious life across the seven realms is synchronized unde
 12. **Requies (The Deep Stillness):** Winter solstice; shortest days; hearthfires are vigilantly tended.
 
 ### The Intercalary Festival: *Dies Foederis* (Days of the Covenant)
-- The four uncounted days between *Requies* and *Ianuarius*.
-- **Solemn Treaty Law:** By imperial edict, no monarch may declare war, deploy expeditionary forces, or levy toll tariffs during these four days. The High Monarch hosts ambassadorial feasts at Aethelon, and public debts under five silver solidi are traditionally forgiven.
+- The two uncounted days between *Requies* and *Ianuarius*.
+- **Solemn Treaty Law:** By imperial edict, no monarch may declare war, deploy expeditionary forces, or levy toll tariffs during these two days. The High Monarch hosts ambassadorial feasts at Aethelon, and public debts under five silver solidi are traditionally forgiven.
 
 ### Civil Measurement of the Day
-- Each day is partitioned into **24 equal civil hours (*Horae*)**, beginning at first civil dawn (*Prima Lux*).
+- Each day is partitioned into **21 equal civil hours**, beginning at first civil dawn (*Prima Lux*).
 - Time is tracked by stone sundials (*Solaria*), Himoran sand-glasses (*Clepsammia*), Thalassian water-clocks (*Clepsydrae*), and calibrated oil-burners (*Lychni Horarii*) within the sunless under-cities of Himora.
 
 ---

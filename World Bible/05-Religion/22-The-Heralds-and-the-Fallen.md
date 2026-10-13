@@ -19,7 +19,7 @@ In the primordial dawn, the Heralds existed in joyful, harmonious communion with
 
 Cosmic tragedy unfolded when a contingent of Heralds succumbed to spiritual pride (*Superbia Primordialis*):
 
-- **The Root of Rebellion:** Led by the preeminent archon **Phobos** (**[CANON]**), a faction of Heralds looked upon mortals with bitter envy and contempt. They resented that fragile creatures of clay should be granted stewardship over the material cosmos and the Seven Gifts of creation.
+- **The Root of Rebellion:** Led by the preeminent archon **Phobos** (**[PROVISIONAL]**), a faction of Heralds looked upon mortals with bitter envy and contempt. They resented that fragile creatures of clay should be granted stewardship over the material cosmos and the Seven Gifts of creation.
 - **The Usurpation:** Demanding absolute sovereignty over the physical universe, Phobos and his rebel host attempted to overthrow the Maker's divine order, seeking to reshape creation according to their own sterile, autocratic will.
 
 ---
@@ -46,7 +46,7 @@ Imprisoned in the outer dark for millennia, the nature of the rebel Heralds unde
 
 Within the void of the Scar, the Fallen operate under a despotic, militarized hierarchy:
 
-1. **The Prime Fallen — Phobos (*Archon Tenebrarum* / The Archon of Dread) [CANON]:** The primordial rebel archon who led the ancient insurrection; the dark intellect directing the invasion of Ardovia from the depths of the Scar.
+1. **The Prime Fallen — Phobos (*Archon Tenebrarum* / The Archon of Dread) [PROVISIONAL]:** The primordial rebel archon who led the ancient insurrection; the dark intellect directing the invasion of Ardovia from the depths of the Scar.
 2. **The Seven Corruptors (*Septem Vastatores*):** High Fallen princes, each tasked with corrupting and inverting one of the Seven Gifts of creation (inverting Light into Umbra, Fire into ash-frost, Water into stagnant bile, etc.).
 3. **The Shadow Sentinels (*Custodes Umbrales*):** Towering, winged commanders who lead shadow legions on the northern front.
 4. **The Subjugated Hosts:** Mortals transformed through *Amplexus*, void-constructs, and mutated beasts.

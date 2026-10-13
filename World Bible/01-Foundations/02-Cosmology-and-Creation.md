@@ -6,7 +6,7 @@ Before time was measured, before stars were ignited or crowns forged, there exis
 
 Cosmologically, this original void was completely neutral—it was neither malevolent nor corrupting. The primordial dark was the tranquil, womb-like condition of *nihil adhuc*—"nothing yet"—an infinite expanse of unformed, latent potential awaiting divine will.
 
-Through this profound stillness, the Maker spoke the First Word (*Verbum Primum*): *«Prima Lux»* (**[CANON]**)—summoning the cosmos into material reality. The material universe of Ardovia is finite, sacred, and divinely ordered, held in suspended harmony between the physical plane of the continent and the transcendent metaphysical heights from which divine will radiates.
+Through this profound stillness, the Maker spoke the First Word (*Verbum Primum*): *«Prima Lux»*, summoning the cosmos into material reality. The material universe of Ardovia is finite, sacred, and ordered.
 
 ---
 
@@ -14,7 +14,7 @@ Through this profound stillness, the Maker spoke the First Word (*Verbum Primum*
 
 At the apex of reality stands the singular creator deity: **The Maker** (classical Ardovian: *Auctor*, also revered colloquially as *Opifex* or *Fabricator*).
 
-- **Nature and Attributes:** The Maker is transcendent, uncreated, omnipotent, and fundamentally benevolent. The Maker is not an elemental spirit, a personified force of nature, or an ascended mortal, but the supreme divine architect who designed the metaphysical laws, mathematical harmonies, and elemental matrix of existence.
+- **Nature and Attributes:** The Maker is transcendent, uncreated, omnipotent, omniscient, omnipresent, and fundamentally benevolent. The Maker is not an elemental spirit, a personified force of nature, or an ascended mortal, but the supreme divine architect who designed the metaphysical laws, mathematical harmonies, and elemental matrix of existence.
 - **Analogy and Distinction:** As established in foundational design principles, the Maker functions within the narrative analogous to the God of classical monotheistic theology (Judeo-Christian tradition). However, Ardovian theology features **no martyred redeemer or dying-and-rising deity** who dies for mortal sins. 
 - **Worship:** The Maker does not demand blood sacrifices, self-mortification, or ecstatic frenzy. Worship consists of ethical rectitude, adherence to the holy law, architectural and craft excellence, observance of the sacred seventh-day rest (*Sabbatum*), and the reverent stewardship of the Seven Gifts.
 
@@ -22,10 +22,10 @@ At the apex of reality stands the singular creator deity: **The Maker** (classic
 
 ## 2.3. The Creation of the World
 
-When the Maker stirred within the primordial stillness, divine will spoke the First Word—*«Prima Lux»* (*First Light*)—and called reality into existence:
+When the Maker stirred within the primordial stillness, divine will spoke the First Word—*«Prima Lux»* (*First Light*), and called reality into existence:
 
 1. **The Separation of the Spheres:** The formless dark was ordered. The firmament was arched above, the celestial bodies were hung in the skies, and the waters of the **Mare Ardovium** gathered together to reveal the dry land of the continent of **Ardovia**.
-2. **The Seven Elemental Pillars:** To give enduring stability to the newly created world, the Maker wove seven elemental currents through the tectonic bedrock, the sky, the seas, and the flora. These currents formed the foundational resonant frequencies of the world: Heat, Density, Fluidity, Motion, Storm, Vitality, and Radiance.
+2. **The Seven Elemental Pillars:** To give enduring stability to the newly created world, the Maker wove seven elemental currents through the tectonic bedrock, the sky, the seas, and the flora.
 3. **The Material Balance:** Unlike chaotic, hostile fantasy worlds where primal elements war endlessly against each other, the natural order of Ardovia was created in perfect geometric and ecological equilibrium.
 
 ---
@@ -38,7 +38,7 @@ The creation of mortal life is the crowning act of the Maker's physical architec
   - *Earth (*Terra*):* Formed the bones, sinews, flesh, and physical vessel of mortal bodies, binding mortals to the dust and stone of the continent.
   - *Water (*Aqua*):* Formed the circulating blood, vital humours, and biological fluidity, granting life its adaptable flow.
   - *Breath (*Halitus*):* The direct, animating breath of the Maker inhaled into the clay vessel, endowing mortals with an immortal, rational soul, conscience, and will.
-- **The First Peoples:** The opening oral traditions record that the first peoples were few in number—"few enough to count by firelight." Gathered together around the warmth of the first flame, they looked upward to their creator and received divine guardianship.
+- **The First Peoples:** The opening oral traditions record that the first peoples were few in number. Gathered together around the warmth of the first flame, they looked upward to their creator and received divine guardianship.
 
 ---
 
@@ -48,7 +48,7 @@ To administer the divine architecture and serve as intermediaries between transc
 
 - **Nature of the Heralds:** Luminous, non-corporeal spiritual entities composed of pure celestial authority and unmediated divine light. They are immortal, ageless, and endowed with profound cosmic comprehension.
 - **Cosmic Functions:** In the primordial era, the Heralds guided the currents of the firmament, carried the divine decrees across the cosmos, and stood as witnesses when mortal life was brought forth.
-- **Nature of the Heralds:** Orthodox theology establishes that the unfallen Heralds serve collectively as guardians of the divine throne and witnesses of creation (**[CANON]**), rather than individually presiding over separate elemental Gifts.
+- **Nature of the Heralds:** Orthodox theology establishes that the unfallen Heralds serve collectively as guardians of the divine throne and witnesses of creation, rather than individually presiding over separate elemental Gifts.
 
 ---
 
@@ -57,13 +57,13 @@ To administer the divine architecture and serve as intermediaries between transc
 As mortal populations expanded across the diverse landscapes of Ardovia, the Maker looked upon their fragility and bestowed a supreme divine blessing: the **Seven Gifts** of magic.
 
 - **Geographic and Lineage Dispensation:** Rather than scattering magical power indiscriminately, the Maker bound one specific elemental affinity to the founding lineage of each of the seven territories:
-  - *Fire (*Ignis*)* to the desert peoples of **Atropatia**—to warm the hearth, forge steel, and seal unbreakable oaths.
-  - *Earth (*Terra*)* to the highland miners and stonemasons of **Himora**—granting the endurance of mountains and the subterranean roads beneath bedrock.
-  - *Water (*Aqua*)* to the seafaring islanders of **Thalassia**—commanding the carrying tides and the stabilizing frost.
-  - *Air (*Aeris*)* to the wandering horse-lords of **Anemoria**—giving flight to kinetic force, far-speech to voice, and spatial repositioning.
-  - *Weather (*Fulgur*)* to the crag-dwelling warriors of **Keraunia**—bestowing the cloud, the rain, and the thunderous wrath of atmospheric lightning.
-  - *Nature (*Vita*)* to the ancient forest guardians of **Arcadia**—enabling organic growth, physical regeneration, and communion with beasts.
-  - *Light (*Lux*)* to the contemplative custodians of **Hesperia**—providing radiance that dispels shadows, purifies corruption, and reveals absolute truth.
+  - *Fire (**Ignis**)* to the desert peoples of **Atropatia**, to warm the hearth, forge steel, and seal unbreakable oaths.
+  - *Earth (**Terra**)* to the highland miners and stonemasons of **Himora**, granting the endurance of mountains and the subterranean roads beneath bedrock.
+  - *Water (**Aqua**)* to the seafaring islanders of **Thalassia**, commanding the carrying tides and the stabilizing frost.
+  - *Air (**Aeris**)* to the wandering horse-lords of **Anemoria**, giving flight to kinetic force, far-speech to voice, and spatial repositioning.
+  - *Weather (**Fulgur**)* to the crag-dwelling warriors of **Keraunia**, bestowing the cloud, the rain, and the thunderous wrath of atmospheric lightning.
+  - *Nature (**Vita**)* to the ancient forest guardians of **Arcadia**, enabling organic growth, physical regeneration, and communion with beasts.
+  - *Light (**Lux**)* to the contemplative custodians of **Hesperia**, providing radiance that dispels shadows, purifies corruption, and reveals absolute truth.
 - **The Absence of Hierarchy:** Theological orthodoxy explicitly teaches that **no Gift is superior to another**. The seven lights ascended together from the Maker's hand in unified cosmic harmony. Each Gift is an essential note in the grand continental choir.
 
 ---
@@ -84,7 +84,7 @@ Upon the distribution of the Seven Gifts, the Maker established the sacred **Cov
 In the ancient mythic era, long before the rise of the historical kingdoms, a catastrophic rupture tore through the celestial hierarchy:
 
 - **The Angelic Rebellion:** A faction of the Heralds, driven by spiritual pride, refused to bow before the Maker's cosmic order and rejected their role as servants to frail, clay-born mortals. Rebelled against the Maker, they sought to usurp divine authority and warp creation to their own dominion.
-- **The Expulsion and Stripping of the Gifts:** Led by the proud arch-rebel **Phobos** (**[CANON]**), the rebels were defeated by the heavenly host. As divine judgment, the Maker cast them down, irrevocably **stripping them of their holy celestial status and severing them from the Seven Gifts of creation**.
+- **The Expulsion and Stripping of the Gifts:** Led by the proud arch-rebel **Phobos** (**[PROVISIONAL]**), the rebels were defeated by the heavenly host. As divine judgment, the Maker cast them down, irrevocably **stripping them of their holy celestial status and severing them from the Seven Gifts of creation**.
 - **The Dimensional Prison:** Bound in metaphysical chains, the rebel angels—now named **The Fallen** (classical: *Umbrae*)—were banished into a sealed, void-like dimensional abyss completely outside the mortal universe.
 - **The Birth of Umbra:** Starved of the divine light and denied the elemental Gifts of life, the Fallen coalesced into the living antithesis of reality: **Umbra**—the ravenous, parasitic darkness born from the deliberate negation and rejection of Light. For uncounted ages, they festered in the void, their cosmic hunger growing as they plotted their return.
 
@@ -104,7 +104,7 @@ Mortal existence in Ardovia is fundamentally dualistic:
 
 The theology of mortality and eternity is central to Ardovian civilization:
 
-- **Resting in the Arms of the Maker:** When an uncorrupted mortal dies, their physical body returns to the clay (*Terra*), while their living breath leaves the material plane to find eternal rest in the transcendent embrace of the Maker (*in brachiis Auctoris requiescere*). In this holy afterlife, all earthly weariness, grief, and warfare are extinguished.
+- **Resting in the Arms of the Maker:** When an uncorrupted mortal dies, their physical body returns to the clay, while their living breath leaves the material plane to find eternal rest in the transcendent embrace of the Maker (*in brachiis Auctoris requiescere*). In this holy afterlife, all earthly weariness, grief, and warfare are extinguished.
 - **The Strict Prohibition Against Necromancy:** Because departed souls rest in divine peace, **consulting the dead, summoning ghosts, or disturbing graves is universally condemned as a supreme religious sacrilege**. Scriptural doctrine forbids disturbing that which the Maker has gathered to rest (inspired by classical Deuteronomy and Isaiah prohibitions).
 - **The Fate of the Corrupted:** If a mortal embraces **Umbra** through *Amplexus*, their soul becomes tainted and calcified by void energy. Upon physical demise, **the corrupted soul cannot ascend to the Maker's rest**. Denied entry into the divine presence, their hollowed spirits dissolve into the void or are dragged into the thrall of the Fallen.
 - **Absolute Absence of Undead:** In Ardovia, **there are no undead skeletons, walking corpses, or liches**. Death is absolute; once the soul departs, the flesh is purely mundane dust. Even the Fallen cannot resurrect the true dead; their foot soldiers are mutated living cultists or warped extra-dimensional beasts.

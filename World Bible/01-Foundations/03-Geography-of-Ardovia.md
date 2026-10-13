@@ -2,7 +2,7 @@
 
 ## 3.1. Geographic Overview
 
-**Ardovia** (classical: *Ardóvia*) is a singular, colossal landmass rising from the boundless expanses of the **Mare Ardovium**. Positioned within the temperate and subtropical latitudes of its planetary sphere, the continent spans roughly **1,800 to 2,000 kilometers** from the glaciated northern fjords of Himora to the wind-swept southern steppes of Anemoria, and approximately **1,600 kilometers** from the western misty plateaus of Hesperia to the warm eastern shores of Atropatia.
+**Ardovia** is a singular, colossal landmass rising from the boundless expanses of the **Mare Ardovium**. Positioned within the temperate and subtropical latitudes of its planetary sphere, the continent spans roughly **1,800 to 2,000 kilometers** from the glaciated northern fjords of Himora to the wind-swept southern steppes of Anemoria, and approximately **1,600 kilometers** from the western misty plateaus of Hesperia to the warm eastern shores of Atropatia.
 
 Geologically and spiritually, Ardovia is partitioned into seven distinct realms, each fundamentally attuned to one of the Seven Primordial Currents (*Substantia Primigenia*) spoken into creation by the Maker:
 - **North / Northwest:** **Himora** (The Glaciated Ring of Earth)
@@ -35,7 +35,6 @@ The waters of the **Mare Ardovium** cradle several distinct insular landmasses:
 The largest offshore landmass of Ardovia, situated across the sapphire waters of the eastern shelf. Characterized by limestone bays, sheltered deep-water anchorages, and coastal lagoons. It is the sovereign seat of the Water Gift, housing the capital city of **Thalassor** and the mercantile port of **Kymassos**.
 
 ### 2. The Northeast Island — Insula Sanctuarii (*The Holy Sanctuary Isle*)
-**[CANON — Q1 Resolution: Option A]**
 A solitary, elevated granite island situated in the northeastern sea, northeast of Thalassia. 
 - **Nature and History:** Long before the ratification of the Covenant, this island served as an ancient pre-Covenant monastic sanctuary (*Sanctuarium Priscum*). Isolated by treacherous tidal currents and sea mists, its cyclopean white-stone cloisters preserve the oldest recorded celestial scrolls in Ardovia.
 - **Prophetic Significance:** Theological annals suspect that one of the **Seven Shards of the Prophecy Rune (*Signum Prophetiae*)**, flung outward during the meteor impact eighteen years ago, landed within the abandoned altar-groves of this island, vibrating in silent harmonic resonance with the sea.
@@ -48,7 +47,6 @@ Small barrier reefs and rocky outcroppings along the western coast of Hesperia a
 ## 3.4. Mountain Ranges
 
 ### The Dragon's Teeth (*Montes Serrati*)
-**[CANON — Q2 Resolution: Option B]**
 The primary continental cordillera of Ardovia is **The Dragon's Teeth** (*Montes Serrati* / The Serrated Mountains). 
 - **Course & Trajectory:** A jagged, treacherous alpine chain that originates in the glaciated northern ring of Himora, descends southwestward along the contested borders of Atropatia and Arcadia, and culminates in the storm-lashed volcanic crags of Keraunia.
 - **Physical Character:** Sharp, needle-like granite and basalt spires rich in mineral ores, cinnabar, and deep lapidary crystalline clusters. The peaks rise to monumental elevations, permanently capped with ice and cloud.
@@ -59,7 +57,6 @@ The primary continental cordillera of Ardovia is **The Dragon's Teeth** (*Montes
 ## 3.5. Rivers, Lakes and Water Systems
 
 ### The Twin Fluvii System
-**[CANON — Q3 Resolution: Option B]**
 Continental hydrology is dominated by two massive drainage networks originating from the highland snow-melts of the Montes Serrati:
 
 1. **The Western Arterial River (The Fluvium Aethelonis / River Lethe):**
@@ -149,8 +146,6 @@ Rather than catastrophic supernatural apocalypses, Ardovia's mundane geography p
 ---
 
 ## 3.14. Geographic Barriers, Strategic Passages and Transit Distances
-
-**[CANON — Q4 Resolution: Realistic Continental Scale]**
 
 Ardovia is a vast continent operating on a **realistic medieval continental scale** (roughly 1,800–2,000 km across):
 
