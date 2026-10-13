@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "00dd75e68dac9299",
+        "id": "4332501f4ae79bee",
         "type": "tabs",
         "children": [
           {
-            "id": "036407b9f8fc90af",
+            "id": "785ad389e95917b6",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "pdf",
               "state": {
-                "aFile": "configs/book-style.css",
-                "bFile": "configs/book-style.css",
-                "aRef": ""
+                "file": "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf"
               },
-              "icon": "diff",
-              "title": "Diff: book-style.css  (Working Tree)"
+              "icon": "lucide-file-text",
+              "title": "The_Kingdoms_of_Ardovia_Screenplay"
             }
           }
         ]
@@ -208,10 +206,10 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "036407b9f8fc90af",
+  "active": "785ad389e95917b6",
   "lastOpenFiles": [
-    "dist/Ardovia_World_Bible.pdf",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
+    "dist/Ardovia_World_Bible.pdf",
     "configs/screenplay.json~",
     "configs/book-metadata.yaml~",
     "World Bible/00-Project/TODO.md",

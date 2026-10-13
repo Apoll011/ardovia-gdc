@@ -407,19 +407,26 @@ html, body {{
 def build_css(config: dict[str, Any]) -> str:
     cover_css = _get_cover_css()
     body_css = build_body_css(config)
-    cover_page_rule = """
-@page cover {
+    cover_cfg = config.get("cover", {})
+    cover_height = cover_cfg.get("height", "297mm")
+    cover_page_rule = f"""
+@page cover {{
     margin: 0;
-    @top-right { content: normal; }
-    @bottom-center { content: normal; }
-}
-@page :first {
+    @top-right {{ content: normal; }}
+    @bottom-center {{ content: normal; }}
+}}
+@page :first {{
     margin: 0;
-    @top-right { content: normal; }
-    @bottom-center { content: normal; }
-}
+    @top-right {{ content: normal; }}
+    @bottom-center {{ content: normal; }}
+}}
+.cover-page {{
+    box-sizing: border-box;
+    height: {cover_height};
+}}
 """
     return f"{cover_css}\n\n{cover_page_rule}\n\n{body_css}"
+
 
 
 
@@ -503,6 +510,9 @@ def render_cover_html(tp: TitlePage, config: dict[str, Any]) -> str:
     title_raw = meta.get("Title", ["THE KINGDOMS OF ARDOVIA"])[0]
     title_clean = _re.sub(r"[_*]+", "", title_raw).strip()
 
+    cover_cfg = config.get("cover", {})
+    cover_height = cover_cfg.get("height", "297mm")
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -510,12 +520,18 @@ def render_cover_html(tp: TitlePage, config: dict[str, Any]) -> str:
 <title>{_e(title_clean)} — Screenplay</title>
 <style>
 {book_css}
+
+.cover-page {{
+    box-sizing: border-box;
+    height: {cover_height};
+}}
 </style>
 </head>
 <body>
 {cover_html}
 </body>
 </html>"""
+
 
 
 def render_body_html(elements: list, config: dict[str, Any]) -> str:
