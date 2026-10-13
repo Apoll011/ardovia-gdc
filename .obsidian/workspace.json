@@ -8,29 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "31cbd33c45360053",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "The_Kingdoms_of_Ardovia_Screenplay"
-            }
-          },
-          {
             "id": "036407b9f8fc90af",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "World Bible/00-Project/TODO.md",
-                "mode": "source",
-                "source": false
+                "aFile": "configs/book-style.css",
+                "bFile": "configs/book-style.css",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "TODO"
+              "icon": "diff",
+              "title": "Diff: book-style.css  (Working Tree)"
             }
           }
         ]
@@ -220,11 +208,15 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "31cbd33c45360053",
+  "active": "036407b9f8fc90af",
   "lastOpenFiles": [
-    "World Bible/00-Project/TODO.md",
     "dist/Ardovia_World_Bible.pdf",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
+    "configs/screenplay.json~",
+    "configs/book-metadata.yaml~",
+    "World Bible/00-Project/TODO.md",
+    "scripts/__pycache__/build-pdf.cpython-314.pyc",
+    "scripts/__pycache__",
     "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "World Bible/05-Religion/21-The-Makers-Promise.md",
     "main.py",
@@ -254,9 +246,6 @@
     "scripts/fountain2pdf/renderer.py~",
     "docs",
     "dist/The_Kingdoms_of_Ardovia_Traditional.pdf",
-    "dist/sample.pdf",
-    "dist/The_Kingdoms_Of_Ardovia_test1.pdf",
-    "scripts/fountain2pdf/__pycache__/renderer.cpython-314.pyc",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",
