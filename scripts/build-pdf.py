@@ -167,7 +167,7 @@ def build_pdf(config_path, output_pdf, debug_html=False):
 
         if want_divider:
             collected_md.append(
-                '\n\n<div class="chapter-break" aria-hidden="true"></div>\n\n'
+                '\n\n'
                 + generate_part_divider_html(sec_title, sec_id, section.get('epigraph', ''))
                 + "\n\n"
             )

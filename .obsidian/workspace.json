@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf"
+                "file": "dist/Ardovia_World_Bible.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "The_Kingdoms_of_Ardovia_Screenplay"
+              "title": "Ardovia_World_Bible"
             }
           }
         ]
@@ -208,8 +208,9 @@
   },
   "active": "785ad389e95917b6",
   "lastOpenFiles": [
-    "dist/Ardovia_World_Bible.pdf",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
+    "dist/Ardovia_World_Bible.pdf",
+    "dist/Ardovia_World_Bible0.pdf",
     "configs/screenplay.json~",
     "configs/book-metadata.yaml~",
     "World Bible/00-Project/TODO.md",
@@ -243,7 +244,6 @@
     "config",
     "scripts/fountain2pdf/renderer.py~",
     "docs",
-    "dist/The_Kingdoms_of_Ardovia_Traditional.pdf",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",
