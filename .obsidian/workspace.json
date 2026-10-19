@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "9016beb9724caa12",
+        "id": "a7aede131cca766c",
         "type": "tabs",
         "children": [
           {
-            "id": "f103ce6dfa4a75c7",
+            "id": "df62d9de0bc05338",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "Index.md",
-                "bFile": "Index.md",
-                "aRef": ""
+                "file": "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: Index  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "The_Kingdoms_Of_Ardovia_v1.fountain"
             }
           }
         ]
@@ -201,26 +201,30 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "f103ce6dfa4a75c7",
+  "active": "df62d9de0bc05338",
   "lastOpenFiles": [
+    "screenplay/Ardovia_Screenplay_Rewrite_v0.md",
+    "sketches/source-drafts/Magic_System_v6.0.md",
+    "sketches/indexes/World Bible - Proposed Index.md",
+    "sketches/indexes/Game Design Document - Proposed Index.md",
+    "sketches/source-drafts/Concentus_World_Bible_Magic.md",
+    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
+    "World Bible/04-Government/16-The-High-Monarchy.md",
+    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
+    "sketches/maps/mapa.jpeg",
+    "sketches/source-drafts/Proposed WB-GDD Architecture.md",
+    "World Bible/00-Project/TODO.md",
+    "AI_WORLD_BIBLE_WRITER_PROMPT.md",
+    "World Bible/00-Project/Open-Questions.md",
+    "World Bible/00-Project/Changelog.md",
+    "World Bible/00-Project/Canon-Rules.md",
     "Index.md",
     "World Bible/00-Index.md",
-    "World Bible/00-Project/Changelog.md",
-    "World Bible/00-Project/Open-Questions.md",
     "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
-    "World Bible/00-Project/Canon-Rules.md",
-    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
-    "World Bible/00-Project/TODO.md",
-    "sketches/source-drafts/Concentus_World_Bible_Magic.md",
-    "sketches/source-drafts/Magic_System_v6.0.md",
-    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
-    "screenplay/Ardovia_Screenplay_Rewrite_v0.md",
     "sketches/source-drafts/Ardovia_World_Overview_v0.4.md",
-    "sketches/indexes/World Bible - Proposed Index.md",
     "World Bible/07-Society/26-Society-and-Social-Structures.md",
     "World Bible/02-History/07-Languages-and-Writing.md",
-    "sketches/maps/mapa.jpeg",
     "dist/Ardovia_World_Bible.pdf",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
     "Excalidraw/Drawing 2026-10-13 16.42.12.excalidraw.md",
@@ -237,10 +241,6 @@
     "World Bible/05-Religion/20-Regional-Religious-Traditions.md",
     "World Bible/05-Religion/19-The-Faith-of-the-Maker.md",
     "World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md",
-    "World Bible/04-Government/18-Diplomacy-and-International-Relations.md",
-    "World Bible/04-Government/17-Law-and-Justice.md",
-    "World Bible/04-Government/16-The-High-Monarchy.md",
-    "World Bible/07-Society/27-Cultures-and-Everyday-Life.md",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",
