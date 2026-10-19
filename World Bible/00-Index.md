@@ -33,6 +33,8 @@ date: 2026-10-12
 - [[World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire|09. Atropatia — Kingdom of Fire]]
 - [[World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth|10. Himora — Kingdom of Earth]]
 - [[World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water|11. Thalassia — Kingdom of Water]]
+- [[World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather|13. Keraunia — Kingdom of Weather]]
+- [[World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature|14. Arcadia — Kingdom of Nature]]
 
 ## Part 4 — Government & Law
 - [[World Bible/04-Government/16-The-High-Monarchy|16. The High Monarchy]]

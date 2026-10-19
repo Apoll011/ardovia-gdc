@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "35f92e222f01103b",
+        "id": "c849c0dbf75057e1",
         "type": "tabs",
         "children": [
           {
-            "id": "7b9e7b3415ce43c3",
+            "id": "e97575326b933a35",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "dist/Ardovia_World_Bible.pdf"
+                "file": "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Ardovia_World_Bible"
+              "icon": "lucide-file",
+              "title": "14-Arcadia-Kingdom-of-Nature"
             }
           }
         ]
@@ -199,15 +201,17 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "7b9e7b3415ce43c3",
+  "active": "e97575326b933a35",
   "lastOpenFiles": [
+    "Untitled 1.md",
+    "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md",
+    "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md",
+    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
+    "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
+    "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md",
+    "dist/Ardovia_World_Bible.pdf",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
     "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
-    "Untitled 1.md",
-    "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md",
-    "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md",
-    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
-    "dist/Ardovia_World_Bible.pdf",
     "Untitled.md",
     "screenplay/Ardovia_Screenplay_Rewrite_v0.md",
     "sketches/source-drafts/Magic_System_v6.0.md",
@@ -228,7 +232,6 @@
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
     "sketches/source-drafts/Ardovia_World_Overview_v0.4.md",
     "World Bible/07-Society/26-Society-and-Social-Structures.md",
-    "World Bible/02-History/07-Languages-and-Writing.md",
     "Untitled.canvas",
     "Excalidraw",
     "World Bible.base",

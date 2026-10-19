@@ -56,10 +56,10 @@ sections:
         accent: water
       # - path: "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md"
       #   accent: air
-      # - path: "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md"
-      #   accent: weather
-      # - path: "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md"
-      #   accent: nature
+      - path: "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md"
+        accent: weather
+      - path: "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md"
+        accent: nature
       # - path: "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md"
       #   accent: light
 
