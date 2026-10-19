@@ -227,7 +227,7 @@ All of Ardóvia shares one **Greek–Latin cultural and linguistic base**: names
 - **Ties and the Shadows:** the meteor fell near Aethelon, so the capital is the first wound. The court splits between caution and crusade. [I]
 
 ### 6.3 Story facts that already constrain culture
-- Wizards study Ardovian for years and keep a faint Ardovian accent (script, Reina).
+- Wizards study Ardovian for years.
 - Clothing and manner reveal origin: a trader can tell a countryman from a city person by clothes alone.
 - Each kingdom is tied to one magic. **Updated in v0.3:** you can cast only your home class, unless you use a Lapis. **Updated in v0.4:** Blade is from the Fire kingdom, and his Air comes from the Anemorian stone in his father's staff (one fusion slot filled). His native Fire stays latent until late in the game. **He is also the Chosen of the Promise: a power from the Maker, not from stones, lets him awaken all seven classes as he grows, matures and learns (§7, §10).** [Tiago + I]
 - **Baharam (script) [I, proposal under the rewrite]:** his staff holds an Anemorian stone, which gives its bearer Air under the home-class rule. In the rewritten script Baharam is not captured and is not a friend of the mages, so his script spells (the telepathy link and the return spell) no longer belong to him. In the game those are Air spells: *Vox* (far-speech) and *Spatium* (return).
@@ -392,7 +392,6 @@ Town-level maps and adjacency, daily life in each capital, laws of the faith in 
 - A ship leaves Portus Calda for Vallaris (script: East Way to Down Valey) with a captain named Håkon (placeholder). Blade pays the tributes, helps load the ship, and is told that people from the warm interior may faint in the north's cold.
 - **Aim:** to enter the contest held by the **Great Mage of Earth** to become an apprentice, with one apprentice chosen per kingdom [Script]. In the rewrite the contest is a **search for the Chosen** [Tiago].
 - **Companions met so far [Script]:** **Reina** (16, from Fair Fort/Arcadia in the old names; curious, extroverted, knows magic through her father; placeholder), **Aiara** (19, athletic archer; they collide on arrival at the Guild; placeholder), **Håkon** (25, ship captain).
-- People guess he is a **newbie mage** from his clothes, manner and speech: he lacks the faint Ardovian accent of long-trained mages [Script].
 
 ### 10.7 Open points on Blade
 Mother; the sign in the sky; his talent branch; order of his awakenings; when Fire unlocks; how he will find out he is the Chosen; why he leaves home now; his later **corruption infection** (and the antidote) and the scene where he casts Umbra once to save someone [Tiago: "later in the game he is infected for some time and needs an antidote"; he "maybe" uses Umbra once to save someone].

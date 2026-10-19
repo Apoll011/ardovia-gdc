@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4332501f4ae79bee",
+        "id": "bd1d7445e8b72d1a",
         "type": "tabs",
         "children": [
           {
-            "id": "785ad389e95917b6",
+            "id": "ff2416761b98a548",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "dist/Ardovia_World_Bible.pdf"
+                "file": "sketches/source-drafts/Concentus_World_Bible_Magic.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Ardovia_World_Bible"
+              "icon": "lucide-file",
+              "title": "Concentus_World_Bible_Magic"
             }
           }
         ]
@@ -53,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Tether",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -188,39 +190,45 @@
   "left-ribbon": {
     "hiddenItems": {
       "audio-recorder:Start/stop recording": false,
+      "antigravity:Antigravity": false,
       "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
+      "canvas:Create new canvas": false,
       "obsidian-git:Open Git source control": false,
-      "antigravity:Antigravity": false,
-      "gnome-terminal-loader:Gnome Terminal": false,
-      "gnome-terminal-loader:main.py (Gnome Terminal)": false,
-      "obsidian-shellcommands:Shell commands: Custom variables": false,
       "ardovia-tools:Export World Bible PDF": false,
-      "workspaces:Manage workspace layouts": false,
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "785ad389e95917b6",
+  "active": "ff2416761b98a548",
   "lastOpenFiles": [
-    "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
+    "sketches/source-drafts/Magic_System_v6.0.md",
+    "sketches/source-drafts/Concentus_World_Bible_Magic.md",
+    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
+    "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
+    "screenplay/Ardovia_Screenplay_Rewrite_v0.md",
+    "sketches/source-drafts/Ardovia_World_Overview_v0.4.md",
+    "sketches/indexes/World Bible - Proposed Index.md",
+    "World Bible/07-Society/26-Society-and-Social-Structures.md",
+    "World Bible/02-History/07-Languages-and-Writing.md",
+    "sketches/maps/mapa.jpeg",
     "dist/Ardovia_World_Bible.pdf",
+    "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
+    "Excalidraw/Drawing 2026-10-13 16.42.12.excalidraw.md",
+    "Untitled.canvas",
+    "Excalidraw",
+    "World Bible.base",
+    "Index.md",
+    "Recording 20261013164021.m4a",
+    "Untitled",
     "dist/Ardovia_World_Bible0.pdf",
     "configs/screenplay.json~",
     "configs/book-metadata.yaml~",
     "World Bible/00-Project/TODO.md",
     "scripts/__pycache__/build-pdf.cpython-314.pyc",
-    "scripts/__pycache__",
-    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "World Bible/05-Religion/21-The-Makers-Promise.md",
-    "main.py",
     "World Bible/05-Religion/20-Regional-Religious-Traditions.md",
-    "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
     "World Bible/05-Religion/19-The-Faith-of-the-Maker.md",
     "World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md",
     "World Bible/04-Government/18-Diplomacy-and-International-Relations.md",
@@ -230,25 +238,12 @@
     "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
     "World Bible/03-Kingdoms/08-Political-Geography.md",
     "World Bible/02-History/05-History-of-Ardovia.md",
-    "World Bible/02-History/07-Languages-and-Writing.md",
     "World Bible/02-History/06-Peoples-and-Species.md",
     "screenplay/sample.fountain.md",
     "World Bible/01-Foundations/03-Geography-of-Ardovia.md",
-    "World Bible/01-Foundations/02-Cosmology-and-Creation.md",
-    "World Bible/05-Religion/22-The-Heralds-and-the-Fallen.md",
-    "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
-    "World Bible/00-Project/Open-Questions.md",
-    "sketches/source-drafts/Ardovia_World_Overview_v0.4.md",
-    "AI_WORLD_BIBLE_WRITER_PROMPT.md",
-    "config/book-metadata.yaml.md",
-    "config",
-    "scripts/fountain2pdf/renderer.py~",
-    "docs",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",
-    "test_p-01.png",
-    "Untitled.canvas",
-    "sketches/maps/mapa.jpeg"
+    "test_p-01.png"
   ]
 }
