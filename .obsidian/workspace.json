@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "c849c0dbf75057e1",
+        "id": "f19f104ef5252c88",
         "type": "tabs",
         "children": [
           {
-            "id": "e97575326b933a35",
+            "id": "bce3eabaf465cc8a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
-                "mode": "source",
-                "source": false
+                "file": "dist/Ardovia_World_Bible.pdf"
               },
-              "icon": "lucide-file",
-              "title": "14-Arcadia-Kingdom-of-Nature"
+              "icon": "lucide-file-text",
+              "title": "Ardovia_World_Bible"
             }
           }
         ]
@@ -201,14 +199,15 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "e97575326b933a35",
+  "active": "bce3eabaf465cc8a",
   "lastOpenFiles": [
+    "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
+    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
+    "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md",
     "Untitled 1.md",
+    "Index.md",
     "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md",
     "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md",
-    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
-    "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
-    "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md",
     "dist/Ardovia_World_Bible.pdf",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
     "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
@@ -226,7 +225,6 @@
     "World Bible/00-Project/Open-Questions.md",
     "World Bible/00-Project/Changelog.md",
     "World Bible/00-Project/Canon-Rules.md",
-    "Index.md",
     "World Bible/00-Index.md",
     "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",

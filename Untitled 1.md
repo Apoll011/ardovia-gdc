@@ -1,51 +1,6 @@
 see how 03/09 is done then do 10 and eleven have in consideration @[AI_WORLD_BIBLE_WRITER_PROMPT.md] @[sketches/source-drafts/Concentus_World_Bible_Magic.md]
   @[sketches/source-drafts/Ardovia_World_Overview_v0.4.md] (Concentus is stronger than this one...) any questions compile then all then ask
-  10. Himora — Kingdom of Earth
-  10.1. General Overview
-  10.2. Geography and Climate
-  10.3. Historical Development
-  10.4. Population and Demographics
-  10.5. Government and Political Institutions
-  10.6. Royal House and Succession
-  10.7. The Assembly of Guilds
-  10.8. Society and Social Hierarchy
-  10.9. Culture and Traditions
-  10.10. Religion and Religious Practices
-  10.11. Earth Magic and Magical Institutions
-  10.12. Lapis Mining, Cutting and Tuning
-  10.13. Economy, Industry and Trade
-  10.14. Military Organization and Warfare
-  10.15. Architecture and Settlements
-  10.16. Major Cities and Locations
-  10.17. The Great Mage of Earth
-  10.18. Relations with Other Kingdoms
-  10.19. Response to the Fallen
-  10.20. Important Historical Figures
-  10.21. Current Political and Social Situation
-  10.22. Maps and Visual References
 
-  ### 11. Thalassia — Kingdom of Water
-  11.1. General Overview
-  11.2. Geography and Climate
-  11.3. Historical Development
-  11.4. Population and Demographics
-  11.5. Government and Political Institutions
-  11.6. The Assembly of Captains
-  11.7. The Elective Monarchy
-  11.8. Society and Social Hierarchy
-  11.9. Culture and Traditions
-  11.10. Religion and Maritime Traditions
-  11.11. Water Magic and Magical Institutions
-  11.12. Maritime Economy and International Trade
-  11.13. Naval Forces and Maritime Warfare
-  11.14. Architecture and Settlements
-  11.15. Major Cities, Harbours and Islands
-  11.16. Maritime Routes and Navigation
-  11.17. Relations with Other Kingdoms
-  11.18. Response to the Fallen
-  11.19. Important Historical Figures
-  11.20. Current Political and Social Situation
-  11.21. Maps and Visual References
 
   ### 12. Anemoria — Kingdom of Air
   12.1. General Overview
@@ -68,27 +23,6 @@ see how 03/09 is done then do 10 and eleven have in consideration @[AI_WORLD_BIB
   12.18. Important Historical Figures
   12.19. Current Political and Social Situation
   12.20. Maps and Visual References
-
-  ### 13. Keraunia — Kingdom of Weather
-  13.1. General Overview
-  13.2. Geography and Climate
-  13.3. Historical Development
-  13.4. Population and Demographics
-  13.5. Government and Political Institutions
-  13.6. Royal Houses and Political Rivalries
-  13.7. Society and Social Hierarchy
-  13.8. Culture and Warrior Traditions
-  13.9. Religion, Omens and Oracles
-  13.10. Weather Magic and Magical Institutions
-  13.11. Economy, Industry and Trade
-  13.12. Military Organization and Warfare
-  13.13. Architecture and Fortifications
-  13.14. Major Cities and Locations
-  13.15. Relations with Other Kingdoms
-  13.16. Response to the Fallen
-  13.17. Important Historical Figures
-  13.18. Current Political and Social Situation
-  13.19. Maps and Visual References
 
   ### 14. Arcadia — Kingdom of Nature
   14.1. General Overview
