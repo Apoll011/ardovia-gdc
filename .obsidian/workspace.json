@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "a7aede131cca766c",
+        "id": "35f92e222f01103b",
         "type": "tabs",
         "children": [
           {
-            "id": "df62d9de0bc05338",
+            "id": "7b9e7b3415ce43c3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
-                "mode": "source",
-                "source": false
+                "file": "dist/Ardovia_World_Bible.pdf"
               },
-              "icon": "lucide-file",
-              "title": "The_Kingdoms_Of_Ardovia_v1.fountain"
+              "icon": "lucide-file-text",
+              "title": "Ardovia_World_Bible"
             }
           }
         ]
@@ -201,16 +199,22 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "df62d9de0bc05338",
+  "active": "7b9e7b3415ce43c3",
   "lastOpenFiles": [
+    "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
+    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
+    "Untitled 1.md",
+    "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md",
+    "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md",
+    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
+    "dist/Ardovia_World_Bible.pdf",
+    "Untitled.md",
     "screenplay/Ardovia_Screenplay_Rewrite_v0.md",
     "sketches/source-drafts/Magic_System_v6.0.md",
     "sketches/indexes/World Bible - Proposed Index.md",
     "sketches/indexes/Game Design Document - Proposed Index.md",
     "sketches/source-drafts/Concentus_World_Bible_Magic.md",
-    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
     "World Bible/04-Government/16-The-High-Monarchy.md",
-    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "sketches/maps/mapa.jpeg",
     "sketches/source-drafts/Proposed WB-GDD Architecture.md",
     "World Bible/00-Project/TODO.md",
@@ -225,9 +229,6 @@
     "sketches/source-drafts/Ardovia_World_Overview_v0.4.md",
     "World Bible/07-Society/26-Society-and-Social-Structures.md",
     "World Bible/02-History/07-Languages-and-Writing.md",
-    "dist/Ardovia_World_Bible.pdf",
-    "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
-    "Excalidraw/Drawing 2026-10-13 16.42.12.excalidraw.md",
     "Untitled.canvas",
     "Excalidraw",
     "World Bible.base",
@@ -237,10 +238,6 @@
     "configs/screenplay.json~",
     "configs/book-metadata.yaml~",
     "scripts/__pycache__/build-pdf.cpython-314.pyc",
-    "World Bible/05-Religion/21-The-Makers-Promise.md",
-    "World Bible/05-Religion/20-Regional-Religious-Traditions.md",
-    "World Bible/05-Religion/19-The-Faith-of-the-Maker.md",
-    "World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",
