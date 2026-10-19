@@ -50,10 +50,10 @@ sections:
       - "World Bible/03-Kingdoms/08-Political-Geography.md"
       - path: "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md"
         accent: fire
-      # - path: "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md"
-      #   accent: earth
-      # - path: "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md"
-      #   accent: water
+      - path: "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md"
+        accent: earth
+      - path: "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md"
+        accent: water
       # - path: "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md"
       #   accent: air
       # - path: "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md"
