@@ -44,7 +44,7 @@ date: 2026-10-12
 - [[World Bible/05-Religion/22-The-Heralds-and-the-Fallen|22. The Heralds and the Fallen]]
 
 ## Part 6 — Magic & Knowledge
-- [[World Bible/06-Magic/23-The-Seven-Gifts-Magic-System|23. The Seven Gifts — Magic System]]
+- [[World Bible/06-Magic/23-The-Seven-Gifts-Magic-System|23. The Concentus — Magic System]]
 - [[World Bible/06-Magic/24-Magical-Institutions|24. Magical Institutions]]
 - [[World Bible/06-Magic/25-Science-Technology-and-Education|25. Science, Technology and Education]]
 

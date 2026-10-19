@@ -54,17 +54,17 @@ Ardovia is partitioned into seven historic realms, each founded upon the geograp
 
 ---
 
-## 1.5. The Seven Gifts
+## 1.5. The Seven Gifts and the Concentus
 
-The **Seven Gifts** represent the fundamental primordial manifestations of magic granted to mortals by the Maker. Magic in Ardovia is codified through formal action verbs, forms, and elemental branches:
+The **Seven Gifts** represent the fundamental primordial manifestations of magic granted to mortals by the Maker. Together they form the **Concentus** — one song in seven voices, the harmonic order of the world. Magic in Ardovia is codified through formal spoken words, elemental branches, and the Law of the Breath: *nothing is made, nothing is destroyed — it is only turned.*
 
 1. **Fire (*Ignis* — Atropatia):** The magic of combustion, thermal radiance, and metallurgical transmutation. Branches: *Ignis* (open flame, heat projection), *Fornax* (forge-heat, weapon infusion, thermal hardening), *Cinis* (ash, smoke screens, thermal dissipation).
-2. **Earth (*Terra* — Himora):** The magic of density, structural integrity, mineral resonance, and seismic traversal. Branches: *Terra* (rock manipulation, kinetic density), *Metallum* (ore shaping, magnetism, structural reinforcement), *Iter* (subterranean passage through bedrock fault lines).
-3. **Water (*Aqua* — Thalassia):** The magic of fluid dynamics, hydraulic pressure, and phase transition to solid cold. Branches: *Aqua* (liquid currents, tidal barriers, maritime navigation), *Glacies* (frost, ice weaponry, cryogenic stasis). *Note: Water does not heal in Ardovian magic.*
-4. **Air (*Aeris* — Anemoria):** The magic of kinetic atmospheric force, sonic resonance, and spatial repositioning. Branches: *Aeris* (wind shear, levitation, kinetic acceleration), *Vox* (long-distance sonic relay, far-speech), *Spatium* (short-range spatial displacement, mark-and-return).
+2. **Earth (*Terra* — Himora):** The magic of density, structural integrity, mineral resonance, and seismic traversal. Branches: *Terra* (rock manipulation, kinetic density), *Metallum* (ore shaping, magnetism, structural reinforcement), *Crystallum* (crystal-tuning, stone-road travel — *Iter*).
+3. **Water (*Aqua* — Thalassia):** The magic of fluid dynamics, hydraulic pressure, and phase transition. Branches: *Aqua* (liquid currents, tidal barriers, maritime navigation), *Glacies* (frost, ice weaponry, cryogenic stasis), *Aestus* (tidal force, ocean current control, large-scale hydrological manipulation). *Note: Water does not heal in Ardovian magic.*
+4. **Air (*Aeris* — Anemoria):** The magic of kinetic atmospheric force, sonic resonance, and concealment. Branches: *Aeris* (wind shear, levitation, kinetic acceleration), *Vox* (long-distance sonic relay, far-speech), *Velum* (veil, camouflage, short-range mark-and-return displacement).
 5. **Weather (*Fulgur* — Keraunia):** The magic of atmospheric ionization, condensation, and localized meteorological tempest. Branches: *Fulgur* (lightning discharge, electrical arc), *Nimbus* (dense cloud banks, localized torrential downpours), *Tempestas* (hail, gale vortices, battlefield artillery).
-6. **Nature (*Vita* — Arcadia):** The magic of organic cellular acceleration, botanical synthesis, and animal communion. Branches: *Vita* (cellular regeneration, organic healing), *Silva* (wood shaping, briar barrier growth), *Fera* (beast-speech, ecological empathy). Operates on a strict law of ecological equilibrium.
-7. **Light (*Lux* — Hesperia):** The magic of photon emission, metaphysical purification, oath warding, and visual revelation. Branches: *Lux* (radiant dispelling, anti-Umbra searing illumination), *Sanatio* (metaphysical cleansing, curse neutralisation, Dead Zone blight decontamination), *Veritas* (sight through illusions, binding oaths, detection of truth).
+6. **Nature (*Silva* — Arcadia):** The magic of organic cellular growth, botanical synthesis, and animal communion. Branches: *Silva* (living-wood shaping, briar barriers), *Fauna* (beast-speech, ecological empathy), *Herba* (herb and remedy, soil purification, antitoxin distillation). Operates on strict ecological equilibrium; Nature magic is also strategically vital for healing Dead Zones.
+7. **Light (*Lux* — Hesperia):** The magic of photon emission, metaphysical purification, oath warding, and visual revelation. Branches: *Lux* (radiant dispelling, anti-Umbra searing illumination), *Sanatio* (metaphysical cleansing, curse neutralisation, cellular healing), *Veritas* (sight through illusions, binding oaths, detection of truth).
 
 ---
 

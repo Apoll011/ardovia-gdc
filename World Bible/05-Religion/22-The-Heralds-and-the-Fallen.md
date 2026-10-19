@@ -69,7 +69,7 @@ Eighteen years ago, the dimensional wards holding the Fallen weakened.
 The impact point gouged out a titanic, smoking abyss in northwestern Ardovia, known as the **Umbrath Scar**:
 
 - **The Void Citadel:** A jagged chasm leagues wide, plunged in perpetual, unnerving gloom. At its bottom lies the shattered celestial core of the meteor, transformed by the Fallen into their supreme continental citadel.
-- **The Siphon Towers:** The Fallen erected cyclopean spires of dark basalt around the crater rim, siphoning the natural elemental mana currents of the surrounding continent into the depths of the abyss to fuel their armies.
+- **The Siphon Towers:** The Fallen erected cyclopean spires of dark basalt around the crater rim, siphoning the **Breath (*Afflatus*)** of the surrounding continent into the depths of the abyss to fuel their armies and expand the Dead Zones.
 
 ---
 
@@ -77,9 +77,11 @@ The impact point gouged out a titanic, smoking abyss in northwestern Ardovia, kn
 
 Expanding continuously outward from the Umbrath Scar are the terrifying **Dead Zones**:
 
-- **The Devoured Mana:** In these blighted lands, natural mana has been so thoroughly consumed by Umbra that the soil becomes sterile grey dust, vegetation turns into petrified ash, and rivers dry up into brackish channels.
-- **The Failure of Magic:** Within a Dead Zone, **mortal magic withers and dies**. Standard cantrips fail to ignite; *Lapides* lose their harmonic luminescence; and mages suffer crippling headaches and nausea as their internal mana is violently leached away.
+- **The Devoured Breath:** In these blighted lands, the Fallen continuously drain the **Breath (*Afflatus*)** — the raw spiritual-elemental energy that sustains all life and magic — from the land itself. Soil becomes sterile grey dust, vegetation withers into petrified ash, and rivers dry up into brackish channels. The land grows pale and silent, and even sound seems to die.
+- **The Failure of Magic:** Within a Dead Zone, **Land-sourced casting becomes impossible**. The Land offers nothing. A mage has only their Breath-well — enough for Whispers alone — unless they carry a **charged *Lapis***. Standard combat spells cannot be sustained; mages suffer crippling headaches and nausea as the ambient Breath is consumed around them. The Gift itself is not withdrawn from the mage; it is the fuel for that Gift that is gone.
 - **The Occluded Sky:** Above a Dead Zone, neither the sun nor the stars can be seen. A permanent, light-eating pall of violet-grey smog covers the sky, plunging the landscape into perpetual twilight.
+- **The Strategic Threat:** The Fallen do not need to kill a mage directly — they need only to out-drain them. An army marching through a Dead Zone fights nearly blind, their greatest weapons silenced.
+- **Healing a Dead Zone [PROPOSED]:** If the source draining a Dead Zone — a Shadow anchor, a drain-spire, or a Fallen citadel — is destroyed, the Breath can slowly return. Life must be carried back deliberately: living plants replanted, animals returned, **Nature magic (*Silva* and *Herba*)** applied to accelerate regrowth. The process takes seasons or years. This makes Arcadia's rangers strategically vital, and gives the Wood-Monarch quiet leverage over the war council.
 
 ---
 
@@ -115,7 +117,7 @@ World Bible documents must clearly distinguish between the three forms of darkne
 
 ---
 
-## 22.13. The Embrace (*Amplexus*)
+## 22.13. The Embrace (*Amplexus*) and the Nature of Umbra
 
 The most insidious weapon of the Fallen is not physical force, but **The Embrace (*Amplexus*)**:
 
@@ -125,6 +127,10 @@ The most insidious weapon of the Fallen is not physical force, but **The Embrace
   - **Loss of the Native Gift:** Their native elemental affinity is completely burned out and replaced with corrupt void-mana.
   - **Loss of Lifespan:** The subject's vital lifespan is drastically shortened; their skin turns chalk-white, veins turn black, and eyes become hollow voids.
 
+### Umbra as an Independent Act
+A living mage may also attempt to access Umbra outside of the full Embrace — not through the formal ritual of Amplexus, but by deliberately opening themselves to the corruption and **taking it in**. The price is the same: **years of life and memories consumed**. The corruption is visible in the body, though powerful mages can temporarily conceal it with elemental masking.
+
+**The Fallen still sense it.** A mortal casting Umbra strikes a different note in the Concentus — the discordant voice of the Shadows — but the Fallen hear it exactly like any other cast. It grants no stealth from them.
 ---
 
 ## 22.14. Corruption and Its Effects
@@ -137,12 +143,21 @@ Corruption spreads through physical contact with void-residue or prolonged expos
 
 ---
 
-## 22.15. The Fallen's Perception of Magic
+## 22.15. The Fallen's Perception and Sensing of Magic
 
-The Fallen view mortal magic with profound contempt:
+The Fallen were cast out of the Concentus — the great song of the Seven Gifts — and they still remember it. Every spell cast in Ardovia strikes a note they can hear.
 
-- **"Stolen Toys":** They regard the Seven Gifts as vulgar, fragmented toys given by the Maker to undeserving animals of clay.
-- **The Desecration:** They believe that true cosmic order can only be achieved when all seven physical elements are extinguished, collapsing the material universe back into an eternal, unthinking void of absolute silence.
+### How the Fallen Sense Casting
+Each Shadow notices magic **individually**, sensing the Concentus as an intrusion into the silence they now inhabit:
+
+- **A small spell is a murmur. A great spell is a bell.** The Fallen perceive *direction and strength* of a cast, not an exact position — at least not until they begin to actively search.
+- **Walls do not stop the sense.** Distance weakens it; material barriers do not.
+- **Shadows move through literal darkness:** shadows, caves, night, and shaded corners. They are at home in these places and are weakened by sustained radiance — which is why *Lux* and fire-light matter against them.
+- **Umbra casting is also sensed.** A mortal using Umbra strikes a different note in the silent room, but the Fallen still hear it.
+
+### Their View of the Gifts
+- **"Stolen Toys":** They regard the Seven Gifts as vulgar, fragmented remnants given by the Maker to undeserving animals of clay.
+- **The Desecration:** They believe that true cosmic order can only be achieved when all seven physical elements are extinguished, collapsing the material universe back into an eternal, unthinking void of absolute silence — the opposite of the Concentus.
 
 ---
 

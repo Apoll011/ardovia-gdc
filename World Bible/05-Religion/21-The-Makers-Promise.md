@@ -26,11 +26,15 @@ The ancient prophetic scripture, preserved in the bronze archives of the Grand T
 
 ## 21.3. The Seven Gifts and the Chosen
 
-The defining miraculous characteristic of the Chosen (**Aren**) is the complete transcendence of mortal biological limitations:
+The defining miraculous characteristic of the Chosen (**Aren**) is the complete transcendence of mortal biological limitations — while still obeying the Law of the Breath in every other respect:
 
-- **Immunity to Mana Reflux:** Standard mortals attempting to cast outside their kingdom of birth without a tuned stone suffer fatal cellular and vascular destruction. The Chosen's internal mana pathways (*Canales Animae*) are universally conductive, allowing the seamless channeling of Fire, Earth, Water, Air, Weather, Nature, and Light directly through his physical body.
-- **No Reliance on Lapides:** While standard multi-elemental combat requires socketing foreign *Lapides* into weapons or staves (locking away 10% internal mana per stone), the Chosen casts every elemental discipline natively, with zero mana lock and zero fatigue penalty.
-- **The Crucible of Awakening:** The Chosen does not awaken all seven powers simultaneously as an infant. Rather, he begins with his native birth Gift (Fire), unlocking foreign affinities progressively as his internal mana matures and connects with ancient catalysts.
+- **Immunity to Mana Reflux:** Standard mortals attempting to cast outside their kingdom of birth without a tuned stone suffer fatal cellular and vascular destruction. The Chosen's internal Breath pathways (*Canales Animae*) are universally conductive, allowing the seamless channeling of Fire, Earth, Water, Air, Weather, Nature, and Light directly through his physical body.
+- **No Mana Lock for Awakened Gifts:** While standard multi-elemental combat requires fusing foreign *Lapides* into weapons or staves — locking away 10% of the Breath-well per stone — the Chosen casts every natively awakened Gift with zero stone fusion and zero Breath-well sacrifice.
+- **Fire from Birth.** Aren was born in Atropatia, so Fire is his home Gift. He has had domestic fire Whispers (*Susurri*) since childhood — lighting forges, heating rivets, casting sparks.
+- **Air through the Staff.** His father Baharam's masterwork quarterstaff holds an Anemorian *Lapis Aeris*, granting him Air casting from the very beginning of the story.
+- **The Five Remaining Gifts Wake Slowly.** The Chosen does not awaken all seven powers simultaneously. Each Gift stirs and awakens sequentially through deep personal trauma, physical trials, and harmonic resonance with the **Seven Shards of the Prophecy Rune**. He needs no stone to hold them once they wake.
+- **The Law of the Breath Still Applies.** Even the Chosen is not above the Concentus. He still draws Breath from the Land, from his Breath-well, and from Stones. He still speaks the words aloud. He is still limited by the Breath available to him in poor or Dead lands.
+- **Lapides as Batteries.** Aren can carry unfused *Lapides* as pure Breath reserves for the great spells in poor or Dead lands — up to three at a time, with no reflux risk (they are unfused).
 
 ---
 
@@ -120,9 +124,9 @@ The Promise creates immense political tension among the ruling dynasties:
 
 The Awakening is not an instantaneous flash of divine omnipotence, but an agonizing mortal crucible:
 
-- **Phase I (Birth to Age 18):** Dormant existence; native Fire Gift active; basic smithing and combat cantrips learned through disciplined labor under Baharam.
-- **Phase II (The Threshold of Vallaris):** First exposure to foreign elemental catalysts (the Anemorian wind-staff presented by Baharam); the discovery that foreign mana does not burn or tear his veins.
-- **Phase III (The Shard Conjunction):** Recovering the shattered shards of the Prophecy Rune, unlocking deeper elemental tiers and ancient memories of the Maker's First Word (*Prima Lux*).
+- **Phase I (Birth to Age 18):** Dormant existence; native Fire Gift active at Whisper level since childhood; basic smithing and combat cantrips learned through disciplined labor under Baharam. Air casting available through the *Lapis Aeris* socketed in Baharam's masterwork quarterstaff.
+- **Phase II (The Threshold of Vallaris):** First direct exposure to his nature when foreign Breath flows through him — the discovery that foreign Gifts do not burn or tear his Breath pathways. The remaining five Gifts are latent; they stir as he faces trial.
+- **Phase III (The Shard Conjunction):** Recovering the shattered shards of the Prophecy Rune, unlocking deeper elemental tiers and ancient memories of the Maker's First Word (*Prima Lux*). Each shard harmonically awakens one of the dormant Gifts.
 
 ---
 

@@ -127,3 +127,15 @@ Eighteen years of relentless siege against the Fallen have produced profound str
 - Depleted high-grade lapidary veins in Himora.
 - Inflation on everyday foodstuffs and clothing.
 - Total dependency upon coalition victory to avoid continental bankruptcy.
+
+---
+
+## 28.18. The Breath Economy — Logistics of Magic
+
+The **Law of the Breath** (*Afflatus* / the Concentus) creates a second, invisible economic layer beneath all conventional trade:
+
+- **War is logistics of Breath.** Armies that march through land poor in Breath need charged *Lapides* or supply ships to remain combat-effective. A siege can be won simply by draining the land around a stronghold — which is why many fortifications are deliberately built on terrain rich in elemental affinity.
+- **Dead Zones are strategic weapons.** The Fallen do not need to defeat the Gifted in pitched battle; they need only to out-drain them. A coalition force pushed into a Dead Zone loses its greatest advantage. Every square league of Dead Zone expansion is an economic and military catastrophe.
+- **Stones are currency, treasure, and treaty.** Whoever controls Himora's lapidary guilds controls the world's magic supply chain. *Lapides* change hands as war indemnities, diplomatic gifts, and black-market bribes.
+- **Life is strategic power.** Gardens, orchards, grazing lands, and living forests are not merely agricultural assets — they feed the Breath back into the Land. A kingdom that burns its forests is accelerating the Fallen's work for them. Arcadia's primordial forest is the richest Breath-source on the continent, and its destruction would be irreversible.
+- **Arcadia's leverage:** The elves never cut a living tree, because every tree is both a Breath battery and an ancestor. The Dead Zones are an existential threat to them — and their Nature mages are the only practitioners capable of healing blighted land once a Shadow anchor is destroyed. This gives the Wood-Monarch quiet, understated leverage in the war council that no amount of military threats can offset.

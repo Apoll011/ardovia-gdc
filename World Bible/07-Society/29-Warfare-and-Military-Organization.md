@@ -66,9 +66,13 @@ Each realm maintains its native military establishment tuned to its elemental Gi
 ## 29.9. Magical Warfare and Tactical Rules
 
 ### The Rule of Shadow Engagement: The Fallen Sense
-Combat against the Fallen is governed by a terrifying metaphysical vulnerability:
-- **Magic as a Beacon:** Because the Fallen were once angelic Heralds who were cast out from the Seven Gifts, **they sense every elemental spell cast within miles**. 
-- **The Tactical Dilemma:** The more powerful an elemental salvo a coalition mage unleashes to destroy a shadow column, the more void reinforcements and rift portals are summoned directly to that location. High-tier casting must therefore be used sparingly and decisively.
+Combat against the Fallen is governed by a terrifying metaphysical vulnerability rooted in the **Concentus** — the song of the Seven Gifts that the Fallen were cast out of and still remember:
+
+- **Magic as a Beacon:** Every elemental spell cast in Ardovia strikes a note that each Shadow hears individually.
+- **A small spell is a murmur. A great spell is a bell.** The Fallen perceive *direction and strength* of a cast, not an exact position — not until they begin to actively search.
+- **Walls do not stop the sense.** Distance weakens it; material barriers do not.
+- **The Tactical Dilemma:** The more powerful an elemental salvo a coalition mage unleashes to destroy a shadow column, the more void reinforcements and rift portals are summoned directly to that location. High-tier casting must therefore be used sparingly and decisively. A *fortissimo* Lightning strike or a sustained Fire barrage in a Dead Zone is a beacon visible to every Shadow for miles.
+- **Whispers are silent.** The lowest tier of every Gift — lighting a candle, a gust of wind, a spark — costs almost nothing from the personal Breath-well and is too quiet to register for the Fallen. This makes skilled use of Whispers a genuine tactical asset in shadow-adjacent operations.
 
 ---
 

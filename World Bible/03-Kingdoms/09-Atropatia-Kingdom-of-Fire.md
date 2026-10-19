@@ -147,9 +147,16 @@ Atropatia observes the common **Faith of the Maker** shared across the continent
 
 **[CANON]**
 
-### The Gift of Fire
+### The Gift of Fire and the Concentus
 
-Atropatia's elemental Gift is **Fire (*Ignis*)** — the first of the Seven Gifts, governing thermodynamics, combustion, and metallurgy. The Gift has three branches:
+Atropatia's elemental Gift is **Fire (*Ignis*)** — the first of the Seven Gifts, governing thermodynamics, combustion, and metallurgy. Within the Concentus (the world's unified song of seven voices), Fire is the Gift of witness, oath, and pure force.
+
+**The Breath in Atropatia:** Atropatia's land is poor in raw **Breath (*Afflatus*)** — the living-land energy that fuels all magic — because the desert holds little life. However, it is extraordinarily rich in **Fire Affinity Breath** at its volcanic vents, naphtha seeps, and temple-flames. A Fire mage working beside an eternal flame is a very different caster from one standing in a snowfield. This is why:
+- The **College of Flame-Priests** is powerful — they control the flame-temples, which are the richest Fire-Affinity Breath sources in the kingdom.
+- Fire mages in the field depend heavily on their *Lapides Ignis* as portable Breath reserves.
+- The forge-trade with Himora is not merely economic: Atropatia **needs** cut and tuned stones to maintain its combat casting in the lean desert interior.
+
+### The Three Branches of Fire
 
 | Branch | Ardovian Name | Domain |
 |---|---|---|
@@ -157,23 +164,27 @@ Atropatia's elemental Gift is **Fire (*Ignis*)** — the first of the Seven Gift
 | **Forge-Heat** | *Fornax* | Precision high-temperature manipulation: softening Damascus steel, tempering blade-edges, forge-crafting without fuel. The primary branch of smith-mages. |
 | **Ash & Smoke** | *Cinis* | Extinguishing unwanted blazes, scattering blinding clouds of burning embers, siphoning heat to induce rapid thermal shock, muffling sound. |
 
-Every mage has one **innate talent branch** that casts at reduced mana cost and with shorter wind-up time. A Smith-Mage like Baharam naturally excels in *Fornax*. Combat-casters favour *Ignis*. Spies and scouts prize *Cinis*.
+Every mage has one **innate talent branch** that casts at reduced Breath cost and with shorter wind-up time. A Smith-Mage like Baharam naturally excels in *Fornax*. Combat-casters favour *Ignis*. Spies and scouts prize *Cinis*.
 
-**Cantrips:** Every Atropatian citizen possesses basic fire cantrips at the level of domestic use — lighting hearth-fires, heating metal, producing spark-light. These require no staff or focus and cost negligible mana. They are not "combat magic" and do not trigger the Fallen's detection.
+**Whispers:** Every Atropatian citizen born under the Fire Gift possesses basic fire Whispers (*Susurri*) at the level of domestic use — lighting hearth-fires, heating metal, producing spark-light. These require no staff or focus, cost negligible Breath from the personal Breath-well, and do not trigger the Fallen's detection.
 
 ### The Obsidian College (*Collegium Obsidianum*)
 
 The most ancient magical academy on the continent, predating the Covenant. It teaches:
 
 1. **The Grammatica Ignis:** Breath control, posture, and precise pronunciation of fire-class Ardovian syntax.
-2. **The Cantrip Disciplines:** Hardening internal mana channels against thermal strain.
-3. **The Focus Attunement:** Channelling through staves, wands, and forge-conduit tools.
+2. **The Cantrip Disciplines:** Hardening internal Breath pathways against thermal strain.
+3. **The Focus Attunement:** Channelling Breath through staves, wands, and forge-conduit tools.
 
 The College also maintains the **Obsidian Codex** — a library of fire-class spell tablets, pyromantic research, and metallurgical formulae that is the most complete collection of its kind on the continent.
 
-### Lapides and Foreign Magic
+### Lapides and the Breath Economy
 
 Atropatia's native stone is the **Lapis Ignis** — a deep-red crystalline mineral, quarried in the canyon walls of the Satrapia Rubra, attuned to the Fire Gift. While quarried in Atropatia, all *Lapides Ignis* must be cut and tuned by **Himoran lapidary guilds** before they are usable as conduits. Atropatia exports rough stones to Himora and reimports them as cut gems — a trade relationship that ensures Atropatia's military superiority in fire-magic but makes it perpetually dependent on Himoran craftsmanship.
+
+**Unfused Stones as Batteries:** A *Lapis Ignis* that has not been fused with a bearer's Breath can still be carried and used as a **pure Breath reserve** — releasing Breath on demand for the bearer's own Fire Gift. This is standard practice for any fire-mage operating in poor-Breath terrain. Fire mages in the desert interior routinely carry one or two unfused stones alongside any fused foreign stones.
+
+**Aren's Stones:** As the Chosen, Aren carries unfused *Lapides* as Breath reserves — up to three at a time — with no reflux risk, since they are unfused. His father's staff contains the *Lapis Aeris* (fused to the staff, not to Aren himself, allowing Aren to channel Air through it without the standard 10% mana lock).
 
 ---
 

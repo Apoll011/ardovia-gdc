@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "bd1d7445e8b72d1a",
+        "id": "9016beb9724caa12",
         "type": "tabs",
         "children": [
           {
-            "id": "ff2416761b98a548",
+            "id": "f103ce6dfa4a75c7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "sketches/source-drafts/Concentus_World_Bible_Magic.md",
-                "mode": "source",
-                "source": false
+                "aFile": "Index.md",
+                "bFile": "Index.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Concentus_World_Bible_Magic"
+              "icon": "diff",
+              "title": "Diff: Index  (Working Tree)"
             }
           }
         ]
@@ -201,10 +201,18 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "ff2416761b98a548",
+  "active": "f103ce6dfa4a75c7",
   "lastOpenFiles": [
-    "sketches/source-drafts/Magic_System_v6.0.md",
+    "Index.md",
+    "World Bible/00-Index.md",
+    "World Bible/00-Project/Changelog.md",
+    "World Bible/00-Project/Open-Questions.md",
+    "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
+    "World Bible/00-Project/Canon-Rules.md",
+    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
+    "World Bible/00-Project/TODO.md",
     "sketches/source-drafts/Concentus_World_Bible_Magic.md",
+    "sketches/source-drafts/Magic_System_v6.0.md",
     "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
     "screenplay/Ardovia_Screenplay_Rewrite_v0.md",
@@ -219,13 +227,11 @@
     "Untitled.canvas",
     "Excalidraw",
     "World Bible.base",
-    "Index.md",
     "Recording 20261013164021.m4a",
     "Untitled",
     "dist/Ardovia_World_Bible0.pdf",
     "configs/screenplay.json~",
     "configs/book-metadata.yaml~",
-    "World Bible/00-Project/TODO.md",
     "scripts/__pycache__/build-pdf.cpython-314.pyc",
     "World Bible/05-Religion/21-The-Makers-Promise.md",
     "World Bible/05-Religion/20-Regional-Religious-Traditions.md",
@@ -235,12 +241,6 @@
     "World Bible/04-Government/17-Law-and-Justice.md",
     "World Bible/04-Government/16-The-High-Monarchy.md",
     "World Bible/07-Society/27-Cultures-and-Everyday-Life.md",
-    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
-    "World Bible/03-Kingdoms/08-Political-Geography.md",
-    "World Bible/02-History/05-History-of-Ardovia.md",
-    "World Bible/02-History/06-Peoples-and-Species.md",
-    "screenplay/sample.fountain.md",
-    "World Bible/01-Foundations/03-Geography-of-Ardovia.md",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",

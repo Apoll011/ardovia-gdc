@@ -80,9 +80,9 @@ date: 2026-10-12
 - [[World Bible/05-Religion/22-The-Heralds-and-the-Fallen|22. The Heralds and the Fallen]] — Rebellion of the Angeli, the Meteor, Umbrath Scar, Dead Zones, Shadow soldiers, Basilisks, and the Embrace (*Amplexus*).
 
 ### 🔮 Part 6: Magic and Knowledge
-*The natural metaphysics of mana, academia, and engineering.*
+*The Concentus (the Law of the Breath), the Seven Gifts, magical institutions, academia, and classical engineering.*
 
-- [[World Bible/06-Magic/23-The-Seven-Gifts-Magic-System|23. The Seven Gifts — Magic System]] — Substantia Primigenia, birth affinities, cantrips, Lapides fusion, Mana Reflux, and forbidden Mortis.
+- [[World Bible/06-Magic/23-The-Seven-Gifts-Magic-System|23. The Concentus — The Seven Gifts Magic System]] — The Law of the Breath, the Three Wellsprings (Land/Body/Stone), the Concentus (one song in seven voices), the Nine Rules, all seven Gift branches, Harmony and Dissonance, Dead Zones, Umbra, and the Chosen's exceptional abilities.
 - [[World Bible/06-Magic/24-Magical-Institutions|24. Magical Institutions]] — Academies of the Seven Gifts, the Seven Great Mages, guild licensing, and the Contest at Vallaris.
 - [[World Bible/06-Magic/25-Science-Technology-and-Education|25. Science, Technology and Education]] — Classical Greco-Roman engineering, elemental hydraulics, medicine, universities, and great libraries.
 
@@ -156,10 +156,12 @@ Complete chapter and subsection planning trees:
 
 | Kingdom | Gift | Capital | Dominant Peoples | Landscape & Climate | Governing Style |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Atropatia** | **Fire** (*Ignis*) | Adarpolis | Humans | Red canyons, desert, petroleum seeps | Satrapies under Fire King |
-| **Himora** | **Earth** (*Terra*) | Himapolis | Humans | Glaciated peaks, stone mines, tundra | Guild assembly & King |
-| **Thalassia** | **Water** (*Aqua*) | Thalassor | Humans | Island archipelagos, coastal ports | Elective naval monarchy |
-| **Anemoria** | **Air** (*Aeris*) | Zephyra | Humans | Vast grasslands, windy steppes | Nomadic clans under War-King |
-| **Keraunia** | **Weather** (*Nimbus*) | Nimbara | Humans | Craggy cliffs, stormy highlands | Feudal baronies & storm priests |
-| **Arcadia** | **Nature** (*Vita*) | Sylvara | Elves | Living primordial forests | Wood-Monarch & Grove-Elders |
-| **Hesperia** | **Light** (*Lux*) | Concordia | Mixed | Rolling hills, marble sanctuaries | High Monarchy (*Basileus*) |
+| **Atropatia** | **Fire** (*Ignis / Fornax / Cinis*) | Adarpolis | Humans | Red canyons, desert, petroleum seeps | Satrapies under Fire King |
+| **Himora** | **Earth** (*Terra / Metallum / Crystallum*) | Himapolis | Humans | Glaciated peaks, stone mines, tundra | Guild assembly & King |
+| **Thalassia** | **Water** (*Aqua / Glacies / Aestus*) | Thalassor | Humans | Island archipelagos, coastal ports | Elective naval monarchy |
+| **Anemoria** | **Air** (*Aeris / Vox / Velum*) | Zephyra | Humans | Vast grasslands, windy steppes | Nomadic clans under War-King |
+| **Keraunia** | **Weather** (*Fulgur / Nimbus / Tempestas*) | Nimbara | Humans | Craggy cliffs, stormy highlands | Feudal baronies & storm priests |
+| **Arcadia** | **Nature** (*Silva / Fauna / Herba*) | Sylvara | Elves | Living primordial forests | Wood-Monarch & Grove-Elders |
+| **Hesperia** | **Light** (*Lux / Sanatio / Veritas*) | Concordia | Mixed | Rolling hills, marble sanctuaries | High Monarchy (*Basileus*) |
+
+*Together these seven Gifts form the **Concentus** — one song in seven voices. The governing law of all magic: nothing is made, nothing is destroyed — it is only turned.*
