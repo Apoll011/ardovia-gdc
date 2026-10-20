@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "6fdc86bd8c651af7",
+        "id": "ed22d208a3346845",
         "type": "tabs",
         "children": [
           {
-            "id": "9900b23db3c023d4",
+            "id": "018f5ce799b1e18e",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -197,8 +197,10 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "9900b23db3c023d4",
+  "active": "018f5ce799b1e18e",
   "lastOpenFiles": [
+    "ARD.zip",
+    "scripts/screenplay-cli.md",
     "World Bible/Untitled.md",
     "World Bible/Ardovia.base",
     "Index.md",
@@ -229,7 +231,6 @@
     "World Bible/00-Project/Changelog.md",
     "World Bible/00-Project/Canon-Rules.md",
     "World Bible/00-Index.md",
-    "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
     "Untitled.canvas",
     "Excalidraw",
     "Recording 20261013164021.m4a",
