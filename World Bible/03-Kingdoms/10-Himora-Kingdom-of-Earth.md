@@ -3,7 +3,7 @@
 > **Status:** PROVISIONAL
 > **Last Updated:** v1.0 — October 2026
 > **Source:** `Ardovia_World_Overview_v0.4.md` §3, §6.2 (Himora entry), §7 (Magic summary); `Concentus_World_Bible_Magic.md` §3.3, §5 (Earth row), §7, §9 (Himora ripple row); `World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md` (format reference); `sketches/indexes/World Bible - Proposed Index.md` §10
-> **Canon Note:** All kingdom names, the stone-monopoly rule, the Assembly of Guilds, the Great Mage of Earth (*Grannus*), the name *Himapolis*, the guild city *Vallaris*, Earth branches (*Terra, Metallum, Iter*), *Lapis Terrae*, and the Home-Class Law are **CANON**. Specific provincial sub-divisions, historical events, minor character names, and internal guild politics are **PROVISIONAL** creative extrapolations consistent with confirmed lore.
+> **Canon Note:** All kingdom names, the stone-monopoly rule, the Assembly of Guilds, the Great Mage of Earth (IS WORNG IN THIS DOCUMENT AND ON 11), the name *Himapolis*, the guild city *Vallaris*, Earth branches (*Terra, Metallum, Iter*), *Lapis Terrae*, and the Home-Class Law are **CANON**. Specific provincial sub-divisions, historical events, minor character names, and internal guild politics are **PROVISIONAL** creative extrapolations consistent with confirmed lore.
 
 ---
 

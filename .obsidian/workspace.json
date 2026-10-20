@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "f19f104ef5252c88",
+        "id": "6fdc86bd8c651af7",
         "type": "tabs",
         "children": [
           {
-            "id": "bce3eabaf465cc8a",
+            "id": "9900b23db3c023d4",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "dist/Ardovia_World_Bible.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Ardovia_World_Bible"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -53,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Tether",
+                "query": "Grannus",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -199,15 +197,21 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "bce3eabaf465cc8a",
+  "active": "9900b23db3c023d4",
   "lastOpenFiles": [
-    "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
-    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
-    "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md",
-    "Untitled 1.md",
+    "World Bible/Untitled.md",
+    "World Bible/Ardovia.base",
     "Index.md",
+    "World Bible.base",
+    "CLAUDE_PROMPT.md",
+    "The_Kingdoms_of_Ardovia.pdf",
+    "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md",
+    "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
     "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md",
     "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md",
+    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
+    "World Bible/03-Kingdoms/08-Political-Geography.md",
+    "World Bible/04-Government/16-The-High-Monarchy.md",
     "dist/Ardovia_World_Bible.pdf",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
     "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
@@ -217,7 +221,6 @@
     "sketches/indexes/World Bible - Proposed Index.md",
     "sketches/indexes/Game Design Document - Proposed Index.md",
     "sketches/source-drafts/Concentus_World_Bible_Magic.md",
-    "World Bible/04-Government/16-The-High-Monarchy.md",
     "sketches/maps/mapa.jpeg",
     "sketches/source-drafts/Proposed WB-GDD Architecture.md",
     "World Bible/00-Project/TODO.md",
@@ -227,18 +230,12 @@
     "World Bible/00-Project/Canon-Rules.md",
     "World Bible/00-Index.md",
     "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
-    "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
-    "sketches/source-drafts/Ardovia_World_Overview_v0.4.md",
-    "World Bible/07-Society/26-Society-and-Social-Structures.md",
     "Untitled.canvas",
     "Excalidraw",
-    "World Bible.base",
     "Recording 20261013164021.m4a",
     "Untitled",
     "dist/Ardovia_World_Bible0.pdf",
     "configs/screenplay.json~",
-    "configs/book-metadata.yaml~",
-    "scripts/__pycache__/build-pdf.cpython-314.pyc",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",

@@ -1,6 +1,7 @@
-see how 03/09 is done then do 10 and eleven have in consideration @[AI_WORLD_BIBLE_WRITER_PROMPT.md] @[sketches/source-drafts/Concentus_World_Bible_Magic.md]
-  @[sketches/source-drafts/Ardovia_World_Overview_v0.4.md] (Concentus is stronger than this one...) any questions compile then all then ask
+see how 03/09 is done,, and what is writen on 10 and 11 and eleven have in consideration @[AI_WORLD_BIBLE_WRITER_PROMPT.md] @[sketches/source-drafts/Concentus_World_Bible_Magic.md]
+  @[sketches/source-drafts/Ardovia_World_Overview_v0.4.md] (Concentus is stronger than this one...) any questions compile then all then ask, the ch 10 has the great earth mage name wrong look on other sources... the chapter 10 to 14 are only provisional so they are not reliable and any discrepancy should only be flaged while using the data from other sources....
 
+you will need to do on a first pass this 3 files:
 
   ### 12. Anemoria — Kingdom of Air
   12.1. General Overview
@@ -24,6 +25,7 @@ see how 03/09 is done then do 10 and eleven have in consideration @[AI_WORLD_BIB
   12.19. Current Political and Social Situation
   12.20. Maps and Visual References
 
+Edit it completly a lower end ai wrote by mistaque it need to be on the same quality standers as the others....
   ### 14. Arcadia — Kingdom of Nature
   14.1. General Overview
   14.2. Geography and Climate
@@ -47,6 +49,7 @@ see how 03/09 is done then do 10 and eleven have in consideration @[AI_WORLD_BIB
   14.20. Current Political and Social Situation
   14.21. Maps and Visual References
 
+Add this as well...
   ### 15. Hesperia — Kingdom of Light
   15.1. General Overview
   15.2. Geography and Climate
