@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ed22d208a3346845",
+        "id": "89a14d51eef2fad0",
         "type": "tabs",
         "children": [
           {
-            "id": "018f5ce799b1e18e",
+            "id": "0d7003cd5dbfe562",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "split-diff-view",
+              "state": {
+                "aFile": "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
+                "bFile": "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: 14-Arcadia-Kingdom-of-Nature  (Working Tree)"
             }
           }
         ]
@@ -197,8 +201,14 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "018f5ce799b1e18e",
+  "active": "0d7003cd5dbfe562",
   "lastOpenFiles": [
+    "World Bible/04-Government/16-The-High-Monarchy.md",
+    "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md",
+    "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
+    "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md",
+    "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md",
+    "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md",
     "ARD.zip",
     "scripts/screenplay-cli.md",
     "World Bible/Untitled.md",
@@ -207,13 +217,9 @@
     "World Bible.base",
     "CLAUDE_PROMPT.md",
     "The_Kingdoms_of_Ardovia.pdf",
-    "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md",
-    "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
-    "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md",
     "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md",
     "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
     "World Bible/03-Kingdoms/08-Political-Geography.md",
-    "World Bible/04-Government/16-The-High-Monarchy.md",
     "dist/Ardovia_World_Bible.pdf",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
     "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
@@ -230,13 +236,11 @@
     "World Bible/00-Project/Open-Questions.md",
     "World Bible/00-Project/Changelog.md",
     "World Bible/00-Project/Canon-Rules.md",
-    "World Bible/00-Index.md",
     "Untitled.canvas",
     "Excalidraw",
     "Recording 20261013164021.m4a",
     "Untitled",
     "dist/Ardovia_World_Bible0.pdf",
-    "configs/screenplay.json~",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",

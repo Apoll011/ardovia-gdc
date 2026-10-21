@@ -1,19 +1,15 @@
 # 14. Arcadia — Kingdom of Nature
 
-> **Status:** PROVISIONAL
-> **Last Updated:** v1.0 — October 2026
-> **Source:** `Ardovia_World_Overview_v0.4.md` §3, §6.2 (Arcadia entry), §6.5 (Elves of Arcadia in detail), §7 (Magic summary); `Concentus_World_Bible_Magic.md` §5 (Nature row), §9 (Arcadia ripple row), §12 (Open Questions answered); `World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md` (format reference); `sketches/indexes/World Bible - Proposed Index.md` §14
-> **Canon Note:** Capital **Sylvara**, grove-city **Elatheon**, people names (*Melia, Daphnaea, Kyparis, Elatos, Sylvandros*), Nature branches (*Silva, Fauna, Herba*), *Lapis Silvae*, elven biology (~10x human lifespan, slow reproduction), dual faith (Maker worship + ancestor prayer at ancestor-trees), prohibition on cutting living wood, grown-wood architecture, and the strategic vulnerability to Dead Zones are **CANON**. Specific political factions, grove councils, historical events, and administrative details are **PROVISIONAL** creative extrapolations consistent with confirmed lore.
-
----
-
 ## 14.1. General Overview
 
-**Arcadia** (*Arcadia* — from the classical Greek pastoral highland region, evocative of pristine wilderness and primordial harmony) is the **Kingdom of Nature**, sovereign realm of the Sixth Gift and the ancestral homeland of the Elven race. Spanning the fertile, ancient forests of the centre-west of the continent (template: Bana), it borders the arid plains of Atropatia to the east and the rugged highlands of Keraunia to the south.
+**Arcadia** (*Arcadia* — from the Greek pastoral highland region, used as-is) is the **Kingdom of Nature**, sovereign realm of the sixth of the Seven Gifts and the homeland of the **Elves**. It fills the centre-west of the continent with the largest contiguous forest in Ardovia, the **Great Wood** (*Sylva Magna*), and is the only one of the Seven Crowns ruled by a non-human people.
 
-Arcadia is the **living lungs and biological reservoir of Ardovia**. In the cosmological architecture of the Concentus, Arcadia possesses the richest concentration of raw Breath (*Afflatus*) on the entire continent. Its vast, ancient canopies are not merely wild timber, but sacred, sentient infrastructure where every mature tree functions as a living Breath battery and spiritual reliquary. Governed by long-lived grove-elders under the ancient **Wood-Monarch**, Arcadia maintains a delicate, cautious relationship with the short-lived human kingdoms while waging a quiet, desperate war against the encroaching Dead Zones of the Fallen.
+Arcadia is the **richest realm in raw Breath on the continent**: dense, living forest in which every mature tree is at once a battery of the Land and the memorial of a lineage. Its people never cut a living tree. Because the Fallen's Dead Zones wither living wood and silence ancestor-trees forever, Arcadia is the kingdom for whom the Long War is an **existential**, not merely a political, threat **[CANON]**.
 
-**Naming Convention:** Arcadian names strictly follow classical Greek botanical, dendrological, and nymph-rooted phonetics with flowing, melodic cadences. Canonical figures and personal names include: **Melia** (ash nymph), **Daphnaea** (laurel nymph), **Kyparis** (cypress), **Elatos** (fir/pine), and **Sylvandros** (forest man). Core settlements include the canopy capital **Sylvara** and the sacred grove-sanctuary of **Elatheon**.
+**Naming Convention:** Arcadian names are **Greek tree-words with long, melodic cadences**. Canonical palette names are *Melia*, *Daphnaea*, *Kyparis*, *Elatos* and *Sylvandros*; core places are **Sylvara** (the capital) and **Elatheon** (the grove-city) **[CANON]**. Names in this palette are *available* for characters; their use here does not make them historical individuals (see §14.19).
+
+> [!WARNING] **DISCREPANCY FLAG — Rewrite Note**
+> The previous version of this chapter (v1.0) carried a retired metadata header and presented several **invented** specifics as established facts: a named reigning queen, a named ranger-commander, a founding "First Root" king, a count of seven trees at Sylvara, a river name, lifespan figures and a council name. Those have been removed or converted to OPEN items. The chapter now follows Canon-Rules (no header block; inline markers) and uses the existing Bible as source of truth.
 
 ---
 
@@ -21,14 +17,20 @@ Arcadia is the **living lungs and biological reservoir of Ardovia**. In the cosm
 
 **[PROVISIONAL]**
 
-Arcadia is characterized by verdant, primordial temperate rainforests, broad river valleys, and cascading watersheds:
+Arcadia lies in the **centre-west** of the continent, bordered to the east by Atropatia (the *Montes Serrati*, the Dragon's Teeth, form the legal boundary; streams flowing west fall under Arcadian or Hesperian jurisdiction), to the west by Hesperia, and to the south by Keraunia, whose western ridge-line borders the Arcadian forest **[CANON]**.
 
-- **The Deep Canopy (*Silva Profunda*):** The dense interior forest, dominated by colossal ironwood, ancient oak, and silver-green weir-trees whose crowns intertwine hundreds of feet above the forest floor. Sunlight filters through in luminous, emerald shafts. The ground layer is a soft, deep carpet of moss, luminous fungi, and rich loam that hums with living Breath.
-- **The River Veins (*Venae Fluviales*):** Clear, rushing waterways fed by runoff from the western highlands. Rivers such as the *Achelous Silvae* provide natural highways through the dense wilderness. Transport is handled via light skiffs woven from living reed and willow bark, leaving no permanent wake or environmental damage.
-- **The Eastern Verge (*Margo Orientalis*):** The transition zone bordering Atropatia's northern scrub hills (*Colles Septentriones*). Here, the dense forest gives way to open savanna and dry woodlands. This borderland is historically sensitive, where seasonal forest fires ignited by stray Atropatian sparks or military skirmishes are treated as existential attacks.
-- **The Sacred Groves (*Luci Sacri*):** Isolated clearings housing the oldest Ancestor-Trees (*Arbores Maiores*). These locations possess localized concentrations of Nature Affinity Breath so dense that wounded flesh regenerates spontaneously within their boundaries.
+- **The Great Wood (*Sylva Magna*):** The largest contiguous forest on the continent, dominated by ancient **ironwood**, bioluminescent mosses, and the sacred **Ancestor-Trees** (*Arbores Maiorum*), which stand over **sixty metres** tall **[CANON]**.
+- **The Moss-Springs and the Western Arterial River:** The *Fluvium Aethelonis* (River Lethe) **originates in the sacred moss-springs of central Arcadia**, fed by glacial runoff from the western slopes of the Dragon's Teeth, and flows west through the ironwood canopy into Hesperia, passing beneath the aqueducts of Concordia **[CANON]**. It is the barge-transit spine of the western kingdoms.
+- **The Eastern Verge and the Sylvan Rim (*Fines Sylvestres*):** The border zone where Atropatia's arid scrublands meet Arcadia's western cedar groves. A **neutral buffer two leagues wide**, marked by **bronze bell-posts hung from living branches**, was recently established by the High Monarch's arbiters **[CANON]**.
+- **The Ironwood Narrows (*Angustiae Sideroxyli*):** The primary overland trade route through the eastern verge of Arcadia, linking the grain valleys of Hesperia to the desert markets of Atropatia **[CANON]**.
+- **The Southern Ridge:** The frontier with Keraunia, where elves find storm-calling ecologically alarming (lightning-kindled forest fires) **[CANON]**.
+- **The Whispering Delta:** A wetland on the frontier shared with Anemoria; grazing rights renegotiated every decade under Hesperian jurists **[CANON]**.
+- **The Arcadian Coast:** Chapter 11 records an "Arcadian forest-coast landing" without deep harbours, reached by tender from Kymassos.
 
-The climate is **humid, temperate, and perpetual**: buffered by the dense canopy and transpiration cycles, Arcadia experiences mild winters with gentle rains and long, warm, sun-dappled summers. Severe storms breaking over Keraunia lose their fury upon striking the immense Arcadian forest wall.
+> [!WARNING] **DISCREPANCY FLAG — Arcadia and the sea**
+> Chapter 03 places Arcadia in the interior centre-west, with its river flowing *through* Hesperia to the western gulf. Chapter 11 gives Arcadia a **forest-coast landing** reachable from Thalassia. Chapter 18 places the Whispering Delta at the "eastern forests of Arcadia." These three cannot all hold on one map. **Options:** (A) Arcadia has a short western or southwestern coastline. (B) The "coast" is the river-mouth region in Hesperia's west. (C) Chapter 11 is amended. **Impact:** Chapters 03, 11, 18; the map.
+
+**Climate:** Temperate maritime: mild, humid and stable, with abundant rainfall and gentle seasonal transitions **[CANON]**. The canopy buffers weather; storms from Keraunia lose force against the forest wall **[PROVISIONAL]**.
 
 ---
 
@@ -36,32 +38,41 @@ The climate is **humid, temperate, and perpetual**: buffered by the dense canopy
 
 **[PROVISIONAL]**
 
-### The Dawn Covenant and the Rooting
+### The Giving of the Gift and the Founding of Sylvara
 
-According to the living memory preserved in the heart-rings of the Elder Trees, the Maker granted the Gift of Nature to the firstborn Elves in the primordial age of the world. While human realms built monuments of stone and clay, the Arcadians shaped their civilization out of living sap and root. The legendary founding monarch, **Sylvandros the First Root**, bound the nascent elven clans through the *Foedus Silvestre* (Forest Pact), swearing never to sever a living branch for mundane fuel or shelter.
+The Maker gave the Gift of Nature to the elven founding peoples at the dawn of the *Aevum Fundationis*. **Sylvara**, "the Living Sanctuary," was **sung into physical form by the Elven High Mother Silvana Melia**, weaving canopies into dwelling halls without cutting a single living branch **[CANON]**.
 
-### The Border Clashes and the Covenant of Concordia
+### The Wars of the First Crowns and the Covenant
 
-During the *Wars of the First Crowns*, human expansion threatened Arcadian borders. Early Atropatian warlords sought charcoal and timber for their war-forges, provoking devastating retributions from Arcadian rangers who turned the forest itself into an impenetrable, lethal trap. When the Council of the Seven Crowns was established at Concordia, the long-reigning Elven Monarch participated directly, securing absolute territorial integrity and the continental prohibition against unauthorized logging within Arcadian bounds in exchange for medicinal and logistical support.
+Atropatian timber-seeking forces provoked border conflict in the Wars of the First Crowns **[PROVISIONAL]**. The elves signed the Covenant; the Elven line, **House Silvanor**, is one of the seven royal houses, and only twice in twelve centuries has an Elven Archon been elected Basileus, presiding over eras of ecological restoration and scholarly flourishing **[CANON]**.
+
+### The Edict of Concordia (EF 620)
+
+Orthodox human theologians accused the elves of necromancy. The dispute was settled by the **Edict of Concordia (EF 620)**: the Chancery of Light recognised the groves as **biological sanctuaries** (*Sanctuaria Vitalia*) functioning under natural *Vita* memory, not forbidden *Mortis*; joint pastoral delegations verify that no dark rites occur **[CANON — RQ-24]**.
 
 ### The Scourge of the Dead Zones
 
-The arrival of the Fallen eighteen years ago dealt Arcadia a catastrophic metaphysical blow. Unlike human settlements, which can rebuild destroyed stone houses, the expansion of a **Dead Zone** instantly withers ancient canopies, suffocates living Breath, and severs ancestor-trees forever. For elves, the loss of an ancestor-tree is the permanent obliteration of centuries of lineage memory. Arcadia has consequently mobilized its deadly **Silvan Rangers** along all coalition borders.
+The Fallen's arrival (YS 0) opened a continuing wound. A Dead Zone withers canopy, drains the Breath and silences ancestor-trees; the loss of a tree is the permanent loss of a lineage's memory **[CANON]**. Arcadia has mobilised rangers along every threatened border, and **refugees from the north have settled along Arcadia's northern borders** **[CANON]**.
+
+> [!IMPORTANT] **OPEN — AUTHOR TO DECIDE**
+> **Subject:** A named founding event and monarch of the Arcadian crown beyond Silvana Melia, and which Arcadian groves have already fallen to the Dead Zones.
+> **Options:** (A) A founding *Foedus Silvestre* ("Forest Pact") by the High Mother herself. (B) A first Wood-Monarch distinct from the High Mother. (C) Leave the founding to the High Mother alone. **Impact:** Chapter 05; House Silvanor; the first Basileus election; the map of the blight.
 
 ---
 
 ## 14.4. Elven Population and Demographics
 
-**[CANON — Lifespan and Psychology; PROVISIONAL — Demographic Spread]**
+**[CANON — Lifespan and Psychology; PROVISIONAL — Distribution]**
 
-Arcadia is populated almost exclusively by Elves (*Viri Silvestres*), with human presence strictly restricted to designated border trading outposts:
+- **Population:** Elves are roughly **16%** of the continent's 12–14 million, concentrated in Arcadia and in border forest communities, which implies **about two million** elves **[derived from CANON figures]**.
+- **Lifespan:** Elves live about **ten times** as long as humans **[CANON]**. (The earlier "700–900 years" figure is removed because the human baseline is unfixed.)
+- **Psychology:** Because they live so long, they study patterns across generations, including human behaviour. They think in seasons, decide slowly, treat craft as a decades-long research project, form attachments slowly, and mourn for a long time **[CANON]**.
+- **Children:** Rare, born "often centuries apart"; child-rearing is a **multi-generational communal endeavour** **[CANON]**.
+- **Humans in Arcadia:** No permanent human settlement of note; humans appear as traders and diplomats at designated transit points **[PROVISIONAL]**.
 
-- **Lifespan & Biology:** Elves live approximately **ten times the lifespan of humans** (averaging 700 to 900 years). They age with imperceptible slowness, maintaining peak physical vitality, graceful agility, and acute sensory perception for centuries.
-- **Reproduction & Psychology:** Children are exceptionally rare, born only every few centuries to an elven lineage. Consequently, individual lives are treasured beyond measure. Elves think in broad historical arcs and seasonal cycles; they deliberate over policy for decades, cultivate crafts across lifetimes, and mourn personal losses for generations. They perceive humans as volatile, rash, and tragically ephemeral.
-- **Population Centers:**
-  1. **Sylvara** — The crown city, constructed within the branches and trunks of seven gargantuan living trees. Home to the Wood-Monarch and the Grand Council.
-  2. **Elatheon** — The spiritual grove-city, built around the primordial Mother Tree (*Mater Arborum*), housing scholars, master herbalists, and the ancestral archives.
-  3. **Border Glades (*Saltus Limitanei*)** — Fortified ranger camps monitoring the eastern and southern frontiers.
+> [!IMPORTANT] **OPEN — AUTHOR TO DECIDE**
+> **Subject:** The human baseline lifespan (to anchor "ten times") and the existence of half-elves or mixed marriages.
+> **Options:** Human ~70–80 years (elf ~700–800); mixed marriages legal under imperial law but children bound to their soil of birth (Home-Class Law); a rare "Lineage Resonance" case. **Impact:** Home-Class mixed-origin rules (RQ-16); character design.
 
 ---
 
@@ -69,11 +80,13 @@ Arcadia is populated almost exclusively by Elves (*Viri Silvestres*), with human
 
 **[PROVISIONAL]**
 
-Arcadia operates as a **consensus gerontocracy** under a crowned sovereign:
+Arcadia is a **consensus gerontocracy under a crowned sovereign**.
 
-- **The Wood-Monarch (*Rex/Regina Silvestris*):** The sovereign of Arcadia, sitting on the Living Throne at Sylvara and holding one of the Seven Crowns. Because monarchs reign for centuries, the current Wood-Monarch has outlived scores of human Basileus reigns, wielding incomparable diplomatic gravitas and institutional memory at Concordia.
-- **The Council of Grove-Elders (*Concilium Seniorum*):** Composed of matriarchs and patriarchs representing the ancient elven lineages. Every major decree, harvest quota, or military deployment requires elder consensus.
-- **The High Wardens of the Verge (*Custodes Marginis*):** Military administrators responsible for border defense, ranger deployment, and tracking Dead Zone corruption fronts.
+- **The Wood-Monarch:** Bears the **Crown of Nature** (*Corona Vitae*), titled "Sylvan Archon or Wood-Monarch of Sylvara" in the Covenant **[CANON]**. Because monarchs reign for centuries, the Wood-Monarch outlives many Basileus reigns and holds quiet influence at Concordia **[CANON]**.
+- **The *Gerousia*:** The council of elders; administers the **Sylvan Ordinance** (see §14.7) **[CANON]**.
+- **The Grove (*Thiasos Sylvestris*):** The primary administrative unit, an **autonomous arboreal commune** guided by elder consensus and botanical living memory, led by a **Grove-Elder** (*Archidruida*), seated in an **Ancestor-Tree Vault** **[CANON]**.
+- **Land:** Forest territory is held in **perpetual communal stewardship by the grove**; private land transfer is virtually non-existent **[CANON]**.
+- **The Law:** The **Sylvan Ordinance** focuses on botanical ecology, seasonal harvest bans and strict protection of living trees; **harming an ancestor-tree carries eternal banishment** **[CANON]**.
 
 ---
 
@@ -81,9 +94,13 @@ Arcadia operates as a **consensus gerontocracy** under a crowned sovereign:
 
 **[PROVISIONAL]**
 
-The current sovereign, **Queen Melia Sylvandris**, has occupied the Living Throne for over four centuries. Calm, melancholic, and terrifyingly perceptive, she represents the steady anchor of the realm. While human courts perceive her as aloof, her councilors know that her prolonged vigilance is strained by the ongoing loss of peripheral border-groves to shadow incursions.
+The Wood-Monarch holds the **Living Throne** at Sylvara (a throne of **heartwood-petrified cedar** in the Hall of the Seven Gifts **[CANON]**). Succession within **House Silvanor** is not described in any source.
 
-The Grove-Elders serve as advisors, judges, and archivists. Each elder is communally bound to an ancestral grove, channeling centuries of empirical knowledge regarding climate cycles, flora genetics, and regional fauna behaviors.
+> [!IMPORTANT] **OPEN — AUTHOR TO DECIDE**
+> **Subject:** The name, character and tenure of the current Wood-Monarch (YS 18), and how the throne passes.
+> **Options:** (A) A long-reigning monarch of several centuries, calm and melancholic, strained by border losses. (B) A younger monarch recently crowned after the former's death in the Long War. (C) A regency by the *Gerousia*. **Succession:** hereditary within House Silvanor; chosen by the *Gerousia* from the House; chosen by the Treeseers' reading of the Ancestor-Trees. **Impact:** Basileus votes; the elves' response to the Chosen; the thin-ice theme.
+>
+> *Note:* the previous draft's "Queen Melia Sylvandris" is withdrawn: **Melia** is a palette example and a Reina candidate (OQ-03), and **Sylvandros** is the proposed Great Mage of Nature.
 
 ---
 
@@ -91,13 +108,17 @@ The Grove-Elders serve as advisors, judges, and archivists. Each elder is commun
 
 **[PROVISIONAL]**
 
-Social distinction in Arcadia is based on wisdom, generational service, and botanical attunement:
+Social distinction rests on wisdom, generational service and botanical attunement. Derived from the wider Bible:
 
-1. **The Grove Elders and Treeseers (*Dendromantes*):** High spiritual caste capable of communion with Ancestor-Trees.
-2. **The Warden-Rangers (*Custodes Silvarum*):** The martial protectors, revered for lethal archery, tracking, and beast-partnership.
-3. **The Master Artisans & Weavers (*Textores et Formatores*):** Mages specializing in shaping living wood, extracting healing resins, and refining *Lapis Silvae*.
-4. **The Glade Tenders (*Cultores*):** The general population cultivating moss gardens, medicinal herbs, bee colonies, and river channels.
-5. **Human Outlanders (*Advenae*):** Non-elven traders permitted only within designated transit settlements like *Portus Silvestris*.
+1. **The Elders and Tree-Singers (*Cantores Radicum*):** Keepers of historical memory in the living rings of ancestor-trees **[CANON]**.
+2. **The Rangers:** The martial protectors (see §14.13).
+3. **The Artisans and Healers:** Mages of *Silva* and *Herba*, members of the **Arborist Circles** and the **Ordo Custodum Sanationis**, the medical order shared with Hesperia **[CANON]**.
+4. **The Glade-Tenders:** The general population, cultivating gardens, herbs and river channels **[PROPOSED]**.
+5. **Human Outlanders:** Traders and diplomats at designated transit points.
+
+> [!IMPORTANT] **OPEN — AUTHOR TO DECIDE**
+> **Subject:** Whether Arcadian society has formal castes or merely roles, and the status of the very young (so rare).
+> **Options:** Fluid roles tied to lineage-groves; a formal order of "lines"; no ranks beyond the Elders. **Impact:** Reina's background; Chapter 26.
 
 ---
 
@@ -105,56 +126,72 @@ Social distinction in Arcadia is based on wisdom, generational service, and bota
 
 **[PROVISIONAL]**
 
-- **The Sacred Taboo:** Under no circumstance may a living tree be felled or burned for mundane utility. Fire is strictly controlled; only deadwood dropped naturally by the canopy may be gathered, and homes are shaped entirely through magical growth.
-- **Attire & Ornamentation:** Woven bark-cloth, supple plant-fiber silks, and silver-green linen dyed with moss extracts. Elves wear living vines as jewelry, nourished directly through ambient Breath.
-- **Cuisine:** Delicate and purely botanical: honeyed acorn flatbread, fermented berry and flower wines, roasted pine kernels, and restorative mushroom purees. Meat is consumed sparingly, taken only from aged forest quarry honored through solemn hunting rites.
-- **The Rites of Seeding:** When an elf passes peacefully, their physical body is interred at the base of their family lineage tree, returning their mortal Breath directly to the soil.
+- **The Sacred Taboo:** **Never cut a living tree.** Staves are carved from fallen branches only **[CANON]**; wood is shaped by growth, not axe.
+- **Character:** Contemplative, seasonal, ancient, harmonised with flora; graceful, reserved, patient, with a long memory; polite but aloof toward short-lived peoples **[CANON]**.
+- **Dress:** Plant-fibre silks, leaf-woven garments, woven bark, silver-green linen **[CANON]**; living vines as ornament **[PROPOSED]**.
+- **Food:** Foraged wild nuts, honey-glazed berries, roasted acorn cakes, fermented botanical nectar wines; honeyed bread and herbal wine **[CANON]**.
+- **Burial:** The dead are **interred beneath the roots of a designated ancestor-tree** (ironwood or cedar); their memory is believed to integrate into the living wood **[CANON]**.
+- **Music:** Harmonic vocal humming, botanical scent-censers and soft stringed lyres in the liturgy; **genealogical psalms** (*Elegiae Silvanae*) beneath the trees **[CANON]**.
+- **Arts:** Grown-wood architecture (§14.14), the singing of seed-vines into armour-weave cloth, and distilling of anti-blight elixirs **[CANON]**.
+- **Language:** Long, melodic names; Greek tree-words **[CANON]**.
 
 ---
 
 ## 14.9. Elven Religion and Ancestor Veneration
 
-**[CANON — Dual Faith]**
+**[CANON]**
 
-Arcadia observes a unique synthesis that sets it apart from the orthodoxies of Hesperia and Atropatia:
+The elves worship the **Maker** in their own way, **in open groves rather than temples**, and **also pray to their ancestors** **[CANON]**. After death an elf's soul rests in the Maker's arms like any other, unless corrupted; ancestor prayer is not communion with spirits.
 
-- **Worship of the Maker (*Cultus Auctoris*):** Contrary to archaic human rumors, the elves genuinely revere the Maker (*Auctor*) as the sovereign source of all life and Breath. Prayers are offered not inside enclosed stone temples, but under the open canopy, recognizing the forest as the Maker’s grandest cathedral.
-- **Ancestor Prayer (*Preces Maiorum*):** Elves pray directly to the spirits of their deceased kin. In elven theology, the soul rests in the arms of the Maker, but the lived memories and wisdom of a completed life linger within the wood of their memorial trees.
-- **The Theological Friction:** Orthodox human theologians periodically accuse the elves of border-line necromancy (*Mortis*). The elves vigorously refute this, noting that necromancy disturbs and enslaves the dead, whereas ancestor veneration merely listens to the natural resonance left behind in living wood.
+- **The Verdant Liturgy (*Liturgia Vernalis*):** Wordless, with harmonic humming, scent-censers and lyres **[CANON]**.
+- **The Sacred Groves (*Thiasoi Sacri*):** Sanctuaries where **no steel may touch bark or branch**; travellers must remove weapons and **walk barefoot** **[CANON]**.
+- **The Thin Ice:** Orthodox human priests fear a slope from prayer to necromancy. The elves reply that necromancy disturbs the dead, whereas veneration listens to resonance left in living wood. Since EF 620 the matter is settled in law and still disputed in sermons **[CANON]**.
+- **The Elven Promise:** See §14.10.
 
 ---
 
 ## 14.10. Ancestor-Trees and Living Archives
 
-**[CANON — Living Archives & The Promise]**
+**[CANON]**
 
-The **Ancestor-Trees (*Arbores Maiores*)** are colossal, iron-hard sentinels planted across centuries:
+The **Ancestor-Trees** are the elves' memory and the kingdom's strategic treasure: each is simultaneously **a Breath-battery and an ancestor** (Concentus §9). Trained **Tree-Singers** consult the living rings for historical memory, not for the voices of the dead.
 
-- Each tree absorbs the memories of the lineage interred beneath its boughs. A trained Nature-mage can place their hands on the bark, entering a trancelike state to consult the historical memories, tactical observations, and songs of ancestors who walked the earth a thousand years prior.
-- **The Elven Version of the Promise:** Because the ancestor-trees remember the literal dawn of creation, Arcadian records of the *Foedus Promissum* differ slightly from the orthodox Hesperian scripture. The elven archives recall the Chosen not as an imperial conqueror who subjugates the seven kingdoms, but as a harmonic **Restorer** destined to heal the world's broken Breath and reclaim the blighted scars.
+### The Elven Version of the Promise (*Fatum Sylvanum*)
+
+The ancestor-trees remember the giving of the Gifts and the Promise differently from Hesperian scripture. The *Canticum Radicum* ("Root-Song of the Return") frames the Chosen not as a conqueror but as the **Great Harmonizer** (*Harmonistes Magnus*), whose spirit takes root across all seven soils **[CANON — RQ-21]**:
+
+> *"Quando caelum scinditur umbra, et radix arida gemit, septem stellae in uno semine convenient: non ferro armatus, sed vita plenus, qui tenebras devorabit et terram reviviscet."*
+> *(When the sky is torn with shadow, and the dry root groans, seven stars shall gather in a single seed: armed not with cold iron, but overflowing with life, who shall devour the darkness and make the earth live again.)*
+
+Arcadian sages believe the Chosen's awakening will **rejuvenate the withering ancestor-trees** and heal the blighted deadwood spreading from the Dead Zones (*the Seed of Seven Saplings*) **[CANON]**.
 
 ---
 
 ## 14.11. Nature Magic and Magical Institutions
 
-**[CANON — Branches and Healing Priority]**
+**[CANON — Branches]**
 
-### The Gift of Nature and the Concentus
+The Gift of Nature governs **botanical growth, beast-bond and remedy**; its character is **patient, nourishing, rooted**; its affinity places are forests, rivers and meadows **[CANON]**.
 
-Arcadia’s Gift is **Nature (*Silva*)**, governing living cellular growth, botanical morphogenesis, animal bonds, and physiological regeneration.
+| Branch | Domain |
+|---|---|
+| ***Silva*** (living wood) | Singing vines, ironwood and thorn into bridges, palisades and spires without killing a bough; the primary branch of builders and wardens. |
+| ***Fauna*** (beast-bond) | Calming war-beasts, empathic intent with falcons and wolves, tracking animal movement over great distances. |
+| ***Herba*** (herb and remedy) | Accelerating crops, distilling antitoxins, purifying poisoned soil, preparing medicines; bound by ecological equilibrium. |
 
-- **The Law of Rich Breath:** Arcadia contains the highest baseline raw Breath of any realm. Magic casts faster, lasts longer, and demands less strain here than anywhere else on the continent.
-- **Strategic Healing Dominance:** True physical biological restoration belongs **exclusively** to Nature magic (alongside Light's *Sanatio* for cleansing curses). Water magic does not heal. The Arcadian *Herba* and *Silva* branches mend shredded flesh, knit shattered bones, and cure toxins.
+> [!WARNING] **DISCREPANCY FLAG — Nature branches**
+> The Concentus draft, Chapter 01 and Chapter 23 use **Silva / Fauna / Herba**. The World Overview v0.4, Chapter 34.9 (Great Mage roster) and the Changelog use **Vita / Silva / Fera**. This chapter follows the Concentus. **Impact:** Chapters 05, 16 (Crown of *Vitae*), 34, Changelog.
 
-### The Three Branches of Nature
+**Whispers:** Every person born under Nature can encourage germination, read plants and calm small animals **[CANON]**.
 
-| Branch | Ardovian Name | Domain |
-|---|---|---|
-| **Growth & Forest** | *Silva* | Morphing living timber, accelerating root growth, animating thorn-barriers, entangling foes, shaping dwellings. |
-| **Beast-Bond** | *Fauna* | Empathic telepathy with beasts, taming forest predators, scouting through avian eyes, calling war-stags and dire bears. |
-| **Herbal Mastery** | *Herba* | Cellular healing, regenerative salves, antivenoms, tracking vital pulses, restoring exhausted biological stamina. |
+**Healing and Dead Zones:** Physical healing belongs to Nature (*Herba*, *Silva*) and, through cleansing, to Light's *Sanatio*; Water does not heal. A Dead Zone may be healed by destroying the Umbra anchor planted there and **using Nature magic to help the land regrow** **[PROPOSED — Concentus Q4; OQ-21]**. This gives Arcadia quiet strategic leverage.
 
-**Whispers:** Basic Nature Whispers (*Susurri*) allow any elven citizen to encourage seed germination, discern poisonous plants by scent, and calm small wild animals with a touch.
+**Stone and Staff:** *Lapis Silvae* is quarried in the border forest zones and tuned in Himora; **heartwood staves** from fallen branches reduce Breath expenditure for botanical and *Fauna* spells **[CANON]**.
+
+**Institutions:** The **Botanical Lyceum of Sylvara** (*Lyceum Vernale*), the **Arborist Circles**, and the **Tree-Singers of Sylvara** **[CANON]**. The Great Mage of Nature is **Sylvandros**, "preserver of the Verdant Balance" **[PROPOSED]**.
+
+> [!WARNING] **DISCREPANCY FLAG — Arcadian wind-cantrips**
+> Chapter 18 describes "Arcadian scouts who utilize wind-cantrips and botanical resonance." Under the Home-Class Law, Arcadians cast only Nature, except with a fused *Lapis Aeris*. Either the scouts carry stones or the line should be rewritten.
 
 ---
 
@@ -162,11 +199,11 @@ Arcadia’s Gift is **Nature (*Silva*)**, governing living cellular growth, bota
 
 **[PROVISIONAL]**
 
-Arcadia does not participate in heavy mining, metallurgy, or mass industrial manufacture:
-
-- **Pharmacopeia & Healing Elixirs:** The primary continental export. Arcadian tinctures and regenerative salves are vital for coalition hospital encampments along the war front.
-- **Ironwood Shaping (*Lignum Ferreum*):** Using *Silva* magic, artisans shape living ironwood into bows, shields, and armor plates that are lighter than steel and thrice as durable, without ever cutting or kilning the tree.
-- **The *Lapis Silvae*:** The emerald-green stone of the realm, extracted from petrified crystal seams beneath ancient groves and cut by Himoran guild tuners. It serves as an essential focus for healing and environmental cleansing.
+- **Pharmacopoeia:** Arcadian herbs, tinctures and remedies are the principal export, commanding premium prices in Himoran and Hesperian markets **[CANON]**.
+- **Timber and Ironwood:** Arcadian herbs *and timber* travel by Thalassian ships **[CANON]**; timber is from fallen deadwood only **[CANON]**. Ironwood shaped by growth gives bows, shields and armour lighter than steel **[PROPOSED]**.
+- ***Lapis Silvae*:** Quarried locally, cut and certified by Himoran guilds **[CANON]**.
+- **Trade Routes:** Seasonal trade through Kymassos, landing by tender; the Ironwood Narrows overland **[CANON]**.
+- **Mining and Industry:** None of note; Arcadia is not a metallurgical realm **[PROVISIONAL]**.
 
 ---
 
@@ -174,35 +211,38 @@ Arcadia does not participate in heavy mining, metallurgy, or mass industrial man
 
 **[PROVISIONAL]**
 
-Arcadia fields no heavy armored phalanxes. Its military power is the **Silvan Guard (*Custodia Silvestris*)**:
+- **The Rangers:** The principal force, specialising in archery, tracking and ambush; at home in the forest they are formidable **[PROVISIONAL]**.
+- **Beast Allies:** *Fauna* bonds to wolves, falcons and war-beasts **[CANON as capability; PROPOSED as formal units]**.
+- **Frontier Duty:** Rangers hold the Sylvan Rim against Atropatian woodcutters (lethal skirmishes with longbows and *Silva* entanglement), the southern ridge with Keraunia, and the northern frontier against Dead Zone blight **[CANON]**.
+- **Why They Fight:** Rangers fight "for that reason": the Dead Zones are an existential threat to living wood **[CANON]**.
 
-- **The Silvan Rangers (*Vagatores Silvestres*):** Master snipers wielding composite ironwood longbows capable of piercing plate armor at 300 paces. They move through thickets without making a sound or disturbing a single leaf.
-- **Beast Auxiliaries (*Auxilia Faunalia*):** Vanguard units paired with massive forest predators—great dire wolves, stealth panthers, and armored war-stags.
-- **Ambush Doctrine:** In forest terrain, an Arcadian force is effectively invincible. Enemy forces find the terrain itself actively hostile: roots trip marching columns, poisonous spores burst from undisturbed fungi, and invisible archers eliminate officers from impenetrable canopies.
+> [!IMPORTANT] **OPEN — AUTHOR TO DECIDE**
+> **Subject:** Military structure and numbers; name and rank system of the rangers; commanding officers.
+> **Options:** Banner-like "grove-hosts" raised from each *thiasos*; a standing ranger order; a hybrid. **Impact:** Chapter 29; Coalition quotas; Reina's backstory.
+>
+> *Note:* "Master Ranger Elatos" in the prior draft is withdrawn (palette name, not a recorded person).
 
 ---
 
 ## 14.14. Living Architecture and Settlements
 
-**[PROVISIONAL]**
+**[CANON — Principle; PROVISIONAL — Detail]**
 
-Arcadian architecture is entirely alive:
-
-- **Grown Canopy Mansions:** Dwellings are woven from the living boughs of massive trees. Nature-mages coax limbs to form floors, walls, and vaulted ceilings without killing the timber.
-- **Bridge-Canopies (*Pontes Viventes*):** Aerial suspension bridges woven of braided living vines connecting treetop communities hundreds of feet above the shadowed forest floor.
-- **No Waste, No Rust:** Structures naturally absorb rainwater and waste, leaving zero ecological debris.
+Sylvara is **"zero-hewn timber architecture"**: sung into shape over centuries through *Silva*, forming living bridges, soaring canopy arches and dwelling-boughs without severing a single trunk **[CANON]**. Dwellings are woven from living boughs; **bridge-canopies** of braided living vines link treetop communities **[PROVISIONAL]**. Structures absorb rainwater and leave no waste **[PROPOSED]**.
 
 ---
 
 ## 14.15. Major Cities and Sacred Groves
 
-**[CANON — City Names; PROVISIONAL — Descriptions]**
+### Sylvara — *The Living Sanctuary*
+The capital and seat of the Wood-Monarch, in the deep ancestral canopy of central Arcadia. Its sacred assembly ring is **the Grove of the High Mother**, surrounded by ancestor-trees **[CANON]**. Home of the Botanical Lyceum. (The prior draft's "seven gargantuan trees" is unsourced and withdrawn.)
 
-### Sylvara — *The Canopy Throne*
-The political capital, elevated within seven intertwined colossal trees. The royal palace is an immense rotunda of living flowering branches, lit by bioluminescent mosses.
+### Elatheon — *The Grove-City*
+The sacred grove-city of the elves **[CANON as name and role]**. The previous draft's "Mother Tree" and "ancestral archives" are **[PROPOSED]**.
 
-### Elatheon — *The Mother Grove*
-The sacred spiritual heart of Arcadia, situated in a sheltered valley basin surrounding the oldest tree in existence. Home to the central ancestor archives and the high conclave of herbalists.
+> [!IMPORTANT] **OPEN — AUTHOR TO DECIDE**
+> **Subject:** The precise nature of Elatheon, other cities and named sacred groves, and where the Arcadian stone and shard sites lie.
+> **Options:** Elatheon as the great archive-grove around the oldest tree; a pilgrimage grove; a university city. One of the seven Rune shards (OQ-15) may rest in an Arcadian grove. **Impact:** OQ-15, OQ-01; map.
 
 ---
 
@@ -210,10 +250,14 @@ The sacred spiritual heart of Arcadia, situated in a sheltered valley basin surr
 
 **[PROVISIONAL]**
 
-- **Hesperia:** Respectful alliance; cooperative theological exchange regarding the nature of the Maker and healing disciplines.
-- **Atropatia:** Historically cautious, occasionally hostile. Desert clear-cutting instincts clash directly with elven taboos, though wartime supply needs have fostered a transactional peace.
-- **Himora:** Correct and commercial. Himora cuts Arcadia’s *Lapis Silvae*; Arcadia supplies rare herbal reagents to Himoran valley clinics.
-- **Thalassia:** Cordial maritime commerce through river deltas.
+| Kingdom | Relationship |
+|---|---|
+| **Hesperia** | Respectful alliance; a philosophical and theological pact between Light-scholars and Elven botanical sages on ecological mana observation and astronomical charting; the Order of Healers is shared. |
+| **Atropatia** | Cordial but thin; the **Sylvan Rim** is a recurring flashpoint over furnace timber and fire. Transient elven traders appear at Portus Calda. |
+| **Himora** | Respectful distance; elves rely on Himoran channels for *Lapis Silvae* certification; relations correct and minimal. |
+| **Thalassia** | Cautious seasonal trade through Kymassos: modest in volume, high in value; elves pay their bills. |
+| **Keraunia** | Thin acknowledgement; shared ridge-line; elves dislike storm-fire, Keraunians find elven deliberateness maddening; cooperation on the western flank. |
+| **Anemoria** | Shared grazing frontier at the Whispering Delta. |
 
 ---
 
@@ -221,17 +265,22 @@ The sacred spiritual heart of Arcadia, situated in a sheltered valley basin surr
 
 **[CANON — The Thin Ice]**
 
-Tensions between Arcadia and orthodox human realms persist beneath the wartime alliance:
-- **The Necromancy Accusation:** Human fundamentalists continually suspect ancestor-communion of bordering on forbidden black arts.
-- **Diplomatic Arrogance:** Human rulers chafe when elven diplomats, who remember centuries of human political failures, treat mortal monarchs like impulsive children.
+- **The Necromancy Suspicion:** Conservative human priests suspect ancestor prayer of drifting toward *Mortis*, settled in law by the Edict of Concordia but alive in sermons.
+- **Mutual Impatience:** Humans find elven diplomacy slow, aloof and condescending; elves find human politics frantic and reckless.
+- **Quiet Influence:** The Wood-Monarch outlives many Basileus reigns.
+- **The Elven Promise:** Its difference from the Hesperian reading is a latent source of friction (§14.10).
+
+> [!IMPORTANT] **OPEN — AUTHOR TO DECIDE**
+> **Subject:** A new source of suspicion toward the elves now that they worship the Maker (World Overview §9 Q22).
+> **Options:** Elven reluctance to commit rangers beyond their borders; secret elven consultation of the trees about the Chosen; elven disagreement with the Chancery over Dead Zone healing. **Impact:** Chapters 18, 19, 21.
 
 ---
 
 ## 14.18. Response to the Fallen
 
-**[CANON — Threat to Living Breath]**
+**[CANON]**
 
-The Fallen represent an absolute existential crisis for Arcadia. Where Dead Zones expand, living wood dies and ancestor-trees fall silent forever. Elven rangers combat the Umbra with uncompromising ferocity, deploying restorative nature-salves and scouting along all threatened borders.
+The Fallen are an existential crisis: where Dead Zones expand, living wood dies and ancestor-trees fall silent. The Fallen feed on the Breath, and Arcadia holds the richest Breath on the continent. Rangers watch every border; Nature magic is strategically vital for healing blighted land. Elven Tree-Singers are searching the ancestor-memories for signs that the Chosen has begun his journey **[PROVISIONAL]**.
 
 ---
 
@@ -239,24 +288,29 @@ The Fallen represent an absolute existential crisis for Arcadia. Where Dead Zone
 
 **[PROVISIONAL]**
 
-- **Sylvandros the First Root (AF ~1):** Mythic founder who planted the first ancestor-tree and codified the *Foedus Silvestre*.
-- **Queen Melia Sylvandris (Current Monarch):** Sovereign of Arcadia, reigning for four centuries; staunch defender of the forests and pragmatic coalition participant.
-- **Master Ranger Elatos (YS 18):** Commander of the eastern verge ranger garrisons, famed for repelling shadow incursions along the Atropatian frontier.
+- **Silvana Melia, the High Mother:** Sang Sylvara into being **[CANON]**.
+- **House Silvanor:** The royal line; twice supplied the Basileus **[CANON]**.
+- **Sylvandros:** Great Mage of Nature **[PROPOSED]**.
+- **Reina:** An Arcadian apprentice botanical scholar, aged 16, companion to Aren, knowledgeable in plants and antitoxins **[PROVISIONAL]**.
+- **The Current Wood-Monarch:** Name open (§14.6).
 
 ---
 
 ## 14.20. Current Political and Social Situation
 
-**[CANON & PROVISIONAL]**
+**[PROVISIONAL]**
 
 In Year of the Scar 18:
-- **Border Encroachment:** Several outer border groves along the western front have succumbed to Dead Zone blight, triggering deep grief and urgent mobilization across the elven clans.
-- **Search for Renewal:** Elven Treeseers are secretly cross-referencing ancient ancestor-memories, suspecting that the long-prophesied Chosen (*Vindex*) has finally begun his journey.
+
+- **Blight on the Borders:** The Dead Zones threaten outer groves; refugees press on the northern borders.
+- **Timber Friction:** The Sylvan Rim buffer is holding under Atropatian war-demand.
+- **The Search for the Chosen:** Tree-Singers watch for him, recalling the Root-Song.
+- **Thin Ice:** The alliance with human kingdoms holds on mutual need.
 
 ---
 
 ## 14.21. Maps and Visual References
 
 ### [OPEN — MAPS TO BE COMMISSIONED]
-- **Subject:** Detailed regional chart of Arcadia depicting the deep canopy forest, river networks, Sylvara, Elatheon, and the eastern frontier bordering Atropatia.
-- **Impact:** Necessary to ground the border-skirmish history and delineate safe travel routes for coalition ambassadors.
+- **Subject:** Regional chart of Arcadia: the Great Wood, the moss-springs and the *Fluvium Aethelonis*, Sylvara, Elatheon, the Sylvan Rim buffer, the Ironwood Narrows, and the borders with Atropatia, Keraunia and Hesperia.
+- **Impact:** Necessary to resolve the coast question (§14.2), border skirmishes, and ambassadorial routes. See OQ-01.
