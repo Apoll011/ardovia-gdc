@@ -4,19 +4,19 @@
 
 Ardovia's narrative centers on key figures spanning the mortal kingdoms, religious orders, magical academies, and the cosmic conflict against the Fallen:
 
-| Character | Realm / Affiliation | Gift / Specialty | Role | Canon Status |
-|---|---|---|---|---|
-| **Aren** | Atropatia / Universal | Fire (*Ignis*) birth; Universal multi-affinity | The Chosen (*Vindex*) of the Maker's Promise | **[CANON]** |
-| **Baharam** | Atropatia | Fire (*Fornax*), Master Blacksmith | Father and combat mentor of Aren | **[CANON]** |
-| **Auraea** | Anemoria (Deceased) | Air (*Aer*) heritage | Late wife of Baharam, slain by Shadow scouts; source of *Lapis Aeris* | **[CANON]** |
-| **Grannus** | Hesperia | Light (*Lux, Sanatio, Veritas*) | Great Mage of Light; scarred veteran of Scar | **[CANON]** |
-| **Devakles** | Himora | Earth (*Terra, Metallum, Iter*) | Great Mage of Earth; presider of Vallaris Contest | **[CANON]** |
-| **Aamir** | Atropatia / Northern Front | Logistics / Non-mage administrator | War-contract liaison in Portus Calda | **[CANON]** |
-| **Reina** | Arcadia | Nature (*Vita, Silva*); apprentice | Companion met on voyage to Himora | **[PROVISIONAL]** |
-| **Aiara** | Himora / Free Company | Ranged combat / Archer | Companion encountered in Vallaris | **[PROVISIONAL]** |
-| **Håkon** | Thalassia / Merchant Navy | Seamanship / Navigation | Captain of transport ship *Caelum Caldum* | **[PROVISIONAL]** |
-| **Ardavantes** | Atropatia | Fire (*Ignis, Fornax*) | Great Mage of Fire; head of Obsidian College | **[PROVISIONAL]** |
-| **The Basileus** | Concordia / High Monarchy | Imperial Arbiter / Elected Sovereign | High Monarch of the Seven Crowns | **[CANON]** |
+| Character        | Realm / Affiliation        | Gift / Specialty                               | Role                                                                  | Canon Status      |
+| ---------------- | -------------------------- | ---------------------------------------------- | --------------------------------------------------------------------- | ----------------- |
+| **Aren**         | Atropatia / Universal      | Fire (*Ignis*) birth; Universal multi-affinity | The Chosen (*Vindex*) of the Maker's Promise                          | **[CANON]**       |
+| **Baharam**      | Atropatia                  | Fire (*Fornax*), Master Blacksmith             | Father and combat mentor of Aren                                      | **[CANON]**       |
+| **Auraea**       | Anemoria (Deceased)        | Air (*Aer*) heritage                           | Late wife of Baharam, slain by Shadow scouts; source of *Lapis Aeris* | **[CANON]**       |
+| **Grannus**      | Hesperia                   | Light (*Lux, Sanatio, Veritas*)                | Great Mage of Light; scarred veteran of Scar                          | **[CANON]**       |
+| **Devakles**     | Himora                     | Earth (*Terra, Metallum, Iter*)                | Great Mage of Earth; presider of Vallaris Contest                     | **[CANON]**       |
+| **Aamir**        | Atropatia / Northern Front | Logistics / Non-mage administrator             | War-contract liaison in Portus Calda                                  | **[CANON]**       |
+| **Reina**        | Arcadia                    | Nature (*Vita, Silva*); apprentice             | Companion met on voyage to Himora                                     | **[PROVISIONAL]** |
+| **Aiara**        | Himora / Free Company      | Ranged combat / Archer                         | Companion encountered in Vallaris                                     | **[PROVISIONAL]** |
+| **Håkon**        | Thalassia / Merchant Navy  | Seamanship / Navigation                        | Captain of transport ship *Caelum Caldum*                             | **[PROVISIONAL]** |
+| **Ardavantes**   | Atropatia                  | Fire (*Ignis, Fornax*)                         | Great Mage of Fire; head of Obsidian College                          | **[PROVISIONAL]** |
+| **The Basileus** | Concordia / High Monarchy  | Imperial Arbiter / Elected Sovereign           | High Monarch of the Seven Crowns                                      | **[CANON]**       |
 
 ---
 

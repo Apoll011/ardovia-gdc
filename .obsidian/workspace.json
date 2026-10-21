@@ -4,24 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "89a14d51eef2fad0",
+        "id": "4612f0d732c0c7da",
         "type": "tabs",
         "children": [
           {
-            "id": "0d7003cd5dbfe562",
+            "id": "ffd57c490ca4f57d",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
-                "bFile": "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
-                "aRef": ""
+                "file": "AI_WORLD_BIBLE_WRITER_PROMPT.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: 14-Arcadia-Kingdom-of-Nature  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "AI_WORLD_BIBLE_WRITER_PROMPT"
+            }
+          },
+          {
+            "id": "95d859921f64d73c",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -55,7 +66,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Grannus",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -201,8 +212,14 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "0d7003cd5dbfe562",
+  "active": "95d859921f64d73c",
   "lastOpenFiles": [
+    "AI_WORLD_BIBLE_WRITER_PROMPT.md",
+    "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
+    "World Bible/00-Project/Open-Questions.md",
+    "World Bible/00-Project/TODO.md",
+    "Index.md",
+    "CLAUDE_PROMPT.md",
     "World Bible/04-Government/16-The-High-Monarchy.md",
     "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md",
     "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
@@ -213,9 +230,7 @@
     "scripts/screenplay-cli.md",
     "World Bible/Untitled.md",
     "World Bible/Ardovia.base",
-    "Index.md",
     "World Bible.base",
-    "CLAUDE_PROMPT.md",
     "The_Kingdoms_of_Ardovia.pdf",
     "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md",
     "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
@@ -231,11 +246,7 @@
     "sketches/source-drafts/Concentus_World_Bible_Magic.md",
     "sketches/maps/mapa.jpeg",
     "sketches/source-drafts/Proposed WB-GDD Architecture.md",
-    "World Bible/00-Project/TODO.md",
-    "AI_WORLD_BIBLE_WRITER_PROMPT.md",
-    "World Bible/00-Project/Open-Questions.md",
     "World Bible/00-Project/Changelog.md",
-    "World Bible/00-Project/Canon-Rules.md",
     "Untitled.canvas",
     "Excalidraw",
     "Recording 20261013164021.m4a",

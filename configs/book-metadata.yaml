@@ -2,7 +2,7 @@ title: "The Kingdoms of Ardovia"
 subtitle: "World Bible — Official Setting Compendium"
 author: "Tiago Inês"
 date: "October 2026"
-version: "v0.9"
+version: "v1.0"
 description: "The Definitive Canon Guide to the Cosmos, History, Seven Realms, Politics, Faith, Magic, and Civilizations of Ardovia."
 language: "en-US"
 toc_title: "Table of Contents"
@@ -54,14 +54,14 @@ sections:
         accent: earth
       - path: "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md"
         accent: water
-      # - path: "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md"
-      #   accent: air
+      - path: "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md"
+        accent: air
       - path: "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md"
         accent: weather
       - path: "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md"
         accent: nature
-      # - path: "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md"
-      #   accent: light
+      - path: "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md"
+        accent: light
 
   # =========================================================================
   # PART IV — GOVERNMENT, POLITICS AND LAW
