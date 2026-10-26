@@ -4,9 +4,9 @@
 
 Before time was measured, before stars were ignited or crowns forged, there existed only the **Primordial Darkness**. 
 
-Cosmologically, this original void was completely neutral—it was neither malevolent nor corrupting. The primordial dark was the tranquil, womb-like condition of *nihil adhuc*—"nothing yet"—an infinite expanse of unformed, latent potential awaiting divine will.
+Cosmologically, this original void was completely neutral. The primordial dark was the tranquil, womb-like condition of *nihil adhuc*—"nothing yet"—an infinite expanse of unformed, latent potential awaiting divine will.
 
-Through this profound stillness, the Maker spoke the First Word (*Verbum Primum*): *«Prima Lux»*, summoning the cosmos into material reality. The material universe of Ardovia is finite, sacred, and ordered.
+Through this stillness, the Maker spoke the First Word (*Verbum Primum*): *«Prima Lux»*, summoning the cosmos into material reality. The material universe of Ardovia is finite, sacred, and ordered.
 
 ---
 
@@ -22,7 +22,7 @@ At the apex of reality stands the singular creator deity: **The Maker** (classic
 
 ## 2.3. The Creation of the World
 
-When the Maker stirred within the primordial stillness, divine will spoke the First Word—*«Prima Lux»* (*First Light*), and called reality into existence:
+In the beginning, when nothing yet existed beyond the boundless stillness of the void, the Maker spoke and by His will, existence emerged from nothingness, and the foundations of creation were laid:
 
 1. **The Separation of the Spheres:** The formless dark was ordered. The firmament was arched above, the celestial bodies were hung in the skies, and the waters of the **Mare Ardovium** gathered together to reveal the dry land of the continent of **Ardovia**.
 2. **The Seven Elemental Pillars:** To give enduring stability to the newly created world, the Maker wove seven elemental currents through the tectonic bedrock, the sky, the seas, and the flora.
@@ -48,7 +48,7 @@ To administer the divine architecture and serve as intermediaries between transc
 
 - **Nature of the Heralds:** Luminous, non-corporeal spiritual entities composed of pure celestial authority and unmediated divine light. They are immortal, ageless, and endowed with profound cosmic comprehension.
 - **Cosmic Functions:** In the primordial era, the Heralds guided the currents of the firmament, carried the divine decrees across the cosmos, and stood as witnesses when mortal life was brought forth.
-- **Nature of the Heralds:** Orthodox theology establishes that the unfallen Heralds serve collectively as guardians of the divine throne and witnesses of creation, rather than individually presiding over separate elemental Gifts.
+- **Nature of the Heralds:** Orthodox theology establishes that the unfallen Heralds serve collectively as guardians of the divine throne and witnesses of creation.
 
 ---
 

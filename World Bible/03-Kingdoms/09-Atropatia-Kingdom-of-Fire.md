@@ -184,8 +184,6 @@ Atropatia's native stone is the **Lapis Ignis** — a deep-red crystalline miner
 
 **Unfused Stones as Batteries:** A *Lapis Ignis* that has not been fused with a bearer's Breath can still be carried and used as a **pure Breath reserve** — releasing Breath on demand for the bearer's own Fire Gift. This is standard practice for any fire-mage operating in poor-Breath terrain. Fire mages in the desert interior routinely carry one or two unfused stones alongside any fused foreign stones.
 
-**Aren's Stones:** As the Chosen, Aren carries unfused *Lapides* as Breath reserves — up to three at a time — with no reflux risk, since they are unfused. His father's staff contains the *Lapis Aeris* (fused to the staff, not to Aren himself, allowing Aren to channel Air through it without the standard 10% mana lock).
-
 ---
 
 ## 9.12. Economy, Industry and Trade

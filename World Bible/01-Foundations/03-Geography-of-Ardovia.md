@@ -21,7 +21,9 @@ Ardovia is characterized by a pronounced ecological and climatic gradient:
 - **The Cold North:** Glaciated peaks, sub-zero tundra, and frozen fjords that ring the northern coast, creating a harsh physical barrier against arctic storms.
 - **The Arid East:** Vast continental rain-shadow deserts, red sandstone mesas, petroleum naphtha springs, and warm coastal shelves facing the eastern sunrise.
 - **The Verdant Heart:** Dense primeval temperate rainforests and deep river valleys in Arcadia, transitioning into the fertile rolling plateaus of Hesperia.
-- **The Open South:** Endless prairie seas where the tall grasses bend under ceaseless kinetic wind currents.
+
+
+
 
 This extreme geographic contrast is reflected in daily travel: travelers voyaging from the warm, sulfurous coastal breeze of Portus Calda to the freezing glacial docks of Vallaris often suffer altitude sickness and thermal shock upon arrival.
 

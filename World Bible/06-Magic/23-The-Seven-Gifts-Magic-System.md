@@ -264,20 +264,7 @@ Time magic is **completely eliminated** from the universe **[CANON / RQ-19]**. T
 
 ---
 
-## 23.11. The Chosen's Exceptional Abilities (Aren)
-
-The Maker gave **one person**, and only one, the ability to hold all seven Gifts: **Aren**. This is permitted by the prophecy. It is not a loophole in the rules. The Law of the Breath and the Nine Rules still apply to him fully.
-
-- **Fire from birth.** Aren was born in Atropatia, so Fire is his home Gift. He has had domestic and utility Fire cantrips (*Whispers*) since childhood.
-- **Air through the staff.** His father Baharam's masterwork quarterstaff holds an Anemorian *Lapis Aeris*, which lets him cast Air from the beginning of the story.
-- **The other five wake slowly.** Each Gift awakens as Aren grows, matures, and faces deep personal trials. He needs no stone to hold them once awakened. As each Gift wakes, his *wheel of Gifts* fills and he learns new words.
-- **No Mana Reflux.** Foreign currents flow through his body naturally, without tearing tissue or boiling blood.
-- **No Mana Lock for Awakened Gifts.** Aren's natively awakened Gifts require zero fused stones and impose zero Breath-well sacrifice.
-- **Lapis as Batteries.** Aren can carry unfused *Lapides* as pure batteries for the big spells in poor or Dead lands. He carries them unfused — no reflux risk — up to three at a time. These provide Breath reserves, not new Gift access (he already has access natively once a Gift awakens).
-
----
-
-## 23.12. Ripple Effects — How the Law of the Breath Shapes the Kingdoms
+## 23.11. Ripple Effects — How the Law of the Breath Shapes the Kingdoms
 
 | Kingdom | Land and Breath | Ripple Effect |
 |---|---|---|
@@ -297,7 +284,7 @@ The Maker gave **one person**, and only one, the ability to hold all seven Gifts
 
 ---
 
-## 23.13. Lapides — Stones of the Realm
+## 23.12. Lapides — Stones of the Realm
 
 - Each kingdom's stone is quarried only there. **Himora's guilds** cut, tune, and certify every stone, so Himora holds leverage over every other kingdom.
 - Stones come in three grades by capacity: **Chip, Stone, Heartstone.**
@@ -312,7 +299,7 @@ The Maker gave **one person**, and only one, the ability to hold all seven Gifts
 
 ---
 
-## 23.14. Magical Education and Training
+## 23.13. Magical Education and Training
 
 Magical instruction follows a three-stage classical curriculum at each kingdom's academy:
 
@@ -331,7 +318,7 @@ Magical instruction follows a three-stage classical curriculum at each kingdom's
 
 ---
 
-## 23.15. Magical Catalysts and Artifacts
+## 23.14. Magical Catalysts and Artifacts
 
 - **Catalytic Oils:** Atropatian naphtha and bitumen oils used to prime pyromantic foci and siege incendiaries.
 - **Pure Quartz Prisms:** Used by Hesperian Light-mages to focus radiant beams over siege distances.
@@ -339,7 +326,7 @@ Magical instruction follows a three-stage classical curriculum at each kingdom's
 
 ---
 
-## 23.16. Magical Anomalies
+## 23.15. Magical Anomalies
 
 - **Mana Rifts (*Scissurae Manaticae*):** Fractures in ambient Breath caused by high-impact kinetic strikes or meteor impacts, causing spells to behave erratically near the fracture zone.
 - **Dead Zones:** Areas where Breath has been devoured by the Fallen, rendering Land-sourced casting inert. See §23.9.

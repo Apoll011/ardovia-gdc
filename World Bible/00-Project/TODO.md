@@ -113,6 +113,13 @@ The following tasks represent active structural, narrative, and textual revision
   3. *Add Regional Liturgical Variations & Exegesis:* Include brief regional antiphon responses demonstrating how different peoples recite the verse (e.g., how Atropatians stress the spark within dying embers, while Arcadians stress the living root beneath frozen winter soil).
 - **Impact:** Elevates the emotional and literary resonance of the central mythic text of the entire franchise, enhancing opening voiceover recitations, screenplay dialogue, and musical themes.
 
+### TODO-07: Basileus add info about the person
+Createa actual person who is Basileus and also a list of previous ones.... rigth now it only talks as if its just the role... not the specific person 
+
+### TODO-08: Balance Mana Reflux
+Rigth now it feels to imbalanced, and appearing to often
+
+#### TODO-09: Redo and improve The Contest at Vallaris
 ---
 
 ## 2. Completed Revisions (Historical Archive)

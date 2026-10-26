@@ -41,17 +41,7 @@ Aren embodies the classical tragic-heroic archetype: a provincial blacksmith's s
 - **Protective Instinct:** Possesses an instinctive, unhesitating drive to shield non-combatants and allies, acting before thinking during crisis situations.
 
 ### Magic & Supernatural Mechanics (The Concentus)
-Aren is the sole mortal exempt from the physiological constraints of the **Concentus** — the unified song of Ardovia's Seven Gifts:
-
-1. **Universal Multi-Affinity Mastery:** The Maker's Promise grants Aren universally conductive Breath pathways (*Canales Animae*). He is capable of awakening and commanding all **Seven Gifts** natively, without stone fusion and without Mana Reflux.
-2. **Immunity to Mana Reflux:** Attempting to cast foreign elements without conduits kills ordinary mortals within seconds. Aren's Breath pathways do not rupture; foreign currents circulate through him naturally as each Gift awakens.
-3. **No Mana Lock for Awakened Gifts:** Mortals socketing foreign stones sacrifice 10% of their Breath-well per stone. Aren's natively awakened Gifts require zero stones and impose zero Breath-well sacrifice.
-4. **The Law of the Breath Still Applies:** Even the Chosen is not above the Concentus. Aren still draws Breath from the Land, from his personal Breath-well, and from Stones. He still speaks the words aloud. He is still limited by available Breath in poor or Dead lands.
-5. **Fire from Birth (Clarification):** His domestic and utility Fire Whispers (*Susurri*) — lighting forges, heating rivets, casting sparks — have been functional since childhood. What remains locked until later story beats is his **combat-tier Fire and multi-elemental synthesis**.
-6. **Air through the Staff:** The Anemorian *Lapis Aeris* socketed in Baharam's masterwork quarterstaff grants him Air casting at story start — *Aeris* (wind-slashes), *Vox* (far-speech), and *Velum* (mark-and-return).
-7. **Progressive Awakening Crucible:** Each of the remaining five Gifts stirs and awakens sequentially through deep personal trauma, physical trials, and harmonic resonance with the **Seven Shards of the Prophecy Rune**.
-8. **Lapides as Breath Reserves:** Aren carries unfused *Lapides* — up to three at a time — as pure Breath batteries for great spells in poor or Dead lands. Unfused stones carry no reflux risk.
-
+Aren is the sole mortal exempt from the physiological constraints of the **Concentus** — the unified song of Ardovia's Seven Gifts, The Maker's Promise grants Aren universally conductive Breath pathways (*Canales Animae*). He is capable of awakening and commanding all **Seven Gifts** natively, without stone fusion and without Mana Reflux.
 ### Childhood, Training, and Gear
 - **The Forge Apprenticeship:** Trained by Baharam in metallurgy, endurance, and strike mechanics. He can assess the heat of molten iron by color and fold steel with steady precision.
 - **Hand-to-Hand & Staff Combat:** Sparred against Baharam daily; by age eighteen, Aren can outmaneuver his veteran father in speed and improvisation.
