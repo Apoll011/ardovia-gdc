@@ -2,6 +2,19 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v1.9 — Loop 09: People-Places Polish (Parts §32–§34) — Folder Loop Complete
+
+**Date:** October 2026
+**Type:** Folder polish — Part IX People-Places (final editorial folder)
+
+**Summary:**
+- §32 Cities: YS 18 sovereigns on capitals; Concordia processional axis / *Suburbium Spei* / empty vigil; Contest & Portus Calda texture; map OPEN → OQ-01 pointer.
+- §33 Factions: houses synced to Crowns; Heliodorus = *Imperator Belli*; Artaxias ≠ Great Mage Ardavantes; branch Latin corrected.
+- §34 Characters: status tags stripped; dossiers for Crowns / Heliodorus / Thalessa; relationships as table (no ASCII); Lumen Draught / Last Mercy clean.
+- **Phase 1 folder loop (§01–§34) complete.** Remaining active OQs: **OQ-01** (cartography), **OQ-03** (secondary names).
+
+---
+
 ## v1.8 — Loop 08: Nature Expansion (Parts §30–§31) + RQ-40/41
 
 **Date:** October 2026
