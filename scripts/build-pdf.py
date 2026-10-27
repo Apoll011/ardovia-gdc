@@ -235,21 +235,23 @@ def build_pdf(config_path, output_pdf, debug_html=False):
     body_html = proc.stdout
 
     # Step: Table of Contents
-    print("[*] Generating Table of Contents...")
-    toc_html = "<div class=\"toc\">\n"
-    toc_html += f"<div class=\"toc-title\">{html.escape(meta.get('toc_title', 'Table of Contents'))}</div>\n"
-    toc_html += "<ul class=\"toc-list\">\n"
-    for item in toc_entries:
-        if item.get('is_header'):
-            toc_html += (f"<li class=\"toc-item toc-header\"><a class=\"toc-link\" "
-                         f"href=\"#{item['id']}\">{item['title']}</a></li>\n")
-        else:
-            toc_html += (f"<li class=\"toc-item\"><a class=\"toc-link\" href=\"#{item['id']}\">"
-                         f"{item['title']}</a><span class=\"toc-dots\"></span></li>\n")
-    toc_html += "</ul>\n</div>\n"
+    toc_html = ""
+    if meta.get('toc', True):
+        print("[*] Generating Table of Contents...")
+        toc_html = "<div class=\"toc\">\n"
+        toc_html += f"<div class=\"toc-title\">{html.escape(meta.get('toc_title', 'Table of Contents'))}</div>\n"
+        toc_html += "<ul class=\"toc-list\">\n"
+        for item in toc_entries:
+            if item.get('is_header'):
+                toc_html += (f"<li class=\"toc-item toc-header\"><a class=\"toc-link\" "
+                             f"href=\"#{item['id']}\">{item['title']}</a></li>\n")
+            else:
+                toc_html += (f"<li class=\"toc-item\"><a class=\"toc-link\" href=\"#{item['id']}\">"
+                             f"{item['title']}</a><span class=\"toc-dots\"></span></li>\n")
+        toc_html += "</ul>\n</div>\n"
 
     # Step: assemble standalone HTML
-    cover_html = generate_cover_html(meta)
+    cover_html = generate_cover_html(meta) if meta.get('cover', True) else ""
     css_content = ""
     if css_path and css_path.is_file():
         with open(css_path, 'r', encoding='utf-8') as f:

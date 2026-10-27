@@ -4,5 +4,6 @@
     "configs/",
     "docs/",
     "scripts/"
-  ]
+  ],
+  "settingsPopoutWindow": true
 }

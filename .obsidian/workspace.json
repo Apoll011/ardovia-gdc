@@ -4,35 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "f6a62dcfe3b3a880",
+        "id": "a9e4abee1411a205",
         "type": "tabs",
         "children": [
           {
-            "id": "fed71a7892c86601",
+            "id": "d12eea69ec5ca608",
             "type": "leaf",
             "state": {
               "type": "split-diff-view",
               "state": {
-                "aFile": "World Bible/09-People-Places/33-Factions-and-Organizations.md",
-                "bFile": "World Bible/09-People-Places/33-Factions-and-Organizations.md",
+                "aFile": "World Bible/06-Magic/25-Science-Technology-and-Education.md",
+                "bFile": "World Bible/06-Magic/25-Science-Technology-and-Education.md",
                 "aRef": ""
               },
               "icon": "diff",
-              "title": "Diff: 33-Factions-and-Organizations  (Working Tree)"
-            }
-          },
-          {
-            "id": "3a5436fca591358c",
-            "type": "leaf",
-            "state": {
-              "type": "antigravity-hub-view",
-              "state": {},
-              "icon": "sparkles",
-              "title": "Antigravity hub"
+              "title": "Diff: 25-Science-Technology-and-Education  (Working Tree)"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -196,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 202.76171875
+    "width": 318.09765625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -209,15 +198,29 @@
       "canvas:Create new canvas": false,
       "obsidian-git:Open Git source control": false,
       "ardovia-tools:Export World Bible PDF": false,
-      "ardovia-tools:Compile Screenplay": false
+      "ardovia-tools:Compile Screenplay": false,
+      "graph:Open graph view": false,
+      "ardovia-tools:Export Merged Resumes & Canon PDF": false
     }
   },
-  "active": "6ac09e1eee804017",
+  "active": "d12eea69ec5ca608",
   "lastOpenFiles": [
-    "Ardovia_V2_0_Comparative_Review_Report.txt",
-    "lu216448z0d2d.tmp",
-    "Ardovia_V2_0_Comparative_Review_Report.odt",
-    "lu216448z0d26.tmp",
+    "dist/_res_test.pdf",
+    "dist/_wb_test.pdf",
+    "dist/Ardovia_Resumes.pdf",
+    "configs/resumes-metadata.yaml~",
+    "dist/Ardovia_World_Bible.pdf",
+    "dist/page_test-03.png",
+    "dist/page_test-02.png",
+    "dist/page_test-01.png",
+    "configs/resumes-metadata.yaml",
+    "dist/Ardovia_Resumes_Compendium.pdf",
+    "dist/Ardovia_World_at_a_Glance.pdf",
+    "dist/Ardovia_Canon_Rules_That_Never_Bend.pdf",
+    "resumes.sh",
+    "resume-rules.sh",
+    "resumes/Canon-Rules-That-Never-Bend.md",
+    "resumes/World-at-a-Glance.md",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
     "World Bible/09-People-Places/33-Factions-and-Organizations.md",
     "World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md",
@@ -238,18 +241,9 @@
     "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
     "sketches/source-drafts/Magic_System_v6.0.md",
     "Index.md",
-    "dist/Ardovia_World_Bible.pdf",
     "World Bible/00-Project/Changelog.md",
     "AI_WORLD_BIBLE_AUDITOR_PROMPT.md",
     "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
-    "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
-    "World Bible/00-Project/TODO.md",
-    "configs/book-metadata.yaml~",
-    "scripts/audit_world_bible.py",
-    "Recording 20261027010121.m4a",
-    "ARD.zip",
-    "World Bible/Ardovia.base",
-    "World Bible.base",
     "sketches/maps/mapa.jpeg",
     "Untitled.canvas",
     "p09-09.png",

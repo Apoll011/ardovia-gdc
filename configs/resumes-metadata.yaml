@@ -1,0 +1,23 @@
+title: "The Kingdoms of Ardovia"
+supertitle: "Chronicles of the Realm"
+subtitle: "Executive Resumes & Canon Reference"
+author: "Tiago Inês"
+date: "October 2026"
+version: "v2.0"
+description: "The Concise Strategic Access Layer: World at a Glance, Seven Sovereigns Matrix, and the Nine Invariable Laws of the Concentus."
+language: "en-US"
+toc: false
+
+sections:
+  - id: "resume-glance"
+    title: "Part I — World at a Glance"
+    epigraph: "Seven elements he spoke into the deep, and by seven seals the firmament was bound."
+    devider: false
+    files:
+      - "resumes/World-at-a-Glance.md"
+
+  - id: "resume-rules"
+    title: "Part II — Canon Rules That Never Bend"
+    epigraph: "These are the foundational laws of the Concentus; chronicles may turn around them, but no power bends them."
+    files:
+      - "resumes/Canon-Rules-That-Never-Bend.md"

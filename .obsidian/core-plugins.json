@@ -4,7 +4,7 @@
   "switcher": true,
   "graph": false,
   "backlink": true,
-  "canvas": true,
+  "canvas": false,
   "outgoing-link": true,
   "tag-pane": true,
   "footnotes": false,
@@ -26,7 +26,7 @@
   "workspaces": false,
   "file-recovery": true,
   "publish": false,
-  "sync": false,
-  "bases": true,
+  "sync": true,
+  "bases": false,
   "webviewer": false
 }
