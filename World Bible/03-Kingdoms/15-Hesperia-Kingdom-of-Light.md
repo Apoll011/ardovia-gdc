@@ -117,7 +117,7 @@ Hesperian theologians remain the most orthodox critics of Arcadian ancestor vene
 - **The Imperial Basilica Rite (*Ordo Aethelonis*):** Choral polyphony, white-and-gold vestments, silver censers, strict liturgical choreography.
 - **The Office of Truth (*Officium Veritatis*):** Chancery clerics administer oaths in the presence of the Scriptures.
 - **The High Patriarch:** The spiritual primate, elected for life by the College of Prelates; crowns the Basileus and presides over synods.
-- **The Index and the Arcana Clausa:** Codices on *Mortis* and *Amplexus* are locked in the iron vaults of Aethelon; possession of an *Amplexus* grimoire carries execution and confiscation. There are no undead in Ardovian doctrine — corpses are mundane dust; necromancy summons only void parasites.
+- **The Index and the Arcana Clausa:** Codices detailing *Amplexus* rituals and void communion are locked in the subterranean iron vaults of Aethelon; possession of proscribed grimoires carries summary execution and crown forfeiture.
 - **The Four Dogmas:** The Maker alone is God; the Seventh Day is Sabbath; necromancy is forbidden; the Home-Class Law is inviolable.
 
 ---
@@ -148,7 +148,7 @@ Stationed in Aethelon, the Chancery administers coronation oaths, drafts treatie
 
 **Stone:** *Lapis Lucis*. Hesperian Light-mages cannot operate fully without Himoran-tuned stones; the grain-for-stone relationship is among the deepest structural bonds in the confederation — and among the most bitterly negotiated in YS 18.
 
-**Reflux:** Light casting obeys the tiered Mana Reflux common to all Gifts. Prolonged *Sanatio* at the Bastion Line burns healers from within; *Veritas* overuse frays the caster's own certainty. There is no Chronos Gift and no lawful working of time.
+**Reflux:** Light casting obeys the tiered Mana Reflux common to all Gifts. Prolonged *Sanatio* at the Bastion Line exhausts vitality from within; *Veritas* overuse frays the caster's own certainty and sensory grounding.
 
 ---
 

@@ -78,7 +78,7 @@ Combat against the Fallen is governed by a metaphysical vulnerability rooted in 
 - **Walls do not stop the sense.** Distance weakens it; material barriers do not.
 - **The Tactical Dilemma:** Every cast above Whisper tier is a note the Fallen can hear. Audibility depends on strength, distance, and **local blight** — Dead Zones amplify the note. The more powerful an elemental salvo a coalition mage unleashes to destroy a shadow column, the more void reinforcements and rift portals are summoned directly to that location. High-tier casting must therefore be used sparingly and decisively. A *fortissimo* Lightning strike (*Fulgur*) or a sustained Fire barrage in a Dead Zone is a beacon visible to every Shadow for miles.
 - **Whispers are silent.** The lowest tier of every Gift — lighting a candle, a gust of wind, a spark — costs almost nothing from the personal Breath-well and stays **below the detection threshold at any distance**. Skilled Whisper use is a genuine tactical asset in shadow-adjacent operations.
-- **No Chronos. No undead weapons.** There is no Gift of Time. Corpses stay dead; Mortis reanimation does not exist. The Fallen field void-beasts, Basilisks, rift-autonomy, and the living corruption of *Amplexus* — never skeleton hosts or clockwork temporal arms.
+- **Abyssal Armament:** The Fallen deploy living void-beasts, petrifying Basilisks, and apostates broken by *Amplexus*, relying on spatial rift ambushes and sudden local incursions rather than conventional supply trains.
 
 ### Coalition vs. Fallen Doctrine (YS 18 Summary)
 
@@ -153,7 +153,7 @@ Cooperation between the Seven Crowns remains strained but unbroken: fire-casters
 
 Fighting the Fallen requires psychological endurance that peacetime manuals never taught:
 
-1. **No Undead:** Corpses stay dead. There is no Mortis reanimation and no Chronos gift to reverse a fallen comrade. The horror lies in living comrades surrendering to **Amplexus** (The Embrace) — memory lapse, ashen skin, blackened veins — and in the Quiet of drained ground.
+1. **The Horror of Amplexus:** The primary psychological dread is not fallen corpses, but living comrades surrendering to the void's whisper—trading memories and lifespan for blackened veins and relief from pain—and the soul-chilling quiet of drained Dead Zones.
 2. **Basilisks & Petrifying Stares:** Frontline soldiers carry polished mirror-shields and follow strict combat drills: *"Do not look directly into their eyes."*
 3. **Dead Zone Attrition:** Push into drained leagues only with dry rations, charged *Lapides*, and Whisper discipline; treat every high-tier cast as a strategic expenditure, not a flourish.
 4. **The Longing for the Chosen:** Frontline commanders understand that conventional weapons and siege walls can only delay annihilation. Total victory requires the one named by the Maker's Promise — multi-Gift, reflux-immune — to cleanse the Umbrath Scar. Promise is not Prophecy Rune; the shards are physical, the pledge theological, and Concordia's altar keeps an empty veiled vigil while the Contest listens for Concentus (see [§21](../05-Religion/21-The-Makers-Promise.md)).

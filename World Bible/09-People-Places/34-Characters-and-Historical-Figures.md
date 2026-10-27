@@ -50,7 +50,7 @@ Aren embodies the classical tragic-heroic archetype: a provincial blacksmith's s
 - **Protective Instinct:** Possesses an instinctive, unhesitating drive to shield non-combatants and allies, acting before thinking during crisis situations.
 
 ### Magic & Supernatural Mechanics (The Concentus)
-Aren is the sole mortal exempt from the physiological constraints of the **Concentus** — the unified song of Ardovia's Seven Gifts. The Maker's Promise grants him **universally conductive Breath pathways (*Canales Animae*)** across all Seven Gifts. He awakens and commands each Gift natively, without stone fusion once a Gift stirs, and with **congenital immunity to all three tiers of mana backlash** — Harmonic Discord, Acute Backlash, and catastrophic *Refluxus Animae Lethalis* (see [§23.8](../06-Magic/23-The-Seven-Gifts-Magic-System.md), [§21](../05-Religion/21-The-Makers-Promise.md)). There is no Chronos Gift; Time is not among the Seven.
+Aren is the sole mortal exempt from the physiological constraints of the **Concentus** — the unified song of Ardovia's Seven Gifts. The Maker's Promise grants him **universally conductive Breath pathways (*Canales Animae*)** across all Seven Gifts. He awakens and commands each Gift natively, without stone fusion once a Gift stirs, and with **congenital immunity to all three tiers of mana backlash** — Harmonic Discord, Acute Backlash, and catastrophic *Refluxus Animae Lethalis* (see [§23.8](../06-Magic/23-The-Seven-Gifts-Magic-System.md), [§21](../05-Religion/21-The-Makers-Promise.md)).
 
 ### Order of Gift Awakening
 Canon order of Aren's Gift awakening. See also [§23.16](../06-Magic/23-The-Seven-Gifts-Magic-System.md) and [§21.3](../05-Religion/21-The-Makers-Promise.md):
@@ -262,7 +262,7 @@ Living zenith of Fire at the Obsidian College; ancestral house-name by tradition
 
 - **The Archon of the Abyss — Phobos:** The ancient prideful Herald who led the pre-creation rebellion against the Maker; sealed into the cosmic void before breaching into Ardovia via the meteor cataclysm eighteen years ago. Commands the Abyssal Host from the Umbrath Scar (see [§22](../05-Religion/22-The-Heralds-and-the-Fallen.md)).
 - **The Shadow Marshals:** Faceless void commanders garbed in light-consuming abyssal plate, wielding distorted anti-magic that extinguishes elemental incantations.
-- **The Embraced Apostates (*Amplexati*):** Former mortal war-casters and nobles who accepted the Fallen's dark bargain, trading their memories and lifespan for void sorcery and relief from pain — living vessels, never undead.
+- **The Embraced Apostates (*Amplexati*):** Former mortal war-casters and nobles who accepted the Fallen's dark bargain, trading their memories and lifespan for void sorcery and relief from pain.
 
 ---
 

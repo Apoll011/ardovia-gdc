@@ -138,10 +138,10 @@ Social standing in Anemoria rests on **herds, oaths, riding skill and, above all
 
 ## 12.10. Religion and Spiritual Practices
 
-Anemoria shares the universal **Faith of the Maker**, observing the four orthodox dogmas: the Maker alone is God; the Seventh Day is Sabbath; necromancy (*Mortis*) is forbidden; the Home-Class Law is inviolable. There is no Chronos-craft in Anemorian practice or anywhere else in the Concentus. The Anemorian idiom for the Maker uses the imagery of air and breath: the *Afflatus* of the Concentus is, in the steppe's cosmology, the very breath the Maker breathed into creation.
+Anemoria shares the universal **Faith of the Maker**, observing the four orthodox dogmas: the Maker alone is God; the Seventh Day is Sabbath; necromancy (*Mortis*) is forbidden; the Home-Class Law is inviolable. The Anemorian idiom for the Maker uses the imagery of air and breath: the *Afflatus* of the Concentus is, in the steppe's cosmology, the very breath the Maker breathed into creation.
 
 - **Prayer Pennants and Wind-Chimes:** Characteristic Anemorian devotionals, carried on tent-poles and horse-harness, carrying prayers on the wind. A banner's approach is announced as much by the flutter of its pennants as by the dust of its herd.
-- **Burial Mounds (*Tumuli*; *Kurgan-Vento*):** The dead are buried in mounds with **their horses**, and the mounds dot the steppe as markers of lineage and territory. This is consistent with continental afterlife belief: the soul rests in the Maker's arms; the mound is a memorial to the mortal clay, not a place of communion with the dead. No undead walk the grass, and no Anemorian rite seeks to raise them.
+- **Burial Mounds (*Tumuli*; *Kurgan-Vento*):** The dead are buried in earthen mounds alongside **their horses**, dotting the open steppe as sacred landmarks of lineage and territorial honor. The mortal clay rests beneath the open sky while the departed breath returns to the Maker.
 - **The Promise on the Plains:** The clans know the Maker's Promise. That the Chosen carries Anemorian blood through Auraea is a quiet pride among those banners that know the rumour — and a political question among those that do not yet believe it. Banner practice under Aerion is **wait-and-weigh**: no premature acclaim of any Chosen claim until the Gathering has heard, tested, and weighed the wind.
 
 ---

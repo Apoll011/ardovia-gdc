@@ -117,6 +117,6 @@ The relationship between biology, birthplace, and magical affinity is governed b
 
 While all civilized peoples worship the Maker and honor the Covenant, theological and cultural tensions periodically flare:
 
-1. **The Ancestor-Tree Accord:** The Maker's faith condemns necromancy and consulting the dead. Elves commune with ancestors at sacred living **Ancestor-Trees** (*Arbores Maiorum*). Human orthodoxy once accused this of bordering *Mortis*; the **Edict of Concordia (EF 620)** recognized the groves as botanical sanctuaries (*Sanctuaria Vitalia*) of natural *Vita* / *Silva* memory — not reanimation.
+1. **The Ancestor-Tree Accord:** The Maker's faith condemns necromancy and consulting the dead. Elves commune with ancestors at sacred living **Ancestor-Trees** (*Arbores Maiorum*). Human orthodoxy once accused this of bordering *Mortis*; the **Edict of Concordia (EF 620)** recognized the groves as botanical sanctuaries (*Sanctuaria Vitalia*) of living *Vita* and *Silva* botanical memory.
 2. **The Economic Chokepoint:** Non-Himoran kingdoms resent Himora's monopoly on stone-tuning. In wartime, Himoran export quotas and war-premiums dictate the magical readiness of every coalition army — a chief fracture of YS 18.
 3. **The Scourge of Amplexus:** Temptation to embrace **Umbra** breeds salon paranoia and frontier witch-hunts. Pale skin, dark veins, or sudden memory loss draw immediate suspicion; despair heresies (*Auctor Absconditus*, *Cultus Secundae Auroris*) feed the same fear.

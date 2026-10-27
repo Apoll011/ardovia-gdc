@@ -26,7 +26,7 @@ Ardovian medicine combines rigorous clinical observation with applied **Light (*
 - **The Limits of Sanatio:** While Light magic accelerates cellular regeneration to close gaping wounds and knit compound fractures in minutes, it expends the patient's own metabolic energy. Severe healing sessions leave patients ravenously hungry and exhausted, requiring nutritious broths and deep sleep to restore biological balance.
 - **Field Remedies for Conduit Strain:** Front-line medics carry **Silver-Mint (*Mentha Argentea*)** cooling draughts for Tier 1 Harmonic Discord — calming casting-arm tremors and peripheral mana-vein heat. They are useless against Tier 3 *Refluxus Animae Lethalis* (see [§23.8](23-The-Seven-Gifts-Magic-System.md#238-mana-backlash-and-reflux--the-three-tiers)).
 - **Void-Blight and the Lumen Draught:** Temporary purge of active Umbra infection is possible through the Chancery's *Potio Luminis*, at the cost of days of exhaustion and dulled Gift response. It does not resurrect, immunise, or erase a deliberate Umbra scar (see [§23.10](23-The-Seven-Gifts-Magic-System.md#2310-umbra-and-forbidden-magic)).
-- **The Absence of Resurrection:** Mortals accept that biological death is irreversible. When the brain and heart cease permanently, the soul departs; no medical or magical intervention can restore life to a corpse. *Mortis* reanimation is impossible under the Maker's order; there are no undead.
+- **The Irreversibility of Mortal Death:** Medical science recognizes that cessation of vital organs marks the permanent departure of the soul. Mortal flesh once severed from breath cannot be re-knit to life, and clinical efforts focus solely on living tissue recovery before biological death ensues.
 
 ---
 
@@ -102,7 +102,7 @@ Civil engineering reflects classical monumental grandeur:
 
 In Ardovian thought, science and magic are not opposing forces, but two sides of the same coin:
 - **Magic as Applied Physics:** Magic operates under predictable physical laws — resonance, frequency, thermodynamics, and conservation of mass (the Law of the Breath). An engineer building a stone bridge uses mathematics to calculate arch stress; an Earth-mage merely provides the energetic cohesion to bind the stone.
-- **The Empirical Method:** Mages and philosophers share the same vocabulary of hypothesis, experimental observation, and peer review. A spell that cannot be consistently replicated is discarded as faulty theory. Chronos-craft and *Mortis* reanimation fail every such test: the Concentus has no voice for them.
+- **The Empirical Method:** Mages and natural philosophers share the rigorous vocabulary of hypothesis, repeatable observation, and peer review. A spell formula that cannot be reliably replicated under controlled conditions is discarded as flawed theory.
 
 ---
 

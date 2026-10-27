@@ -84,7 +84,7 @@ Expanding continuously outward from the Umbrath Scar are the **Dead Zones**:
 - **Shadow Anchors (*Ancorae Umbrarum*):** The drain-source of a Dead Zone is a **physical object** — typically an **obsidian drain-spire** rising from blighted soil, or a **void-heart crystal** planted as a land-nail beneath it. Anchors can be shattered, uprooted, or ritually unmade; they are not abstract curses or free-floating spirits.
 - **Healing a Dead Zone — Nature Reclaim after Anchor Destruction:** Destroy the Shadow anchor first. Breath then returns slowly if life is carried back: planting, animal return (*Fauna*), and **Nature magic (*Vita* — especially *Silva* and *Herba*)** accelerate regrowth but are **not essential**. Untreated land recovers over seasons or years through natural encroachment; a cutscene or time-skip of seasons/years is equally valid. Assisted healing compresses the span and yields a denser restored Concentus. Player characters and allies may participate in the rite; the land heals without them, only more slowly. Full mechanics: [§23.9](../06-Magic/23-The-Seven-Gifts-Magic-System.md#239-the-fallen-dead-zones-and-the-breath).
 - **Breath Affinity Advantage:** A restored zone grants lasting Breath affinity advantages in the reclaimed area — casters of the Gift most used in the restoration (and Aren once he has walked the restored soil) draw more cleanly there. This makes Arcadia's rangers strategically vital and gives Wood-Monarch **Melanthē** quiet leverage over the war council — even while her sealed canopy refuses refugee camps inside living wood.
-- **No Undead in the Ash:** Dead Zones produce blight and void-parasites, not reanimated corpses. *Mortis* remains impossible; bodies in the dust are clay, not soldiers (see [§19.17](19-The-Faith-of-the-Maker.md#1917-death-burial-and-the-afterlife)).
+- **The Sterile Dust:** Dead Zones produce environmental desiccation and creeping void-parasites; mortal remains left in the blight rapidly decompose into inert calcified ash rather than harboring biological rot (see [§19.17](19-The-Faith-of-the-Maker.md#1917-death-burial-and-the-afterlife)).
 
 ### Wartime Heresies Concerning Umbra and the Dead Zones
 
@@ -103,7 +103,7 @@ The ground forces of the Fallen are categorized into three distinct varieties:
 
 1. **Constructs of Pure Umbra (*Umbrales Purae*):** Faceless, silent soldiers sculpted directly from condensed void. Immune to non-magical slashing weapons; dispersed only by concentrated Light, fire, or focused elemental attacks.
 2. **The Embraced (*Conersi per Amplexum*):** Mortals who surrendered to the Fallen, armed with jagged obsidian blades and dark void-sorcery.
-3. **Void Parasites (*Larvae*):** Small, scuttling shadow creatures that swarm over the fallen wounded, siphoning lingering mana and dragging bodies into the chasm — scavengers of Breath, not raisers of the dead.
+3. **Void Parasites (*Larvae*):** Small, scuttling shadow creatures that swarm over fallen casualties to siphon residual mana and drag warm flesh into the chasm.
 
 ---
 

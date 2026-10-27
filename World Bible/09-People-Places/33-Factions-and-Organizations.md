@@ -32,7 +32,7 @@ Power flows through ancient elemental dynasties across the realms (kingdom dossi
 - **The College of Flame-Priests (*Collegium Ignipotentum*):** Atropatian priesthood charged with tending the sacred eternal fires, presiding over judicial flame-trials, and confirming provincial satraps. Advocate aggressive assault on the Scar.
 - **The Tree-Singers of Sylvara (*Cantores Radicum*):** Arcadian spiritual custodians who preserve historical memory in the living rings of ancestor-trees under Melanthē's sealed fringe.
 - **The Order of Sackcloth (*Ordo Saccorum*):** Unescorted wartime penitents who refuse legion protection and wander active war zones seeking divine intervention or martyrdom; condemned by Church and War Council alike as reckless hazards. Feed grey markets in veil-cloth fragments and false shard-claims.
-- **Doctrine note:** There are **no undead** in Ardovian faith or law. Corpses are mundane dust; so-called necromancy summons only void parasites. Cults of the Fallen practice *Amplexus* and Umbra bargains — living corruption, never literal reanimation (see [§22](../05-Religion/22-The-Heralds-and-the-Fallen.md)).
+- **The Mortuary Brotherhood of Cineria (*Ordo Cineris*):** Grave-priests charged with immediate lime-consecration and rites of dust in military hospitals, ensuring mortal remains return peacefully to the Maker (see [§19](../05-Religion/19-The-Faith-of-the-Maker.md)).
 
 ---
 
@@ -99,7 +99,7 @@ Earth Gift branches remain ***Terra / Metallum / Crystallum***, with ***Iter*** 
 
 ## 33.12. Organizations Associated with the Fallen
 
-- **The Cult of the Dark Dawn (*Cultus Aurorae Obscurae*):** Secret mortal cells within war-weary border towns that proselytize the void, encouraging desperate citizens and wounded soldiers to accept *Amplexus* (The Embrace). Living bargains and memory-trade — **not** undead cults or literal necromancy.
+- **The Cult of the Dark Dawn (*Cultus Aurorae Obscurae*):** Secret mortal cells within war-weary border towns that proselytize the void, enticing desperate citizens and wounded veterans into *Amplexus* (The Embrace) to trade memories and lifespan for void sorcery (see [§22.13](../05-Religion/22-The-Heralds-and-the-Fallen.md#2213-the-embrace-amplexus-and-the-nature-of-umbra)).
 - **The Abyssal Host:** The organized void army commanded by the Prime Fallen **Phobos**, comprising shadow soldiers, void-beasts, petrifying Basilisks, and mutated fiends spilling out from the Umbrath Scar (see [§22](../05-Religion/22-The-Heralds-and-the-Fallen.md), [§31](../08-Nature/31-Fauna-and-Bestiary.md)).
 
 ---

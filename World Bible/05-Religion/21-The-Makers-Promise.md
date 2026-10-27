@@ -144,7 +144,7 @@ In Arcadia, the Elves preserve an ancient botanical rendition of the Promise:
   *septem germina in uno semine convenient,*  
   *et umbra hyemis ante vernum cedet."*
   *(When the bark bends, and the tree groans, the memory of roots sleeps in the earth; seven shoots shall gather in a single seed, and the shadow of winter shall yield before the spring.)*
-- **Exegesis of the Root-Song:** Arcadian cantors teach that the Promise is botanical memory — bark that flexes without breaking, root-cycles that outlast freeze, canopy renewal after blight — not a blade raised against the void.
+- **Exegesis of the Root-Song:** Arcadian cantors teach that the Promise reflects enduring botanical resilience: bark that flexes without snapping, subterranean roots outlasting hard freezes, and living canopy renewal rather than a mere weapon of war.
 - **The Seed of Seven Saplings:** Arcadian sages believe that the Chosen's awakening will rejuvenate the withering ancestor-trees and heal the blighted deadwood spreading outward from the Dead Zones — hope that keeps the Root-Song sung even as Melanthē's sealed canopy closes the fringe.
 
 ---

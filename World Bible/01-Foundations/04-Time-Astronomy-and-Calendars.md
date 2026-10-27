@@ -108,19 +108,23 @@ Civil, military, and religious life across the seven realms is synchronized unde
 ### The Twelve Standard Civil Months (*Dodecaedron Annale*)
 1. **Ianuarius (The Frost-Melt):** Winter recedes; seasonal roads begin to thaw.
 2. **Novaterra (The Sowing):** Soil is tilled and consecrated across agricultural valleys.
-3. **Verdantia (The Green Surge):** Vernal equinox; blossoms erupt; Arcadian sap-runs peak.
+3. **Verdantia (The Green Surge):** Vernal equinox observance; blossoms erupt; Arcadian sap-runs peak.
 4. **Auraeus (The High Breezes):** Warm winds sweep the plains; Anemorian horse-foals are branded.
 5. **Aestivalis (The Sun-Climb):** Midsummer approaches; days lengthen to their maximum span.
-6. **Fornacis (The Great Heat):** Summer solstice; Atropatian desert kilns operate at peak temperatures.
+6. **Fornacis (The Great Heat):** Summer solstice observance; Atropatian desert kilns operate at peak temperatures.
 7. **Fulgurata (The Crag-Storms):** High summer lightning storms batter the Keraunian peaks.
 8. **Messoris (The Golden Harvest):** Continental grain and fruit yields are brought into storehouses.
-9. **Aequinoctium (The Balance):** Autumnal equinox; equal light and shadow; maritime trade rushes before winter.
+9. **Aequinoctium (The Balance):** Autumnal equinox observance; equal light and shadow; maritime trade rushes before winter.
 10. **Vindemia (The Vintage):** Wine-pressing, wool shearing, and preparation of winter stores.
 11. **Gelidus (The Frost-Lock):** Mountain passes choke with early northern snows; alpine commerce ceases.
-12. **Requies (The Deep Stillness):** Winter solstice; shortest days; hearthfires are vigilantly tended.
+12. **Requies (The Deep Stillness):** Winter solstice observance; shortest days; hearthfires are vigilantly tended.
+
+> [!NOTE] Calendrical Convention for Seasonal Observances
+> Astronomical equinoxes and solstices are observed as liturgical feast-eves near the midpoint (Day 15) of their respective naming months (*Verdantia*, *Fornacis*, *Aequinoctium*, and *Requies*), serving as civil and liturgical benchmarks rather than rigid celestial transit points.
 
 ### The Intercalary Festival: *Dies Foederis* (Days of the Covenant)
-- The **two** uncounted days between *Requies* and *Ianuarius* (calendar arithmetic of the 350-day *Annus Coronae*).
+- The **two** intercalary days between *Requies* and *Ianuarius* complete the 350-day *Annus Coronae* (12 months × 29 days = 348 days + 2 intercalary days = 350 days).
+- **Civil Status:** In administrative jurisprudence, these days are designated as "uncounted" (*dies non-numerati*) strictly in the sense that they are **not assigned to any civil month**. The sacred seven-day week cycle (*Dies Ignis* through *Dies Sabbati*) continues unbroken across them without suspension or shift, perfectly preserving the 50-week year.
 - **Solemn Treaty Law:** By imperial edict, no monarch may declare war, deploy expeditionary forces, or levy toll tariffs during these days. The Basileus hosts ambassadorial feasts at Aethelon, and public debts under five silver solidi are traditionally forgiven. In peacetime the *Peregrinatio Maior* timed itself to these days; in YS 18 pilgrim columns travel as escorted *Peregrinationes Poenitentiales*.
 
 ### Civil Measurement of the Day

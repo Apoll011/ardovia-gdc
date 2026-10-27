@@ -106,7 +106,7 @@ Research is coordinated through the **Scriptorium of Aethelon** and the **Guild 
 ## 24.10. Magical Knowledge and Restricted Texts
 
 The Church and the Chancery maintain strict censorship over dangerous esoteric knowledge:
-- **The Index Librorum Prohibitorum:** Codices detailing *Mortis* (necromantic reanimation — impossible under the Maker's order, yet still attempted by the desperate) and void communion are locked in the subterranean iron vaults of Aethelon (*Arcana Clausa*). Chronos-craft appears nowhere on any shelf; the Concentus has no voice for time.
+- **The Index Librorum Prohibitorum:** Proscribed treatises concerning void communion, *Amplexus* rituals, and unlawful conduits are sealed within the subterranean iron vaults of Aethelon (*Arcana Clausa*).
 - **Penalties for Possession:** Owning an illicit grimoire concerning *Amplexus* carries immediate execution and confiscation of estates.
 
 ---

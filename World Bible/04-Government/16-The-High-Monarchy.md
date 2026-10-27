@@ -8,19 +8,35 @@ There, in the year EF 1 (the inaugural year of the *Aevum Foederis*), the leader
 
 ---
 
-## 16.2. The Seven Crowns
+## 16.2. The Seven Crowns and the Federal Electorate
 
-The political foundation of the realm rests upon the absolute equality and mutual recognition of the **Seven Crowns (*Septem Coronae*)**. In YS 18 the seated electors are:
+The political foundation of the realm rests upon the absolute equality and mutual recognition of the **Seven Crowns (*Septem Coronae*)**. In federal constitutional law, the neutral collective term for the electors is the **Seven Sovereigns (*Septem Principes Foederati*)**—a term deliberately chosen because each realm derives its domestic authority from materially different political systems, ranging from satrapal dynasties and guild republics to clan assemblies and martial acclamation.
 
-1. **The Crown of Fire (*Corona Ignis* — Atropatia):** Borne by **High Satrap Artaxias Ardavantes** (*Artaxias Ardavantēs*) of House Ardavantes — Flame Crown vote at Concordia.
-2. **The Crown of Earth (*Corona Terrae* — Himora):** Borne by **Basileus Niketas III** of House Lithodoulos as Archon of Himora, with a *Prorex* holding the Valley Courts in his imperial absence.
-3. **The Crown of Water (*Corona Aquae* — Thalassia):** Borne by **Regina Electa Melissanthe** of House Kymona, elected by the Assembly of Captains.
+In YS 18, the seated sovereign electors, their sources of authority, and their domestic institutional constraints are:
+
+1. **The Crown of Fire (*Corona Ignis* — Atropatia):** Borne by **High Satrap Artaxias Ardavantes** (*Artaxias Ardavantēs*) of House Ardavantes.
+   - *Source of Sovereign Authority:* Hereditary satrapal lineage and military primacy.
+   - *Domestic Constraints:* Constrained by the advisory Council of Satraps, the fortified naphtha refinery syndicates, and the militant orthodoxy of the Flame-Priesthood.
+2. **The Crown of Earth (*Corona Terrae* — Himora):** Borne by **Basileus Niketas III** of House Lithodoulos as Archon of Himora (administered by a *Prorex* holding the Valley Courts during imperial tenure).
+   - *Source of Sovereign Authority:* Magisterial elevation by the Assembly of Mining Masters and city-state delegates.
+   - *Domestic Constraints:* Severely checked by the autonomous Stone Guilds under Grand Master Devakles, private lapidary cartels, and valley mining charters.
+3. **The Crown of Water (*Corona Aquae* — Thalassia):** Borne by **Regina Electa Melissanthe** of House Kymona.
+   - *Source of Sovereign Authority:* Direct election by the Assembly of Captains and Admiralty delegates.
+   - *Domestic Constraints:* Accountable to the maritime merchant syndicates, the Admiralty High Court, and periodic recall ballots if sea-trade lanes fail.
 4. **The Crown of Air (*Corona Aeris* — Anemoria):** Borne by **Sovereign Aerion Zephyrides** of House Zephyrioi.
-5. **The Crown of Weather (*Corona Fulguris* — Keraunia):** Borne by **War-King Thoas Molossander** (*Thoas Tonitruārius*), acclaimed for the Long War's duration.
+   - *Source of Sovereign Authority:* Consensus paramountcy acknowledged among nomadic horse-clans.
+   - *Domestic Constraints:* Dependent upon seasonal clan moots (*Khural*), traditional pasture covenants, and the veto of independent steppe khans.
+5. **The Crown of Weather (*Corona Fulguris* — Keraunia):** Borne by **War-King Thoas Molossander** (*Thoas Tonitruārius*).
+   - *Source of Sovereign Authority:* Martial acclamation by the Crag Houses, ratified for the Long War's duration.
+   - *Domestic Constraints:* Constrained by the Blood Council of warlords, volatile house feuds, and the sacred omens of the Oracle at Peleia.
 6. **The Crown of Nature (*Corona Vitae* — Arcadia):** Borne by **Wood-Monarch Melanthē** of House Silvanor (*Melanthē Radicicorona*).
-7. **The Crown of Light (*Corona Lucis* — Hesperia):** Borne by **Queen Larentia II** (*Larentia Lucifera*) of House Aurelius, *Custos Sedis*.
+   - *Source of Sovereign Authority:* Sacred botanical lineage and arboreal communion.
+   - *Domestic Constraints:* Bound by the ancient edicts of the Circle of Ancient Roots and provincial grove-warden councils.
+7. **The Crown of Light (*Corona Lucis* — Hesperia):** Borne by **Queen Larentia II** (*Larentia Lucifera*) of House Aurelius (*Custos Sedis*).
+   - *Source of Sovereign Authority:* Hereditary solar monarchy rooted in the first covenants of Concordia.
+   - *Domestic Constraints:* Bound by the legalist scrutiny of the Chancery of Light inquisitors (*Veritas*), the Grand Temple Synod, and sacred canon law.
 
-Each sovereign exercises total, uninfringed domestic jurisdiction within their native kingdom. The High Monarchy does not govern the internal tax collection, municipal magistrates, or domestic laws of individual realms; rather, it coordinates collective defense, foreign diplomacy, continental road maintenance, and inter-kingdom trade arbitration.
+Each sovereign exercises total, uninfringed domestic jurisdiction within their native realm. The High Monarchy does not govern internal tax collection, municipal magistracies, or domestic civil codes; rather, it coordinates collective defense, foreign diplomacy, continental road maintenance, and inter-kingdom arbitration between sovereign peers.
 
 ---
 
