@@ -195,7 +195,7 @@ Federal administration is organized through four Imperial Secretariats (*Officia
 
 ## 16.14. Political Balance Between Kingdoms
 
-The grand federation survives through a delicate balance of regional interdependence:
+The grand federation survives because no crown can feed, arm, or move an army alone:
 
 - **The Resource Triad:** Atropatia possesses the metal foundries and fuel; Himora possesses the lapidary quarries and stonecraft; Thalassia commands the commercial shipping lanes. None can dominate the other two without economic collapse.
 - **The Buffer Realms:** Anemoria and Keraunia provide tactical speed and highland redoubts, acting as outer shields against coastal piracy and frontier incursions.

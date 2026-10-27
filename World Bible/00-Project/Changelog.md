@@ -224,8 +224,8 @@ Authoring of **PART VII — Society, Economy and Daily Life** fully completed:
 **Major Changes:**
 
 - **New folder structure established:** `00-Project/`, `01-Foundations/`, `02-History/` created; further folders anticipated for `03-Kingdoms/`, `04-Characters/`, `05-Magic/`, `06-Factions/`, `07-Locations/`, `08-Art-and-Audio/`.
-- **[`Open-Questions.md`](../../World%20Bible/00-Project/Open-Questions.md) created** — all 23 open questions from WB v0.4 §9 catalogued; resolved questions from WB_Additions documented; seven political tensions from Architecture doc Section 3 added as a dedicated section.
-- **[`Canon-Rules.md`](../../World%20Bible/00-Project/Canon-Rules.md) created** — formal canon hierarchy (CANON / PROVISIONAL / PROPOSED / DEPRECATED) established; source-of-truth hierarchy defined; the Promise vs. Prophecy Rune terminological distinction codified.
+- **[`Open-Questions.md`](Open-Questions.md) created** — all 23 open questions from WB v0.4 §9 catalogued; resolved questions from WB_Additions documented; seven political tensions from Architecture doc Section 3 added as a dedicated section.
+- **[`Canon-Rules.md`](Canon-Rules.md) created** — formal canon hierarchy (CANON / PROVISIONAL / PROPOSED / DEPRECATED) established; source-of-truth hierarchy defined; the Promise vs. Prophecy Rune terminological distinction codified.
 - **Cosmology additions integrated:** The primordial darkness as neutral pre-creation state (not Umbra); the three-element origin of mortals (earth, water, breath); the meteor as the Fallen's physical escape from dimensional imprisonment — all from WB_Additions §1–2, confirmed CANON.
 - **The Long War confirmed CANON:** 18-year duration; Dead Zone expansion; war economy in all kingdoms; Shadow patrol mechanics defined; the Portus Calda rift established as a perimeter sweep, not a targeted assault.
 - **Seven Great Mages introduced** as PROVISIONAL: Grannus (Light/Hesperia), Devakles (Earth/Himora), Ardavantes (Fire/Atropatia), Nereon (Water/Thalassia), Boreon (Air/Anemoria), Keraunes (Weather/Keraunia), Sylvandros (Nature/Arcadia).

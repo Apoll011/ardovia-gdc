@@ -127,7 +127,7 @@ Auraea represents a poignant memory and the primary emotional driving force behi
 - **Age:** ~46–50 in Year of the Scar 18 (was late 20s/early 30s at the time of the Fall)
 
 ### Profile & History
-- **Correction Note:** Early drafts mistakenly listed Grannus as Great Mage of Earth. This was permanently overturned: **Grannus is the Great Mage of Light.**
+- **Correction Note:** Early drafts misassigned the Earth Gift to this mage (now held by **Devakles**). That assignment is permanently overturned: **Grannus is the Great Mage of Light.**
 - **The Ride to the Scar (YS 0):** When the meteor struck eighteen years ago, Grannus was the sole Great Mage who rode directly to the crater rim with an elite vanguard. Encountering the Fallen's void vanguard, his troops were overwhelmed. Grannus was grievously wounded, barely escaping through subterranean stone conduits.
 - **The Lapis Itineris:** To travel continental distances rapidly despite not possessing native Earth magic, Grannus uses a rare, ancient **Runestone of Extended Iter (*Lapis Itineris*)**—a sacred Himoran relic that allows long-distance transit across fault lines.
 - **Architect of the Vallaris Contest:** Convalescing from unhealed void wounds, Grannus uncovered ancient codices detailing the physical signs of the Chosen's coming of age. Knowing mortal defenses were failing, he covertly partnered with **Devakles** to engineer the Great Tectonic Crucible of Vallaris—monitoring its Acoustic Quartz Resonators through *Veritas*-sight from a veiled gallery while Devakles hosted the public spectacle. Chancery alchemists under his patronage distill the *Lumen Draught*.

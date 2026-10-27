@@ -74,7 +74,7 @@ Upon the distribution of the Seven Gifts, the Maker established the sacred **Cov
 1. **The Fundamental Law:** Each kingdom and bloodline must cherish and master its assigned Gift without envy or covetousness toward foreign powers — the seed of the later Home-Class Law.
 2. **The Prohibition Against Desecration:** Mortal magic must never be turned toward necromantic perversion (*Mortis*). Time-magic (*Chronos*) has no place in the cosmos; the Maker never granted it.
 3. **The Maker's Promise (*Foedus Promissum*):** At the ratification of the Covenant in Concordia (**EF 1**), the Maker pledged that if supreme darkness rose to corrupt creation, **one champion would be born with authority over all Seven Gifts**, to end the catastrophe and restore the realm.
-4. **The Prophecy Rune (*Signum Prophetiae*):** As physical testament to that pledge, the Maker placed an inscribed monolith upon the bronze altar of the Grand Temple — the **Prophecy Rune**. It lay dormant and dark for **twelve centuries** (EF 1–YS 0), until the meteor's fall shattered it into seven shards.
+4. **The Prophecy Rune (*Signum Prophetiae*):** As the physical seal of that pledge, the Maker placed an inscribed monolith upon the bronze altar of the Grand Temple — the **Prophecy Rune**. It lay dormant and dark for **twelve centuries** (EF 1–YS 0), until the meteor's fall shattered it into seven shards.
 
 ---
 

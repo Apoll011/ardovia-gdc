@@ -59,7 +59,7 @@ Use inline: **[DEPRECATED]**
 The following hierarchy determines which document is authoritative when sources conflict.
 
 ### Tier 1 — Owner-Approved Resolutions (Highest Authority)
-Explicit decisions made by the project owner in formal review sessions, recorded in [`Open-Questions.md`](../../World%20Bible/00-Project/Open-Questions.md) (Section 2: Resolved Questions). These override all other sources.
+Explicit decisions made by the project owner in formal review sessions, recorded in [`Open-Questions.md`](Open-Questions.md) (Section 2: Resolved Questions). These override all other sources.
 
 ### Tier 2 — The World Bible
 The World Bible section files in this folder structure constitute the primary ongoing world record. When a screenplay and a World Bible document disagree, the World Bible is correct unless the screenplay contains a more recent owner-approved update.
@@ -73,7 +73,7 @@ The screenplay is a creative document and may deviate from established lore for 
 ### Tier 5 — Source Notes and Draft Documents
 Early draft files (e.g., `[Ardovia_World_Overview_v0.4.md](../../sketches/source-drafts/Ardovia_World_Overview_v0.4.md)`) are valuable source material but are not authoritative. They represent working thinking, not settled canon.
 
-**The golden rule: when Tier 2, 3, and 4 conflict on the same point, create an entry in [`Open-Questions.md`](../../World%20Bible/00-Project/Open-Questions.md) and mark the relevant World Bible claim as OPEN until the owner resolves it. Do not silently pick one version.**
+**The golden rule: when Tier 2, 3, and 4 conflict on the same point, create an entry in [`Open-Questions.md`](Open-Questions.md) and mark the relevant World Bible claim as OPEN until the owner resolves it. Do not silently pick one version.**
 
 ---
 
@@ -141,6 +141,6 @@ This applies especially to numerical specifics (magic costs, population figures,
 
 ## 7. Version Control and Changelog
 
-All significant changes to World Bible content should be recorded in [`Changelog.md`](../../World%20Bible/00-Project/Changelog.md). A 'significant change' includes: any status upgrade (PROPOSED → PROVISIONAL → CANON), any deprecation, any resolution of an open question, and any addition of a new section.
+All significant changes to World Bible content should be recorded in [`Changelog.md`](Changelog.md). A 'significant change' includes: any status upgrade (PROPOSED → PROVISIONAL → CANON), any deprecation, any resolution of an open question, and any addition of a new section.
 
 Minor corrections (typos, phrasing improvements that do not change meaning) do not require changelog entries but should still be committed with descriptive notes if the project uses version control software.

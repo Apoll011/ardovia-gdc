@@ -152,7 +152,7 @@ Every Thalassian mage has one **innate talent branch**. Combat-crew favour *Aqua
 
 **Healing:** Water has **no healing branch**. Healing of the body is the domain of Nature (*Vita* / *Herba*) and Light (*Sanatio*). A common misconception in other kingdoms credits Water-mages with restorative powers; Thalassian mages are careful to correct this, partly because they do not want to be pressed into a healer role they cannot fulfil.
 
-**Whispers:** Every Thalassian citizen born under the Water Gift possesses basic Water Whispers (*Susurri*): the ability to sense water below the surface (useful for finding groundwater, detecting hidden bilge-seepage), produce small directional currents in still water, and calm a minor wave pattern. These are among the most practically useful Whispers of any kingdom for daily life, and Thalassian harbour communities have integrated them into their working routines entirely unconsciously.
+**Whispers:** Every Thalassian citizen born under the Water Gift possesses basic Water Whispers (*Susurri*): the ability to sense water below the surface (useful for finding groundwater, detecting hidden bilge-seepage), produce small directional currents in still water, and calm a minor wave pattern. These rank among the most practically useful Whispers in any kingdom for daily life, and Thalassian harbour communities have integrated them into their working routines entirely unconsciously.
 
 ### The Maritime Mage Schools (*Scholae Navales*)
 

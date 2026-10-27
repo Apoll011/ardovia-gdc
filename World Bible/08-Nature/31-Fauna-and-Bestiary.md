@@ -211,7 +211,7 @@ Native animals that wander into contaminated territory may suffer hideous living
 
 The balance of life across Ardovia operates under strict trophic cascades:
 
-1. **The Verdant Trophic Pyramid of Arcadia:** Unrivaled biological density. Myriad insects, bioluminescent fungi, and small arboreal mammals support dense populations of sylvan deer, which in turn sustain packs of grey wolves, tree-lynxes, and nesting raptors without ecological depletion — until Dead Zone silence takes a stand forever.
+1. **The Verdant Trophic Pyramid of Arcadia:** Unrivaled biological density. Layered insect swarms, bioluminescent fungi, and small arboreal mammals support dense populations of sylvan deer, which in turn sustain packs of grey wolves, tree-lynxes, and nesting raptors without ecological depletion — until Dead Zone silence takes a stand forever.
 2. **The Fragile Oasis Webs of Atropatia:** Concentrated entirely around geothermal springs and wadis. A delicate equilibrium between desert rodents, ember-thorns, dune-jackals, sand-vipers, and roosting hill Wyverns. Disruption of water sources by military operations triggers rapid local die-offs.
 3. **The Sub-Zero Mountain Cascades of Himora:** Thin, highly specialized food chains. Alpine marmots, wool-sheep, and tunnel-badgers feed on frost-lichens and crag-heather, preyed upon by crag-panthers and solitary mountain bears.
 4. **Maritime & Steppe Webs:** Thalassian kelp forests feed otters, pearl-seals, and reef-fish beneath manta shadows; Anemorian feather-grass feeds antelope herds that wind-hounds and steppe hawks thin.

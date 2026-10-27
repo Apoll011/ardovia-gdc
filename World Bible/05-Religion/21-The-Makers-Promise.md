@@ -106,7 +106,7 @@ Concordia's Grand Temple therefore keeps an **empty veiled vigil**; the Light sh
 
 ## 21.7. Historical Signs and Omens
 
-Throughout the centuries preceding the Long War, theological annals recorded portents hinting at the approaching trial:
+In the generations preceding the Long War, theological annals recorded portents hinting at the approaching trial:
 
 - **The Dimming of the Northern Stars (EF 1150):** Observatories noted that stars on the northwestern horizon were subtly dimming in luminosity.
 - **The Weeping Monoliths of Himora (EF 1188):** Ancient carved obelisks deep within Himoran caves began to seep clear water twelve years before the meteor fall.

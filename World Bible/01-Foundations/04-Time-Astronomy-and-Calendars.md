@@ -11,7 +11,7 @@ The celestial vault spanning the heavens of Ardovia is illuminated by three prim
 2. **The Primary Moon — *Selene Argentea* (The Silver Mother / The Great Shield):**
    - The larger, brighter moon. It travels in a majestic, predictable **28-day orbital cycle**, displaying brilliant silver-white luminescence and classic phases from slender crescent (*Luna Crescens*) to full, glowing orb (*Plenilunium*).
    - Its gravitational pull governs the oceanic tides of the Mare Ardovium, the estuaries of Thalassia, and the sap-flow within the giant trees of Arcadia. 
-   - In cultural lore, Selene represents steadfast memory, fidelity, maternal protection, and restful slumber. Navigators and night-caravans calculate their journeys by her unwavering countenance.
+   - In cultural lore, Selene represents steadfast memory, fidelity, maternal protection, and restful slumber. Navigators and night-caravans calculate their journeys by her fixed silver face.
 
 3. **The Secondary Moon — *Noxis Caerulea* (The Pale Wanderer / The Twilight Veil):**
    - A smaller, swifter moon of faint violet-blue cast, tracing an eccentric **19-day orbital cycle**. (Earlier drafts nicknamed this moon *Phobos*; that alias is **retired** to avoid collision with **Phobos**, Archon of Dread — Prime Fallen.)

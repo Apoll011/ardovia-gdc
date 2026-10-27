@@ -65,7 +65,7 @@ Continental hydrology is dominated by two massive drainage networks originating 
 
 2. **The Eastern Canyon River (The Fluvium Rubrum / The Red River):**
    - Originates on the arid eastern slopes of the mountain spine.
-   - Carves its way through the labyrinthine sandstone gorges of Atropatia, carrying red silt and mineral salts through the industrial foundries of Vallum Rubrum.
+   - Carves its way through the switchback sandstone gorges of Atropatia, carrying red silt and mineral salts through the industrial foundries of Vallum Rubrum.
    - Flows past the fertile southern date oases before terminating in an expansive tidal estuary just south of **Portus Calda**. Its lower reaches are navigable by flat-bottomed freight barges transporting armaments to the coast.
 
 ---

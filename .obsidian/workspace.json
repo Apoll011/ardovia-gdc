@@ -11,10 +11,14 @@
             "id": "22a6b3d261a6cfec",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "split-diff-view",
+              "state": {
+                "aFile": "World Bible/00-Project/Canon-Rules.md",
+                "bFile": "World Bible/00-Project/Canon-Rules.md",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: Canon-Rules  (Working Tree)"
             }
           }
         ]
