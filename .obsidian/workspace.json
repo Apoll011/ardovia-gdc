@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "d18db8176a3c0784",
+        "id": "562535ab9200b3d4",
         "type": "tabs",
         "children": [
           {
-            "id": "e1fa4f454fe3064c",
+            "id": "e9ebb700efe965c5",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "AI_WORLD_BIBLE_WRITER_PROMPT.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "AI_WORLD_BIBLE_WRITER_PROMPT"
             }
           }
         ]
@@ -197,13 +201,14 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "ffbe667fcfabd824",
+  "active": "e9ebb700efe965c5",
   "lastOpenFiles": [
+    "World Bible/00-Project/Open-Questions.md",
     "World Bible/00-Project/TODO.md",
+    "World Bible/00-Project/Changelog.md",
     "AI_WORLD_BIBLE_WRITER_PROMPT.md",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
     "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
-    "World Bible/00-Project/Open-Questions.md",
     "World Bible/01-Foundations/03-Geography-of-Ardovia.md",
     "World Bible/01-Foundations/02-Cosmology-and-Creation.md",
     "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
@@ -229,7 +234,6 @@
     "World Bible/Ardovia.base",
     "World Bible.base",
     "The_Kingdoms_of_Ardovia.pdf",
-    "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md",
     "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
     "sketches/maps/mapa.jpeg",
     "Untitled.canvas",
