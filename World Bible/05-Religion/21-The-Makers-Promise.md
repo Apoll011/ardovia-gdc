@@ -33,9 +33,8 @@ Across twelve centuries the Concordian verse remained the canonical text, yet ea
 - **Arcadian (*Antiphona Radicis*):** *"Radix viva sub gelu hiemali latet."* — *A living root lies hidden beneath frozen winter soil.* Elven cantors hear not conquest but the slow return of green through blight.
 - **Himoran (*Antiphona Lapidis*):** *"In saxo fracto fundamentum novum dormit."* — *In the broken stone a new foundation sleeps.* Lapidary chapels recite the Promise as the remaking of the celestial cornerstone.
 - **Thalassian (*Antiphona Maris*):** *"Aestus redit etiam post longam siccitatem."* — *The tide returns even after the long drought.* Naval liturgies cast the Chosen as the turning of waters that seemed forever withdrawn.
-- **Anemorian (*Antiphona Venti*):** Plains cantors fold the Promise into wind-pipe liturgy at Dies Ventorum — a rider whose Breath moves all four winds without snapping the bow of truth.
-- **Keraunian (*Antiphona Fulminis*):** Peleia readers hear the Chosen as the storm that arrives when the fourth omen can no longer be denied.
-- **Hesperian (*Antiphona Lucis*):** Chancery offices keep the Concordian verse itself as antiphon — and pray before empty veil while the Light shard's working rest is named at *Insula Sanctuarii*.
+
+Anemorian wind-pipe liturgy at *Dies Ventorum*, Peleia storm-omens under Thoas, and Hesperian prayer before Concordia's empty veil localize the same Promise without separate antiphon texts recorded here (see [§20](20-Regional-Religious-Traditions.md); [§19.14](19-The-Faith-of-the-Maker.md#1914-pilgrimages)).
 
 ---
 
