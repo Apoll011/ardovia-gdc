@@ -161,8 +161,8 @@ Throughout twelve centuries of Covenant rule, high monarchs have been elected fr
 | **Aurelius II** | *Iuridicus* | EF 142–180 | Aurelius / Hesperia | Classical jurist; codified the *Viae Imperiales* and standardized continental weights and measures. |
 | **Morwenna Silvestris** | *Basilissa* | EF 310–385 | Silvanor / Arcadia | First of two Elven high sovereigns; the "Seventy Years of Growth"—continental reforestation and botanical memory accords. |
 | **Gregorius** | *Conciliator* | EF 410–445 | Lithodoulos / Himora | Compromise candidate ending the Standoff of the Three Conclaves; brokered the Lapidary Quota Compact. |
-| **Ardavantes II** | *Ferreus* | EF 890–932 | Adar-Rostam / Atropatia | Military reformer; fortified the southern scrublands; fixed the Imperial Praetorian Cohort at its 2,000-blade limit. |
-| **Valerius VI** | *Tristis* | EF 1185–YS 13 | Zephyrioi / Anemoria | Sat the throne when the meteor struck (YS 0); led the first coalition response; died of war-exhaustion after thirteen years of the Long War. |
+| **Ardavantes II** | *Ferreus* | EF 890–932 | **Ardavantes** / Atropatia | Military reformer; fortified the southern scrublands; fixed the Imperial Praetorian Cohort at its 2,000-blade limit. |
+| **Valerius VI** | *Tristis* | Full reign EF 1185–YS 0; Long War tenure YS 0–13; death YS 13 | Zephyrioi / Anemoria | Sat the throne when the meteor struck (YS 0); led the first coalition response; died of war-exhaustion after thirteen years of the Long War. |
 | **Niketas III** | — | YS 13–present | Lithodoulos / Himora | Reigning Basileus of YS 18; see [§16.3](#163-the-basileus--high-monarch). |
 
 ---

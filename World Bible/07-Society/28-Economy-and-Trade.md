@@ -38,10 +38,10 @@ Eighteen years of war against the Fallen have converted the peacetime merchant e
 ## 28.6. Lapides Production and the Himoran Monopoly
 
 ### The Himoran Lapidary Monopoly
-By ancient decree ratified at Concordia (**Edict of Lapidary Quotas / *Monopolium Lapidarium*, EF 450**), **the Kingdom of Himora holds an absolute continental monopoly** over the quarrying certification, faceting, and harmonic tuning of all *Lapides*:
+By ancient decree ratified at Concordia (**Edict of Lapidary Quotas / *Monopolium Lapidarium*, EF 450**), **the Kingdom of Himora holds an absolute continental monopoly** over the cutting, faceting, harmonic tuning, and certification of all *Lapides*. Each realm quarries its own raw stone; Himora alone finishes every stone, including its own *Lapis Terrae*:
 
-- Rough stones discovered in other realms — including Anemoria's rare *Lapis Aeris* under Aerion's Banner of the High Pass — must be exported to Himoran guild enclaves in Vallaris for tuning before they are safe to use.
-- Attempting to channel foreign magic through raw, untuned stones risks violent crystal fracture, Harmonic Discord, and — if the caster forces the channel through a failing conduit — Acute Backlash or catastrophic *Refluxus Animae Lethalis*. Certified foreign stones still impose the **10% mana lock**.
+- Rough stones from other realms — including Anemoria's rare *Lapis Aeris* under Aerion's Banner of the High Pass — must be exported to Himoran guild enclaves in Vallaris for cutting and tuning before they are safe to use.
+- Attempting to channel foreign magic through raw, untuned stones risks violent crystal fracture, Harmonic Discord, and — if the caster forces the channel through a failing conduit — Acute Backlash or catastrophic *Refluxus Animae Lethalis*. Certified foreign stones still impose the **10% channeling-capacity lock**.
 - In exchange, Himora agrees to fixed treaty export quotas to the other six kingdoms. During the Long War this monopoly grants Himora immense diplomatic leverage — and fuels accusations of war profiteering when wartime quotas tighten against frontline demand.
 
 ### Niketas vs. the Guild Quotas (YS 18)

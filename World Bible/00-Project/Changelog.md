@@ -2,6 +2,43 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v2.0 — Continuity Fix Pass (D1–D14)
+
+**Date:** October 2026  
+**Type:** Continuity / rules alignment — no new lore invented beyond locked owner decisions
+
+**Summary:** Owner-locked continuity pass aligning Lapides supply, channeling capacity, Fallen detection, Last Mercy, Veritas, moons/calendar, elf lifespan, geography labels, Contest Stage II/III, and draft-history cleanup. Bumped `configs/book-metadata.yaml` to **v2.0**.
+
+| ID | Section(s) | One-line summary |
+|---|---|---|
+| D1 | §10.12, §10.3, §23.2.3, §23.12, §24.6, §28.6 (+ check §9.11, §12.11) | Realms quarry own raw stone; Himora alone cuts/tunes/certifies; Stage 1 intake rewritten; no Terrae-to-other-Gift retuning |
+| D2 | §1.2, §10.12, §19.18, §21, §23.2–§23.12, §24.6/12, §26, §28.6, §29.10, §32–§34, RQ-18 | Introduced **channeling capacity**; 10% lock retargeted off Breath-well / mana pool |
+| D3 | §23.1 Rule 7, §22.15, §23.9, §29.9 | Detection = strength × distance × local blight; Whispers never a note |
+| D4 | §22.13 xref, §23.10, §34.2 | Last Mercy = single unbargained Umbra exception; second use = full Amplexus price |
+| D5 | §23.7.7, §15.11, §17.9, §21.9 | Veritas detects conscious false belief only; lawful under oath-ward/writ |
+| D6 | §31.9, §31.11, §31.15 | Removed `Pellere` / `Animare`; replaced with *Aeris* / *Terra* / *Fauna* |
+| D7 | §4.1, §4.5–4.6 | Selene 28d; Noxis 1400/73d; *Harmonia* every **4** years / 1400 days; compact calendar table |
+| D8 | §14.4 | Elf lifespan **4×** human (Melanthē ~310 still fits) |
+| D9 | §4.1, §9.6, §9.15, §34.2–§34.5 | Draft/correction language stripped; pending-map & OQ-03 notes kept |
+| D10 | §23.4, §6.11, §17.14 | Birthplace Gift rule (soil of first breath; sea/camps/Marches) |
+| D11 | §16.11, §34.8 | Ardavantes II → House **Ardavantes** (not Adar-Rostam); Keraunes unchanged |
+| D12 | §3.8, §10.1–10.2, §32.6, §31.13 | Vallaris northern fjord; Thalassor eastern bay; moons Selene/Noxis |
+| D13 | §24.12 | Stage II = through fused stone; Stage III = stone-free foreign cast |
+| D14 | §16.11, §34.8, §31.4, §25.8 | Valerius reign split; signal flares; *Vox* telegraph limits; Spatium/Fera only in §33.4 note |
+
+**D7 arithmetic check (committed):**
+```
+Selene = 28 d; Noxis = 1400/73 ≈ 19.178 d; solar year = 350 d
+50 × 28 = 1400; 73 × (1400/73) = 1400; 4 × 350 = 1400
+gcd(50, 73) = 1 → first coincidence at 1400 days
+```
+
+**Open questions flagged (not changed):**
+- §9.12 citation "(Screenplay, Act I, Scene 1)" — owner decision pending
+- Blade/Aren screenplay diffs, Lapis Itineris removal, OQ-01 maps, OQ-03 names — out of scope
+
+---
+
 ## v1.9 — Loop 09: People-Places Polish (Parts §32–§34) — Folder Loop Complete
 
 **Date:** October 2026

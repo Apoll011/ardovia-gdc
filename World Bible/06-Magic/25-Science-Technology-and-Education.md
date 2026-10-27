@@ -70,7 +70,7 @@ Civil engineering reflects classical monumental grandeur:
 ## 25.8. Communication Systems
 
 - **The Imperial Postal Relay (*Cursus Publicus*):** Operated by the Bureau of Roads and Posts. Relay stations (*Mutationes*) are positioned every five leagues along major highways, staffed with fresh horses and swift Anemorian riders who carry royal dispatches across the continent in days — the everyday face of Sovereign **Aerion**'s courier culture.
-- **Acoustic Telegraphy (*Vox Telegraphica*):** Anemorian sound-mages stationed in hilltop watchtowers utilise focused air-currents (*Vox*) to transmit ciphered vocal messages across leagues within minutes. The towers smell of wind-dried wood and horse-sweat.
+- **Acoustic Telegraphy (*Vox Telegraphica*):** Anemorian sound-mages stationed in hilltop watchtowers utilise focused air-currents (*Vox*) to transmit ciphered vocal messages across leagues within minutes. The towers smell of wind-dried wood and horse-sweat. Limits match field doctrine: messages travel only as a **relay-station chain**; traffic stays **short and coded**; each cast costs Breath; near the northern front every cast is audible to the Fallen (see [§12.15](../03-Kingdoms/12-Anemoria-Kingdom-of-Air.md#1215-major-locations-migration-routes-and-communications) and [§23](23-The-Seven-Gifts-Magic-System.md)).
 - **Optical Semaphore Beacons:** Mountain fortresses in Keraunia and Hesperia maintain mirrored signal-lamps and flame-towers that flash coded light signals across valleys at night.
 
 ---

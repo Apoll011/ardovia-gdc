@@ -71,7 +71,7 @@ Atropatia is governed through a **satrap system** (*Satrapia*), directly inspire
 
 Atropatia does not have a traditional hereditary monarchy in the sense of the other Six Kingdoms. The **High Satrap** is the equivalent of its sovereign representative, and the position is nominally meritocratic (confirmed by the College). In practice, however, a handful of ancient fire-casting dynasties have rotated through the office for centuries.
 
-The most prominent of these houses — by creative license for this entry — are:
+The most prominent of these houses are:
 
 - **The House of Ardavantes (*Domus Ardavantis*):** The presiding family of the current High Satrap, descended from the military commanders who won the Salt Passage Concordat negotiations. Known for their deep theological conservatism and suspicion of foreign magic. In YS 18 the High Satrap is **Artaxias Ardavantes** (*Artaxias Ardavantēs*) — mid-fifties, Contest-cynical, and the Flame Crown's vote at Concordia. Distinct from the living Great Mage of Fire who bears the ancestral name **Ardavantes**.
 - **The House of Mithradex (*Domus Mithradecis*):** A rival ancient house, dominant in the forge-industrial provinces. More pragmatic, more commercially minded, and increasingly aligned with Himoran lapidary interests.
@@ -226,7 +226,7 @@ A small forge-village on the coastal plain south of Portus Calda. Unremarkable e
 
 Cineria appears in the historical record primarily in military logistics documents: it is a reliable small-volume producer of standardized spearheads and shield-boss fittings for the Northern Bastion Line. It relocated from its original inland position after the first four years of the Long War placed the original village site too close to shadow patrol incursion corridors.
 
-**Historical Note on Cineria:** The village name (*Cineria*, from *cinis* — "ash") was assigned in v0.3 of the World Overview as part of the Greek-Latin naming revision. It replaces the earlier placeholder "Ashvere". The name is canonically fitting: Cineria is the homeland of the one who will wield *Cinis* and all other Gifts.
+**Note on Cineria:** The village name (*Cineria*, from *cinis* — "ash") fits its forges and naphtha springs. Cineria is the homeland of the one who will wield *Cinis* and all other Gifts.
 
 ### Vallum Rubrum — *The Red Rampart*
 

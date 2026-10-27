@@ -14,9 +14,9 @@ The celestial vault spanning the heavens of Ardovia is illuminated by three prim
    - In cultural lore, Selene represents steadfast memory, fidelity, maternal protection, and restful slumber. Navigators and night-caravans calculate their journeys by her fixed silver face.
 
 3. **The Secondary Moon — *Noxis Caerulea* (The Pale Wanderer / The Twilight Veil):**
-   - A smaller, swifter moon of faint violet-blue cast, tracing an eccentric **19-day orbital cycle**. (Earlier drafts nicknamed this moon *Phobos*; that alias is **retired** to avoid collision with **Phobos**, Archon of Dread — Prime Fallen.)
+   - A smaller, swifter moon of faint violet-blue cast, tracing an eccentric cycle of **1,400/73 days** (about **19.18 days**, "about nineteen days" in common speech), full to full.
    - Because of its faster orbit, Noxis shifts rapidly across the night sky, overtaking Selene, dipping beneath the horizon, and producing complex intersecting phases.
-   - Mythologically, Noxis is the Watchful Sentinel, set by the Maker to guard the nocturnal rim while Selene rests. When both moons achieve fullness on the same night — the **Harmonia Caelestis**, once every five solar years — the atmospheric barrier between elemental currents is believed to thin, heightening the sensitivity of stone-attuners and seers.
+   - Mythologically, Noxis is the Watchful Sentinel, set by the Maker to guard the nocturnal rim while Selene rests. When both moons achieve fullness on the same night — the **Harmonia Caelestis**, once every **four solar years** (exactly **1,400 days**: 50 Selene cycles = 73 Noxis cycles) — the atmospheric barrier between elemental currents is believed to thin, heightening the sensitivity of stone-attuners and seers.
 
 ---
 
@@ -87,6 +87,19 @@ Civil, military, and religious life across the seven realms is synchronized unde
     5. *Dies Fulguris* (Day of Weather / Storm-Day): Dedicated to civic defense, judicial muster, and martial training.
     6. *Dies Vitae* (Day of Nature / Blossom-Day): Dedicated to medical healing, botanicals, and family celebrations.
     7. *Dies Sabbati* / *Dies Auctoris* (The Sabbath / Day of the Maker): The universal day of cessation and worship.
+
+### Compact Calendar Table
+
+| Measure | Canon figure |
+|---|---|
+| Solar year (*Annus Coronae*) | **350** days |
+| Civil months | **12 × 29** days (= 348) |
+| Intercalary days | **2** (*Dies Foederis*, between *Requies* and *Ianuarius*) |
+| Sacred week | **7** days (*Dies Ignis* → *Dies Sabbati*) |
+| Weeks per year | **50** |
+| Selene (full to full) | **28** days |
+| Noxis (full to full) | **1,400/73** days (~19.18; "about nineteen" in prose) |
+| *Harmonia Caelestis* | Both moons full every **1,400** days = **4** solar years (50 Selene = 73 Noxis; 73 and 50 share no factor) |
 
 ---
 

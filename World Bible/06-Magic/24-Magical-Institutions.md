@@ -64,11 +64,11 @@ Magical commerce is governed by chartered craft guilds (*Collegia Opificum*):
 ## 24.6. Himora's Stonecraft Guilds (The Lapidary Monopoly)
 
 ### The Himoran Lapidary Monopoly
-By imperial treaty (*Edictum Lapidarium* / *Monopolium Lapidarium*), **Himora exercises an absolute, continental-wide monopoly over the quarrying, cutting, faceting, and tuning of all elemental Lapides** (see [§10](../03-Kingdoms/10-Himora-Kingdom-of-Earth.md) and [§16](../04-Government/16-The-High-Monarchy.md)):
+By imperial treaty (*Edictum Lapidarium* / *Monopolium Lapidarium*), **Himora exercises an absolute, continental-wide monopoly over the cutting, faceting, tuning, and certification of all elemental Lapides** (see [§10](../03-Kingdoms/10-Himora-Kingdom-of-Earth.md) and [§16](../04-Government/16-The-High-Monarchy.md)). Each realm quarries its own raw stone (*Ignis, Terrae, Aquae, Aeris, Fulguris, Silvae, Lucis*); Himora alone finishes every stone, including its own *Lapis Terrae*.
 
 - **The Assembly of Guilds (*Comitia Collegiorum*):** The political governing body of Himora, dominated by the **Guild Enclaves of Vallaris**. In wartime its export quotas and Heartstone reserves answer as much to trench logistics as to guild profit.
-- **Exclusive Facet Technology:** Only Himoran lapidaries possess the secret geometric acoustic tools required to tune raw crystalline mineral lattices to foreign elemental vibrations without shattering the stone. Tuning chambers smell of wet quartz and human sweat; tuners leave pale and short-breathed after a full shift.
-- **Economic Dominance:** Because every foreign soldier wishing to cast outside their birth Gift requires a Himoran stone — and pays the **10% mana lock** per foreign fusion — Himora holds immense financial and military leverage over all coalition armies.
+- **Exclusive Facet Technology:** Only Himoran lapidaries possess the secret geometric acoustic tools required to prepare a cut stone for fusion without shattering it. Tuning opens and stabilizes Breath-channels so a bearer can fuse the stone; it does not change the stone's Gift identity. Tuning chambers smell of wet quartz and human sweat; tuners leave pale and short-breathed after a full shift.
+- **Economic Dominance:** Because every foreign soldier wishing to cast outside their birth Gift requires a Himoran-certified stone — and pays the **10% channeling-capacity lock** per foreign fusion — Himora holds immense financial and military leverage over all coalition armies.
 
 ---
 
@@ -144,9 +144,11 @@ Competitors navigate shifting granite mazes alone, destroying animated tectonic 
 
 ### Stage II — The Trial of the Foreign Stone (Forced Conduit Adaptation)
 
-Survivors receive standardized, unfamiliar Himoran *Lapides* (Water, Air, Earth) and are cast into dual-aspect hostile environments — magma flues flooded by sub-zero mountain melt, pressure chambers of sandstorm and stonefall. Casters must overcome the **10% mana lock** per foreign stone and fight through conduit discord while facing simulated elemental ambushes. Most competitors suffer conduit strain and Tier 1 tremors: humming staves, heated veins, the metallic taste of Discord. Aren, already attuned to the *Lapis Aeris* in his staff, displays seamless Air-weaving that outmanoeuvres seasoned veterans, drawing the first quiet attention of the Great Mages above.
+Stage II shows **tolerance through a stone**. Survivors receive standardized, unfamiliar Himoran-certified *Lapides* (Water, Air, Earth) and are cast into dual-aspect hostile environments — magma flues flooded by sub-zero mountain melt, pressure chambers of sandstorm and stonefall. A fused stone is involved; the foreign Gift passes through it. Casters must overcome the **10% channeling-capacity lock** per foreign stone and fight through conduit discord while facing simulated elemental ambushes. Most competitors suffer conduit strain and Tier 1 tremors: humming staves, heated veins, the metallic taste of Discord. Aren, already attuned to the *Lapis Aeris* in his staff, displays seamless Air-weaving that outmanoeuvres seasoned veterans, drawing the first quiet attention of the Great Mages above.
 
 ### Stage III — The Grand Chasm Melée & The Shadow Breach (Team Survival Climax)
+
+Stage III is the only point where **stone-free** foreign casting is forced into the open — the one thing no other mortal can do without Tier 1–3 backlash. That is why Stage III is needed: Stage II proves stone-tolerance; Stage III proves (or fails to prove) bare multi-Gift conductivity.
 
 Finalists are deployed into the central sand pits under shifting tectonic terrain and paired dynamically for team survival. Here Aren is matched with **Aiara**, a fiercely pragmatic Himoran archer-scout of the Free Companies — mineral-reinforced composite bow, kinetic skirmish craft, and a soldier's distrust of spectacle.
 

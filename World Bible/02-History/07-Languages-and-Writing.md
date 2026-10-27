@@ -183,7 +183,7 @@ Twelve centuries of continental trade have fostered rich loanword exchanges:
 | **Signum Prophetiae**   | Classical Latin   | The Prophecy Rune; the Concordia stele shattered into seven shards.                       |
 | **Basileus**            | Classical Greek   | High Monarch elected for life by **unanimous** vote of the Seven Crowns (*Conclave Lucis*). |
 | **Vindex**              | Classical Latin   | Champion / Avenger; liturgical title for the prophesied Chosen.                           |
-| **Lapis (pl. Lapides)** | Classical Latin   | Elemental conduit stones cut and tuned exclusively by Himora (~10% mana lock each).       |
+| **Lapis (pl. Lapides)** | Classical Latin   | Elemental conduit stones cut and tuned exclusively by Himora (~10% channeling-capacity lock each).       |
 | **Amplexus**            | Classical Latin   | "The Embrace"; surrender of soul, memory, and Gift to Umbra.                              |
 | **Umbra**               | Classical Latin   | Light-consuming darkness of the Fallen — distinct from Primordial Dark and natural shadow. |
 | **Sanatio**             | Classical Latin   | Light branch; purification, healing, Dead Zone blight-cleaning.                           |

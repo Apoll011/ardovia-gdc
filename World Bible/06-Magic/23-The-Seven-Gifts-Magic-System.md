@@ -23,7 +23,7 @@ These are the foundational laws of the Concentus. Chronicles may turn *around* t
 4. **The Gift answers to a spoken word.** Every spell is spoken, even if whispered. A word is the key that tells the Breath what to turn into.
 5. **Life returns what magic takes.** Living things, growing plants, and the dying of creatures give the Breath back to the Land. Where life is thick, the Land is generous. Where life is thin, it is poor.
 6. **The Fallen feed on the Breath.** Where the Shadows dwell, the Land is drained and does not recover (see §23.9 and [§22](../05-Religion/22-The-Heralds-and-the-Fallen.md)).
-7. **The Fallen feel every Gift.** A cast spell is a note struck in a silent room. The Shadows hear it, with distance and strength deciding how well (see §23.9).
+7. **The Fallen hear every cast above a Whisper.** Every cast above Whisper tier is a "note" the Fallen can hear. How audible it is depends on its strength (*piano* to *fortissimo*), the distance to the listener, and **local blight** — Dead Zones and blighted ground amplify the note into a beacon. Distance weakens the sense; walls do not block it. **Whispers stay below the detection threshold at any distance** and never count as a note (see §23.9).
 8. **There is no magic of time, and no magic of death.** Consulting the dead is forbidden by the faith, and the Breath does not obey it. There are no undead. *Umbra* belongs only to the Fallen (see §23.10).
 9. **Stones wear.** A *Lapis* is a tool. It cracks, strains, and — rarely — breaks.
 
@@ -42,7 +42,9 @@ A caster *draws* Breath from the surrounding ground, air, and living things into
 **Matching Affinity** makes spells cheaper and stronger. A Fire mage in a volcano is a very different mage from the same Fire mage in a snowfield.
 
 ### 23.2.2 The Body (The Small Well)
-Every mage carries a tiny reserve inside, called the **Breath-well (*Fons Animae*)**. It fuels only the small things: lighting a candle, a gust to turn a page, a spark in the dark. It refills as the mage draws Breath from the land during rest. It cannot power a battle spell on its own.
+Every mage carries a tiny reserve inside, called the **Breath-well (*Fons Animae*)**. It fuels only the small things: lighting a candle, a gust to turn a page, a spark in the dark — **Whispers alone**. It refills as the mage draws Breath from the land during rest. It cannot power a battle spell on its own.
+
+**Channeling capacity** is the separate measure of how much Breath a caster can draw and pass through themselves in one casting — from Land and Stone into the spoken Gift. Foreign-stone fusion locks a portion of that capacity (see below), not of the Breath-well.
 
 **There is no blood magic and no life-for-power trade.** When a mage's reserves are empty, the mage simply cannot cast.
 
@@ -50,7 +52,7 @@ Every mage carries a tiny reserve inside, called the **Breath-well (*Fons Animae
 - **Natural Recovery:** The Breath-well restores through physical rest, food, hydration, and uninterrupted sleep (or the Elven meditative *Quies*).
 
 ### 23.2.3 The Stone (The Portable Well)
-A **Lapis** is a stone of the realm — one type per kingdom, quarried only in that kingdom: *Lapis Ignis* (Fire, Atropatia), *Terrae* (Earth, Himora), *Aquae* (Water, Thalassia), *Aeris* (Air, Anemoria), *Fulguris* (Weather, Keraunia), *Silvae* (Nature / *Vita*, Arcadia), *Lucis* (Light, Hesperia). **Himora's guilds** hold the monopoly on cutting and tuning every *Lapis* (see [§10](../03-Kingdoms/10-Himora-Kingdom-of-Earth.md) and [§24.6](24-Magical-Institutions.md#246-himoras-stonecraft-guilds-the-lapidary-monopoly)).
+A **Lapis** is a stone of the realm — one type per kingdom, **quarried only in that kingdom**: *Lapis Ignis* (Fire, Atropatia), *Terrae* (Earth, Himora), *Aquae* (Water, Thalassia), *Aeris* (Air, Anemoria), *Fulguris* (Weather, Keraunia), *Silvae* (Nature / *Vita*, Arcadia), *Lucis* (Light, Hesperia). **Himora's guilds** alone hold the monopoly on **cutting, tuning, and certifying** every *Lapis*, including Himoran *Lapis Terrae* (see [§10](../03-Kingdoms/10-Himora-Kingdom-of-Earth.md) and [§24.6](24-Magical-Institutions.md#246-himoras-stonecraft-guilds-the-lapidary-monopoly)). Tuning prepares a cut stone for fusion; it does not change the stone's Gift identity.
 
 A Lapis does **two jobs**:
 - It is a **key.** Fused with a mage's own Breath, it lets that mage cast the stone's Gift even if it is not their home Gift.
@@ -62,7 +64,7 @@ The Stone is the caster's answer to poor land and to Dead Zones. A mage with a c
 
 **Stone Grades:** Lapides come in three grades by capacity, from smallest to greatest: **Chip — Stone — Heartstone.**
 
-**The Mana Lock (*Vinculum Manaticum*):** Fusing a foreign Lapis requires the caster to permanently dedicate approximately **10% of their Breath-well capacity per stone** to keep the conduit stable. A warrior carrying three foreign fused stones loses 30% of their total Breath-well. A new mage can bear one fused stone; the most accomplished can bear up to three.
+**The Mana Lock (*Vinculum Manaticum*):** Fusing a foreign Lapis requires the caster to permanently dedicate approximately **10% of their channeling capacity per stone** to keep the conduit stable. A warrior carrying three foreign fused stones locks about **30%** of their channeling capacity. A new mage can bear one fused stone; the most accomplished can bear up to three. The Breath-well itself is untouched by the lock.
 
 ---
 
@@ -89,6 +91,8 @@ Every mortal born on the continent is biologically and spiritually bonded to the
 - An infant born on the soil of Himora resonates exclusively with Earth.
 - A mortal cannot naturally awaken or cast a foreign Gift through sheer will, bloodline inheritance, or academic study alone.
 - Attempting to channel an unaffined foreign element without an attuned conduit is resisted by the Concentus; forced or fractured channeling escalates through the three tiers of backlash culminating, only under catastrophic conditions, in lethal **Mana Reflux** (*Refluxus Animae Lethalis*) — see §23.8.
+
+**Birthplace Rule:** A mortal's native Gift is that of the soil on which they draw their first breath. A birth at sea follows the nearest kingdom's territorial waters (three leagues, [§8.3](../03-Kingdoms/08-Political-Geography.md)), and beyond that the registry of the ship. Refugee camps and enclaves take the Gift of the ground they stand on. The Northern Blighted Marches take the Gift of the kingdom they belonged to before the Scar. Cross-references: [§6.11](../02-History/06-Peoples-and-Species.md), [§17.14](../04-Government/17-Law-and-Justice.md).
 
 The Church names this bond the Maker's deliberate barrier against mortal tyranny and treats it as inviolable alongside the Sabbath and the ban on *Mortis* (see [§19.5](../05-Religion/19-The-Faith-of-the-Maker.md#195-the-seven-gifts-in-religious-doctrine)).
 
@@ -231,6 +235,7 @@ The Gift of Light governs illumination, biological healing, and divine truth. Ch
 - **1. Lux (Photokinesis):** Projecting radiant beams that pierce physical darkness and burn away Shadow constructs; blinding opponents with sunbursts; sustained radiance against the Fallen.
 - **2. Sanatio (Biological Cellular Healing):** Accelerating the body's natural cellular regeneration to mend flesh wounds, knit broken bones, and purge infectious venom. (Cannot resurrect the dead — souls return to the Maker.)
 - **3. Veritas (The Truth of the Chancery):** Unmasking illusions, exposing concealed deceit during legal oaths, and detecting void corruption in mortal souls.
+  - **Rule of Veritas:** *Veritas* detects whether a speaker **consciously believes their own words to be false**. It does not reveal what the truth is. It can be fooled by honest error, carefully chosen omissions, a mind hollowed by Amplexus, Veil (*Velum*) interference, and a stronger Light-caster. It costs the caster Breath and tires them; prolonged use frays the caster's own certainty (see [§15.11](../03-Kingdoms/15-Hesperia-Kingdom-of-Light.md)). It is lawful only under a sworn oath-ward or a Chancery writ; coercive use remains a high magical felony ([§17.9](../04-Government/17-Law-and-Justice.md)). Courts, treaties, and espionage still require ordinary investigation because of these limits (see also [§21.9](../05-Religion/21-The-Makers-Promise.md)).
 
 ---
 
@@ -242,7 +247,7 @@ Mana does not punish every foreign cast with instant death. The Concentus answer
 A mortal cannot casually cast high-tier foreign magic with bare hands. Foreign intent meets the unison chord and is refused: the spell **fizzles**, or the caster feels only a Tier 1 sting of discord. Lethal catastrophe requires either a **catastrophic physical explosion of a tuned stone under full load**, or **obsessive forced channel-pumping** that overrides every warning (the historical heresy of Phocion of Himora). Ordinary socketed casting through a sound *Lapis* is the continental combat standard — dangerous when stones wear, not a death sentence by default.
 
 ### Lock and Warning Beat
-- Each fused foreign stone locks approximately **10%** of the bearer's Breath-well.
+- Each fused foreign stone locks approximately **10%** of the bearer's **channeling capacity**.
 - A strained stone *hums out of tune*. The **third discordant beat** is the formal Reflux warning: ignore it, and Harmonic Discord escalates toward Acute Backlash.
 
 ### Tier 1 — Harmonic Discord (*Discordia Concentus*)
@@ -286,9 +291,11 @@ The Gift itself is not withdrawn from people inside a Dead Zone. The Breath that
 **Breath Affinity Advantage:** A restored Dead Zone does not merely return to baseline. Land healed under Nature and Light attention carries a lasting **Breath affinity advantage** in the restored area — casters of the Gift most used in the restoration (and Aren, once he has walked the restored soil) draw more cleanly there, as if the Concentus remembers who sang it back. This makes Arcadia's rangers strategically vital and gives the Wood-Monarch quiet leverage over the war council.
 
 ### How the Fallen Sense Magic
-Casting strikes a note that the Fallen feel, because they were cast out of the Concentus and still remember the song. Each Shadow notices magic **individually**:
+Casting above Whisper tier strikes a note that the Fallen feel, because they were cast out of the Concentus and still remember the song. Each Shadow notices magic **individually**:
 
-- A small spell is a murmur. A great spell is a bell.
+- **Whispers** never count as a note. They stay below the detection threshold at any distance.
+- An **ordinary cast** is a murmur; a **great cast** (*forte* / *fortissimo*) is a bell.
+- How audible the note is depends on its strength, the **distance** to the listener, and **local blight**. Dead Zones and blighted ground amplify the note, so a cast there becomes a beacon.
 - Shadows sense the **direction and strength** of a cast — not an exact position — until they begin to actively search.
 - Walls do not stop the sense. Distance weakens it.
 - Shadows move through **literal darkness**: shadows, caves, night, shaded corners. They are at home there and are weakened in light. This is why Lux and fire-light matter against them.
@@ -316,7 +323,11 @@ Chancery of Light alchemists distill a temporary antidote from **Light-mutated f
 Acquisition requires Chancery patronage (typically through **Grannus**) or perilous forage. Effect: a **temporary purge** of active void-blight that resets Breath pathways, at the cost of **days of deep exhaustion**, fever-chill, and dulled Gift response. It does not grant immunity; a second wound can reinfect. It cannot erase the scar left by a deliberate Umbra cast. Narrative beat detail: [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).
 
 ### The Last Mercy (*Ultima Misericordia*)
-When blight has gone past what *Sanatio* can reach, the metaphysical price of Umbra remains absolute. The Chosen's later act — channeling raw Umbra once to tear a companion free of void-consumption — saves **Aiara** and exacts a permanent triple cost: a **silvered scar** along the original void-barb wound (pale metal-sheen tissue that never tans and aches near Dead Zones); **partial childhood memory loss** (fragments of Auraea's face, forge evenings, and early Cineria go soft or blank); and a **companions' trust fracture** that heals only slowly. The draught cannot undo what the Mercy costs. Full beat and companion responses: [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).
+**Amplexus** is a bargain: a mortal opens to Umbra as a surrender, and the Fallen take the full price — memories, native Gift, and lifespan (see [§22.13](../05-Religion/22-The-Heralds-and-the-Fallen.md#2213-the-embrace-amplexus-and-the-nature-of-umbra)).
+
+**The Last Mercy** is a named exception: a **single, unbargained channeling** of raw Umbra by a vessel whose Breath pathways are universally conductive. Umbra passes *through* Aren and does not take root, so only a partial price is paid. It works only because (1) an existing void-barb infection gives the Umbra a foothold, and (2) Aren's conductivity means the Umbra does not settle. He tears **Aiara** free of void-consumption and pays the permanent triple cost already recorded: a **silvered scar** along the original void-barb wound (pale metal-sheen tissue that never tans and aches near Dead Zones); **partial childhood memory loss** (fragments of Auraea's face, forge evenings, and early Cineria go soft or blank); and a **companions' trust fracture** that heals only slowly.
+
+**Limit:** a second use cannot be treated as another exception. It costs the full Amplexus price — memories, native Gift, and lifespan. The draught cannot undo what the Mercy costs. Full beat and companion responses: [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).
 
 ### Mortis — The Absolute Prohibition
 Physical resurrection or reanimation of corpses is **strictly impossible** under the Maker's divine order. The dead cannot walk. There are no zombies, skeletons, vampires, or liches anywhere in Ardovia. Departed souls return immediately to the Maker; abandoned flesh is mundane dust. Anyone claiming to practice necromancy is merely manipulating extra-dimensional void parasites (*Larvae Umbrae*). Attempts to perform necromantic rites are punishable by fire across all seven realms — Church law and Chancery inquisition alike.
@@ -348,9 +359,9 @@ Time magic has **no place** in the Concentus. There are no temporal relics, no t
 
 ## 23.12. Lapides — Stones of the Realm
 
-- Each kingdom's stone is quarried only there. **Himora's guilds** cut, tune, and certify every stone, so Himora holds leverage over every other kingdom.
+- Each kingdom's stone is quarried only there. **Himora's guilds** alone cut, tune, and certify every stone — including *Lapis Terrae* — so Himora holds leverage over every other kingdom. Tuning prepares fusion; it does not change Gift identity.
 - Stones come in three grades by capacity: **Chip, Stone, Heartstone.**
-- A fused stone locks part of the bearer's own Breath-well (approximately **10% per stone**). A new mage can bear one fused stone; the most accomplished can bear up to three.
+- A fused foreign stone locks part of the bearer's **channeling capacity** (approximately **10% per stone**). A new mage can bear one fused stone; the most accomplished can bear up to three.
 - Stones wear with use. A strained stone *hums out of tune*; the third discordant beat warns of escalating backlash (Tier 1 → Tier 2). Ignored strain under load, or Fallen Dissonance, can climb to catastrophic *Refluxus Animae Lethalis* — see §23.8.
 - An unfused stone can be carried and used as a **pure battery** for the bearer's own Gift, or to supplement a low-charge fused stone.
 

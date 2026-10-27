@@ -51,7 +51,7 @@ The Fallen's arrival (YS 0) opened a wound that does not close. A Dead Zone with
 
 Elves are roughly **sixteen percent** of the continent's twelve-to-fourteen million souls, concentrated in Arcadia and in border forest communities — on the order of **two million** elves.
 
-- **Lifespan:** Elves live about **ten times** as long as humans. Because they live so long, they study patterns across generations, including human behaviour. They think in seasons, decide slowly, treat craft as a decades-long research project, form attachments slowly, and mourn for a long time.
+- **Lifespan:** Elves live about **four times** as long as humans (roughly 300–400 years). Because they live so long, they study patterns across generations, including human behaviour. They think in seasons, decide slowly, treat craft as a decades-long research project, form attachments slowly, and mourn for a long time.
 - **Children:** Rare, born often centuries apart; child-rearing is a **multi-generational communal endeavour**. An elven childhood is a shared public trust, not a private household affair.
 - **Humans in Arcadia:** No permanent human settlement of note. Humans appear as traders and diplomats at designated transit points along the Ironwood Narrows and the river landings. Since the wood-singers sealed the borders in YS 18, even those points have grown sparse and heavily watched.
 

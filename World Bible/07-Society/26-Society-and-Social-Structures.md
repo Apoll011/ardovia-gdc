@@ -77,7 +77,7 @@ The vast majority of Ardovia's population lives outside major cities in agricult
 ## 26.10. Social Mobility
 
 - **Aptitude Meritocracy:** While noble birth guarantees wealth, extraordinary magical talent or martial valor allows commoners to ascend into the officer corps or imperial chancery academies. The Contest of Vallaris (*Amphitheatrum Barathri*) is the public ladder — three stages, *Praetor* commissions, masterwork conduits — even as Grannus and Devakles listen for something else (see [§24.12](../06-Magic/24-Magical-Institutions.md#2412-the-contest-at-vallaris)).
-- **The Glass Ceiling of Blood:** In kingdoms like Himora, hereditary lapidary bloodlines fiercely guard high-tier tuning secrets from non-clan apprentices; the 10% foreign-*Lapis* lock and guild certification keep the monopoly intact regardless of battlefield need.
+- **The Glass Ceiling of Blood:** In kingdoms like Himora, hereditary lapidary bloodlines fiercely guard high-tier tuning secrets from non-clan apprentices; the 10% foreign-*Lapis* channeling-capacity lock and guild certification keep the monopoly intact regardless of battlefield need.
 
 ---
 
@@ -101,7 +101,7 @@ The vast majority of Ardovia's population lives outside major cities in agricult
 
 ## 26.14. Social Attitudes Toward Magic
 
-- **Magic as Sacred Craft:** Magic is regarded not as whimsical sorcery, but as a disciplined physical craft and divine stewardship (*Munus Sacrum*) spoken into being by the Maker. Uncontrolled casting or hubristic attempts to violate the Home-Class Law are viewed with cultural horror. Foreign-stone work accepts the 10% mana lock and the risk of Harmonic Discord, Acute Backlash, or — if forced — catastrophic *Refluxus Animae Lethalis*. Aren's reflux-immunity remains rumor, theology, and Contested secret rather than common doctrine.
+- **Magic as Sacred Craft:** Magic is regarded not as whimsical sorcery, but as a disciplined physical craft and divine stewardship (*Munus Sacrum*) spoken into being by the Maker. Uncontrolled casting or hubristic attempts to violate the Home-Class Law are viewed with cultural horror. Foreign-stone work accepts the 10% channeling-capacity lock and the risk of Harmonic Discord, Acute Backlash, or — if forced — catastrophic *Refluxus Animae Lethalis*. Aren's reflux-immunity remains rumor, theology, and Contested secret rather than common doctrine.
 
 ---
 

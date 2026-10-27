@@ -140,9 +140,9 @@ The most insidious weapon of the Fallen is not physical force, but **The Embrace
   - **Loss of Lifespan:** The subject's vital lifespan is drastically shortened; their skin turns chalk-white, veins turn black, and eyes become hollow voids.
 
 ### Umbra as an Independent Act
-A living mage may also attempt to access Umbra outside of the full Embrace — not through the formal ritual of Amplexus, but by deliberately opening themselves to the corruption and **taking it in**. The price is the same: **years of life and memories consumed**. The corruption is visible in the body, though powerful mages can temporarily conceal it with elemental masking. Narrative beats for temporary purge (*Lumen Draught* / *Potio Luminis*) and later Last Mercy costs on the Chosen are tracked in character dossiers ([§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex)); they do not alter the metaphysical price named here.
+A living mage may also attempt to access Umbra outside of the full Embrace — not through the formal ritual of Amplexus, but by deliberately opening themselves to the corruption and **taking it in**. The price is the same: **years of life and memories consumed**. The corruption is visible in the body, though powerful mages can temporarily conceal it with elemental masking. Narrative beats for temporary purge (*Lumen Draught* / *Potio Luminis*) and the Last Mercy — a single named exception for the Chosen, not a second Amplexus bargain — are tracked in [§23.10](../06-Magic/23-The-Seven-Gifts-Magic-System.md#2310-umbra-and-forbidden-magic) and [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex). They do not rewrite the full Amplexus price named above for ordinary bargains.
 
-**The Fallen still sense it.** A mortal casting Umbra strikes a different note in the Concentus — the discordant voice of the Shadows — but the Fallen hear it exactly like any other cast. It grants no stealth from them.
+**The Fallen still sense it.** A mortal casting Umbra above Whisper tier strikes a different note in the Concentus — the discordant voice of the Shadows — but the Fallen hear it exactly like any other cast. It grants no stealth from them.
 
 ---
 
@@ -158,15 +158,16 @@ Corruption spreads through physical contact with void-residue or prolonged expos
 
 ## 22.15. The Fallen's Perception and Sensing of Magic
 
-The Fallen were cast out of the Concentus — the great song of the Seven Gifts — and they still remember it. Every spell cast in Ardovia strikes a note they can hear.
+The Fallen were cast out of the Concentus — the great song of the Seven Gifts — and they still remember it. Every cast **above Whisper tier** strikes a note they can hear.
 
 ### How the Fallen Sense Casting
 Each Shadow notices magic **individually**, sensing the Concentus as an intrusion into the silence they now inhabit:
 
-- **A small spell is a murmur. A great spell is a bell.** The Fallen perceive *direction and strength* of a cast, not an exact position — at least not until they begin to actively search.
+- **Whispers never count as a note.** They stay below the detection threshold at any distance.
+- **An ordinary cast is a murmur; a great cast is a bell.** Audibility depends on strength (*piano* to *fortissimo*), **distance** to the listener, and **local blight** — Dead Zones and blighted ground amplify the note into a beacon. The Fallen perceive *direction and strength*, not an exact position — at least not until they begin to actively search.
 - **Walls do not stop the sense.** Distance weakens it; material barriers do not.
 - **Shadows move through literal darkness:** shadows, caves, night, and shaded corners. They are at home in these places and are weakened by sustained radiance — which is why *Lux* and fire-light matter against them.
-- **Umbra casting is also sensed.** A mortal using Umbra strikes a different note in the silent room, but the Fallen still hear it.
+- **Umbra casting above Whisper tier is also sensed.** A mortal using Umbra strikes a different note in the silent room, but the Fallen still hear it.
 
 ### Their View of the Gifts
 - **"Stolen Toys":** They regard the Seven Gifts as vulgar, fragmented remnants given by the Maker to undeserving animals of clay.

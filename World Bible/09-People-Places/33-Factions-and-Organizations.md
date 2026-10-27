@@ -38,7 +38,7 @@ Power flows through ancient elemental dynasties across the realms (kingdom dossi
 
 ## 33.4. Magical Guilds
 
-- **The Lapidary Guild of Himora (*Collegium Lapidarium*) / Assembly of Guilds:** The most powerful trade monopoly on the continent under Great Mage **Devakles**'s lapidary supremacy. Possesses the exclusive treaty right to mine, cut, polish, and tune all elemental *Lapides* (foreign stones impose the **10%** mana lock), setting prices and export quotas for all seven realms. Public sponsor, with the High Monarchy, of the Contest of Vallaris as recruitment cover.
+- **The Lapidary Guild of Himora (*Collegium Lapidarium*) / Assembly of Guilds:** The most powerful trade monopoly on the continent under Great Mage **Devakles**'s lapidary supremacy. Possesses the exclusive treaty right to mine, cut, polish, and tune all elemental *Lapides* (foreign stones impose the **10%** channeling-capacity lock), setting prices and export quotas for all seven realms. Public sponsor, with the High Monarchy, of the Contest of Vallaris as recruitment cover.
 - **The Metallurgical Conclave of Adarpolis:** Master practitioners of *Fornax* who govern secret steel-folding techniques and enchanted weapon alloys under Obsidian College oversight of Great Mage **Ardavantes**.
 
 Earth Gift branches remain ***Terra / Metallum / Crystallum***, with ***Iter*** as transit technique — never a fourth branch (see [§23](../06-Magic/23-The-Seven-Gifts-Magic-System.md)). Nature branches are ***Silva / Fauna / Herba*** under *Vita*; Air branches ***Aeris / Vox / Velum*** (no *Spatium*).

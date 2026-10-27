@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "e3f5b25f75b31ba1",
+        "id": "265c2db1420bf1f9",
         "type": "tabs",
         "children": [
           {
-            "id": "d12456eca0bf9b8a",
+            "id": "258e9f146879d99c",
             "type": "leaf",
             "state": {
               "type": "split-diff-view",
               "state": {
-                "aFile": "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
-                "bFile": "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
+                "aFile": "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
+                "bFile": "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
                 "aRef": ""
               },
               "icon": "diff",
-              "title": "Diff: 14-Arcadia-Kingdom-of-Nature  (Working Tree)"
+              "title": "Diff: 01-Introduction-to-Ardovia  (Working Tree)"
             }
           }
         ]
@@ -201,18 +201,19 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "d12456eca0bf9b8a",
+  "active": "258e9f146879d99c",
   "lastOpenFiles": [
+    "World Bible/00-Project/Changelog.md",
+    "AI_WORLD_BIBLE_AUDITOR_PROMPT.md",
+    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
     "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
     "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
     "World Bible/00-Project/TODO.md",
     "configs/book-metadata.yaml~",
     "dist/Ardovia_World_Bible.pdf",
-    "World Bible/00-Project/Changelog.md",
     "World Bible/08-Nature/31-Fauna-and-Bestiary.md",
     "AI_WORLD_BIBLE_WRITER_PROMPT.md",
     "World Bible/00-Project/Open-Questions.md",
-    "AI_WORLD_BIBLE_AUDITOR_PROMPT.md",
     "scripts/audit_world_bible.py",
     "World Bible/00-Index.md",
     "Recording 20261027010121.m4a",

@@ -205,7 +205,7 @@ The doctrine of death is one of the most strictly policed theological dogmas in 
 The Church views magic not as supernatural divinity itself, but as the **natural law of the physical universe** created by the Maker:
 
 - **Sacred Science:** Studying spell syntax, stone harmonies, and mana flows is viewed as an act of pious worship, uncovering the mathematics of divine creation. Magical academies and the Contest of Vallaris sit under this doctrine as much as under war necessity (see [§23](../06-Magic/23-The-Seven-Gifts-Magic-System.md); [§24](../06-Magic/24-Magical-Institutions.md)).
-- **Humility of the Caster:** Mages are taught that mana is not their personal creation, but a borrowed gift. A mage who boasts of their own omnipotence is guilty of spiritual pride (*Superbia*). Forced foreign casting without proper *Lapis* fusion risks the tiered Mana Reflux (*Harmonic Discord → Acute Backlash → Refluxus Animae Lethalis*); each fused foreign stone locks away **10%** of the Breath-well (see [§23.8](../06-Magic/23-The-Seven-Gifts-Magic-System.md)).
+- **Humility of the Caster:** Mages are taught that mana is not their personal creation, but a borrowed gift. A mage who boasts of their own omnipotence is guilty of spiritual pride (*Superbia*). Forced foreign casting without proper *Lapis* fusion risks the tiered Mana Reflux (*Harmonic Discord → Acute Backlash → Refluxus Animae Lethalis*); each fused foreign stone locks away **10%** of channeling capacity (see [§23.8](../06-Magic/23-The-Seven-Gifts-Magic-System.md)).
 
 ---
 

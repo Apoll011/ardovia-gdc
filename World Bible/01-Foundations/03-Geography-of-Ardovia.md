@@ -89,7 +89,7 @@ Continental hydrology is dominated by two massive drainage networks originating 
 
 - **The Southern Steppe of Anemoria (*Campi Ventosi*):** A rolling ocean of feather-grass and blue-stem that stretches to the southern horizon. The land rises in gentle, stepped plateaus, broken only by ancient burial mounds (*tumuli*) and seasonal horse-rings.
 - **The Thunder Highlands of Keraunia:** High, jagged plateaus permanently shrouded beneath dark, low-hanging stratocumulus clouds.
-- **The Vale of Vallaris:** A sheltered subterranean and alpine fjord valley nestled in the southern foothills of Himora, shielded from arctic blizzards by vertical granite cliffs.
+- **The Vale of Vallaris:** A sheltered subterranean and alpine fjord valley on Himora's **northern** fjord coast, shielded from arctic blizzards by vertical granite cliffs.
 
 ---
 

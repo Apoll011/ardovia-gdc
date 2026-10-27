@@ -86,7 +86,7 @@ Continental commerce is governed by standardized imperial mercantile statutes:
 
 Magical jurisprudence is among the most rigorously enforced branches of Ardovian law:
 
-- **The Prohibition of Coercive Mental Magic:** Using *Vox* or *Veritas* spells to compel false confessions, override mortal will, or manipulate financial transactions is classified as high magical felony.
+- **The Prohibition of Coercive Mental Magic:** Using *Vox* or *Veritas* spells to compel false confessions, override mortal will, or manipulate financial transactions is classified as high magical felony. Lawful *Veritas* requires a sworn oath-ward or Chancery writ; the branch detects conscious false belief, not objective truth (see [§23.7.7](../06-Magic/23-The-Seven-Gifts-Magic-System.md#2377-light--lux-sanatio-veritas-hesperia)).
 - **Public Casting Ordinances:** Unleashing high-tier destructive spells (such as *Fornax* firestorms or *Tempestas* gales) within municipal city limits without explicit magistrate authorization carries mandatory exile and confiscation of magical foci.
 - **The Absolute Ban on Necromancy (*Proscriptio Mortis*):** Attempting to reanimate animal or mortal corpses, commune with the dead, or experiment with soul-binding magic is an absolute capital crime across all seven kingdoms. Offenders are executed without right of appeal, and their research codices burned to ash. *Mortis* reanimation is physically impossible — souls return to the Maker — yet the attempt remains treason against divine ordinance.
 - **The Chronos Purge:** Temporal magic (*Chronos*) is not merely forbidden; it is absent from Ardovian physics. No statute licenses time-craft because no Gift branch can produce it. Courts treat any claimed "time relic" as fraud, heresy, or Umbra deception.
@@ -135,6 +135,8 @@ Sentencing balances retributive justice with public safety:
 ---
 
 ## 17.14. Rights, Privileges and Legal Status
+
+**Native Gift and birthplace:** A mortal's native Gift follows the soil of first breath (birth at sea: three-league waters or ship registry; camps and enclaves: the ground they stand on; Northern Blighted Marches: the pre-Scar kingdom). See [§23.4](../06-Magic/23-The-Seven-Gifts-Magic-System.md#234-the-home-class-law) and [§6.11](../02-History/06-Peoples-and-Species.md#611-species-ancestry-and-magical-affinity).
 
 The legal hierarchy of Ardovian society recognizes three broad legal categories:
 

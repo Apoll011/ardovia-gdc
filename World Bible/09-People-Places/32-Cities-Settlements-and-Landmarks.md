@@ -68,7 +68,7 @@ Each realm possesses an ancient capital attuned to its native elemental current 
 
 ## 32.6. Thalassor — Haven of Oars
 
-- **Location:** Sheltered deep-water inlet along the western coast of the island of Thalassia (see [§11](../03-Kingdoms/11-Thalassia-Kingdom-of-Water.md)).
+- **Location:** Sheltered deep-water inlet on the largest **eastern** bay of the island of Thalassia (see [§11](../03-Kingdoms/11-Thalassia-Kingdom-of-Water.md)).
 - **Sovereign:** Seat of **Regina Electa Melissanthe** of House Kymona.
 - **Architecture:** Tiered limestone quays, water-channels, and cedar-timber maritime arsenals. Salt-rime on threshold tiles; harbour air tastes of wet rope, freezing spray, and tar.
 - **Key Sites:**
@@ -122,7 +122,7 @@ Trade across Ardovia moves primarily through key coastal hubs and mountain gates
 Himora's premier guild-city, nestled in a sheltered fjord valley where Earth Affinity Breath runs thickest in the living rock. Terraced stone docks rise from deep-water fjord anchorages; above them, workshop tiers and guild enclaves cling to granite cliffs. Every footfall raises a taste of stone dust and lamp-oil. Vallaris is the continental center for cutting, polishing, and tuning *Lapides*—and, in Year of the Scar 18, the stage of the continent's most consequential trial (see [§24.12](../06-Magic/24-Magical-Institutions.md#2412-the-contest-at-vallaris), [§29](../07-Society/29-Warfare-and-Military-Organization.md)).
 
 - **The Grand Enclave (*Magna Enclava*):** Multi-level lapidary complex built directly above the fjord bedrock. Tuning chambers occupy the deepest tiers; private archives and resonance vaults lie behind *Iter*-bored gates accessible only to the Great Mage of Earth and senior Guild-Masters. Beneath Contest authority lies the sealed **Lapidary Seal (*Sigillum Barathri*)** — working vault of an Earth shard of the Prophecy Rune (see [§21](../05-Religion/21-The-Makers-Promise.md)).
-- **The Amphitheater of the Chasm (*Amphitheatrum Barathri*):** Colossal subterranean arena carved into Himora's granite roots—venue of the **Great Tectonic Crucible of Vallaris** (*Certamen Vallarense*). Three stages: native-Gift proficiency; forced foreign-stone adaptation under the **10% Lapis** mana lock; and the Grand Chasm Melée. Acoustic Tuning Spires (*Stelae Resonantes*) flank the galleries; Acoustic Quartz Resonators (*Spirae Resonantiae*) are embedded in the arena floor. **Devakles** hosts and tectonically commands; **Grannus** monitors from a veiled *Veritas* gallery.
+- **The Amphitheater of the Chasm (*Amphitheatrum Barathri*):** Colossal subterranean arena carved into Himora's granite roots—venue of the **Great Tectonic Crucible of Vallaris** (*Certamen Vallarense*). Three stages: native-Gift proficiency; forced foreign-stone adaptation under the **10% Lapis** channeling-capacity lock; and the Grand Chasm Melée. Acoustic Tuning Spires (*Stelae Resonantes*) flank the galleries; Acoustic Quartz Resonators (*Spirae Resonantiae*) are embedded in the arena floor. **Devakles** hosts and tectonically commands; **Grannus** monitors from a veiled *Veritas* gallery.
 - **The Harbour Docks (*Portus Vallaris*):** Tiered stone docks crowded with coalition stone-transports and foreign contestant vessels. The sea lane from Portus Calda terminates here; refugee canvas presses the fjord approaches.
 - **Presiding Authority:** **Devakles, Great Mage of Earth**, hosts the Crucible. **Grannus, Great Mage of Light**, co-architects its true diagnostic purpose beyond sovereign veto (see [§33](33-Factions-and-Organizations.md)).
 

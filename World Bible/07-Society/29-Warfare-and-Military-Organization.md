@@ -73,11 +73,11 @@ Each realm maintains its native military establishment tuned to its elemental Gi
 ### The Rule of Shadow Engagement: The Fallen Sense
 Combat against the Fallen is governed by a metaphysical vulnerability rooted in the **Concentus** — the song of the Seven Gifts that the Fallen were cast out of and still remember:
 
-- **Magic as a Beacon:** Every elemental spell cast in Ardovia strikes a note that each Shadow hears individually.
-- **A small spell is a murmur. A great spell is a bell.** The Fallen perceive *direction and strength* of a cast, not an exact position — until they begin to actively search.
+- **Magic as a Beacon:** Every cast **above Whisper tier** strikes a note that each Shadow hears individually. Whispers never count as a note.
+- **An ordinary cast is a murmur; a great cast is a bell.** Audibility depends on strength, **distance**, and **local blight**. The Fallen perceive *direction and strength* of a cast, not an exact position — until they begin to actively search.
 - **Walls do not stop the sense.** Distance weakens it; material barriers do not.
-- **The Tactical Dilemma:** The more powerful an elemental salvo a coalition mage unleashes to destroy a shadow column, the more void reinforcements and rift portals are summoned directly to that location. High-tier casting must therefore be used sparingly and decisively. A *fortissimo* Lightning strike (*Fulgur*) or a sustained Fire barrage in a Dead Zone is a beacon visible to every Shadow for miles.
-- **Whispers are silent.** The lowest tier of every Gift — lighting a candle, a gust of wind, a spark — costs almost nothing from the personal Breath-well and is too quiet to register for the Fallen. Skilled Whisper use is a genuine tactical asset in shadow-adjacent operations.
+- **The Tactical Dilemma:** Every cast above Whisper tier is a note the Fallen can hear. Audibility depends on strength, distance, and **local blight** — Dead Zones amplify the note. The more powerful an elemental salvo a coalition mage unleashes to destroy a shadow column, the more void reinforcements and rift portals are summoned directly to that location. High-tier casting must therefore be used sparingly and decisively. A *fortissimo* Lightning strike (*Fulgur*) or a sustained Fire barrage in a Dead Zone is a beacon visible to every Shadow for miles.
+- **Whispers are silent.** The lowest tier of every Gift — lighting a candle, a gust of wind, a spark — costs almost nothing from the personal Breath-well and stays **below the detection threshold at any distance**. Skilled Whisper use is a genuine tactical asset in shadow-adjacent operations.
 - **No Chronos. No undead weapons.** There is no Gift of Time. Corpses stay dead; Mortis reanimation does not exist. The Fallen field void-beasts, Basilisks, rift-autonomy, and the living corruption of *Amplexus* — never skeleton hosts or clockwork temporal arms.
 
 ### Coalition vs. Fallen Doctrine (YS 18 Summary)
@@ -94,7 +94,7 @@ Combat against the Fallen is governed by a metaphysical vulnerability rooted in 
 
 ## 29.10. Weapons and Armour
 
-- **Socketed Weaponry:** Standard-issue military swords and quarterstaves engineered with recessed Himoran receiving slots to hold supplementary *Lapides* — each foreign stone paying the 10% lock.
+- **Socketed Weaponry:** Standard-issue military swords and quarterstaves engineered with recessed Himoran receiving slots to hold supplementary *Lapides* — each foreign stone paying the 10% channeling-capacity lock.
 - **Void-Resistant Treating:** Atropatian steel armor treated with sulfur and naphtha salts to slow the corrosive rotting touch of Umbra.
 - **Mirror-Shields:** Polished surfaces issued to Basilisk-facing cohorts; drill cadence: *"Do not look directly into their eyes."*
 
