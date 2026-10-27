@@ -50,7 +50,7 @@ Aren embodies the classical tragic-heroic archetype: a provincial blacksmith's s
 Aren is the sole mortal exempt from the physiological constraints of the **Concentus** — the unified song of Ardovia's Seven Gifts. The Maker's Promise grants him **universally conductive Breath pathways (*Canales Animae*)** across all Seven Gifts. He awakens and commands each Gift natively, without stone fusion once a Gift stirs, and with **congenital immunity to all three tiers of mana backlash** — Harmonic Discord, Acute Backlash, and catastrophic *Refluxus Animae Lethalis* (see §23.8).
 
 ### Working Narrative Order of Gift Awakening (OQ-07)
-> **Status:** Working narrative sequence (author-licensed; not locked absolute canon). See also §23.25 and §21.3.
+> **Status:** Working narrative sequence (author-licensed; not locked absolute canon). See also §23.16 and §21.3.
 
 1. **Fire (*Ignis*) — Domestic Whispers:** Native cantrips from early childhood (lighting the forge, warming a cup, reading iron by heat-color).
 2. **Air (*Aeris*) — Staff Conduit:** Combat wind-work via Baharam's quarterstaff and the socketed *Lapis Aeris*, active from departure / story start.

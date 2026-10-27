@@ -2,6 +2,18 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v1.6 — Loop 06: Magic Polish (Parts §23–§25)
+
+**Date:** October 2026
+**Type:** Folder polish — Part VI Magic
+
+**Summary:**
+- §23 Seven Gifts: Home-Class + 10% lock; tiered Reflux; Aren immunity; Gift Latin locks (*Vita*, *Aeris*/*Velum*, *Fulgur*, *Aestus*); no Chronos/undead; Dead Zone anchor reclaim; Lumen Draught / Last Mercy; awakening order; renumbered Chosen section **§23.16** (was §23.25).
+- §24 Institutions: Contest Crucible detail; Great Mage roster clean (Thalessa living Water); status labels stripped.
+- §25 Science/Tech/Education: aligned to Concentus vocabulary and wartime academies.
+
+---
+
 ## v1.5 — Loop 05: Religion Polish (Parts §19–§22)
 
 **Date:** October 2026
