@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "c1c3dbe14eced3e3",
+        "id": "055d7be81a95b05f",
         "type": "tabs",
         "children": [
           {
-            "id": "8639e349f513b9cd",
+            "id": "22a6b3d261a6cfec",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World Bible/00-Project/Changelog.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Changelog"
+              "title": "New tab"
             }
           }
         ]
@@ -201,9 +197,10 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "8639e349f513b9cd",
+  "active": "22a6b3d261a6cfec",
   "lastOpenFiles": [
     "dist/Ardovia_World_Bible.pdf",
+    "World Bible/00-Project/Changelog.md",
     "World Bible/08-Nature/31-Fauna-and-Bestiary.md",
     "AI_WORLD_BIBLE_WRITER_PROMPT.md",
     "World Bible/00-Project/Open-Questions.md",
@@ -214,7 +211,6 @@
     "World Bible/07-Society/26-Society-and-Social-Structures.md",
     "World Bible/07-Society/29-Warfare-and-Military-Organization.md",
     "World Bible/07-Society/28-Economy-and-Trade.md",
-    "World Bible/00-Project/Changelog.md",
     "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
     "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md",
     "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md",
