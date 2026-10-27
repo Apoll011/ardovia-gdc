@@ -127,15 +127,17 @@ Ardovian war-colleges and field manuals record a lexicon of named Harmony result
 | Fire + Air | ***Tempestas Ignea*** | Firestorm — flame driven and widened into a rolling conflagration |
 | Fire + Water | ***Vapor Fervens*** | Steam burst — scalding pressure-cloud that blinds and burns |
 | Fire + Earth | ***Magma Viva*** | Living magma — molten stone projected as siege-flow |
+| Earth + Water | ***Labina*** | Mudslide — cascading mire that buries footing and breaks formations |
 | Water + Air | ***Nebula Glacialis*** | Freezing mist — obscuring fog that bites and slows |
-| Water + Earth | ***Lutum Vivum*** | Living mire — grasping mud that traps limbs and wheels |
-| Air + Weather | ***Fulgur Ventus*** | Wind-borne lightning — ionized gale that carries the strike |
+| Air + Weather | ***Hasta Procellae*** | Gale-lance — compressed wind-spear carrying ionized strike |
 | Weather + Water | ***Imber Ferrous*** | Iron rain — hail and driven sleet as kinetic barrage |
 | Nature + Water | ***Viridis Torrens*** | Verdant torrent — flood carrying living root and vine |
 | Nature + Earth | ***Radix Ferrea*** | Ironroot — stone-hard living barriers and snares |
+| Nature + Light | ***Benedictio Viridis*** | Verdant blessing — luminous regrowth that softens blight margins and steadies Breath |
 | Light + Fire | ***Lux Ardens*** | Radiant blaze — purifying flame that scorches Umbra residue |
-| Light + Nature | ***Aurora Silvae*** | Grove-dawn — luminous regrowth that softens blight margins |
 | Earth + Weather | ***Saxum Tonans*** | Thundering stone — seismic shock paired with storm-crack |
+
+All named Harmonies still obey the **Law of the Breath**: no combination creates free energy; the result only reshapes the Breath already drawn by the feeding spells.
 
 ### Example Incantations
 - *Ignem evoca!* — Summon the flame (Fire)
@@ -146,6 +148,9 @@ Ardovian war-colleges and field manuals record a lexicon of named Harmony result
 - *Lux purget!* — Let light purify (Light)
 - *Tempestas ignea!* — Call the firestorm (Harmony: Fire + Air)
 - *Vapor fervens!* — Burst the steam (Harmony: Fire + Water)
+- *Labinam evoca!* — Call the mudslide (Harmony: Earth + Water)
+- *Hasta procellae!* — Cast the gale-lance (Harmony: Air + Weather)
+- *Benedictio viridis!* — Speak the verdant blessing (Harmony: Nature + Light)
 
 ---
 
