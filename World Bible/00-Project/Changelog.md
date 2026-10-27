@@ -2,6 +2,19 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v1.7 — Loop 07: Society Polish (Parts §26–§29)
+
+**Date:** October 2026
+**Type:** Folder polish — Part VII Society
+
+**Summary:**
+- §26–§27: YS 18 Crowns named in social/cultural texture; *Suburbium Spei*; *Dies Foederis* = 2; empty veiled vigil; Home-Class / reflux / *Amplexus* paranoia.
+- §28: Lapides monopoly vs Niketas quotas; Melissanthe escort fees; Breath/Dead Zone logistics.
+- §29: Coalition vs Fallen doctrine; Contest as recruitment cover; *Legiones Lucis* / Aegis ≠ Praetorian; no Chronos / no undead weapons.
+- Logged **OQ-31** (Atropatian High Satrap personal name) and **OQ-32** (*Imperator Belli* incumbent).
+
+---
+
 ## v1.6 — Loop 06: Magic Polish (Parts §23–§25)
 
 **Date:** October 2026
