@@ -6,7 +6,7 @@
 
 Arcadia is the **richest realm in raw Breath on the continent**: dense, living forest in which every mature tree is at once a battery of the Land and the memorial of a lineage. Its people never cut a living tree. Because the Fallen's Dead Zones wither living wood and silence ancestor-trees forever, Arcadia is the kingdom for whom the Long War is an **existential**, not merely a political, threat.
 
-**Naming Convention:** Arcadian names are **Greek tree-words with long, melodic cadences**. Palette names include *Melia*, *Daphnaea*, *Kyparis*, *Elatos*, and *Sylvandros*; core places are **Sylvara** (the capital) and **Elatheon** (the grove-city). Names in this palette are available for characters; their appearance here does not, by itself, make them historical individuals (see §14.19).
+**Naming Convention:** Arcadian names are **Greek tree-words with long, melodic cadences**. Palette names include *Melia*, *Daphnaea*, *Kyparis*, *Elatos*, and *Sylvandros*; core places are **Sylvara** (the capital) and **Elatheon** (the sacred heart-grove). The reigning Wood-Monarch is **Melanthē of House Silvanor**.
 
 ---
 
@@ -20,6 +20,7 @@ Arcadia occupies the **centre-west** of the continent. To the east the legal bou
 - **The Ironwood Narrows (*Angustiae Sideroxyli*):** The primary overland trade route through the eastern verge, linking the grain valleys of Hesperia to the desert markets of Atropatia. In peacetime it carried caravans of herbs and ironwood staves; in YS 18 it is half logistics corridor, half sealed gate.
 - **The Southern Ridge:** The frontier with Keraunia, where elves find storm-calling ecologically alarming — lightning-kindled forest fires have burned groves that took centuries to sing into shape.
 - **The Whispering Delta:** Wetland shared with Anemoria; grazing rights renegotiated every decade under Hesperian jurists.
+- **Blighted Stands Already Lost:** The **Northern Silverbark Marches** and **Vallis Umbrosa** — once living canopy, now Dead Zone silence. Their ancestor-trees are named in the Root-Song as libraries burned; rangers no longer patrol their interiors.
 - **Approaches from the Sea:** Thalassian shipping reaches Arcadia by tender from Kymassos to a **forest-coast landing** without deep harbours — a shallow western or southwestern approach rather than a true naval capital. The arterial river, not the open sea, remains Arcadia's principal waterway.
 
 **Climate:** Temperate maritime — mild, humid, and stable, with abundant rainfall and gentle seasonal transitions. The canopy buffers weather; storms rolling north from Keraunia lose force against the forest wall.
@@ -62,8 +63,8 @@ The Arcadian character, as described across the continental record, is **contemp
 
 Arcadia is a **consensus gerontocracy under a crowned sovereign**.
 
-- **The Wood-Monarch:** Bears the **Crown of Nature** (*Corona Vitae*), titled "Sylvan Archon or Wood-Monarch of Sylvara" in the Covenant. Because monarchs reign for centuries, the Wood-Monarch outlives many Basileus reigns and holds quiet influence at Concordia — a vote that arrives rarely, and weighs heavily when it does.
-- **The *Gerousia*:** The council of elders; administers the **Sylvan Ordinance** and advises the Living Throne. In practice no Wood-Monarch governs long against a united *Gerousia*.
+- **The Wood-Monarch:** Bears the **Crown of Nature** (*Corona Vitae*), titled "Sylvan Archon or Wood-Monarch of Sylvara" in the Covenant. In YS 18 the Living Throne is held by **Melanthē of House Silvanor** (*Melanthē Radicicorona*) — Elven, roughly three hundred and ten years of age, reigning since **EF 1120** (nearly a century into YS 18). Because monarchs reign for centuries, the Wood-Monarch outlives many Basileus reigns and holds quiet influence at Concordia — a vote that arrives rarely, and weighs heavily when it does. Melanthē is an **isolationist**: she sealed the canopy borders and voted for **Niketas III** only after *Pacta Ministerii* guaranteeing that no refugee camps would be raised inside living wood — sanctuaries permitted only on the cleared fringe.
+- **The *Gerousia*:** The council of elders; administers the **Sylvan Ordinance** and advises the Living Throne. In practice no Wood-Monarch governs long against a united *Gerousia*. Three working **Circles** advise the *Gerousia*: the **Root-Wardens** (defence and Breath-health of the stands), the **Canopy Speakers** (Concordia diplomacy), and the **Seed-Singers** (memory and liturgy). Grove roles remain fluid — working vocations, not rigid castes.
 - **The Grove (*Thiasos Sylvestris*):** The primary administrative unit — an **autonomous arboreal commune** guided by elder consensus and botanical living memory, led by a **Grove-Elder** (*Archidruida*), seated in an **Ancestor-Tree Vault**.
 - **Land:** Forest territory is held in **perpetual communal stewardship by the grove**; private land transfer is virtually non-existent. A deed of sale for living wood is, in Arcadian law, a contradiction in terms.
 - **The Law:** The **Sylvan Ordinance** focuses on botanical ecology, seasonal harvest bans, and strict protection of living trees. **Harming an ancestor-tree carries eternal banishment** — exile from canopy, grove, and memory alike.
@@ -72,9 +73,9 @@ Arcadia is a **consensus gerontocracy under a crowned sovereign**.
 
 ## 14.6. The Wood-Monarch and Grove-Elders
 
-The Wood-Monarch holds the **Living Throne** at Sylvara — a throne of **heartwood-petrified cedar** in the Hall of the Seven Gifts' Arcadian seat, and its living counterpart in the Grove of the High Mother. Succession within **House Silvanor** proceeds by house custom confirmed by the *Gerousia*; the precise mechanism of selection is an internal matter the elves do not advertise to human courts.
+**Melanthē Radicicorona** holds the **Living Throne** at Sylvara — a throne of **heartwood-petrified cedar** in the Hall of the Seven Gifts' Arcadian seat, and its living counterpart in the Grove of the High Mother. Wood-Monarchs of House Silvanor are crowned at **Elatheon**, the sacred heart-grove (see §14.15). Succession within **House Silvanor** proceeds by house custom confirmed by the *Gerousia*; the precise mechanism of selection is an internal matter the elves do not advertise to human courts.
 
-In YS 18 the Wood-Monarch's court has deepened into **ecological isolationism**. The throne's public face at Concordia is measured and sorrowful; its private face is the sealed border. Grove-Elders along the northern and eastern fringes report weekly to the *Gerousia* on blight advance, refugee pressure, and the Breath-health of threatened stands.
+In YS 18 Melanthē's court has deepened into **ecological isolationism**. The throne's public face at Concordia is measured and sorrowful; its private face is the sealed border. Grove-Elders along the northern and eastern fringes report weekly to the *Gerousia* — through Root-Warden and Seed-Singer channels — on blight advance, refugee pressure, and the Breath-health of threatened stands. Canopy Speakers carry her sealed-fringe doctrine to the Council of Crowns without apology.
 
 ---
 
@@ -171,16 +172,16 @@ Arcadia's economy is botanical, pharmaceutical, and deliberately light of indust
 
 ## 14.13. Military Organization and Rangers
 
-Arcadia's principal force is the **Rangers** — archers, trackers, and ambush-specialists who are formidable inside the forest and deliberately less so outside it. *Fauna* bonds to wolves, falcons, and war-beasts give them eyes beyond the canopy. Grove-hosts raised from each *thiasos* reinforce the standing ranger companies when blight or axe presses a particular verge.
+Arcadia's principal force is the **Rangers (*Custodes Silvae*)** — archers, trackers, and ambush-specialists who are formidable inside the forest and deliberately less so outside it. The standing force numbers roughly **four thousand**. Three ranks structure the corps: ***Explorator*** (scout), ***Custos Semitae*** (pathguard), and ***Dux Nemoris*** (Grove-Marshal). *Fauna* bonds to wolves, falcons, and war-beasts give them eyes beyond the canopy. Grove-hosts raised from each *thiasos* reinforce the standing ranger companies when blight or axe presses a particular verge; Root-Wardens of the *Gerousia* Circles counsel Breath-health priorities for those deployments.
 
 **Frontier Duty:**
 - **The Sylvan Rim** against Atropatian woodcutters — lethal skirmishes with longbows and *Silva* entanglement when furnace timber is cut without leave.
 - **The Southern Ridge** with Keraunia, where storm-fire is the shared enemy.
-- **The Northern Frontier** against Dead Zone blight — and, since YS 18, against human refugee columns seeking shelter under living wood.
+- **The Northern Frontier** against Dead Zone blight — and, since YS 18, against human refugee columns seeking shelter under living wood. Beyond the sealed fringe lie the already-lost **Northern Silverbark Marches** and **Vallis Umbrosa**.
 
-**Why They Fight:** The Dead Zones are an existential threat to living wood. Rangers fight for that reason before they fight for any crown's politics. The sealed borders of YS 18 are the same logic turned inward: a breached canopy, the Wood-Monarch's court argues, would destroy the continent's richest Breath-source and silence ancestor-trees that no army can restore.
+**Why They Fight:** The Dead Zones are an existential threat to living wood. Rangers fight for that reason before they fight for any crown's politics. The sealed borders of YS 18 are the same logic turned inward: a breached canopy, Melanthē's court argues, would destroy the continent's richest Breath-source and silence ancestor-trees that no army can restore.
 
-**Wood-Singers at the Borders:** In YS 18, **wood-singers** work beside the rangers to seal ancient forest borders — coaxing thorn, vine, and living palisade into walls against void beasts **and** against desperate human refugees alike. Human crowns call the sealing a betrayal of the Covenant; Arcadian envoys call it the last fidelity the Living Land still permits.
+**Wood-Singers at the Borders:** In YS 18, **wood-singers** work beside the rangers to seal ancient forest borders — coaxing thorn, vine, and living palisade into walls against void beasts **and** against desperate human refugees alike. Human crowns call the sealing a betrayal of the Covenant; Canopy Speakers answer that it is the last fidelity the Living Land still permits — and cite the *Pacta* that keep refugee sanctuaries on the cleared fringe alone.
 
 ---
 
@@ -196,9 +197,9 @@ Sylvara is **zero-hewn timber architecture**: sung into shape over centuries thr
 
 The capital and seat of the Wood-Monarch, deep in the ancestral canopy of central Arcadia. Its sacred assembly ring is **the Grove of the High Mother**, surrounded by ancestor-trees that remember Silvana Melia's first song. Home of the Botanical Lyceum and the principal Tree-Singer chapter. In wartime the Grove of the High Mother has become a listening-post as much as a sanctuary: Tree-Singers watch the rings for signs that the Chosen's journey has begun.
 
-### Elatheon — *The Grove-City*
+### Elatheon — *The Heart-Grove*
 
-The sacred grove-city of the elves — archive, pilgrimage destination, and seat of the oldest Arborist Circles outside Sylvara. Its oldest stands are among the densest Breath reservoirs in the kingdom; travellers speak of the air itself tasting green. Working tradition places a Nature-shard of the shattered Prophecy Rune in the heartwood of Sylvara's Grove; Elatheon's role in any recovery remains a sealed matter of Wood and Chancery.
+**Elatheon** is not a city. It is the sacred heart-grove of the elves — the living ***Arbor Primordialis*** where Wood-Monarchs of House Silvanor are crowned. At its rim sits the **Hall of the High Mother**, the liturgical and memorial threshold of the Primordial Tree. Pilgrims and Seed-Singers approach barefoot; no permanent settlement crowds the living wood. Its oldest stands are among the densest Breath reservoirs in the kingdom; travellers speak of the air itself tasting green. Working tradition places a Nature-shard of the shattered Prophecy Rune in the heartwood of Sylvara's Grove; Elatheon's role in any recovery remains a sealed matter of Wood and Chancery.
 
 ---
 
@@ -235,11 +236,11 @@ Practically, Arcadia has adopted a doctrine of **canopy defence first**. Rangers
 
 ## 14.19. Important Historical Figures
 
-- **Silvana Melia, the High Mother:** Sang Sylvara into being at the dawn of the *Aevum Fundationis*. A figure of near-mythological status whose historical existence is widely accepted; biographical detail beyond the founding song is theological interpolation.
+- **Silvana Melia, the High Mother:** Sang Sylvara into being at the dawn of the *Aevum Fundationis*. A figure of near-mythological status whose historical existence is widely accepted; biographical detail beyond the founding song is theological interpolation. The Hall of the High Mother at Elatheon's rim bears her name.
 - **House Silvanor:** The royal line; twice supplied the Basileus across twelve centuries of Covenant history.
-- **Sylvandros:** Great Mage of Nature (*Magnus Magus Vitae*), preserver of the Verdant Balance.
+- **Melanthē of House Silvanor (*Melanthē Radicicorona*):** Reigning Wood-Monarch since EF 1120; Elven, ~310 years of age in YS 18. Isolationist; sealed the canopy; voted for Niketas III only under *Pacta Ministerii* barring refugee camps from living wood.
+- **Sylvandros:** Great Mage of Nature (*Magnus Magus Vitae*), preserver of the Verdant Balance; senior counsel to Melanthē on canopy defence and Dead Zone restoration.
 - **Reina:** An Arcadian apprentice botanical scholar, aged sixteen in YS 18, companion to Aren; knowledgeable in plants and antitoxins. Her Lyceum tenure and ranger affiliations remain working narrative detail.
-- **The Current Wood-Monarch:** Reigns in YS 18; name and personal character reserved for later authoring. The court's public posture — ecological isolationism, sealed borders — is established fact.
 
 ---
 

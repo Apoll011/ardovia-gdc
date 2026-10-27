@@ -43,13 +43,13 @@ For twelve centuries (EF 1–1200) Hesperia hosted the golden age of the Covenan
 
 ### The Long War
 
-At YS 0 the Fallen's meteor shattered the Prophecy Rune and carved the Scar. Hesperia lost its northern provinces, held the line at Fort Caelum until YS 10, and has since absorbed the greater share of the refugee tide. The peacetime High Pilgrimage was reorganised into militarised penitential convoys. In YS 18 the Diadem is worn by **Basileus Niketas III** of Himora; Hesperia's sovereign still holds the Keeper's dignity beneath that foreign-born crown.
+At YS 0 the Fallen's meteor shattered the Prophecy Rune and carved the Scar. Hesperia lost its northern provinces, held the line at Fort Caelum until YS 10, and has since absorbed the greater share of the refugee tide. The peacetime High Pilgrimage was reorganised into militarised penitential convoys. In YS 18 the Diadem is worn by **Basileus Niketas III** of Himora; **Queen Larentia II** still holds the Keeper's dignity beneath that foreign-born crown.
 
 ---
 
 ## 15.4. Population and Demographics
 
-Hesperia is a predominantly **human** realm. Concordia, with **over 100,000** inhabitants within the plateau walls, is among the four great cities of the continent. Since the meteor, **over 400,000 civilian refugees** have moved south out of blighted northern territories. Sprawling tent-cities and temporary stone parishes crowd the ground **outside Concordia's southern walls** and press against Arcadia's northern borders — where, in YS 18, sealed wood meets the displaced.
+Hesperia is a predominantly **human** realm. Hesperia proper holds roughly **2.8 million** souls in YS 18 (down from about **3.4 million** before the Long War). Concordia, with **over 100,000** inhabitants within the plateau walls, is among the four great cities of the continent. Since the meteor, **over 400,000 civilian refugees** have moved south out of blighted northern territories. Sprawling tent-cities and temporary stone parishes crowd the ground **outside Concordia's southern walls** — notably the named quarter **Suburbium Spei** (Suburb of Hope) — and press against Arcadia's northern borders, where sealed wood meets the displaced.
 
 Male agricultural labour is depleted by conscription. Olive terraces that once employed three generations now run on women, elders, and the half-healed. Concordia itself remains a truly multicultural metropolis: Atropatian smiths, Thalassian factors, Himoran masons, and Anemorian couriers live beside Hesperian scholars and visiting Arcadian diplomats — though the diplomats grow fewer as the forest seals.
 
@@ -59,20 +59,20 @@ Male agricultural labour is depleted by conscription. Olive terraces that once e
 
 Hesperia's administrative unit is the **Prefecture** (*Praefectura*), governed by an **Imperial Magistrate or Liturgist** from a **walled market town**, with civil districts harmonised with the dioceses of the Chancery of Light. Hesperian law is the **Praetorian Jurisprudence**: highly codified Roman-style civil law, written deeds, rhetorical debate before magistrate juries. Private allodial freehold is standard; primogeniture is common among aristocratic houses.
 
-The Hesperian sovereign bears the **Crown of Light** (*Corona Lucis*), styled "Sovereign Prince or Queen of Hesperia," and permanently holds the dignity of Keeper of the Seat (see §15.6).
+The Hesperian sovereign bears the **Crown of Light** (*Corona Lucis*), styled "Sovereign Prince or Queen of Hesperia," and permanently holds the dignity of Keeper of the Seat (see §15.6). In YS 18 the Crown is worn by **Queen Larentia II** (*Larentia Lucifera*) of **House Aurelius**.
 
 ---
 
 ## 15.6. The Keeper of the Seat
 
-The reigning Sovereign of Hesperia **permanently holds** the dignity of **Keeper of the Seat** (*Custos Sedis*). The office:
+The reigning Sovereign of Hesperia **permanently holds** the dignity of **Keeper of the Seat** (*Custos Sedis*). In YS 18 that dignity belongs to **Queen Larentia II** (*Larentia Lucifera*) of House Aurelius — age **fifty-four**, a widow, a stern jurist turned war-host. She is **pro-levy** and **anti-profiteering** toward Himoran stone premiums and Thalassian escort fees; she is fiercely protective of Concordia's neutrality even as tents press its walls. The office:
 
-- **Protects the diplomatic immunity** of all foreign delegates and the absolute neutrality of Concordia as extraterritorial federal ground.
+- **Protects the diplomatic immunity** of all foreign delegates and the absolute neutrality of Concordia as extraterritorial federal ground — enforced on the ground by the **Aegis of Concordia**, the Keeper's civic and temple guard under Hesperian command (distinct from the federal Imperial Praetorian Cohort; see §15.13).
 - **Provisions the imperial palace** — grain, oil, wine, and Light for Aethelon's lamps.
 - **Serves as *Interrex*:** if a Basileus dies in office, the Keeper assumes interim administrative guardianship of Concordia for **precisely forty days**, during which the election must be convened.
 - **Hosts the Council** of the Seven Crowns and ranks second at court after the Basileus.
 
-In YS 18 the Keeper's dignity is exercised under the shadow of trench exhaustion and refugee strain. The current Sovereign's personal name and factional leanings await authoring; the office's wartime posture — demand denser levies, accuse rear realms of grain-hoarding, defend Concordia's neutrality even as tents press its walls — is established fact.
+Larentia's wartime posture is unsubtle: denser levies from every Crown, open accusation of rear-realm grain-hoarding and escort-and-stone profiteering, and an absolute refusal to let refugee pressure or Coalition convenience erode Concordia's neutrality.
 
 ---
 
@@ -164,13 +164,13 @@ Stationed in Aethelon, the Chancery administers coronation oaths, drafts treatie
 
 ## 15.13. Military Organization and Defenses
 
-- **The Imperial Praetorian Cohort** (*Cohors Praetoriana*): Concordia's impartial guard, **capped at 2,000** legionaries, under the *Praetor Imperialis*. Defends the federal district, not Hesperian prefectures.
-- **The Aegis of Concordia:** Elite palace guard of Aethelon — the innermost ring of the Praetorian charge, whether as a named company within the Cohort or as its court detachment.
+- **The Legiones Lucis:** Hesperia's national army — **three standing legions** (~**18,000**), plus Coalition levy quotas drawn from the prefectures. Distinct from federal troops; answerable to the Crown of Light and Queen Larentia's war-host.
+- **The Imperial Praetorian Cohort** (*Cohors Praetoriana*): The **federal** Basileus bodyguard, **capped at 2,000** legionaries, under the *Praetor Imperialis*. Defends the federal district and the person of the Basileus — not Hesperian prefectures, and not under Keeper command.
+- **The Aegis of Concordia:** The **Keeper's** civic and temple guard for capital neutrality — Hesperian command under Larentia II. Protects diplomatic immunity, temple precincts, and the processional calm of Concordia's public rites. **Never conflated** with the Imperial Praetorian Cohort: Praetorians serve the Basileus; the Aegis serves the Keeper's neutrality charge.
 - **The Northern Bastion Line:** The trench-line and bastions held by regiments of all Seven Kingdoms on Hesperian soil. After Fort Caelum's fall (YS 10), the Line dug in farther south: earthworks bored by Himoran *Terra*-mages, fire-support from Atropatian vanguards, weather-artillery from Keraunia, healers from the *Sanatio* Corps. Casualties mount by the thousands each month. Shadow patrols now open autonomous rifts behind the Line as well as against it.
 - **The Granite Sluices fortress** and the ruin of **Fort Caelum**.
-- **Prefecture levies:** Hesperia's national manpower feeds the Coalition quotas; the plateaus have little left for a separate field army of ambition.
 
-**Doctrine:** Eighteen years have replaced peacetime ceremonial parade with attritional defence. Containment is Chancery policy; crusade is the cry of visiting Flame-Priests. The trenches hold by desperation and rota, not by hope of breakthrough.
+**Doctrine:** Eighteen years have replaced peacetime ceremonial parade with attritional defence. Containment is Chancery policy; crusade is the cry of visiting Flame-Priests. Larentia presses levy density; the trenches hold by desperation and rota, not by hope of breakthrough.
 
 ---
 
@@ -182,17 +182,17 @@ White Hesperian limestone veined with translucent gold; colonnades, aqueducts, t
 
 ## 15.15. Concordia — Capital of the Realm
 
-Concordia ("City of Divine Harmony") sits on a **tranquil, elevated limestone plateau** in the western plains — an **extraterritorial federal territory** (*Regio Imperialis Aethelonis*) independent of Hesperian law, under the Basileus, defended by the Praetorian Cohort. It holds Aethelon, the Hall of the Seven Gifts, the resident embassies (*Legationes Septem*), the Grand Temple, the Chancery, and the Scriptorium; the Fluvium Aethelonis runs under its aqueducts. The **Cathedral of Concordia's silver bells** toll forty-nine times at the death of a Basileus.
+Concordia ("City of Divine Harmony") sits on a **tranquil, elevated limestone plateau** in the western plains — an **extraterritorial federal territory** (*Regio Imperialis Aethelonis*) independent of Hesperian law, under the Basileus, defended by the Imperial Praetorian Cohort, with capital neutrality kept by the Keeper's **Aegis of Concordia**. It holds Aethelon, the Hall of the Seven Gifts, the resident embassies (*Legationes Septem*), the Grand Temple, the Chancery, and the Scriptorium; the Fluvium Aethelonis runs under its aqueducts. The processional axis of the federal district is the **Via Septem Donorum**; the great civic plaza before Aethelon is **Platea Aethelonis**. The **Cathedral of Concordia's silver bells** toll forty-nine times at the death of a Basileus.
 
 ### Wartime Concordia
 
-In YS 18 the plateau's serenity ends at the southern walls. **Refugee tent-cities** and temporary stone parishes sprawl across the approaches: canvas lanes, mud streets, field chapels raised from requisitioned quarry blocks, legion cordons that double as soup lines. Smoke from cooking fires mixes with incense from the Temple precinct. Children born in the tents know Concordia as canvas and queue, not marble. Prefects of the surrounding Hesperian districts argue nightly with Imperial quartermasters over whose grain feeds which parish; Templars clearing the **Via Sacra** for penitential convoys must push through the same crowds that plead for space inside the cordon. Charity and security collide at every milestone.
+In YS 18 the plateau's serenity ends at the southern walls. South of those walls lies the named refugee quarter **Suburbium Spei** (Suburb of Hope) — canvas lanes, mud streets, temporary stone parishes raised from requisitioned quarry blocks, Aegis and legion cordons that double as soup lines. Smoke from cooking fires mixes with incense from the Temple precinct. Children born in the tents know Concordia as canvas and queue, not marble. Prefects of the surrounding Hesperian districts argue nightly with Imperial quartermasters over whose grain feeds which parish; Templars clearing the **Via Septem Donorum** and the older **Via Sacra** for penitential convoys must push through the same crowds that plead for space inside the cordon. Charity and security collide at every milestone.
 
 ### Pilgrimage under the Veil
 
-The peacetime High Pilgrimage (*Peregrinatio Maior*) has been reorganised into militarised **penitential convoys** (*Peregrinationes Poenitentiales*). Pilgrims travel in numbered columns under Church templars and legionary escorts during the two intercalary *Dies Foederis*; unescorted mass migration is forbidden. Those who complete the journey confront a harder trial than the road: within the Grand Temple, the **central altar is veiled**. Behind that veil — concealed from public liturgy — lies the truth that the Prophecy Rune (*Signum Prophetiae*) shattered into seven shards at the meteor's fall. Pilgrims arrive expecting the dormant monolith of the Promise; they find incense, veiled bronze, and pastoral silence. The Chancery permits prayer before the veil and forbids inquiry beyond it. Outside the escorted columns wander the *Ordo Saccorum* — sackcloth fanatics who refuse legion protection and seek martyrdom on blighted ground.
+The peacetime High Pilgrimage (*Peregrinatio Maior*) has been reorganised into militarised **penitential convoys** (*Peregrinationes Poenitentiales*). Pilgrims travel in numbered columns under Church templars and legionary escorts during the two intercalary *Dies Foederis*; unescorted mass migration is forbidden. Those who complete the journey confront a harder trial than the road: within the Grand Temple, the bronze altar keeps an **empty veiled vigil** — **no fragment of the Prophecy Rune remains upon it**. Behind that veil lies only absence: the Rune (*Signum Prophetiae*) shattered into seven shards at the meteor's fall, and Concordia's altar holds none of them. Pilgrims arrive expecting the dormant monolith of the Promise; they find incense, veiled bronze, and pastoral silence. The Chancery permits prayer before the veil and forbids inquiry beyond it. Outside the escorted columns wander the *Ordo Saccorum* — sackcloth fanatics who refuse legion protection and seek martyrdom on blighted ground.
 
-Working recovery tradition places the **Light shard** of the shattered Rune at ***Insula Sanctuarii***, the Holy Sanctuary Isle in the far northeastern sea — an extraterritorial monastic haven whose altar-groves and veiled crypts are long suspected as its resting place. The Temple's veiled altar in Concordia is the wound's liturgical face; the Isle is the shard's working geography.
+Working recovery tradition places the **Light shard** of the shattered Rune at ***Insula Sanctuarii***, the Holy Sanctuary Isle in the far northeastern sea — an extraterritorial monastic haven whose altar-groves and veiled crypts are long suspected as its resting place. The Temple's empty veiled vigil in Concordia is the wound's liturgical face; the Isle is the shard's working geography.
 
 ---
 
@@ -206,7 +206,7 @@ Imperial residence of the Basileus: classical columns, colonnaded promenades, lu
 
 The **Grand Temple of the Maker** (*Templum Maximum Auctoris*) is the spiritual heart of Ardovia: sacred scrolls, theological colleges, universal altars. The **Prophecy Rune** (*Signum Prophetiae*), a monolith of unknown light-absorbent celestial mineral, rested dark and cold on the **bronze altar** for twelve centuries and shattered into **seven shards** at the meteor's fall. Terminology: the *Promise* (*Foedus Promissum*) is the theological pledge; the *Rune* is the object.
 
-The altar remains, veiled. The Promise remains, contested between literalists and allegorists — though the shattering vindicated the literalists even as the veil conceals that vindication from common view. Pilgrim culture now orbits absence: prayer before cloth, rumour of shards, and the long road to *Insula Sanctuarii* for those few who receive Chancery leave to seek the Light fragment.
+The bronze altar remains under an **empty veiled vigil** — no shard rests upon it. The Promise remains, contested between literalists and allegorists — though the shattering vindicated the literalists even as the veil conceals absence from common view. Pilgrim culture now orbits that emptiness: prayer before cloth, rumour of shards, and the long road to *Insula Sanctuarii* for those few who receive Chancery leave to seek the Light fragment.
 
 ---
 
@@ -237,7 +237,7 @@ Fort Caelum fell in YS 10. Basilisks, Shadow soldiers, and the Abyssal Host unde
 - **Basileus Aurelius I Fundator:** First High Monarch (EF 1–38), House Aurelius; consecrated the Covenant.
 - **Grannus:** Great Mage of Light (*Magnus Magus Lucis*); scarred meteor survivor; co-architect of the Contest of Vallaris with Devakles.
 - **Basileus Niketas III:** Reigning High Monarch in YS 18; Himoran, House Lithodoulos.
-- **The Current Sovereign / Keeper of the Seat:** Holds the *Custos Sedis* dignity in YS 18; personal name reserved for later authoring.
+- **Queen Larentia II (*Larentia Lucifera*):** Reigning Sovereign of Hesperia and Keeper of the Seat (*Custos Sedis*); House Aurelius; age 54; widow. Stern jurist-turned-war-host; pro-levy, anti-profiteering toward Himoran stone and Thalassian escort premiums; fiercely protective of Concordia neutrality.
 - **The High Patriarch and the Magnus Cancellarius Lucis:** Offices of spiritual primate and Chancery head; current holders unnamed.
 
 ---
@@ -246,8 +246,8 @@ Fort Caelum fell in YS 10. Basilisks, Shadow soldiers, and the Abyssal Host unde
 
 At the opening of the story (YS 18), Hesperia is:
 
-- **Exhausted at the trenches.** Nearly two decades holding the northern Bastion Line have emptied the treasury and thinned the prefecture levies. Every Council session opens with Hesperia's demand for denser levies and ends with recrimination over empty granaries and alleged rear-realm grain-hoarding.
-- **Crowded at the walls.** Refugee tents press Concordia's southern approaches; the Via Sacra is half pilgrimage road, half displacement corridor. Arcadia's sealed borders have nowhere left for the overflow to go.
+- **Exhausted at the trenches.** Nearly two decades holding the northern Bastion Line have emptied the treasury and thinned the *Legiones Lucis* and prefecture levies. Every Council session opens with Queen Larentia's demand for denser levies and ends with recrimination over empty granaries and alleged rear-realm grain-hoarding and escort-and-stone profiteering.
+- **Crowded at the walls.** **Suburbium Spei** and lesser tent-parishes press Concordia's southern approaches; the Via Septem Donorum is half pilgrimage road, half displacement corridor. Arcadia's sealed borders have nowhere left for the overflow to go.
 - **Split between containment and crusade.** The Chancery counsels patience until the Chosen emerges; Flame-Priests and hawks demand assault. Grannus and Devakles have already circumvented that paralysis by convening the Contest of Vallaris.
 - **Veiled at the altar.** Pilgrims pray before cloth; high circles whisper of shards; the Light fragment's working resting place is *Insula Sanctuarii*. Fear of *Amplexus* and the Cult of the Dark Dawn poison hospitality even as the silver bells still mark the hours.
 

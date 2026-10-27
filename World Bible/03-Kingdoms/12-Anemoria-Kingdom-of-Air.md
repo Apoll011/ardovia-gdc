@@ -19,7 +19,7 @@ Anemoria lies in the south of the continent, bordered to the north and east by A
 - **The Southern Steppe (*Campi Ventosi*):** An undulating sea of feather-grass and blue-stem, rising in gentle stepped plateaus toward the south. The land is broken by **burial mounds** (*tumuli*; in Anemorian speech, *kurgans*) and by circular **horse-rings** — trampled seasonal pastures that return to grass within a few years of abandonment. In summer the grass smells of warm dust and crushed sage; in winter the same plains ring under ice-crusted hoof.
 - **The Wind Valley (*Vallis Ventorum*):** The recognised divide between Keraunian crag and Anemorian grass. Its funnel shape concentrates the prevailing winds; Air-casters regard its currents as the strongest and cleanest on the continent — and, since the Long War, as a disputed corridor where refugee herds and garrison remounts compete for the same scorched commons.
 - **The Southern Horn:** The southern coast of Anemoria carries barrier reefs and rocky islets used as navigation markers and gull-nesting colonies. The clans do not sail; the coast is a limit of the grass, not a road. Shadow raids have touched these shorelines in the later years of the Scar.
-- **The Whispering Delta:** A fertile wetland on the western grazing frontier, shared with Arcadia, where grazing rights are renegotiated every decade under the mediation of Hesperian jurists (see §12.16). Exact placement relative to Arcadia's forests awaits continental cartography.
+- **The Whispering Delta:** Southeast steppe wetlands where western steppe rivers slow into seasonal rings of the **Delta Grazers** — Hesperian-mediated pasture shared toward Arcadia, renegotiated every decade (see §12.16). Exact placement relative to Arcadia's forests awaits continental cartography.
 
 **Climate:** Semi-arid steppe. Summers are warm and dry; winters are **cold and biting, swept by open gale winds** that drive *Hiems* snow-squalls sideways across the plateaus. Rainfall is moderate and falls mainly in spring. There are no forests and few trees; the horizon is the dominant feature of every landscape.
 
@@ -67,12 +67,12 @@ Anemoria is a **human** realm and exhibits the **lowest population density on th
 
 ## 12.5. Clan Structure and Political Organization
 
-Anemoria is governed not as a bureaucratic state but as an alliance of mobile clans. The imperial administrative table records its primary unit as the **Steppe Banner** (*Vexillum*), led by a **Clan-Chieftain** (*Hetman*), seated at a **seasonal horse-camp**, under a **nomadic clan council organised around migration territories and pasture rights**.
+Anemoria is governed not as a bureaucratic state but as an alliance of mobile clans. The imperial administrative table records its primary unit as the **Steppe Banner** (*Vexillum*), led by a **Clan-Chieftain** (*Hetman*), seated at a **seasonal horse-camp**, under a **nomadic clan council organised around migration territories and pasture rights**. **Twelve** steppe banners ride under the Gathering.
 
 - **The Banner (*Vexillum*):** The basic political and military unit. A banner holds its own pasture rights over a migration territory and fields its own riders. Banner standards are felt and horsehair, never stone-carved seals.
 - **The Hetman:** Chieftain of a banner. Authority rests on herd-wealth, oath-reputation and, in the Anemorian tradition, on demonstrated skill in the Gift. A Hetman who cannot ride and cast is a Hetman in name only.
-- **The Gathering of Chieftains:** Anemoria interacts with foreign powers **primarily through formal treaties negotiated at the annual Gathering of Chieftains**. It meets at **Zephyra**, which is why Zephyra is "the sovereign capital" without being a permanent city of walls.
-- **The Royal House:** **House Zephyrioi** is the Anemorian royal house in the Covenant genealogy — sovereign chieftains of the plains who prioritised messenger highways, border watches, and swift mobile cavalry. From this house came **Valerius VI *Tristis***, wartime Basileus of the early Scar years.
+- **The Gathering of Chieftains:** Anemoria interacts with foreign powers **primarily through formal treaties negotiated at the annual Gathering of Chieftains**. It meets at **Zephyra**, which is why Zephyra is "the sovereign capital" without being a permanent city of walls. The Gathering's principal feast is **Dies Ventorum** (Winds' Day) — wind-pipe liturgy, banner muster, and the year's pasture reckonings.
+- **The Royal House:** **House Zephyrioi** is the Anemorian royal house in the Covenant genealogy — sovereign chieftains of the plains who prioritised messenger highways, border watches, and swift mobile cavalry. From this house came **Valerius VI *Tristis***, wartime Basileus of the early Scar years, and the reigning Sovereign **Aerion Zephyrides**.
 
 Anemoria's representative at the **Council of the Seven Crowns** is the reigning Sovereign of Zephyra (or a designated *Legatus* when the Gathering season keeps the Sovereign on the grass). That voice casts Anemoria's one vote in the unanimous *Conclave Lucis* that elects the Basileus.
 
@@ -80,27 +80,30 @@ Anemoria's representative at the **Council of the Seven Crowns** is the reigning
 
 ## 12.6. The Sovereign of Zephyra and Succession
 
-The Anemorian monarch bears the **Crown of Air (*Corona Aeris*)**. Imperial usage names the figure the **Great Khan** or **Sovereign of Zephyra** — a **permanent sovereign acclaimed for life** by the Gathering of Chieftains, distinct from Keraunia's war-by-war **War-King (*Rex Bellator*)**. Acclamation, not primogeniture, seats the Crown; House Zephyrioi has supplied many but not all of the sovereigns who have held it.
+The Anemorian monarch bears the **Crown of Air (*Corona Aeris*)**. Imperial usage names the figure the **Great Khan** or **Sovereign of Zephyra** — a **permanent sovereign acclaimed for life** by the Gathering of Chieftains, distinct from Keraunia's war-by-war **War-King (*Rex Bellator*)**. Acclamation, not primogeniture, seats the Crown; House Zephyrioi has supplied many but not all of the sovereigns who have held it. Acclamation is performed at **Zephyrion**, the sacred singing wind-spire of Zephyra (see §12.14).
+
+In YS 18 the Crown is held by **Aerion Zephyrides** of House Zephyrioi — age **forty-seven**, a laconic, courier-minded pragmatist. After Valerius VI's death the plains required a sovereign who was **not also Basileus**; Aerion was acclaimed to that seat and later voted for **Niketas III** after courier-route *Pacta Ministerii* secured the relay roads the banners live by.
 
 When an Anemorian is elected Basileus, Covenant law requires the appointment of a **Prorex** (regent) to govern the plains in their absence. The mobile nature of the realm makes this an unusual constitutional burden: the *Prorex* must ride the Gathering circuit rather than sit a palace, and pasture disputes do not wait for Concordia's calendar. Valerius VI's thirteen-year Basileate tested the arrangement to exhaustion; the clans still speak of those years as the time the grass answered to a deputy while the Diadem answered to war.
 
-The personal name and temperament of the Sovereign reigning in YS 18 remain for author definition. What the banners know is simpler: the Crown of Air still votes at Concordia, still acclaims Hetmen for the northern levy, and still mourns that one of their own died wearing the Diadem of Seven Stars.
+What the twelve banners know of Aerion is simpler still: the Crown of Air still votes at Concordia, still acclaims Hetmen for the northern levy, still mourns that one of their own died wearing the Diadem of Seven Stars — and still practices **wait-and-weigh** reception of any Chosen claim. No banner acclaims a Promised rider prematurely.
 
 ---
 
 ## 12.7. Banner Territories and Administration
 
-Anemoria does not divide into satrapies or stone provinces. Administration follows **migration territories** held by banners, renegotiated at the Gathering when drought, war-levy, or Shadow scorched-earth forces a redrawing of pasture rights:
+Anemoria does not divide into satrapies or stone provinces. Administration follows **migration territories** held by the **twelve** banners, renegotiated at the Gathering when drought, war-levy, or Shadow scorched-earth forces a redrawing of pasture rights:
 
 | Territory Character | Seasonal Seat | Economic / Military Focus |
 |---|---|---|
 | **High Plateau Banners** | Summer horse-rings on the stepped plateaus | Remount breeding, wind-archery training, high-grass foaling |
+| **Banner of the High Pass** | High-pass stone formations | Custody of *Lapis Aeris* quarries under Sovereign seal; raw stone only — cutting and tuning remain a Himoran monopoly |
 | **Red Gate Marches** | Camps facing *Vallum Rubrum* | Fire–Wind trade, steel import, Atropatian courier handover |
 | **Wind Valley Banners** | *Vallis Ventorum* corridor | Border watch toward Keraunia; contested refugee commons |
-| **Delta Grazers** | Whispering Delta seasonal rings | Wetland pasture shared under Hesperian mediation with Arcadia |
+| **Delta Grazers** | Whispering Delta seasonal rings | Wetland pasture shared under Hesperian mediation toward Arcadia |
 | **Southern Scrub Banners** | Scrubland and Southern Horn approaches | Coastal raid-watch; haunted ground of Auraea's death |
 
-Zephyra itself is not a "province capital" but the **sovereign assembly ground** — empty of banners for months at a time, thunderous with them at Gathering and autumn muster.
+Zephyra itself is not a "province capital" but the **sovereign assembly ground** — empty of banners for months at a time, thunderous with them at Gathering, **Dies Ventorum**, and autumn muster.
 
 ---
 
@@ -128,7 +131,7 @@ Social standing in Anemoria rests on **herds, oaths, riding skill and, above all
 - **Food:** Smoked horsemeat, **mare's milk curd (*kumis*)**, toasted steppe grains, and herbal steppe honey. Hospitality means a shared bowl before questions.
 - **Music and Oral Poetry:** **Bone flutes and wind-harps** are the signature instruments. The clans leave no written chronicles; memory is carried by poets and by the great acoustic **wind-pipes** of Zephyra (see §12.14).
 - **Language:** Greek with a steppe ring; *The Plains Lilt* is rapid, staccato, clipping final syllables.
-- **Calendar:** The month of ***Auraeus*** ("the High Breezes") is the season when warm winds sweep the plains and **horse-foals are branded**. The constellation of **outstretched wings** sweeps over the southern grasslands; the pale sea-green wanderer *Temperantia* is, in Anemoria and Arcadia, associated with the balance of the four winds. The two intercalary ***Dies Foederis*** close the solar year as across the continent — days of covenant renewal that, under the Long War, the banners observe with leaner feasts and longer silence for the dead.
+- **Calendar:** The month of ***Auraeus*** ("the High Breezes") is the season when warm winds sweep the plains and **horse-foals are branded**. The constellation of **outstretched wings** sweeps over the southern grasslands; the pale sea-green wanderer *Temperantia* is, in Anemoria and Arcadia, associated with the balance of the four winds. The Gathering's own feast is ***Dies Ventorum*** (Winds' Day) — wind-pipe liturgy at Zephyrion and banner muster at the High Steppe Ring. The two intercalary ***Dies Foederis*** close the solar year as across the continent — days of covenant renewal that, under the Long War, the banners observe with leaner feasts and longer silence for the dead.
 - **Falconry:** A central art, linked to the Air Gift's use of bird-guidance (see §12.11).
 
 ---
@@ -139,7 +142,7 @@ Anemoria shares the universal **Faith of the Maker**, observing the four orthodo
 
 - **Prayer Pennants and Wind-Chimes:** Characteristic Anemorian devotionals, carried on tent-poles and horse-harness, carrying prayers on the wind. A banner's approach is announced as much by the flutter of its pennants as by the dust of its herd.
 - **Burial Mounds (*Tumuli*; *Kurgan-Vento*):** The dead are buried in mounds with **their horses**, and the mounds dot the steppe as markers of lineage and territory. This is consistent with continental afterlife belief: the soul rests in the Maker's arms; the mound is a memorial to the mortal clay, not a place of communion with the dead. No undead walk the grass, and no Anemorian rite seeks to raise them.
-- **The Promise on the Plains:** The clans know the Maker's Promise. That the Chosen carries Anemorian blood through Auraea is a quiet pride among those banners that know the rumour — and a political question among those that do not yet believe it.
+- **The Promise on the Plains:** The clans know the Maker's Promise. That the Chosen carries Anemorian blood through Auraea is a quiet pride among those banners that know the rumour — and a political question among those that do not yet believe it. Banner practice under Aerion is **wait-and-weigh**: no premature acclaim of any Chosen claim until the Gathering has heard, tested, and weighed the wind.
 
 ---
 
@@ -173,7 +176,7 @@ The Anemorian imperial academy is a set of **open-air amphitheatres** where cava
 
 ### The *Lapis Aeris*
 
-The stone of Air is **quarried only in Anemoria**, in the steppe's stone formations, and is the **rarest of the kingdom stones**: the clans have no guild infrastructure, so supply is small and prices in Himoran markets are premium. Stones are cut, tuned, and certified only by Himoran guilds — but Baharam's stone came instead through personal ties to his late wife's Anemorian kin, not through guild channels. That private lineage of stone is part of why Aren's staff answers him with Lineage Resonance rather than foreign resistance alone.
+The stone of Air is **quarried only in Anemoria**, in the steppe's stone formations, and is the **rarest of the kingdom stones**: the clans have no guild infrastructure, so supply is small and prices in Himoran markets are premium. Quarry custody belongs to the **Banner of the High Pass** under **Sovereign seal**; **cutting and tuning remain a Himoran monopoly**. Baharam's stone came instead through personal ties to his late wife's Anemorian kin, not through guild channels. That private lineage of stone is part of why Aren's staff answers him with Lineage Resonance rather than foreign resistance alone.
 
 Working placement for one of the shattered Prophecy Rune shards names a **Sky-Cairn of Zephyra** among the seven recovery sites; the cairn's exact form and guardianship remain for later definition.
 
@@ -218,7 +221,7 @@ The sovereign capital, and the only named permanent site of continental fame. It
 
 ### Zephyrion
 
-A second toponym recorded in the Anemorian naming tradition. Its precise character — winter-camp, shrine-field, or Red Gate trading ring — awaits author definition; the name itself is retained as working canon.
+The sacred **singing wind-spire** of Zephyra — standing acoustic stone at the heart of the Camp of the Four Winds. Sovereigns of Zephyra are acclaimed here; wind-pipe liturgy for **Dies Ventorum** and Gathering rites sounds through its chambers. It is shrine and acoustic instrument at once, not a walled settlement.
 
 ### Seasonal Pattern
 
@@ -231,7 +234,7 @@ The steppe's four seasons (*Ver*, *Aestas*, *Autumnus*, *Hiems*) govern movement
 - **The Campi Ventosi:** The great grassland; the clans' primary range.
 - **The Wind Valley (*Vallis Ventorum*):** Frontier with Keraunia; corridor of strong winds, valued by Air-casters and contested by refugee columns.
 - **The Red Gate (*Vallum Rubrum*):** The Atropatian fortified canyon throat connecting Atropatia's interior to the southern steppe; the likely northern exit of eastern migration and the hinge of Fire–Wind trade.
-- **The Whispering Delta:** Western grazing frontier shared with Arcadia.
+- **The Whispering Delta:** Southeast steppe wetlands; Delta Grazers' seasonal rings; Hesperian-mediated pasture shared toward Arcadia.
 - **The Imperial Highways (*Viae Imperiales*):** The paved roads linking Concordia to the six outer realms; Anemorian couriers hold the relay stations.
 - **The Southern Scrublands:** Site of the raid that killed Auraea; a haunted border zone for Aren's story.
 - **The Relay-Courier System:** Elite horse-couriers on relay stations form the continent's fastest overland messaging; Concordia to Portus Calda in **ten to twelve days**, compared with **one to two months** for a baggage wagon.
@@ -269,6 +272,7 @@ Theologically, the clans frame the Fallen as a **stilling of the Maker's breath*
 - **Auraea Zephyris (AF early):** Nomadic horse-queen who founded Zephyra. Legendary; distinct from Aren's mother.
 - **Auraea (d. early YS):** Aren's mother; Anemorian; source of the *Lapis Aeris* in Baharam's staff; slain by Shadow scouts in the southern scrublands. *(For complete dossier, see [§34.4](../09-People-Places/34-Characters-and-Historical-Figures.md#344-arens-mother--the-late-anemorian-matriarch).)*
 - **Valerius VI *Tristis* (Basileus, YS 0–13):** Of **House Zephyrioi** of Anemoria. Sat the Diadem at the meteor's fall; led the emergency coalition; died of war-exhaustion. Succeeded by the unanimous election of **Niketas III**.
+- **Aerion Zephyrides:** Reigning Sovereign of Zephyra (YS 18); House Zephyrioi; age 47. Laconic courier-minded pragmatist; acclaimed after Valerius VI's death required a plains sovereign who was not also Basileus; voted Niketas after courier-route *Pacta*.
 - **Boreon:** Great Mage of Air, elder of the sky-weavers; guardian of high-pass communications and wind-current relays.
 - **The House Zephyrioi:** The royal line of the plains; supplier of sovereigns and of one wartime Basileus.
 - **Tarkhon, Aulastes, Anemodoros, Skylanthe:** Palette names available for secondary characters; no fixed biographies attached.
@@ -283,7 +287,7 @@ In Year of the Scar 18, Anemoria is:
 - **Quarrelling with Keraunia over grass and grain.** Refugee border clashes, rationing shortfalls, and closed-pass accusations are the steppe's loudest domestic politics after the war itself.
 - **Proud of a dead Basileus and wary of a living one.** Valerius VI's memory is sacred on the grass; Niketas III's Himoran pragmatism is respected without warmth.
 - **Bound still to Flame.** The Atropatian alliance holds; both kingdoms chafe at Hesperian caution and at Arcadian border-sealing.
-- **Quietly implicated in the Promise.** The son of an Anemorian mother is the Chosen. Whether the Gathering knows, believes, or would rally is a matter for the story's riding south — not yet a matter of sealed imperial record.
+- **Quietly implicated in the Promise — and deliberately unhurried.** The son of an Anemorian mother is the Chosen. The twelve banners under Aerion practice wait-and-weigh reception of any claim; **Dies Ventorum** hears rumour, not premature acclaim. Whether the Gathering will rally is a matter for the story's riding south — not yet a matter of sealed imperial record.
 
 ---
 
