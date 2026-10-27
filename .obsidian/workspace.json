@@ -90,8 +90,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -213,8 +212,12 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "ffbe667fcfabd824",
+  "active": "6ac09e1eee804017",
   "lastOpenFiles": [
+    "Ardovia_V2_0_Comparative_Review_Report.txt",
+    "lu216448z0d2d.tmp",
+    "Ardovia_V2_0_Comparative_Review_Report.odt",
+    "lu216448z0d26.tmp",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
     "World Bible/09-People-Places/33-Factions-and-Organizations.md",
     "World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md",
@@ -242,17 +245,13 @@
     "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
     "World Bible/00-Project/TODO.md",
     "configs/book-metadata.yaml~",
-    "AI_WORLD_BIBLE_WRITER_PROMPT.md",
     "scripts/audit_world_bible.py",
     "Recording 20261027010121.m4a",
     "ARD.zip",
     "World Bible/Ardovia.base",
     "World Bible.base",
-    "The_Kingdoms_of_Ardovia.pdf",
-    "dist/The_Kingdoms_of_Ardovia_Screenplay.pdf",
     "sketches/maps/mapa.jpeg",
     "Untitled.canvas",
-    "Excalidraw",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",
