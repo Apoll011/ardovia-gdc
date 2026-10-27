@@ -2,25 +2,25 @@
 
 ## 5.1. Historical Overview
 
-The historical continuum of Ardovia spans over three millennia of recorded civilizational development, progressing from prehistoric pastoral migrations and regional warfare to a magnificent continental federation, twelve centuries of imperial peace, and ultimately an existential struggle against cosmic oblivion.
+The chronicle of Ardovia runs from prehistoric migrations and regional war through federation, twelve centuries of Covenant peace, and eighteen years of existential struggle against the Fallen.
 
-Historiographically, the chronicle is framed across four primary epochs:
-1. **The Age of Primordial Dawn (*Aevum Primordiale* — AP):** Prehistoric cosmos; creation from Primordial Darkness; the casting down of the rebel Heralds.
-2. **The Age of Foundations (*Aevum Fundationis* — AF):** The bestowing of the Seven Gifts, migration of the founding peoples, rise of the first city-states, and the destructive Wars of the First Crowns (~AF 1 to AF 2150).
-3. **The Golden Age of the Covenant (*Aevum Foederis* — EF):** The formal unification of the Seven Kingdoms under the elected High Monarchy at Concordia, lasting twelve centuries (EF 1 to EF 1200).
-4. **The Long War (*Bellum Umbrarum* / Year of the Scar — YS):** The traumatic contemporary era initiated eighteen years ago by the meteor impact, ongoing to the present year (YS 18).
+Four epochs frame the record:
+1. **The Age of Primordial Dawn (*Aevum Primordiale* — AP):** Creation from Primordial Darkness; casting down of the rebel Heralds under **Phobos**.
+2. **The Age of Foundations (*Aevum Fundationis* — AF):** Bestowing of the Seven Gifts, rise of the first cities, and the Wars of the First Crowns (~AF 1 to **AF 1450**).
+3. **The Golden Age of the Covenant (*Aevum Foederis* — EF):** Unification under the elected High Monarchy at Concordia (EF 1 to EF 1200 / YS 0).
+4. **The Long War (*Bellum Umbrarum* / Year of the Scar — YS):** From the meteor impact to the present (**YS 18**).
 
-Throughout this arc, mortal destiny has been shaped by the sacred **Home-Class Law**, the stewardship of the **Seven Gifts**, and the unyielding theological promise that light cannot be permanently extinguished by shadow.
+Throughout, mortal destiny is bound by the **Home-Class Law**, stewardship of the **Seven Gifts**, and the Maker's Promise that light cannot be permanently extinguished by shadow.
 
 ---
 
 ## 5.2. Mythological and Prehistoric Periods
 
-Before the bestowing of magic, the mortal peoples—both Humans (*Homines*) and Elves (*Silvani*), wandered as fragmented, vulnerable nomadic kin-groups across an untamed, primeval continent. 
+Before the bestowing of magic, Humans (*Homines*) and Elves (*Silvani*) wandered as fragmented nomadic kin-groups across an untamed continent.
 
-- **The Era of the Great Cold (*Aetas Algida*):** Oral chants preserved in Arcadian ancestor-trees and the mountain cairns of Himora recall a harsh wilderness dominated by monstrous beasts, catastrophic landslides, and brutal winters. Mortals possessed no magical manipulation over the physical elements, surviving purely on primitive flint tools, bronze spears, and communal shelter.
-- **The Primordial Darkness:** In orthodox theological understanding, the pre-creation state was not evil, but a neutral, formless void (*Tenebrae Primordiales*). The Maker shaped the cosmos by speaking the First Word (*Verbum Primum*—*«Prima Lux»*), separating Light from Void, carving the mountains, filling the seas, and breathing life (*Halitus*) into shaped clay.
-- **The Rebellion of the Heralds:** Long before mortals walked the earth, a contingent of angelic stewards—the **Heralds** (*Angeli*)—rebelled against the Maker's divine sovereignty. Led by their prideful archon, they sought to claim dominion over creation. Cast out of the high heavens, these rebel Heralds were sealed into a dimensional abyss far beyond the mortal sphere, destined to be remembered only in solemn scriptural warnings.
+- **The Era of the Great Cold (*Aetas Algida*):** Oral chants in Arcadian ancestor-trees and Himoran cairns recall wilderness of beasts, landslides, and brutal winters. Mortals had no elemental magic — only flint, bronze, and communal shelter.
+- **The Primordial Darkness:** Orthodoxy holds the pre-creation state was not evil but a neutral, formless void (*Tenebrae Primordiales*). The Maker shaped the cosmos by speaking the First Word (*Verbum Primum* — *«Prima Lux»*), separating Light from Void, carving mountains, filling seas, and breathing life (*Halitus*) into clay.
+- **The Rebellion of the Heralds:** Long before mortals walked the earth, a faction of **Heralds** (*Angeli*) rebelled against the Maker. Led by the prideful archon **Phobos** (*Archon Tenebrarum*), they sought dominion over creation. Cast out and stripped of the Gifts, they were sealed in a dimensional abyss — remembered thereafter only in solemn scripture.
 
 ---
 
@@ -28,8 +28,8 @@ Before the bestowing of magic, the mortal peoples—both Humans (*Homines*) and 
 
 The turning point of mortal history arrived when the Maker looked with mercy upon the frailty of living kind and initiated the **Age of Creation**:
 
-- **The Divine Impartation:** Standing upon the high mountains, the Maker manifested seven cosmic currents of physical reality: Fire (*Ignis*), Earth (*Terra*), Water (*Aqua*), Air (*Aer*), Weather (*Fulgor*), Nature (*Vita*), and Light (*Lux*).
-- **The Sacred Covenant of Stewardship:** Unlike the dark arts of subjugation, these seven currents were gifted to mortals not as instruments of conquest, but as sacred stewardships (*Munera Sacra*) to cultivate the wilderness, heal disease, construct civilizations, and safeguard the created order.
+- **The Divine Impartation:** Standing upon the high mountains, the Maker manifested seven cosmic currents: Fire (*Ignis*), Earth (*Terra*), Water (*Aqua*), Air (*Aeris*), Weather (*Fulgur*), Nature (*Vita*), and Light (*Lux*).
+- **The Sacred Covenant of Stewardship:** These currents were gifted not as instruments of conquest, but as sacred stewardships (*Munera Sacra*) — to cultivate wilderness, heal disease, build civilization, and safeguard creation.
 
 ---
 
@@ -42,11 +42,11 @@ The formal bestowing of the Gifts occurred at the dawn of the *Aevum Fundationis
   - To **Atropatia**, the mastery of Fire (*Ignis*).
   - To **Himora**, the mastery of Earth (*Terra*).
   - To **Thalassia**, the mastery of Water (*Aqua*).
-  - To **Anemoria**, the mastery of Air (*Aer*).
-  - To **Keraunia**, the mastery of Weather (*Fulgor*).
+  - To **Anemoria**, the mastery of Air (*Aeris*).
+  - To **Keraunia**, the mastery of Weather (*Fulgur*).
   - To **Arcadia**, the mastery of Nature (*Vita*).
   - To **Hesperia**, the mastery of Light (*Lux*).
-- **The Warning Against Hubris:** The Maker declared that any mortal forcing a foreign Gift without a harmonic conduit would suffer escalating backlash — from Harmonic Discord through Acute channel-scorch — and, under catastrophic forced casting or shattered conduits, lethal **Mana Reflux** (*Refluxus Animae Lethalis*), wherein internal mana boils the caster's vital arteries.
+- **The Warning Against Hubris:** Any mortal forcing a foreign Gift without a harmonic conduit suffers escalating backlash — Harmonic Discord, Acute channel-scorch, and under catastrophic forced casting or shattered conduits, lethal **Mana Reflux** (*Refluxus Animae Lethalis*).
 
 ---
 
@@ -58,7 +58,7 @@ Armed with elemental gifts, the founding peoples established the ancient megalit
 2. **Himapolis (The Citadel of Bedrock):** Hewn directly into the vertical granite walls of the northern ring by **Archon Lithos** and the first stone-masons.
 3. **Thalassor (The Haven of Oars):** Established upon the sheltered limestone deep-water bays of the eastern island by **Navarch Thalassios**.
 4. **Sylvara (The Living Sanctuary):** Gently sung into physical form by the Elven High Mother **Silvana Melia**, weaving towering canopies into dwelling halls without cutting a single living branch.
-5. **Zephyra (The Camp of the Four Winds):** Formed as a permanent circular gathering hub by the nomadic horse-queen **Auraea Zephyris** across the southern plains.
+5. **Zephyra (The Camp of the Four Winds):** Formed as a permanent circular gathering hub by the nomadic horse-queen **Auraea Zephyris** across the southern plains. *(Not to be confused with Auraea of Anemoria, mother of Aren.)*
 6. **Nimbara (The Thunder Redoubt):** Fortified atop jagged crags by the martial warlord **Keraunos Brontes**, harnessing cloud lightning to defend against mountain predators.
 7. **Concordia Antiqua (The Western Sanctuary):** Built upon the tranquil western hills of Hesperia by the contemplative jurist **Irenaeus of Hesperia**, dedicated to prayer and study.
 
@@ -99,7 +99,7 @@ In AF 1450, following fifty years of bloody border stalemates, the seven soverei
 
 To host the new continental order, the monarchs selected the neutral plateau of western Hesperia to erect a permanent imperial capital: **Concordia** ("The City of Divine Harmony"):
 
-- **The Palace of Aethelon:** An architectural masterpiece blending classical columns, colonnaded promenades, and luminous marble halls, serving as the permanent seat of continental diplomacy.
+- **The Palace of Aethelon:** Classical columns, colonnaded promenades, and luminous marble halls — permanent seat of continental diplomacy and residence of the Basileus.
 - **The Hall of the Seven Gifts (*Aula Septem Munerum*):** A grand heptagonal council chamber containing seven thrones, arranged in an unbroken circle to signify absolute equality among the sovereign realms.
 - **The Grand Temple of the Maker (*Templum Maximum Auctoris*):** Erected at the spiritual heart of the city to house sacred scrolls, theological colleges, and universal altars of worship.
 
@@ -121,8 +121,8 @@ Recognizing that a council of seven equal monarchs risked diplomatic gridlock du
 
 Simultaneously with the coronation of the first High Monarch, the Maker consecrated the union through the sacred **Covenant (*Foedus*)**:
 
-- **The Maker's Promise (*Foedus Promissum*):** The Maker declared that should the ancient darkness ever break its bonds to devour the world, one child would be born beneath the unison flare of the seven stars, bearing all Seven Gifts without stones, conduits, or the torment of reflux, upholding creation's weight and fire without yielding to the void.
-- **The Prophecy Rune (*Signum Prophetiae*):** As a physical testament to this Promise, the Maker bestowed a miraculous relic: a tall, light-absorbent stele inscribed with celestial glyphs. Placed upon the central altar in the Grand Temple of Concordia, the Prophecy Rune remained completely dark and dormant for twelve hundred years—a silent, sacred guardian of mortal faith.
+- **The Maker's Promise (*Foedus Promissum*):** Should ancient darkness break its bonds to devour the world, one child would be born beneath the unison flare of the seven stars, bearing all Seven Gifts without stones, conduits, or the torment of reflux — upholding creation's weight and fire without yielding to the void.
+- **The Prophecy Rune (*Signum Prophetiae*):** As physical testament, the Maker bestowed a light-absorbent stele of celestial glyphs upon the bronze altar of the Grand Temple. It lay dormant and dark for twelve hundred years — until YS 0.
 
 ---
 
@@ -161,11 +161,11 @@ Though the twelve centuries of the Covenant are remembered as a golden age, hist
 
 ## 5.13. Political and Religious Transformations
 
-During the long peace, Ardovia's economy and culture attained supreme sophistication:
+During the long peace, economy and culture deepened:
 
-- **The Lapidary Monopoly (*Monopolium Lapidarium* — EF 450):** The Council of Crowns officially ratified the exclusive authority of Himora's Guild Enclaves to quarry, cut, facet, and tune all elemental *Lapides*. In exchange, Himora pledged fixed continental price caps and guaranteed export quotas to all six allied realms.
-- **The Rise of the Great Mages:** Seven preeminent scholarly masters—one representing each elemental discipline—were established as supreme academic counselors to the Council of Crowns, monitoring continental mana equilibrium, maintaining library archives, and training elite battle-casters.
-- **The Continental Pilgrimages:** Every three years during the *Dies Foederis*, tens of thousands of pilgrims traversed the paved imperial highways (*Viae Imperiales*) to Concordia, creating a rich cosmopolitan exchange of art, literature, and philosophy.
+- **The Lapidary Monopoly (*Monopolium Lapidarium* — EF 450):** The Council of Crowns ratified Himora's exclusive authority to cut, facet, and tune all elemental *Lapides*, against fixed price caps and guaranteed export quotas to the six allied realms.
+- **The Rise of the Great Mages:** Seven scholarly masters — one per Gift — became supreme academic counselors to the Council, monitoring mana equilibrium, archives, and elite battle-casters. In YS 18 the offices of Light and Earth are held by **Grannus** and **Devakles**.
+- **The Continental Pilgrimages:** Every three years during the two intercalary *Dies Foederis*, tens of thousands walked the *Viae Imperiales* to Concordia. In YS 18 that peace-road is remade as escorted *Peregrinationes Poenitentiales*.
 
 ---
 
@@ -185,16 +185,16 @@ Magical knowledge moved from cloistered master-apprentice traditions into formal
 Relations between humanity and the Elves of Arcadia have endured for centuries under a diplomatic doctrine known as **"The Thin Ice" (*Glacies Tenuis*)**:
 
 - **The Temporal Chasm:** With Elves living 300 to 400 years, a single Elven Wood-Monarch outlives dozens of human Basileus reigns. While human diplomats operate with urgency and shifting ambition, Elven ambassadors negotiate with glacial patience, often taking decades to ratify simple trade amendments.
-- **The Ancestor-Tree Suspicion:** Human orthodox theologians from the Grand Temple of Concordia have repeatedly expressed nervous theological anxiety regarding the Elves' sacred communion with **Ancestor-Trees** (*Arbores Maiorum*). Fearing that the singing of tree-memories skirted dangerously close to forbidden necromancy (*Mortis*), human clerics conducted numerous inquisitions, all concluding with uneasy formal compromises.
-- **Mutual Need:** Despite cultural wariness, the alliance has never fractured. Arcadian botanical medicine saves thousands of human lives annually, while human manufactured steel and trade goods supply the woodland realms.
+- **The Ancestor-Tree Suspicion:** Human orthodoxy long feared that Elven communion with **Ancestor-Trees** (*Arbores Maiorum*) skirted *Mortis*. The dispute was settled by the **Edict of Concordia (EF 620)**: the groves are botanical *Vita* sanctuaries, not necromancy — though mutual vigilance continues.
+- **Mutual Need:** Despite wariness, the alliance has never fractured. Arcadian botanical medicine saves thousands of human lives yearly; human steel and trade goods supply the woodland realms. In YS 18, Arcadian isolationism against refugees tests that need anew.
 
 ---
 
 ## 5.16. The Arrival of the Fallen
 
-Eighteen years before the present day (YS 0), the twelve centuries of peaceful federation were obliterated in a single apocalyptic night:
+Eighteen years before the present day (YS 0), twelve centuries of federation ended in a single night:
 
-- **The Celestial Breach:** A terrifying, jagged streak of violet-black fire tore across the midnight heavens above northwestern Ardovia. It was not a natural meteor, but the violent physical rupture of the ancient dimensional prison holding **The Fallen**—the primordial rebel Heralds escaping the abyss.
+- **The Celestial Breach:** A jagged streak of violet-black fire tore across the northwestern heavens. It was not a natural meteor, but the physical rupture of the dimensional prison holding **the Fallen** — rebel Heralds escaping the abyss under **Phobos**.
 - **The Impact at the Umbrath Scar:** The meteor smashed into the northwestern mountain rim of Hesperia with catastrophic kinetic and magical violence, excavating a titanic, smoking abyss that became known as the **Umbrath Scar**. The shockwave collapsed towers in Concordia a hundred leagues away and was felt as a sharp tremor in every mine in Himora and forge in Atropatia.
 - **The Fracturing of the Prophecy Rune:** At the precise second of impact, the ancient, dormant Prophecy Rune resting upon the high altar in Concordia **blazed with blinding, celestial radiance and violently shattered into seven distinct shards**. The shards scattered across the continent, vibrating with silent resonance—an unmistakable cosmic sign that the trial of the Promise had begun.
 
@@ -225,7 +225,7 @@ Eighteen years of relentless siege warfare have exhausted the material and emoti
 
 | Era / Date                 | Milestone Historical Event                                                                                                                                                                                 |
 | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Aevum Primordiale (AP)** | Creation of the cosmos from neutral Primordial Darkness. Mortals formed from Earth, Water, and Breath. Rebel Heralds cast into the dimensional abyss.                                                      |
+| **Aevum Primordiale (AP)** | Creation from neutral Primordial Darkness (*«Prima Lux»*). Mortals formed from Earth, Water, and Breath. Rebel Heralds under **Phobos** cast into the dimensional abyss.                                    |
 | **AF 1**                   | The Maker bestows the Seven Gifts upon the founding peoples. The Home-Class Law is sealed into mortal biology.                                                                                             |
 | **AF 100–1000**            | Founding of the ancient regional capitals: Adarpolis, Himapolis, Thalassor, Sylvara, Zephyra, Nimbara, and Concordia Antiqua.                                                                              |
 | **AF 1400–1450**           | The Wars of the First Crowns. Devastating elemental border conflicts prove the necessity of permanent continental federation.                                                                              |
@@ -238,4 +238,4 @@ Eighteen years of relentless siege warfare have exhausted the material and emoti
 | **YS 4**                   | The northern defense line buckles. Four-year-old Aren and Baharam relocate to Cineria; Aamir organizes emergency weapons logistics in Portus Calda.                                                        |
 | **YS 10**                  | Fall of Fort Caelum; the Fallen establish the Third Dead Zone in northwestern Hesperia.                                                                                                                    |
 | **YS 17**                  | Grannus and Devakles initiate secret plans for the Contest of Vallaris.                                                                                                                                    |
-| **YS 18 (Present Day)**    | Autonomous Shadow rift incursion near Portus Calda. Baharam presents Aren with the attuned wind-staff. Aren embarks on his journey to Vallaris.                                                            |
+| **YS 18 (Present Day)**    | **Basileus Niketas III** reigns. Autonomous Shadow rift near Portus Calda. Baharam presents Aren the wind-staff. Aren embarks for the Great Tectonic Crucible of Vallaris.                                  |

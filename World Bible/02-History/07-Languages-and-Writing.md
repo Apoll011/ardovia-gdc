@@ -2,9 +2,9 @@
 
 ## 7.1. Linguistic History of Ardovia
 
-The linguistic architecture of Ardovia is founded upon a core worldbuilding principle: **a unified classical Greek-Latin linguistic and cultural substrate**. Rather than arbitrary, disconnected fantasy jargon, all languages, personal names, civic titles, and magical incantations share coherent antique roots, giving the world a cohesive, authentic texture that feels discovered rather than invented.
+The linguistic architecture of Ardovia rests on a **unified classical Greek–Latin substrate**. Personal names, civic titles, and magical incantations share coherent antique roots — the continent feels discovered rather than patched together from disconnected jargon.
 
-In ancient times, following the giving of the Seven Gifts, regional dialects evolved from a common archaic tongue (*Prisca Lingua*). As kingdoms grew into their distinct geographic environments, each developed unique phonetic and lexical flavorings—incorporating Old Persian undertones in the desert south, Sanskrit cadences in the glaciated north, Scythian-steppe rhythms in the plains, and melodic botanical Greek in the elven forests.
+After the giving of the Seven Gifts, regional dialects evolved from a common archaic tongue (*Prisca Lingua*). Each kingdom took on distinct flavor: Old Persian undertones in Atropatia, Sanskrit cadences in Himora, Scythian-steppe rhythms in Anemoria, melodic botanical Greek in Arcadia.
 
 ---
 
@@ -20,14 +20,15 @@ To conduct diplomacy, imperial trade, and military coalition command across the 
 
 ## 7.3. Ardovian — The Language of Magic
 
-**Ardovian** (*Lingua Arcana*) is the sacred, immutable language of spellcraft. Grounded directly in classical Latin roots (codified in Magic System GDD v6.0 §4 & §13), Ardovian operates as an objective compiler grammar interfacing with the elemental fabric of reality:
+**Ardovian** (*Lingua Arcana* / *Prisca Ardoviana*) is the sacred language of spellcraft — classical Latin roots spoken as notes in the Concentus:
 
-- **Syntax & Grammar:** Spells are constructed using precise imperative verbs (**Actions**), elemental targets (**Mediums**), spatial boundaries (**Shapes**), and energetic modulations (**Modifiers**).
-- **The Latin Incantations:** Spoken spell words must adhere strictly to established branch terminology:
-  - *Redi* ("Go back" — Air / *Spatium* recall spell; replaces old script placeholder *Letilm*).
-  - *Signa locum* ("Mark the place" — Air / *Spatium* spatial anchor;).
-  - *Voces coniunge* ("Join the voices" — Air / *Vox* mental/sonic relay;).
-  - *Per saxa* ("Through the stones" — Earth / *Iter* subterranean traversal).
+- **Syntax & Grammar:** Spells use imperative voice-words (Gift branch) plus up to two modifier words shaping form, size, power, speed, or duration. Volume (*piano* to *fortissimo*) governs Breath drawn and how far Shadows hear.
+- **Example Incantations:**
+  - *Redi* — "Return" (Air / *Velum* mark-and-return).
+  - *Signa locum* — "Mark the place" (Air / *Velum* spatial anchor).
+  - *Voces coniunge* — "Join the voices" (Air / *Vox* far-speech).
+  - *Per saxa* — "Through the stones" (Earth / *Iter* subterranean traversal).
+  - *Tempestas ignea* — "Call the firestorm" (Harmony: Fire + Air).
 
 ---
 
@@ -151,12 +152,7 @@ Naming conventions reflect regional social structures:
 - **Atropatia:** Personal name followed by patronymic or forge-affiliation (*Mithradas filius Baharam*, or *Mithradas de Cineria*).
 - **Thalassia:** Personal name paired with the name of one's flagship or home cove (*Kymon ex Argo*).
 - **Hesperia:** Classical tria nomina for noble patricians (*Titus Manilius Vesper*).
-- **Placeholder Replacement Queue [OQ-03]:** Screenplay draft names currently scheduled for formal re-anchoring into kingdom palettes:
-  - *Aren* (Atropatian youth).
-  - *Baharam* (Atropatian veteran smith → candidate: Ardaspes / Vardanes / Baharam approved).
-  - *Håkon* (Thalassian sea captain → candidate: Nereus / Pelagios / Hako-).
-  - *Reina* (Arcadian companion → candidate: Melia / Daphnaea).
-  - *Aiara* (Keraunian / Himoran recruit → candidate: Asteria / Sunetra).
+- **Working Name Palette (pending author re-anchoring):** Secondary names still under linguistic review — *Baharam* (approved working form; formal candidates *Ardaspes* / *Vardanes*), *Håkon* (*Nereus* / *Pelagios* / *Hako-*), *Reina* (*Melia* / *Daphnaea*). *Aren* is locked Atropatian canon. *Aiara* is the working Himoran Free Company name.
 
 ---
 
@@ -183,15 +179,16 @@ Twelve centuries of continental trade have fostered rich loanword exchanges:
 | Term                    | Language / Origin | Meaning & Context                                                                             |
 | ----------------------- | ----------------- | --------------------------------------------------------------------------------------------- |
 | **Auctor**              | Classical Latin   | The Maker; supreme creator deity of Ardovia.                                                  |
-| **Foedus**              | Classical Latin   | The Covenant; both the political treaty of the Seven Crowns and the theological Promise.      |
-| **Signum Prophetiae**   | Classical Latin   | The Prophecy Rune; the holy stone in Concordia shattered into seven shards.                   |
-| **Basileus**            | Classical Greek   | The High Monarch elected for life by the Seven Crowns.                                        |
-| **Vindex**              | Classical Latin   | The Champion / Avenger; working liturgical title for the prophesied Chosen.                   |
-| **Lapis (pl. Lapides)** | Classical Latin   | Elemental conduit stones mined, cut, and tuned exclusively by Himora.                         |
-| **Amplexus**            | Classical Latin   | "The Embrace"; the act of surrendering one's soul to Umbra.                                   |
-| **Umbra**               | Classical Latin   | The light-consuming, corrupting darkness of the Fallen.                                       |
-| **Sanatio**             | Classical Latin   | Light magic branch; purification of curses and Dead Zone blight.                              |
-| **Veritas**             | Classical Latin   | Light magic branch; absolute truth, oaths, and vision through deception.                      |
-| **Iter**                | Classical Latin   | Earth magic branch; subterranean travel along geological fault lines.                         |
-| **Spatium**             | Classical Latin   | Air magic branch; spatial repositioning and mark-and-return.                                  |
-| **Refluxus Animae**      | Classical Latin   | Mana backlash continuum: Tier 1 *Discordia Concentus*, Tier 2 *Violatio Canalium*, Tier 3 lethal *Refluxus Animae Lethalis*. |
+| **Foedus** / **Foedus Promissum** | Classical Latin | The Covenant treaty; the Promise is the theological pledge of the Chosen. Distinguish carefully from the physical Prophecy Rune. |
+| **Signum Prophetiae**   | Classical Latin   | The Prophecy Rune; the Concordia stele shattered into seven shards.                       |
+| **Basileus**            | Classical Greek   | High Monarch elected for life by **unanimous** vote of the Seven Crowns (*Conclave Lucis*). |
+| **Vindex**              | Classical Latin   | Champion / Avenger; liturgical title for the prophesied Chosen.                           |
+| **Lapis (pl. Lapides)** | Classical Latin   | Elemental conduit stones cut and tuned exclusively by Himora (~10% mana lock each).       |
+| **Amplexus**            | Classical Latin   | "The Embrace"; surrender of soul, memory, and Gift to Umbra.                              |
+| **Umbra**               | Classical Latin   | Light-consuming darkness of the Fallen — distinct from Primordial Dark and natural shadow. |
+| **Sanatio**             | Classical Latin   | Light branch; purification, healing, Dead Zone blight-cleaning.                           |
+| **Veritas**             | Classical Latin   | Light branch; truth, oaths, sight through deception.                                      |
+| **Iter**                | Classical Latin   | Earth / *Crystallum* technique; subterranean stone-road travel.                           |
+| **Velum**               | Classical Latin   | Air branch; veil, camouflage, mark-and-return (*Signa locum* / *Redi*).                   |
+| **Vita**                | Classical Latin   | Nature Gift (Arcadia); branches *Silva*, *Fauna*, *Herba*.                                |
+| **Refluxus Animae**     | Classical Latin   | Mana backlash continuum: Tier 1 *Discordia Concentus*, Tier 2 *Violatio Canalium*, Tier 3 *Refluxus Animae Lethalis*. |

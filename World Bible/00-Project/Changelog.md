@@ -2,6 +2,19 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v1.2 — Loop 02: History Polish (Parts §05–§07)
+
+**Date:** October 2026
+**Type:** Folder polish — Part II History
+
+**Summary:**
+- Corrected AF era end (**AF 1450**), Gift Latin (*Aeris* / *Fulgur*), named **Phobos** in prehistoric rebellion, Edict of Concordia (EF 620) in Elven relations, wartime pilgrimage/Contest/Niketas anchors.
+- Peoples: fixed broken Ancestor-Tree markup; YS 18 political/heresy cross-links.
+- Languages: stripped GDD meta; *Velum* (not *Spatium*); glossary updated for unanimous Basileus, *Vita*, tiered Reflux, Promise/Rune distinction; OQ-03 name queue de-cluttered.
+- Author Loop 01 decisions locked: **RQ-32** (*Dies Foederis* = 2 days), **RQ-33** (Nature Gift = *Vita*).
+
+---
+
 ## v1.1 — Loop 01: Foundations Polish (Parts §01–§04)
 
 **Date:** October 2026

@@ -23,7 +23,7 @@ Humans constitute the vast majority of the continental population, inhabiting si
 
 The Elves are the sole non-human intelligent species of Ardovia, native to the ancient, primordial forest realm of **Arcadia**.
 
-- **Classical Aesthetic:** Inspired by a synthesis of classical Greek nymphs (*Hamadryades*, *Meliae*, *Daphnaiai*) and noble high-fantasy archetypes, Arcadian Elves are tall, graceful, physically resilient, and profoundly attuned to biological ecosystems.
+- **Classical Aesthetic:** Arcadian Elves evoke classical Greek nymphs (*Hamadryades*, *Meliae*, *Daphnaiai*) — tall, graceful, physically resilient, and profoundly attuned to living ecosystems.
 - **Longevity and Temporality:** An Elf's lifespan is approximately **four times that of a human** (averaging 300 to 400 years). They do not suffer mortal frailty or rapid senescence; rather, their aging manifests as a gradual, quiet crystallization of wisdom, physical refinement, and deepening spiritual stillness.
 - **Psychology of the Seasons:** Because they perceive time across centuries, Elves think in seasonal and generational arcs. They make decisions through prolonged council deliberations, treat artisan crafts (such as living-wood singing or botanical metallurgy) as multi-decade research projects, form personal bonds slowly, and mourn the loss of loved ones for generations. Children are exceptionally rare, celebrated as sacred gifts across an entire grove.
 
@@ -117,6 +117,6 @@ The relationship between biology, birthplace, and magical affinity is governed b
 
 While all civilized peoples worship the Maker and honor the Covenant, theological and cultural tensions periodically flare:
 
-1. **The Ancestor-Tree Accord: The Maker's faith strictly condemns necromancy and consulting the dead. Elves revere and commune with their ancestors at sacred living **Ancestor-Trees** (*Arbores Maiorum*). While zealous human orthodox theologians historically raised accusations of borderline necromantic heresy, the issue was formally settled by the **Edict of Concordia (EF 620)**: the High Monarchy and Chancery of Light officially recognized the trees as botanical sanctuaries (*Sanctuaria Vitalia*) functioning under natural *Vita* and *Silva* memory, completely separate from forbidden *Mortis* reanimation.
-2. **The Economic Chokepoint:** Non-Himoran kingdoms frequently harbor deep resentment toward Himora's absolute monopoly over stone-tuning. In wartime, Himoran lapidary guilds hold the power to dictate the magical combat readiness of every coalition army.
-3. **The Scourge of Amplexus:** The desperate temptation among war-ravaged populations to embrace the forbidden void of **Umbra** creates profound suspicion. Any individual displaying pale skin, dark veins, or memory loss is viewed with immediate horror, risking localized witch-hunts and severe religious purges.
+1. **The Ancestor-Tree Accord:** The Maker's faith condemns necromancy and consulting the dead. Elves commune with ancestors at sacred living **Ancestor-Trees** (*Arbores Maiorum*). Human orthodoxy once accused this of bordering *Mortis*; the **Edict of Concordia (EF 620)** recognized the groves as botanical sanctuaries (*Sanctuaria Vitalia*) of natural *Vita* / *Silva* memory — not reanimation.
+2. **The Economic Chokepoint:** Non-Himoran kingdoms resent Himora's monopoly on stone-tuning. In wartime, Himoran export quotas and war-premiums dictate the magical readiness of every coalition army — a chief fracture of YS 18.
+3. **The Scourge of Amplexus:** Temptation to embrace **Umbra** breeds salon paranoia and frontier witch-hunts. Pale skin, dark veins, or sudden memory loss draw immediate suspicion; despair heresies (*Auctor Absconditus*, *Cultus Secundae Auroris*) feed the same fear.
