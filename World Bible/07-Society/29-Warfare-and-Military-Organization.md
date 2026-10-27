@@ -3,7 +3,7 @@
 ## 29.1. History of Warfare in Ardovia
 
 Warfare in Ardovia evolved across three major epochs:
-1. **The Wars of the First Crowns (AF 1400–1450):** Chaotic, destructive border conflicts between elemental city-states. Elemental forces clashed directly—fire scorched valleys, storm-callers collapsed crags—proving that uncoordinated magic caused mutual ruin without decisive victory.
+1. **The Wars of the First Crowns (*Bella Primarum Coronarum*, AF 1400–1450):** Fifty years of elemental border war across the Mineral Ridge Front (Atropatian fire against Himoran earthworks and Keraunian storm), the western estuaries (Thalassian blockades), and Arcadian root-defended marches. Uncoordinated Gift warfare produced catastrophe without conquest, forcing the Edict of Perpetual Sovereignty and the Covenant of Concordia. Full chronicle: [§5.12](../02-History/05-History-of-Ardovia.md#512-major-wars-and-conflicts).
 2. **The Era of the Concordat (EF 1–1200):** Twelve centuries of regulated imperial peace under the High Monarchy. Border skirmishes were resolved through diplomacy, judicial duels, or arbitration by the Chancery of Light.
 3. **The Long War (*Bellum Umbrarum*, YS 0–Present):** An existential, total war against the Fallen spanning the last eighteen years, forcing all seven kingdoms into an unbroken military alliance.
 

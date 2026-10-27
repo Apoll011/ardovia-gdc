@@ -46,7 +46,7 @@ The formal bestowing of the Gifts occurred at the dawn of the *Aevum Fundationis
   - To **Keraunia**, the mastery of Weather (*Fulgor*).
   - To **Arcadia**, the mastery of Nature (*Vita*).
   - To **Hesperia**, the mastery of Light (*Lux*).
-- **The Warning Against Hubris:** The Maker declared that any mortal attempting to cast a foreign Gift without a harmonic conduit would suffer **Mana Reflux** (*Refluxus Animae*), a catastrophic backlash wherein internal mana burns out the caster's vital arteries.
+- **The Warning Against Hubris:** The Maker declared that any mortal forcing a foreign Gift without a harmonic conduit would suffer escalating backlash — from Harmonic Discord through Acute channel-scorch — and, under catastrophic forced casting or shattered conduits, lethal **Mana Reflux** (*Refluxus Animae Lethalis*), wherein internal mana boils the caster's vital arteries.
 
 ---
 
@@ -77,11 +77,11 @@ Between AF 200 and AF 1200, regional settlements evolved into complex, autonomou
 
 ## 5.7. The Formation of the Seven Kingdoms
 
-As populations swelled and mining expeditions pushed deeper into disputed wilderness, territorial frictions escalated into the **Wars of the First Crowns (*Bella Primarum Coronarum*)**:
+As populations swelled and mining expeditions pushed deeper into disputed wilderness, the seven nascent realms hardened into crowned polities whose frontiers could no longer be left to custom and chance.
 
-- **The Furnace and the Crag:** Bitter border clashes erupted along the mineral-rich ridges dividing Atropatia, Himora, and Keraunia. Fire-casters scorched valleys while storm-callers collapsed mountain passes with thunderstrikes.
-- **The Cost of Elemental War:** The battles demonstrated the catastrophic lethality of uncoordinated elemental warfare. Entire forests were reduced to charcoal, fertile floodplains were salted, and thousands of mortal lives were extinguished.
-- **The Great Realization:** The regional sovereigns recognized an undeniable strategic truth: no single kingdom possessed the power to subjugate the other six. Total victory was impossible; mutual destruction was guaranteed.
+- **Border Friction:** Contested mineral ridges, estuary tolls, and sylvan timber-marches drew neighbouring crowns into escalating claims of dominion. Each realm's Gift made its soil uniquely productive—and uniquely worth seizing.
+- **The Precipitation of War:** What began as raids and retaliatory embargos became, by AF 1400, open continental conflict: the **Wars of the First Crowns (*Bella Primarum Coronarum*, AF 1400–1450)**. No crown could safely ignore a neighbour's advance without inviting encirclement.
+- **Political Consequence:** Fifty years of stalemate proved that elemental hegemony was a mirage; the sovereigns were driven toward federation rather than conquest. The full military chronicle of the wars—their theatres, stalemate, and legacy—is set down in [§5.12](#512-major-wars-and-conflicts).
 
 ---
 
@@ -110,9 +110,10 @@ To host the new continental order, the monarchs selected the neutral plateau of 
 Recognizing that a council of seven equal monarchs risked diplomatic gridlock during emergencies, the founders instituted the office of the **High Monarchy**:
 
 - **The Imperial Title:** The High Monarch (classical title: **Basileus Megas** / **Imperator Foederatus**).
-- **The Constitutional Election Rule:** The Basileus is **elected for life by the seven monarchs from any of the seven royal houses**. To prevent sectional tyranny, an election requires a unanimous vote, with the vote being repeated until unanimity is achieved.
+- **The Constitutional Election Rule:** The Basileus is **elected for life by the seven monarchs from any of the seven royal houses**. To prevent sectional tyranny, election requires a **strictly unanimous** vote in the *Conclave Lucis*, repeated until every crown consents (see [Chapter 16.4](../04-Government/16-The-High-Monarchy.md#164-election-of-the-basileus)).
 - **The Keeper of the Seat:** The sovereign of Hesperia serves as the permanent host, supreme judicial arbiter, and Chancellor of the Election (*Custos Sedis*).
 - **The Oath of Light:** Coronations are consecrated by the **Chancery of Light (*Cancellaria Lucis*)**, whose high liturgists administer binding oaths using the *Veritas* branch of Light magic, ensuring that the chosen Basileus acts with complete impartiality for the common welfare of Ardovia.
+- **Landmark Reigns:** From *Basileus Aurelius I Fundator* (EF 1–38), who consecrated the Covenant, through peacemakers such as *Gregorius Conciliator* and the wartime sorrow of *Valerius VI Tristis*, the diadem has passed by unanimous election alone. In YS 18 the throne is held by **Basileus Niketas III** of House Lithodoulos (see [Chapter 16.3](../04-Government/16-The-High-Monarchy.md#163-the-basileus--high-monarch)).
 
 ---
 
@@ -120,17 +121,37 @@ Recognizing that a council of seven equal monarchs risked diplomatic gridlock du
 
 Simultaneously with the coronation of the first High Monarch, the Maker consecrated the union through the sacred **Covenant (*Foedus*)**:
 
-- **The Maker's Promise (*Foedus Promissum*):** The Maker declared that should the ancient darkness ever break its bonds to devour the world, one child would be born under the stars possessing sovereign command over all Seven Gifts without stones, conduits, or fatal reflux, destined to shatter the void.
+- **The Maker's Promise (*Foedus Promissum*):** The Maker declared that should the ancient darkness ever break its bonds to devour the world, one child would be born beneath the unison flare of the seven stars, bearing all Seven Gifts without stones, conduits, or the torment of reflux, upholding creation's weight and fire without yielding to the void.
 - **The Prophecy Rune (*Signum Prophetiae*):** As a physical testament to this Promise, the Maker bestowed a miraculous relic: a tall, light-absorbent stele inscribed with celestial glyphs. Placed upon the central altar in the Grand Temple of Concordia, the Prophecy Rune remained completely dark and dormant for twelve hundred years—a silent, sacred guardian of mortal faith.
 
 ---
 
 ## 5.12. Major Wars and Conflicts
 
-Though the twelve centuries of the Covenant (*Aevum Foederis*) are remembered as a golden age, historical archives record intermittent regional crises resolved by imperial diplomacy and martial balance:
+### The Wars of the First Crowns (*Bella Primarum Coronarum*, AF 1400–1450)
+
+The formative catastrophe of mortal Ardovia was not a single battle but half a century of elemental border war. What §5.7 records as geopolitical inevitability is here chronicled in its theatres and strategic end.
+
+#### The Mineral Ridge Front
+
+Along the mineral-rich crags dividing **Atropatia**, **Himora**, and **Keraunia**, fire, stone, and storm contested the same ridges. Atropatian fire-casters scoured valleys and forge-camps; Himoran earthworks raised ramparts and sealed passes; Keraunian storm-callers collapsed approaches with thunderstrikes. Neither flame nor granite nor lightning could break the triangle: every advance invited a second Gift's counterstroke, and the ridges changed hands without ever yielding lasting dominion.
+
+#### The Western Estuaries and Sylvan Borders
+
+West and south, war took a different shape. **Thalassia** leveraged the sea—blockading mouths of rivers, denying transport to landward armies, and extracting tolls of grain and timber from crowns that could not sail without her leave. Along the **Arcadian** marches, root-defenses and living barriers turned timber-raids into costly sieges of the forest itself; early human expeditions learned that Nature, once roused, did not yield ground as stone does. Anemorian and Hesperian borders saw raids and reprisals, yet nowhere did a single crown convert local advantage into continental victory.
+
+#### The Strategic Stalemate
+
+By AF 1450 the ledger of war was unmistakable: forests reduced to charcoal, floodplains salted, highland clans thinned to extinction, and trade routes so broken that famine stalked even the victors of a season. No kingdom possessed the strength to subjugate the other six; mutual ruin was the only certain harvest of continued campaigning. Exhaustion—not idealism—drove the seven sovereigns to a neutral sacred valley in western Hesperia, where they ratified the **Edict of Perpetual Sovereignty (*Edictum Septem Coronarum*)** (AF 1450) and laid the ground for the later **Covenant of Concordia (*Foedus Concordiae*)** and the High Monarchy (see [§5.8](#58-the-establishment-of-the-seven-crowns)–[§5.10](#510-the-establishment-of-the-high-monarchy)).
+
+---
+
+### Conflicts of the Covenant Age (*Aevum Foederis*)
+
+Though the twelve centuries of the Covenant are remembered as a golden age, historical archives record intermittent regional crises resolved by imperial diplomacy and martial balance:
 
 1. **The Salt Passage War (*Bellum Meatus Salini* — EF 312):**
-   - A sharp naval dispute between Thalassian merchant fleets and Keraunian coastal fortresses over toll-free straits. Resolved after a three-month siege when the third Basileus, *Basileus Aurelius II*, established the Imperial Admiralty Board, guaranteeing free transit for civilian grain vessels.
+   - A sharp naval dispute between Thalassian merchant fleets and Keraunian coastal fortresses over toll-free straits. Resolved after a three-month siege when imperial arbitration under the High Monarchy established the Imperial Admiralty Board, guaranteeing free transit for civilian grain vessels.
 2. **The War of the Cleft Stone (*Bellum Saxi Scissi* — EF 640):**
    - An armed mountain standoff between the Himoran Stone Guilds and Keraunian highland barons over rich cinnabar and lapidary deposits in the Cragline border. Arbitrated by the Chancery of Light, leading to the creation of the **Demilitarized Lapidary Marches** and joint commercial royalties.
 3. **The Schism of the Ascetics (*Seditio Ascetica* — EF 895):**
@@ -195,8 +216,8 @@ Eighteen years of relentless siege warfare have exhausted the material and emoti
 
 - **The Weary War Economy:** Every mine in Himora operates under double shifts; Atropatian foundries forge weapons day and night; Thalassian fleets run desperate blockades to deliver provisions. In the remote southern village of Cineria, the veteran fire-smith **Baharam** works endlessly fulfilling spearhead contracts for the northern front.
 - **Deep Penetration Raids:** The Fallen no longer battle merely along the northern front lines. Autonomous Shadow rifts manifest thousands of leagues behind the lines—such as the recent rift incursion near **Portus Calda** along the Atropatian coast.
-- **The Secret Concordat at Vallaris:** Convalescing from his ancient wounds, Grannus deciphered esoteric astrological texts indicating that the prophesied Chosen was coming of age. Working in total secrecy with **Devakles, Great Mage of Earth**, they organized the prestigious **Contest of Vallaris** in Himora. Publicly announced as a tournament to recruit elite coalition war-mages, the contest was covertly engineered as a diagnostic sieve to detect the mortal who can wield multiple Gifts without reflux.
-- **The Awakening Journey:** Having reached eighteen years of age, and armed with a custom wind-staff bestowed by Baharam, young **Aren** sets sail from Portus Calda toward Himora to compete in Vallaris, unaware that the eyes of prophecy are fixed upon his path.
+- **The Secret Concordat at Vallaris:** Convalescing from his ancient wounds, **Grannus, Great Mage of Light**, deciphered esoteric astrological texts indicating that the prophesied Chosen was coming of age. Working in total secrecy with **Devakles, Great Mage of Earth**, they forged a private concordat outside the Council of Crowns: to host the **Great Tectonic Crucible of Vallaris** (*Certamen Vallarense*) in the Amphitheater of the Chasm. Publicly announced by the Assembly of Guilds and the High Monarchy as an urgent coalition trial awarding *Praetor* commissions to elite frontline war-casters, the Contest was covertly engineered as a diagnostic sieve—its Acoustic Quartz Resonators tuned to detect the mortal who can wield multiple Gifts without Harmonic Discord, Backlash, or any trace of reflux agony.
+- **The Awakening Journey:** Having reached eighteen years of age, and armed with a custom wind-staff bestowed by Baharam, young **Aren** sets sail from Portus Calda toward Himora to compete in Vallaris, unaware that the mountain itself was built to listen for him.
 
 ---
 

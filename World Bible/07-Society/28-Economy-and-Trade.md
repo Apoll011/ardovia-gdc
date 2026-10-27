@@ -40,8 +40,15 @@ Eighteen years of war against the Fallen have converted the peacetime merchant e
 ### The Himoran Lapidary Monopoly
 By ancient decree ratified at Concordia (EF 450), **the Kingdom of Himora holds an absolute continental monopoly** over the quarrying, faceting, and harmonic tuning of all *Lapides*:
 - Rough stones discovered in other realms must be exported to Himoran guild enclaves in Vallaris for tuning before they are safe to use.
-- Attempting to channel foreign magic through raw, untuned stones causes violent crystal fracture and fatal Mana Reflux.
-- In exchange, Himora agrees to fixed treaty export quotas to the other six kingdoms. During the Long War, this monopoly grants Himora immense diplomatic leverage.
+- Attempting to channel foreign magic through raw, untuned stones risks violent crystal fracture, Harmonic Discord, and — if the caster forces the channel through a failing conduit — Acute Backlash or catastrophic *Refluxus Animae Lethalis*.
+- In exchange, Himora agrees to fixed treaty export quotas to the other six kingdoms. During the Long War, this monopoly grants Himora immense diplomatic leverage—and fuels accusations of war profiteering when wartime quotas tighten further against frontline demand.
+
+### Pilgrimage and Sacred-Road Economy (YS 18)
+The Long War has remade the economics of devotion:
+- **Penitential Convoys:** The reorganized *Peregrinationes Poenitentiales* generate escort contracts, waystation provisioning, and tithe-collections along the *Viae Imperiales*, even as overall pilgrim numbers fall beneath peacetime tides.
+- **Via Sacra Strain:** Refugee camps along western Hesperia's sacred approach divert grain and charity from temple stores to emergency relief, while legion cordons levy transit fees that merchants and pilgrims alike resent.
+- **Militarized Iter Lapideum:** Holy caves once open to ascetic traffic now warehouse tuned combat *Lapides* and coalition grain. Storage rents enrich guild and crown alike; ascetics complain that commerce has displaced contemplation.
+- **Black-Market Relics:** Unescorted *Ordo Saccorum* bands and desperate refugees feed a grey market in veil-cloth fragments, false shard-claims, and forged pilgrimage seals—an economy of consolation that the Chancery of Light continually suppresses.
 
 ---
 
@@ -110,7 +117,7 @@ Ardovia operates on a standardized tripartite coinage minted under imperial auth
 
 ## 28.15. Smuggling and Black Markets
 
-- **The "Uncut Stone" Black Market:** Clandestine networks operating along the Portus Calda docks that trade rough, uninspected stones, risking horrific Mana Reflux among desperate amateur casters.
+- **The "Uncut Stone" Black Market:** Clandestine networks operating along the Portus Calda docks that trade rough, uninspected stones, risking conduit strain, Harmonic Discord, and — among those who force high-tier casts through failing crystal — Acute Backlash or worse among desperate amateur casters.
 
 ---
 
@@ -126,6 +133,7 @@ Eighteen years of relentless siege against the Fallen have produced profound str
 - Dwindling labor pools due to front-line casualties.
 - Depleted high-grade lapidary veins in Himora.
 - Inflation on everyday foodstuffs and clothing.
+- Disrupted pilgrimage revenues: peacetime *Peregrinatio Maior* commerce replaced by costlier, smaller penitential convoys and militarized sacred-road logistics.
 - Total dependency upon coalition victory to avoid continental bankruptcy.
 
 ---

@@ -32,16 +32,46 @@ The supreme elected sovereign of the united realm bears the ancient classical ti
 - **The Imperial Regalia:** Upon election, the sovereign is invested with the **Diadem of the Seven Stars (*Diadema Septemstellarum*)**—a circlet forged from seven interlocking metals, each alloyed with minerals from a different realm—and the **Scepter of Concordia (*Sceptrum Foederis*)**.
 - **The Dual Identity:** A monarch elected to the High Monarchy retains their native crown, but must appoint a Viceroy or Regent (*Prorex*) to govern their home kingdom during their imperial tenure, ensuring that their focus remains continental rather than regional.
 
+### Reigning Basileus — Niketas III (YS 18)
+
+In the eighteenth year of the Scar the Diadem is worn by **Basileus Niketas III** of **House Lithodoulos of Himora**, elected circa **YS 13** upon the death of *Valerius VI Tristis*:
+
+- **Person:** A stone-stubborn pragmatist in his late fifties; grey of hair, sparing of ceremony, accustomed to weigh strategy as a mining engineer weighs load-bearing stone. He wears the Diadem over practical tectonic-weave robes rather than courtly splendour.
+- **War Dilemma:** He balances the hunger of the northern trenches against the resistance of Himoran stone cartels, who fight discounted war quotas on combat *Lapides*. Atropatian marshals accuse him of excessive caution; Arcadian envoys of ecological neglect.
+- **Prophecy and Secrecy:** Skeptical of mystical panaceas and inclined to treat the shattered Prophecy Rune as ecclesiastical distraction, he nevertheless tolerates the covert work of **Grannus** and **Devakles**, knowing conventional armies cannot endure another half-decade of attrition.
+- **Election:** His crown was secured only after arduous *Pacta Ministerii* concessions to **Thalassian** maritime interests—an illustration of the unanimous *Conclave Lucis* (see [§16.4](#164-election-of-the-basileus)).
+
 ---
 
 ## 16.4. Election of the Basileus
 
-The succession of the High Monarchy is strictly **elective**, preventing dynastic consolidation and hereditary tyranny:
+The succession of the High Monarchy is strictly **elective**, preventing dynastic consolidation and hereditary tyranny. Confirmation requires the **strictly unanimous** consent of all seven reigning crowns—never a partial majority.
 
 - **The Electorate:** Only the reigning sovereigns of the **Seven Crowns** possess voting franchise. Neither noble houses, great guilds, nor academic colleges cast ballots.
 - **The Eligibility:** Any reigning sovereign of the Seven Crowns is eligible for nomination. Commoners, non-royal aristocrats, and foreign potentates are constitutionally excluded.
-- **The Super-Majority Rule:** To be confirmed, a candidate must secure **unanimous** vote in the sovereign conclave.
-- **The Conclave of Light (*Conclave Lucis*):** Elections occur behind closed doors within the Hall of the Seven Gifts. Voting is presided over by the Great Mage of Light and the Chancellor of the Light Chancery. To prevent deceit, all electors place their hands upon the *Mensa Veritatis* (Table of Truth), where minor Light incantations expose coercion or counterfeit pledges.
+- **The Unanimity Rule:** A candidate is confirmed only when **all seven** electors consent. Ballots are repeated until unanimity is achieved; no four-of-seven, five-of-seven, or other fractional threshold can seat the Diadem.
+
+### Protocol of the Conclave of Light (*Conclave Lucis*)
+
+- **Assembly:** The electors gather in the **Hall of the Seven Gifts (*Aula Septem Munerum*)**. Bronze doors are sealed for the duration; retinues, armed guards, and foreign envoys remain without.
+- **Presidency:** The *Conclave Lucis* is jointly presided over by the **Keeper of the Seat (*Custos Sedis*)**—the Sovereign of Hesperia—and the **Chancellor of Light (*Magnus Cancellarius Lucis*)**.
+- **Ritual Oath upon the *Mensa Veritatis*:** Before each formal ballot, every elector lays hands upon the Table of Truth. Light-incantations of the *Veritas* branch expose coercion, foreign bribes, and counterfeit pledges; a tainted hand may not cast until the corruption is purged or the elector withdraws.
+- **Voting Rhythm:** One formal vote is taken per **solar day**. Between ballots the sovereigns deliberate in sequestration, without retinues or private messengers, so that persuasion may not become a market of favour.
+- **Deadlock and Impasse:** When successive ballots yield only veto and stalemate, the **High Patriarch** may be summoned to mediate. Resolution proceeds through reciprocal concessions and **ministerial pacts (*Pacta Ministerii*)**—binding grants of federal secretariat oversight to dissenting crowns (as when naval-trade stewardship is pledged to Thalassia, or lapidary-standards oversight to Himora)—until a candidate earns every voice. The definitive historical case is the **Standoff of the Three Conclaves** (EF 410; see [§16.15](#1615-historical-political-crises)).
+
+### The Interregnum Council (*Curia Interregni*)
+
+While the imperial throne stands vacant after the Keeper's forty-day guardianship—or for so long as the Conclave remains unresolved—caretaker authority rests with the **Interregnum Council (*Curia Interregni*)**:
+
+| Office | Role in Interregnum |
+| --- | --- |
+| **Chancellor of Light** | Custodian of oaths, treaty archives, and judicial continuity |
+| **Grand Commander of the Coalition Legions** | Maintenance of existing troop dispositions and supply |
+| **Chief Navarch of the Waystones** | Continuity of *Iter* transit and imperial road security |
+| **High Patriarch** | Spiritual mediation and guardianship of Concordia's holy neutrality |
+
+- **Empowered to:** Maintain imperial road defence, preserve existing supply lines to coalition forces, and administer the day-to-day machinery of Concordia.
+- **Forbidden to:** Levy new imperial taxes, alter kingdom borders, or modify federal treaties. Such acts await a seated Basileus and the consent of the Crowns.
 
 ---
 
@@ -103,9 +133,10 @@ A unique constitutional office embedded in the Covenant is the **Keeper of the S
 When a Basileus dies or suffers total incapacitation, the succession procedure follows ancient statutory protocols:
 
 1. **The Toll of the Seven Bells:** The great silver bells of the Cathedral of Concordia toll forty-nine times (seven tolls for each crown).
-2. **The Forty-Day Truce (*Indutiae Conclavis*):** All military actions, domestic lawsuits between kingdoms, and political expulsions are frozen continental-wide.
-3. **The Conclave Convocation:** Sovereigns or their official heirs-apparent travel to Concordia under Praetorian safe-conduct.
-4. **Resolution of Deadlocks:** If three consecutive ballots result in a 3-3-1 tie, the Great Mages are summoned to recite the *Oratio Concordiae*. If deadlock persists past seven days, the candidate with the fewest votes is eliminated until a 4-vote majority emerges.
+2. **The Forty-Day Truce (*Indutiae Conclavis*):** All military actions, domestic lawsuits between kingdoms, and political expulsions are frozen continental-wide. The **Keeper of the Seat** assumes interim guardianship of Concordia for those forty days (see [§16.9](#169-the-keeper-of-the-seat)).
+3. **The Conclave Convocation:** Sovereigns or their official heirs-apparent travel to Concordia under Praetorian safe-conduct to open the *Conclave Lucis*.
+4. **Interregnum Continuity:** Should the Conclave outlast the forty days, executive caretaker powers pass to the **Curia Interregni** under the limits set in [§16.4](#164-election-of-the-basileus).
+5. **Resolution of Deadlocks:** Persistent veto is broken not by majority arithmetic but by High Patriarch mediation, reciprocal concessions, and *Pacta Ministerii*, until **unanimous** consent seats the Diadem. No candidate may be confirmed by fewer than seven voices.
 
 ---
 
@@ -115,11 +146,23 @@ Throughout twelve centuries of Covenant rule, high monarchs have been elected fr
 
 - **House Aurelius (Hesperia):** Renowned for producing classical jurists, diplomats, and foundational scholars; historically supplied five high monarchs, including *Basileus Aurelius I*, the first High Monarch.
 - **House Adar-Rostam (Atropatia):** A fierce, chivalric lineage of flame-satraps; produced high monarchs famed for martial decisiveness and monumental civic works.
-- **House Lithodoulos (Himora):** Pragmatic, long-lived kings renowned for fiscal discipline, defensive engineering, and codifying lapidary economics.
+- **House Lithodoulos (Himora):** Pragmatic, long-lived kings renowned for fiscal discipline, defensive engineering, and codifying lapidary economics; house of *Gregorius Conciliator* and the reigning **Niketas III**.
 - **House Thalassidai (Thalassia):** Maritime rulers who expanded continental trade routes, reformed naval admiralty law, and constructed deep-water breakwaters.
-- **House Zephyrioi (Anemoria):** Sovereign chieftains of the plains who prioritized messenger highways, border fortifications, and swift mobile cavalry.
+- **House Zephyrioi (Anemoria):** Sovereign chieftains of the plains who prioritized messenger highways, border fortifications, and swift mobile cavalry; house of *Valerius VI Tristis*.
 - **House Keraunides (Keraunia):** Stern, tactical hill-kings whose reigns were marked by formidable martial preparedness and vigilance.
-- **House Silvanor (Arcadia):** The ancient Elven dynasty. Only twice in twelve centuries has an Elven Archon been elected Basileus, presiding over eras of profound ecological restoration and scholarly flourishing.
+- **House Silvanor (Arcadia):** The ancient Elven dynasty. Only twice in twelve centuries has an Elven Archon been elected Basileus, presiding over eras of profound ecological restoration and scholarly flourishing; first among them *Basilissa Morwenna Silvestris*.
+
+### Landmark High Monarchs
+
+| Sovereign | Epithet | Reign | House / Realm | Legacy |
+| --- | --- | --- | --- | --- |
+| **Aurelius I** | *Fundator* | EF 1–38 | Aurelius / Hesperia | Mediated the path from Edict to Covenant; consecrated Concordia; established the *Codex Foederatus*. |
+| **Aurelius II** | *Iuridicus* | EF 142–180 | Aurelius / Hesperia | Classical jurist; codified the *Viae Imperiales* and standardized continental weights and measures. |
+| **Morwenna Silvestris** | *Basilissa* | EF 310–385 | Silvanor / Arcadia | First of two Elven high sovereigns; the "Seventy Years of Growth"—continental reforestation and botanical memory accords. |
+| **Gregorius** | *Conciliator* | EF 410–445 | Lithodoulos / Himora | Compromise candidate ending the Standoff of the Three Conclaves; brokered the Lapidary Quota Compact. |
+| **Ardavantes II** | *Ferreus* | EF 890–932 | Adar-Rostam / Atropatia | Military reformer; fortified the southern scrublands; fixed the Imperial Praetorian Cohort at its 2,000-blade limit. |
+| **Valerius VI** | *Tristis* | EF 1185–YS 13 | Zephyrioi / Anemoria | Sat the throne when the meteor struck (YS 0); led the first coalition response; died of war-exhaustion after thirteen years of the Long War. |
+| **Niketas III** | — | YS 13–present | Lithodoulos / Himora | Reigning Basileus of YS 18; see [§16.3](#163-the-basileus--high-monarch). |
 
 ---
 
@@ -161,15 +204,43 @@ The grand federation survives through a delicate balance of regional interdepend
 
 ## 16.15. Historical Political Crises
 
-- **The Standoff of the Three Conclaves (EF 410):** A protracted nine-month succession crisis wherein no candidate could secure unanimity. Resolved when the candidates from Atropatia and Thalassia stepped aside to elect the compromise candidate, *Basileus Gregorius of Himora*.
+### The Standoff of the Three Conclaves (EF 410)
+
+The definitive case study of unanimous-election deadlock. Upon the death of the reigning Basileus, three factions hardened in the Hall of the Seven Gifts:
+
+1. **The Flame Bloc** backed an Atropatian satrap, promising martial vigour and foundry quotas.
+2. **The Tide Bloc** backed a Thalassian navarch, promising naval supremacy and preferential grain carriage.
+3. **The Stone Bloc** held for a Himoran archon, promising fiscal discipline and lapidary certainty.
+
+Nine months and three successive conclave sessions yielded only veto. Retinues camped beyond the sealed bronze doors; trade panicked; border garrisons edged toward freelancing. The **High Patriarch** entered mediation and forced reciprocal concessions: Atropatia and Thalassia received *Pacta Ministerii* over specified federal secretariats, while both crown candidates formally withdrew. The Conclave then elected unanimously **Basileus Gregorius of House Lithodoulos**—thereafter styled ***Gregorius Conciliator***—whose reign (EF 410–445) sealed the Lapidary Quota Compact and restored continental confidence that unanimity, however costly, remained preferable to majoritarian tyranny.
+
+### Other Crises
+
 - **The Lapidary Embargo Crisis (EF 785):** A tense diplomatic dispute wherein Himoran mining guilds threatened to withhold stone shipments over proposed maritime tariffs, defused when the Basileus established the *Pax Metallurgica* guaranteeing free passage for mineral barges.
 
 ---
 
 ## 16.16. Current Political Tensions (The Eighteenth Year of the Scar)
 
-Under the crushing weight of the 18-year Long War, the High Monarchy faces unprecedented strain:
+Under the crushing weight of the eighteen-year Long War, **Basileus Niketas III** and the High Monarchy face unprecedented strain. The Council of Crowns still convenes beneath the equal circle of thrones, yet the federation that once enforced perpetual sovereignty now frays under conscription quotas, grain disputes, stone embargoes, and the terror of autonomous Shadow rifts striking deep behind the Northern Bastion Line. Niketas's Himoran origin sharpens every accusation that stone-cartel interests colour imperial lapidary policy—even as he presses the Guilds for frontline quotas.
 
-- **The Strain of Conscription:** Peripheral kingdoms—especially Atropatia and Anemoria—complain that their youth and wealth are being continuously bled dry to defend the northern trenches of Hesperia, while direct Shadow attacks now strike their southern coastlines (such as the recent incursion at Portus Calda).
-- **The Fragile Council:** The present Council of Crowns is fractured between hawks demanding total continental mobilization and regionalists seeking to fortify their own borders against autonomous rifts.
-- **Whispers of Prophecy:** Rumors that the ancient Prophecy Rune shattered into seven shards have leaked into high aristocratic circles, breeding intense paranoia among imperial ministers who fear that the arrival of a multi-affinity Chosen will upend the constitutional balance of the Seven Crowns forever.
+### Kingdom Postures in Year of the Scar 18
+
+- **Atropatia:** Provincial satraps denounce continuous conscription quotas that bleed fire-casters and forge-youth northward into Hesperia's trenches while southern coasts—Portus Calda foremost among them—suffer Shadow raids and void-rift breaches. Satrapic assemblies openly call for a defensive withdrawal behind the Red Wall (*Vallum Rubrum*), arguing that Atropatia's steel and naphtha should first secure its own canyons and harbours before another levy marches for Concordia's war banners.
+- **Hesperia:** After nearly two decades holding the northern trenches, the sacred plateaus are exhausted in treasury and manpower. Hesperian ministers accuse southern and western crowns of hoarding grain stores, inflating war-contract prices, and treating the Long War as a distant ledger entry rather than a shared extinction. Every Council session opens with Hesperia's demand for denser levies and ends with recrimination over empty granaries.
+- **Himora:** The Stone Guilds have enacted stringent wartime export quotas on tuned combat *Lapides*, citing depleted high-grade veins and the need to reserve crystals for Himoran fortresses. Coalition marshals on the Northern Bastion Line accuse the guilds of war profiteering; Himoran envoys answer that unfettered export would shatter the lapidary monopoly and leave the mountain realm defenceless when the next rift opens in the fjords.
+- **Thalassia:** Heavy naval losses along coastal trade lanes—compounded by umbral weather that blinds charts and fouls sail—have crippled the island's capacity to move grain and steel. Disputes over transport fees and the cost of armed naval escorts poison every maritime treaty; mainland crowns demand subsidized freight while navarch houses insist that hulls and crews are themselves a war contribution already paid in blood.
+- **Keraunia and Anemoria:** Mountain and steppe borders clash over refugee columns driven south by Dead Zone expansion. Rationing disputes escalate into armed skirmishes where scorched pastoral lands can no longer feed both displaced herds and garrison herds. Each crown blames the other for closing passes too late—or too soon.
+- **Arcadia:** The Wood-Monarch's court has deepened into ecological isolationism. Wood-singers seal ancient forest borders against void beasts and against desperate human refugees alike, arguing that a breached canopy would destroy the continent's richest Breath-source. Human crowns call the sealing a betrayal of the Covenant; Arcadian envoys call it the last fidelity the Living Land still permits.
+
+### The Fragile Council
+
+The present Council of Crowns is fractured between hawks demanding total continental mobilization and regionalists seeking to fortify their own borders against autonomous rifts. Unanimity—the constitutional keystone of inter-kingdom war decrees—has become nearly unreachable. Emergency levies pass only after exhausting compromise; strategic withdrawals are debated until the ground itself is lost.
+
+### Amplexus Paranoia, Espionage, and the Shattered Rune
+
+Aristocratic salons from Adarpolis to Concordia live under a quieter siege. The dread of *Amplexus*—that a neighbour, spouse, or chamberlain might already have opened the heart to Umbra—poisons hospitality and patronage alike. Mutual espionage thrives: Speculatores Imperiales screen Council retinues; satrapic spies watch Himoran stone caravans; Sylvan Listeners report whispered defections in border courts. Into this climate of suspicion have leaked high-circle rumors that the ancient Prophecy Rune (*Signum Prophetiae*) shattered into seven shards at the meteor's fall. Ministers who once treated the Promise as comforting liturgy now fear that a multi-affinity Chosen—if found—will upend the constitutional balance of the Seven Crowns forever. Whether the shards' resting places are known remains a sealed matter of Church and Crown; the rumor alone is enough to fray trust.
+
+### The Vallaris Impasse
+
+Diplomatic paralysis reached its crisis when successive Council sessions failed to authorize either a decisive northern offensive or a coherent rear-line defence. Sensing that conventional armies could not endure another five years of attritional slaughter, Great Mage **Grannus** of Light (Hesperia) and Great Mage **Devakles** of Earth (Himora) circumvented the Council of Crowns. Leveraging academic and martial prestige rather than sovereign votes, they orchestrated the **Contest of Vallaris** under the public cover of an elite military trial—a diagnostic sieve disguised as tournament glory, convened to identify the true Chosen before the federation collapses under its own recriminations.

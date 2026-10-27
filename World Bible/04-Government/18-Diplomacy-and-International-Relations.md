@@ -125,8 +125,25 @@ The ancient theological doctrine of the **Maker's Promise (*Foedus Promissum*)**
 
 ## 18.12. The Seven Crowns During the Shadow Crisis (YS 18)
 
-After eighteen exhausting years of total war, continental diplomacy is in a state of fragile, high-stakes suspension:
+After eighteen exhausting years of total war, continental diplomacy hangs in fragile, high-stakes suspension. Treaties still bind the Seven Crowns in parchment; practice binds them in grievance.
 
-- **The Strain on Solidarity:** Frontline realms like Hesperia argue that they are bearing the brunt of the physical devastation, while distant realms like Atropatia and Thalassia have historically remained insulated from the worst horrors.
-- **The Reality of Rear-Line Incursions:** The recent manifestation of autonomous Shadow portal rifts thousands of leagues behind the front lines—most notably near the Atropatian port of **Portus Calda**—has violently shattered the illusion of southern safety. Every kingdom now realizes that nowhere on Ardovia is secure.
-- **The Secret Diplomatic Gambit:** Sensing the imminent breaking point of the northern defense lines, Great Mage Grannus and Great Mage Devakles bypass traditional bureaucratic diplomatic channels, leveraging their academic authority to convene the **Contest of Vallaris**—a desperate, covert gambit to identify the true Chosen before the Seven Kingdoms fall.
+### Diplomatic Fractures by Realm
+
+- **Hesperia vs. the Rear Realms:** Hesperian ambassadors argue that the sacred plateaus alone have absorbed nearly two decades of trench warfare, treasury collapse, and Dead Zone creep, while southern and western crowns hoard grain and inflate war contracts. Every grain-tithe negotiation becomes a morality play; every delayed levy is read as betrayal.
+- **Atropatia's Satrapic Revolt in Council:** Atropatian envoys, pressed by furious provincial satraps, demand recognition that southern coastlines now burn as fiercely as northern trenches. They press for sanctioned withdrawal behind *Vallum Rubrum* and for conscription quotas redirected to coastal defence—proposals Hesperia brands as desertion dressed in strategy.
+- **Himora and the Stone Quotas:** Diplomatic fury surrounds Himora's stringent wartime export limits on tuned combat *Lapides*. Coalition marshals accuse the Stone Guilds of war profiteering; Himoran plenipotentiaries cite depleted veins, treaty monopoly rights, and the necessity of mountain fortresses. No mediation formula has yet restored pre-war stone flows.
+- **Thalassia's Naval Ledger:** Thalassian navarchs present casualty lists of hulls lost to umbral weather and Shadow-haunted sea lanes, then invoice mainland crowns for grain transport fees and armed escort costs. Mainland ministers answer that freight is a Covenant duty, not a marketplace; the dispute stalls food convoys for weeks at a time.
+- **Keraunia–Anemoria Border Diplomacy:** Mountain and steppe envoys trade accusations over closed passes, refugee columns, rationing shortfalls, and scorched pastoral commons. Bilateral truces are signed and broken within a season; imperial mediation yields temporary corridors that neither people trust.
+- **Arcadia's Sealed Borders:** Arcadian diplomacy has withdrawn into ecological isolationism. Wood-singers seal forest marches against void beasts and human refugees alike. Human crowns petition Concordia to compel reopening; Arcadia answers that a breached canopy would gift the Fallen the continent's deepest Breath-well—and that no treaty can survive a dead forest.
+
+### Rear-Line Incursions and the End of Southern Safety
+
+The recent manifestation of autonomous Shadow portal rifts thousands of leagues behind the front lines—most notably near the Atropatian port of **Portus Calda**—has shattered the illusion that distance from the Umbrath Scar equals security. Every kingdom now understands that nowhere on Ardovia is secure. The psychological effect on diplomacy is corrosive: rear realms can no longer be shamed into northern sacrifice by claims of privilege, yet they still refuse to empty their last granaries for Hesperia's trenches.
+
+### Espionage Climate and Prophecy Panic
+
+Beneath ambassadorial courtesy, mutual espionage intensifies. Courts fear *Amplexus* converts among clerks and retainers; Speculatores Imperiales and kingdom spy-services duplicate one another's surveillance. Aristocratic salons trade, in lowered voices, the destabilizing rumor that the Prophecy Rune shattered into seven shards at YS 0. Public doctrine still speaks of the Promise; private fear asks what a Chosen who reunites those shards would do to the equal thrones.
+
+### The Vallaris Impasse
+
+Council paralysis—neither a decisive northern offensive nor a coherent rear defence able to command unanimous assent—drove Great Mage **Grannus** of Light and Great Mage **Devakles** of Earth to circumvent traditional diplomatic channels. Leveraging academic authority and martial prestige rather than sovereign votes, they convened the **Contest of Vallaris** under the cover of an elite military trial: a covert diagnostic gambit to identify the true Chosen before coalition armies break and the Seven Crowns fracture into seven dying fortresses.

@@ -83,7 +83,7 @@ The traditional pharmacopeia of Ardovia relies heavily on indigenous herbs, care
 | Scientific Name | Common Name | Native Realm | Preparation & Application | Primary Therapeutic Effect |
 | :--- | :--- | :--- | :--- | :--- |
 | *Laurus Aurea* | **Sun-Laurel** | Hesperia | Steeped leaf tea, essential tincture | Accelerates cellular knitting (*Sanatio* catalyst); cures battle exhaustion |
-| *Mentha Argentea* | **Silver-Mint** | Himora | Crushed leaf inhalation, cold syrup | Mitigates mild Mana Reflux tremors; cools burned internal mana-veins |
+| *Mentha Argentea* | **Silver-Mint** | Himora | Crushed leaf inhalation, cold syrup | Primary field remedy for **Tier 1 Harmonic Discord** (*Discordia Concentus*): calms casting-arm tremors and cools peripheral mana-vein heat; useless against Tier 3 *Refluxus Animae Lethalis* |
 | *Symphytum Regium* | **Bone-Knit** | Arcadia | Warm root poultice applied to fractures | Stimulates rapid osteogenesis; sets shattered bones within days |
 | *Salix Alba Minor* | **Fever-Willow** | River Valleys | Boiled inner-bark infusion | Reduces severe camp fevers and relieves inflammatory joint pain |
 | *Thymus Montanus* | **Crag-Thyme** | Keraunia | Alcohol extraction, chest salve | Clears smoke and sulfuric lung-congestion; antibacterial wound wash |

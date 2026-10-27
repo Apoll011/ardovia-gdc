@@ -2,6 +2,24 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v1.0 — Phase 0 Project-Wide Baseline Alignment
+
+**Date:** October 2026
+**Type:** Baseline rough-in of TODO-01–TODO-09, RQ integration, and author-licensed OQ implementations
+
+**Summary:**
+Executed Phase 0 of the World Bible editorial protocol before folder-by-folder polish loops:
+
+1. **TODO-01–TODO-09 rough-ins** across History, Government, Religion, Magic, Society, Nature, and People-Places (Wars of the First Crowns relocation; unanimous *Conclave Lucis*; YS 18 wartime postures; penitential pilgrimages; wartime heresies; elevated *Foedus Promissum*; Basileus Niketas III + landmark High Monarchs; three-tier Mana Reflux; full Contest of Vallaris redesign).
+2. **RQ-01–RQ-26** verified/embedded; Himora Grannus-as-Earth trap corrected to Devakles (RQ-08); 4-of-7 election language purged in favor of unanimous rule.
+3. **Author-licensed OQs** implemented as **RQ-27–RQ-31** (Gift awakening order; seven shard working map; Lumen Draught & Last Mercy; Dead Zone healing; named Harmony spells).
+4. **Quarantined** OQ-01 (cartography) and OQ-03 (secondary naming palettes) — no invented answers.
+5. Project registers updated: `TODO.md`, `Open-Questions.md`.
+
+**Primary files touched:** §05, §10, §15, §16, §18, §19–§24, §28–§30, §32–§34, and Foundations magic-law language.
+
+---
+
 ## v0.9 — Canonization of the First Word (Prima Lux)
 
 **Date:** October 2026

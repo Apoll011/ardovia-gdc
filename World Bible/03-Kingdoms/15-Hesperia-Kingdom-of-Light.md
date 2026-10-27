@@ -105,10 +105,7 @@ The reigning Sovereign of Hesperia **permanently holds** the dignity of **Keeper
 
 **[CANON — see Chapter 16]**
 
-The Council of the Seven Crowns sits in the Hall of the Seven Gifts. The Basileus is **elected for life** by the seven monarchs; **four of seven votes decide** (World Overview, Chapter 34.8, Canon axiom). The **Conclave of Light** is presided over by the Great Mage of Light and the Chancellor of the Light Chancery; electors place their hands on the ***Mensa Veritatis***. The Chancery consecrates the Basileus with *Veritas*.
-
-> [!WARNING] **DISCREPANCY FLAG — Vote threshold**
-> Chapter 16.4 says a candidate needs a **unanimous** vote; the 16.10 deadlock rule, Chapter 34.8, the Canon axioms and the Overview use **4-of-7**. This chapter follows **4-of-7**. **Impact:** Chapter 16.
+The Council of the Seven Crowns sits in the Hall of the Seven Gifts. The Basileus is **elected for life** by the seven monarchs under a **strictly unanimous** vote in the *Conclave Lucis* (see [§16.4](../04-Government/16-The-High-Monarchy.md#164-election-of-the-basileus); [§34.8](../09-People-Places/34-Characters-and-Historical-Figures.md#348-the-high-monarch-the-basileus)). The Conclave is jointly presided over by the Keeper of the Seat (*Custos Sedis*) and the Chancellor of Light; electors place their hands on the ***Mensa Veritatis***. Deadlock yields to High Patriarch mediation and *Pacta Ministerii*, never to a fractional majority. The Chancery consecrates the Basileus with *Veritas*. In YS 18 the Diadem is worn by **Basileus Niketas III** of Himora.
 
 **Court Hierarchy (Chapter 16.12):** Basileus; Keeper of the Seat; the six visiting monarchs; the Magnus Cancellarius Lucis; the Praetor Imperialis (commander of the Imperial Praetorian Cohort); the *Legati Regii*.
 

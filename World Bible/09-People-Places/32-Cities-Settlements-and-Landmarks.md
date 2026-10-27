@@ -34,7 +34,8 @@ Each realm possesses an ancient capital attuned to its native elemental current 
 - **Role:** Capital of the entire continental federation. Seat of the **Council of the Seven Crowns**, the **Chancery of Light**, and the **High Monarchy**.
 - **Principal Monuments:**
   - **The Palace of Aethelon:** Imperial residence of the elected Basileus, featuring the **Hall of the Seven Gifts** (*Aula Septem Munerum*) where the seven thrones sit in an unbroken equal circle.
-  - **The Grand Temple of the Maker (*Templum Maximum Auctoris*):** Spiritual heart of Ardovia. Historically held the dormant **Prophecy Rune (*Signum Prophetiae*)** until its violent shattering eighteen years ago.
+  - **The Grand Temple of the Maker (*Templum Maximum Auctoris*):** Spiritual heart of Ardovia. Historically held the dormant **Prophecy Rune (*Signum Prophetiae*)** until its violent shattering eighteen years ago. In YS 18 the central altar remains veiled; public liturgy proceeds before the veil while the truth of the seven shards is withheld from common pilgrims.
+- **Wartime Pilgrimage:** Concordia still receives the reorganized penitential convoys (*Peregrinationes Poenitentiales*) that replaced the peacetime *Peregrinatio Maior*. Templar and legion escorts deliver columns from the threatened *Via Sacra* into the sanctuary precincts, where devotion meets the distress of the veiled altar.
 
 ---
 
@@ -98,8 +99,13 @@ Each realm possesses an ancient capital attuned to its native elemental current 
 Trade across Ardovia moves primarily through key coastal hubs and mountain gates:
 
 ### 32.11. Vallaris (The Lapidary Gate — Himora)
-- **Role:** Himora's premier guild-city, situated in a southern fjord valley.
-- **Strategic Importance:** The continental center for cutting, polishing, and tuning *Lapides*. Home to the arena hosting the **Contest of Vallaris** presided over by Devakles and Grannus.
+
+Himora's premier guild-city, nestled in a sheltered fjord valley where Earth Affinity Breath runs thickest in the living rock. Terraced stone docks rise from deep-water fjord anchorages; above them, workshop tiers and guild enclaves cling to granite cliffs. Vallaris is the continental center for cutting, polishing, and tuning *Lapides*—and, in Year of the Scar 18, the stage of the continent's most consequential trial.
+
+- **The Grand Enclave (*Magna Enclava*):** Multi-level lapidary complex built directly above the fjord bedrock. Tuning chambers occupy the deepest tiers; private archives and resonance vaults lie behind *Iter*-bored gates accessible only to the Great Mage of Earth and senior Guild-Masters.
+- **The Amphitheater of the Chasm (*Amphitheatrum Barathri*):** Colossal subterranean arena carved into Himora's granite roots—venue of the **Great Tectonic Crucible of Vallaris** (*Certamen Vallarense*). Acoustic Tuning Spires (*Stelae Resonantes*) flank the galleries; Acoustic Quartz Resonators (*Spirae Resonantiae*) are embedded in the arena floor.
+- **The Harbour Docks (*Portus Vallaris*):** Tiered stone docks crowded with coalition stone-transports and foreign contestant vessels. The sea lane from Portus Calda terminates here.
+- **Presiding Authority:** **Devakles, Great Mage of Earth**, hosts and tectonically commands the Crucible. **Grannus, Great Mage of Light**, monitors the trials in secret partnership—architects of the Contest's true diagnostic purpose.
 
 ### 32.12. Portus Calda (The Hot Port — Atropatia)
 - **Role:** Warm-water maritime port on the eastern coast of Atropatia.
@@ -112,7 +118,9 @@ Trade across Ardovia moves primarily through key coastal hubs and mountain gates
 
 ## 32.14. Religious and Sacred Sites
 
-- **The Grand Temple of Concordia:** Altar of the shattered Prophecy Rune and triennial pilgrimage destination.
+- **The Grand Temple of Concordia:** Veiled altar of the shattered Prophecy Rune; terminus of the wartime *Peregrinationes Poenitentiales*.
+- **The Via Sacra:** Sacred western highway approach through Hesperia to Concordia; harried by Shadow skirmishers and refugee overflow.
+- **The Iter Lapideum:** Holy cave pilgrimage of Himora; militarized in wartime as forward storage for stones, grain, and the wounded.
 - **The Flame Sanctuary of Adarpolis:** Home of the uninterrupted holy fire.
 - **The Ancestor-Tree Groves of Arcadia:** Living memory reserves of the Elves.
 
@@ -141,8 +149,9 @@ Trade across Ardovia moves primarily through key coastal hubs and mountain gates
 
 ## 32.18. Roads and Transportation Routes
 
-- **The Imperial Highways (*Viae Imperiales*):** Paved granite highways connecting Concordia to the six outer realms.
-- **The Subterranean Stone-Ways (*Viae Saxorum*):** Ancient bedrock fault routes traversed by master earth-casters via *Iter* (and long-range hops enabled by *Lapides Itineris*).
+- **The Imperial Highways (*Viae Imperiales*):** Paved granite highways connecting Concordia to the six outer realms. In wartime, waystations are jointly held by legion garrisons and Church escorts for penitential convoys.
+- **The Via Sacra:** The western Hesperian sacred approach to Concordia; under continual pressure from Shadow probes and displaced populations.
+- **The Subterranean Stone-Ways (*Viae Saxorum*):** Ancient bedrock fault routes traversed by master earth-casters via *Iter* (and long-range hops enabled by *Lapides Itineris*). Segments of the *Iter Lapideum* cave-road now double as military storage.
 - **The Coastal Sea Lanes:** Maritime routes connecting Portus Calda, Thalassor, and the fjord inlets of Vallaris.
 
 ---

@@ -2,8 +2,9 @@
 
 ## 33.1. Political Organizations
 
-- **The Council of the Seven Crowns (*Consilium Coronarum*):** The sovereign assembly of the seven reigning monarchs meeting in the Hall of the Seven Gifts in Concordia. Exercises legislative authority over inter-kingdom treaties, continental tariffs, and common defense.
-- **The Supreme War Council (*Consilium Summum Belli*):** Convened eighteen years ago upon the fall of the meteor, this emergency executive council coordinates troop allocations, supply shipments, and fortification along the Northern Bastion Line.
+- **The Council of the Seven Crowns (*Consilium Coronarum*):** The sovereign assembly of the seven reigning monarchs meeting in the Hall of the Seven Gifts in Concordia. Exercises legislative authority over inter-kingdom treaties, continental tariffs, and common defense. In YS 18 the Council is paralyzed by wartime grievances—conscription disputes, grain and stone quotas, naval freight fees, refugee clashes, and Arcadian border sealing—such that unanimous war decrees have become nearly unreachable.
+- **The Supreme War Council (*Consilium Summum Belli*):** Convened eighteen years ago upon the fall of the meteor, this emergency executive council coordinates troop allocations, supply shipments, and fortification along the Northern Bastion Line. Its marshals clash continually with Himoran Stone Guild envoys over combat-*Lapides* export quotas and with Thalassian navarchs over escort fees for grain fleets.
+- **The Vallaris Circle (*Circulus Vallarensis*) [PROVISIONAL]:** An informal, extra-constitutional understanding between Great Mage **Grannus** of Light and Great Mage **Devakles** of Earth, formed when Council paralysis blocked both northern offensive and coherent rear defence. Under the public cover of an elite military trial—the Contest of Vallaris—the Circle pursues a diagnostic search for the Chosen beyond the reach of sovereign veto.
 
 ---
 
@@ -22,6 +23,7 @@ Power flows through ancient elemental dynasties across the realms:
 - **The Chancery of Light (*Cancellaria Lucis*):** Monastic jurists and truth-seers based in Hesperia. They administer the sacred coronation oaths of the Basileus using *Veritas* magic, arbitrate diplomatic treaties, and monitor for signs of void corruption.
 - **The College of Flame-Priests (*Collegium Ignipotentum*):** Atropatian priesthood charged with tending the sacred eternal fires, presiding over judicial flame-trials, and confirming provincial satraps.
 - **The Tree-Singers of Sylvara (*Cantores Radicum*):** Arcadian spiritual custodians who preserve historical memory in the living rings of ancestor-trees.
+- **The Order of Sackcloth (*Ordo Saccorum*):** Unescorted wartime penitents who refuse legion protection and wander active war zones seeking divine intervention or martyrdom; condemned by Church and War Council alike as reckless hazards.
 
 ---
 

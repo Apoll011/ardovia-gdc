@@ -19,7 +19,7 @@ These are the foundational laws of the Concentus. Stories, characters, and game 
 
 1. **Nothing is made, only turned.** Every spell is paid for with Breath taken from somewhere. There is no free magic, and no source of Breath that is not itself refilled by something.
 2. **Three wellsprings only.** A caster draws from the **Land**, from the **Body** (the Breath-well), or from a **Stone** (a *Lapis*). Nothing else.
-3. **The voice follows the birth.** A mage may cast only the Gift of the kingdom they were born in. With a fused *Lapis*, they may borrow another kingdom's Gift. (The Chosen is the single exception — see §23.11.)
+3. **The voice follows the birth.** A mage may cast only the Gift of the kingdom they were born in. With a fused *Lapis*, they may borrow another kingdom's Gift. (The Chosen is the single exception — see §23.8.)
 4. **The Gift answers to a spoken word.** Every spell is spoken, even if whispered. A word is the key that tells the Breath what to turn into.
 5. **Life returns what magic takes.** Living things, growing plants, and the dying of creatures give the Breath back to the Land. Where life is thick, the Land is generous. Where life is thin, it is poor.
 6. **The Fallen feed on the Breath.** Where the Shadows dwell, the Land is drained and does not recover (see §23.9).
@@ -88,7 +88,7 @@ Every mortal born on the continent is biologically and spiritually bonded to the
 - An infant born on the soil of Atropatia resonates exclusively with Fire.
 - An infant born on the soil of Himora resonates exclusively with Earth.
 - A mortal cannot naturally awaken or cast a foreign Gift through sheer will, bloodline inheritance, or academic study alone.
-- Attempting to channel an unaffined foreign element without an attuned conduit results in catastrophic, fatal **Mana Reflux** (*Refluxus Animae*) — see §23.8.
+- Attempting to channel an unaffined foreign element without an attuned conduit is resisted by the Concentus; forced or fractured channeling escalates through the three tiers of backlash culminating, only under catastrophic conditions, in lethal **Mana Reflux** (*Refluxus Animae Lethalis*) — see §23.8.
 
 **Lineage Resonance (RQ-16):** Birthplace strictly dictates the sole native Gift, but parental bloodline of a foreign kingdom grants lower conduit resistance and harmonic stability when socketing a foreign stone of that lineage. (Example: Aren's Anemorian mother gives him instinctive resonance with the Air *Lapis* in his staff.)
 
@@ -119,6 +119,24 @@ While every citizen born under a Gift possesses a faint Breath-well capable of *
 ### Harmony and Dissonance
 Two Gifts cast together or in close succession in the same place do not simply add. They either **harmonise** (reinforce each other into something greater) or **clash** (reacting violently into something new). Fire and wind spread into a firestorm. Fire and water burst into steam. This obeys the Law of the Breath: a reaction never makes more energy than the spells that fed it — it only turns it into something else.
 
+### Named Harmony Combinations (*Harmoniae Nominatae*)
+Ardovian war-colleges and field manuals record a lexicon of named Harmony results. The list below is a working spell lexicon for design and narrative use; further discoveries remain possible in ruins and Gift-ceremonies.
+
+| Combination | Latin Name | Common Name / Effect |
+|-------------|------------|----------------------|
+| Fire + Air | ***Tempestas Ignea*** | Firestorm — flame driven and widened into a rolling conflagration |
+| Fire + Water | ***Vapor Fervens*** | Steam burst — scalding pressure-cloud that blinds and burns |
+| Fire + Earth | ***Magma Viva*** | Living magma — molten stone projected as siege-flow |
+| Water + Air | ***Nebula Glacialis*** | Freezing mist — obscuring fog that bites and slows |
+| Water + Earth | ***Lutum Vivum*** | Living mire — grasping mud that traps limbs and wheels |
+| Air + Weather | ***Fulgur Ventus*** | Wind-borne lightning — ionized gale that carries the strike |
+| Weather + Water | ***Imber Ferrous*** | Iron rain — hail and driven sleet as kinetic barrage |
+| Nature + Water | ***Viridis Torrens*** | Verdant torrent — flood carrying living root and vine |
+| Nature + Earth | ***Radix Ferrea*** | Ironroot — stone-hard living barriers and snares |
+| Light + Fire | ***Lux Ardens*** | Radiant blaze — purifying flame that scorches Umbra residue |
+| Light + Nature | ***Aurora Silvae*** | Grove-dawn — luminous regrowth that softens blight margins |
+| Earth + Weather | ***Saxum Tonans*** | Thundering stone — seismic shock paired with storm-crack |
+
 ### Example Incantations
 - *Ignem evoca!* — Summon the flame (Fire)
 - *Voces coniunge!* — Join our voices / far-speech (Air: Vox)
@@ -126,6 +144,8 @@ Two Gifts cast together or in close succession in the same place do not simply a
 - *Redi!* — Return to the marked stone (Air: Velum)
 - *Per saxa!* — Through the bedrock / Iter travel (Earth)
 - *Lux purget!* — Let light purify (Light)
+- *Tempestas ignea!* — Call the firestorm (Harmony: Fire + Air)
+- *Vapor fervens!* — Burst the steam (Harmony: Fire + Water)
 
 ---
 
@@ -207,16 +227,39 @@ The Gift of Light governs illumination, biological healing, and divine truth. Ch
 
 ---
 
-## 23.8. Mana Reflux (*Refluxus Animae*)
+## 23.8. Mana Backlash and Reflux — The Three Tiers
 
-### Consequences of Home-Class Violation
-Mana Reflux is the physical and spiritual penalty for attempting to channel a foreign elemental Gift without an attuned conduit stone:
-- **The Backlash:** The foreign current violently rejects the caster's internal Breath pathways (*Canales Animae*), causing the Breath to reverse direction and boil within the veins.
-- **Symptoms:** Blood ruptures from the eyes, nose, and mouth; severe arterial burning; internal organ failure; and immediate, agonizing death within heartbeats.
-- **The Sole Exception:** The prophesied Chosen (*Aren*) is congenitally immune to Reflux — see §23.11.
+Mana does not punish every foreign cast with instant death. The Concentus answers misuse in escalating degrees. Coalition doctrine names three physiological tiers; only the last is true lethal Reflux. Herbalists, field medics, and war-casters train to the warning beats between them.
 
-### Stone Fracture and Reflux
-A *Lapis* that **breaks mid-spell** unleashes a **Mana Reflux** that can destroy the body of the caster. This is rare and dramatic. A strained stone *hums out of tune*, which every mage can hear as a warning. Ignored strain leads first to micro-fracturing, then to a catastrophic break. The Fallen can force fracture on a stone through direct void-corruption.
+### The Concentus Resists Casual Violation
+A mortal cannot casually cast high-tier foreign magic with bare hands. Foreign intent meets the unison chord and is refused: the spell **fizzles**, or the caster feels only a Tier 1 sting of discord. Lethal catastrophe requires either a **catastrophic physical explosion of a tuned stone under full load**, or **obsessive forced channel-pumping** that overrides every warning (the historical heresy of Phocion of Himora). Ordinary socketed casting through a sound *Lapis* is the continental combat standard — dangerous when stones wear, not a death sentence by default.
+
+### RQ-18 — Lock and Warning Beat
+- Each fused foreign stone locks approximately **10%** of the bearer's Breath-well.
+- A strained stone *hums out of tune*. The **third discordant beat** is the formal Reflux warning: ignore it, and Harmonic Discord escalates toward Acute Backlash.
+
+### Tier 1 — Harmonic Discord (*Discordia Concentus*)
+- **Triggers:** Prolonged channeling through a strained or micro-fractured stone; bare-handed foreign Whisper attempts that the Concentus rejects; over-drawing past the third discordant beat without severing.
+- **Manifestation:** Audible discord hums in the stone or staff; tremors in the casting arm; mild localized heat along peripheral mana-veins.
+- **Treatment:** Rest, stone re-tuning, and cooling draughts of **Silver-Mint (*Mentha Argentea*)**. Non-lethal; common among front-line casters who push worn stones one engagement too far.
+
+### Tier 2 — Acute Mana Backlash (*Violatio Canalium*)
+- **Triggers:** **Voluntary Severance** mid-fracture (the caster cuts the flow as the stone fails); rapid conduit failure under load before full catastrophic shatter; aggressive over-channeling after the third warning beat.
+- **Manifestation:** Foreign Breath ruptures backward through the conduit, scorching primary Breath channels (*Canales Animae*). Stun, severe arterial pain, possible loss of consciousness, and **temporary lockout of the socketed slot for days**.
+- **Outcome:** Non-lethal with prompt medical and magical intervention (*Sanatio*, channel-cooling herbs, enforced rest). The caster survives; the slot does not.
+
+### Tier 3 — Catastrophic Mana Reflux (*Refluxus Animae Lethalis*)
+- **Triggers — rare and extreme only:**
+  1. Bare-handed forced high-tier foreign casting that overrides Concentus refusal (obsessive channel-pumping; body-fused stones as in Phocion).
+  2. Sustained casting through a stone that has already shattered under full load.
+  3. **Fallen Dissonance** implosion — void-corruption forcing total resonant collapse of a fused conduit. This is the **primary battlefield cause** of catastrophic fracture; coalition casters fear Shadow marshals for this reason above all others.
+- **Manifestation:** Complete vascular boil, internal organ combustion, fatal rupture within seconds. Reserved in chronicle and liturgy for genuine tragedy — never for casual miscast.
+
+### Aren's Exemption
+The prophesied Chosen (*Aren*) is **congenitally immune** to all three tiers. His Breath pathways are **universally conductive** across the Seven Gifts: foreign Breath does not reject, reverse, or boil in his veins. He needs no fused stone once a Gift awakens, and he suffers neither Discord, Backlash, nor *Refluxus Animae Lethalis*. This immunity is the physiological seal of the Maker's Promise — the living proof against which every false claimant is measured.
+
+### Stone Wear — The Ladder of Failure
+A *Lapis* under load climbs the same ladder the body does: strain hum → micro-fracture (Tier 1) → rapid failure or Voluntary Severance (Tier 2) → shatter under load or Fallen Dissonance (Tier 3). Sound stones, re-tuned after the first hums, keep multi-elemental warfare possible. Ignored strain is how ordinary soldiers meet catastrophe.
 
 ---
 
@@ -229,7 +272,11 @@ In a Dead Zone, the Land offers nothing. A mage has only their Breath-well — w
 
 > *World Bible integration note: Dead Zones are not places where the Gift is "withdrawn" from people. The Gift remains — the Breath that fuels it is simply gone, consumed by the Fallen. A mage's personal Breath-well still works inside a Dead Zone; it is merely very small.*
 
-**Healing a Dead Zone:** If the thing draining a Dead Zone (a Shadow anchor or drain-source) is destroyed, and life is then carried back into the blighted land, the Breath can slowly return. This makes **Nature magic (Arcadia)** strategically vital in the war, and gives the elves quiet leverage. The healing is not instant — it is a matter of seasons or years.
+**Shadow Anchors (*Ancorae Umbrarum*) [WORKING — OQ-21]:** The drain-source of a Dead Zone is a **physical object** — typically an **obsidian drain-spire** rising from blighted soil, or a **void-heart crystal** planted as a land-nail beneath it (basalt-and-Umbra cores socketed into siphon architecture). Anchors can be shattered, uprooted, or ritually unmade; they are not abstract curses or free-floating spirits.
+
+**Healing a Dead Zone [WORKING — OQ-21]:** Once the Shadow anchor is destroyed, Breath can slowly return if life is carried back into the blighted land. **Nature magic (*Herba* / *Silva*)** and deliberate planting accelerate regrowth and are strategically vital — but they are **not essential**. Untreated land recovers over seasons or years through natural encroachment; a cutscene or time-skip is a valid presentation of that recovery. Assisted healing compresses the span and yields a denser restored Concentus. Player characters and allies may participate in planting and Nature casting as an optional rite; the land heals without them, only more slowly.
+
+**Breath Affinity Advantage:** A restored Dead Zone does not merely return to baseline. Land healed under Nature and Light attention carries a lasting **Breath affinity advantage** in the restored area — casters of the Gift most used in the restoration (and Aren, once he has walked the restored soil) draw more cleanly there, as if the Concentus remembers who sang it back. This makes Arcadia's rangers strategically vital and gives the Wood-Monarch quiet leverage over the war council.
 
 ### How the Fallen Sense Magic
 Casting strikes a note that the Fallen feel, because they were cast out of the Concentus and still remember the song. Each Shadow notices magic **individually**:
@@ -288,8 +335,8 @@ Time magic is **completely eliminated** from the universe **[CANON / RQ-19]**. T
 
 - Each kingdom's stone is quarried only there. **Himora's guilds** cut, tune, and certify every stone, so Himora holds leverage over every other kingdom.
 - Stones come in three grades by capacity: **Chip, Stone, Heartstone.**
-- A fused stone locks part of the bearer's own Breath-well (approximately 10% per stone). A new mage can bear one fused stone; the most accomplished can bear up to three.
-- Stones wear with use. A strained stone *hums out of tune*, which every mage can hear. Ignored strain can lead to fracture, then to a Mana Reflux break.
+- A fused stone locks part of the bearer's own Breath-well (approximately **10% per stone**, RQ-18). A new mage can bear one fused stone; the most accomplished can bear up to three.
+- Stones wear with use. A strained stone *hums out of tune*; the third discordant beat warns of escalating backlash (Tier 1 → Tier 2). Ignored strain under load, or Fallen Dissonance, can climb to catastrophic *Refluxus Animae Lethalis* — see §23.8.
 - An unfused stone can be carried and used as a **pure battery** for the bearer's own Gift, or to supplement a low-charge fused stone.
 
 ### Notable Lapides
@@ -330,3 +377,25 @@ Magical instruction follows a three-stage classical curriculum at each kingdom's
 
 - **Mana Rifts (*Scissurae Manaticae*):** Fractures in ambient Breath caused by high-impact kinetic strikes or meteor impacts, causing spells to behave erratically near the fracture zone.
 - **Dead Zones:** Areas where Breath has been devoured by the Fallen, rendering Land-sourced casting inert. See §23.9.
+
+---
+
+## 23.25. The Chosen's Exceptional Abilities (Aren)
+
+Aren is the sole mortal whose Breath pathways (*Canales Animae*) are universally conductive across all Seven Gifts. He awakens each Gift natively, without permanent stone fusion once a Gift stirs, and is congenitally immune to Mana Reflux. Full character dossier: §34.2.
+
+### Working Narrative Order of Awakening
+> **Status:** Working narrative sequence (author-licensed; not locked absolute canon).
+
+| Order | Gift | Catalyst / Context |
+|-------|------|--------------------|
+| 1 | **Fire — Domestic Whispers** | Native cantrips from childhood at Baharam's forge |
+| 2 | **Air — Staff Conduit** | Socketed *Lapis Aeris* in Baharam's quarterstaff; early journey |
+| 3 | **Fire — Full Combat *Ignis*** | Unlocked through **exploration and teaching** |
+| 4 | **Earth** | Vallaris Stage III climax — bare-handed Earth + Fire dual-cast saving Aiara |
+| 5 | **Water** | Maritime / coastal trials after Vallaris |
+| 6 | **Weather** | Highland storm fronts and Keraunian conflict |
+| 7 | **Nature** | Arcadian communion and Dead Zone restoration |
+| 8 | **Light** | Culminating Gift near the Scar and the Promise's fulfilment |
+
+Earth is placed after combat Fire because the Contest of Vallaris supplies the dramatically natural first foreign awakening; Water → Weather → Nature → Light follows the author's preferred post-Fire/Air spine.

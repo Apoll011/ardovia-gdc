@@ -16,7 +16,7 @@ Ardovia's narrative centers on key figures spanning the mortal kingdoms, religio
 | **Aiara**        | Himora / Free Company      | Ranged combat / Archer                         | Companion encountered in Vallaris                                     | **[PROVISIONAL]** |
 | **Håkon**        | Thalassia / Merchant Navy  | Seamanship / Navigation                        | Captain of transport ship *Caelum Caldum*                             | **[PROVISIONAL]** |
 | **Ardavantes**   | Atropatia                  | Fire (*Ignis, Fornax*)                         | Great Mage of Fire; head of Obsidian College                          | **[PROVISIONAL]** |
-| **The Basileus** | Concordia / High Monarchy  | Imperial Arbiter / Elected Sovereign           | High Monarch of the Seven Crowns                                      | **[CANON]**       |
+| **Niketas III**  | Concordia / House Lithodoulos (Himora) | Imperial Arbiter / Elected Basileus | Reigning High Monarch (YS 13–present)                                 | **[CANON]**       |
 
 ---
 
@@ -41,7 +41,20 @@ Aren embodies the classical tragic-heroic archetype: a provincial blacksmith's s
 - **Protective Instinct:** Possesses an instinctive, unhesitating drive to shield non-combatants and allies, acting before thinking during crisis situations.
 
 ### Magic & Supernatural Mechanics (The Concentus)
-Aren is the sole mortal exempt from the physiological constraints of the **Concentus** — the unified song of Ardovia's Seven Gifts, The Maker's Promise grants Aren universally conductive Breath pathways (*Canales Animae*). He is capable of awakening and commanding all **Seven Gifts** natively, without stone fusion and without Mana Reflux.
+Aren is the sole mortal exempt from the physiological constraints of the **Concentus** — the unified song of Ardovia's Seven Gifts. The Maker's Promise grants him **universally conductive Breath pathways (*Canales Animae*)** across all Seven Gifts. He awakens and commands each Gift natively, without stone fusion once a Gift stirs, and with **congenital immunity to all three tiers of mana backlash** — Harmonic Discord, Acute Backlash, and catastrophic *Refluxus Animae Lethalis* (see §23.8).
+
+### Working Narrative Order of Gift Awakening
+> **Status:** Working narrative sequence (author-licensed; not locked absolute canon). See also §23.25.
+
+1. **Fire (*Ignis*) — Domestic Whispers:** Native cantrips from early childhood (lighting the forge, warming a cup, reading iron by heat-color).
+2. **Air (*Aeris*) — Staff Conduit:** Combat wind-work via Baharam's quarterstaff and the socketed *Lapis Aeris*, active from departure / early journey.
+3. **Fire — Full Combat Unlock:** True battlefield *Ignis* opens through **exploration and teaching**—discovery of deeper voice-words and guided instruction that transform forge-instinct into war-casting.
+4. **Earth (*Terra*):** Awakens dramatically at the Vallaris climax, when Aren dual-casts Earth and Fire bare-handed to save Aiara (see Contest Stage III).
+5. **Water (*Aqua*):** Following maritime and coastal trials after Vallaris.
+6. **Weather (*Fulgur / Tempestas*):** Amid highland storm fronts and Keraunian conflict.
+7. **Nature (*Silva / Herba*):** Through Arcadian communion and Dead Zone restoration work.
+8. **Light (*Lux / Sanatio / Veritas*):** Culminating Gift—last to fully open, nearest the Scar and the Promise's fulfilment.
+
 ### Childhood, Training, and Gear
 - **The Forge Apprenticeship:** Trained by Baharam in metallurgy, endurance, and strike mechanics. He can assess the heat of molten iron by color and fold steel with steady precision.
 - **Hand-to-Hand & Staff Combat:** Sparred against Baharam daily; by age eighteen, Aren can outmaneuver his veteran father in speed and improvisation.
@@ -49,9 +62,10 @@ Aren is the sole mortal exempt from the physiological constraints of the **Conce
 
 ### Major Story Beats & Progression
 - **Departure from Portus Calda:** Driven by the desire to confront the void forces that slew his mother Auraea and defend the realm, Aren boards the vessel *Caelum Caldum* bound for Himora to enter the Contest of Vallaris.
-- **The Contest of Vallaris:** Competes in the arena, where Great Mages Grannus and Devakles observe him demonstrating uncanny elemental conductivity.
-- **Corruption Infection (Mid-Game):** Temporarily infected by Fallen void-blight (*Corruptio Umbrarum*); requires an emergency cure via *Lumen Draught* distilled from Light-mutated flora.
-- **The Single Umbra Cast:** In an extreme crisis, Aren temporarily channels raw Umbra to save a companion from void consumption, experiencing firsthand the chilling spiritual cost of the dark.
+- **The Great Tectonic Crucible of Vallaris:** Competes in the Amphitheater of the Chasm. Passes Stage I on native *Ignis* and staff craft; dazzles Stage II with seamless Air-weaving; in Stage III, paired with **Aiara**, loses his staff and bare-hand dual-casts Earth and Fire without Reflux. Acoustic resonators ring *Concentus*. Devakles and Grannus extract them to the private lapidary archives under "arena containment."
+- **Cause of Umbra Infection (Mid-Game):** During a Dead Zone raid against a Fallen siphon-site, a **Shadow anchor**—a physical void-core of crystallized Umbra—ruptures under assault. Aren shields a wounded companion from the blast; void-ichor enters an open wound while his Breath pathways are still open from casting. The blight binds as *Corruptio Umbrarum*, seeding Umbra into his conductive *Canales Animae* like frost in a living vein.
+- **The Lumen Draught (*Potio Luminis*):** Antidote distilled by Hesperian Light-alchemists of the Chancery from **Light-mutated border flora** (*Flora Lucis*) that grow where Dead Zone pall meets untainted soil—plants that have drunk both *Lux* and the edge of Umbra and survived. The draught is steeped in *Sanatio*-charged spring water from Concordia's temple cisterns and sealed under *Veritas* wards. Acquisition requires either Chancery patronage (Grannus) or a perilous forage along a Dead Zone margin. It purges active infection but cannot erase the scar left by a deliberate Umbra cast.
+- **The Last Mercy:** In an extreme crisis, a companion lies mortally wounded and slipping into void-consumption—beyond *Sanatio*'s reach while the blight still holds. Aren channels raw **Umbra once**, using the infection's foothold as a bridge, and tears the companion free of the dark. The companion lives. The permanent cost: a **silver-black filament** appears in Aren's left iris; thereafter Shadows sense his Breath at greater range, and a cold "dead note" persists in his Concentus—Light Whispers arrive late and cost more until late-arc reconciliation. Companions react with horror, then fierce loyalty: Aiara calls it necessary and refuses to let him apologize; Reina documents the spiritual danger and never lets him forget it; Baharam, when he learns, weeps once and says nothing more of the Promise.
 - **Cleansing of the Scar:** The eventual confrontation at the Umbrath Scar to seal the rift, banish the Fallen, and reunite the Seven Shards into the restored Prophecy Rune.
 
 ---
@@ -106,7 +120,7 @@ Auraea represents a poignant memory and the primary emotional driving force behi
 - **Correction Note:** Early drafts mistakenly listed Grannus as Great Mage of Earth. This was permanently overturned: **Grannus is the Great Mage of Light.**
 - **The Ride to the Scar (YS 0):** When the meteor struck eighteen years ago, Grannus was the sole Great Mage who rode directly to the crater rim with an elite vanguard. Encountering the Fallen's void vanguard, his troops were overwhelmed. Grannus was grievously wounded, barely escaping through subterranean stone conduits.
 - **The Lapis Itineris:** To travel continental distances rapidly despite not possessing native Earth magic, Grannus uses a rare, ancient **Runestone of Extended Iter (*Lapis Itineris*)**—a sacred Himoran relic that allows long-distance transit across fault lines.
-- **Architect of the Vallaris Contest:** Convalescing from unhealed void wounds, Grannus uncovered ancient codices detailing the physical signs of the Chosen's coming of age. Knowing mortal defenses were failing, he covertly partnered with **Devakles** to engineer the Contest of Vallaris to draw the Chosen out of obscurity.
+- **Architect of the Vallaris Contest:** Convalescing from unhealed void wounds, Grannus uncovered ancient codices detailing the physical signs of the Chosen's coming of age. Knowing mortal defenses were failing, he covertly partnered with **Devakles** to engineer the Great Tectonic Crucible of Vallaris—monitoring its Acoustic Quartz Resonators through *Veritas*-sight from a veiled gallery while Devakles hosted the public spectacle.
 
 ---
 
@@ -120,7 +134,7 @@ Auraea represents a poignant memory and the primary emotional driving force behi
 - **Role:** Presider and official host of the Contest of Vallaris **[CANON]**
 
 ### Profile & Lore
-Devakles is the supreme master of tectonic manipulation and lapidary geomancy. Stern, methodical, and immovable as granite, Devakles oversees the subterranean guild enclaves of Vallaris. Unlike Grannus, who is driven by prophetic urgency, Devakles agreed to host the Contest out of cold strategic calculation: Himora's deep lapidary mines are running dry, and without the prophesied unifier, the coalition will collapse.
+Devakles is the supreme master of tectonic manipulation and lapidary geomancy. Stern, methodical, and immovable as granite, Devakles oversees the subterranean guild enclaves of Vallaris and hosts the **Great Tectonic Crucible** in the Amphitheater of the Chasm. Unlike Grannus, who is driven by prophetic urgency, Devakles agreed to host the Contest out of cold strategic calculation: Himora's deep lapidary mines are running dry, and without the prophesied unifier, the coalition will collapse. He tunes the Acoustic Quartz Resonators, reshapes the arena mid-trial, and—when the Chosen is revealed—triggers the emergency tectonic lockdown that extracts Aren and Aiara to the private lapidary archives.
 
 ---
 
@@ -134,9 +148,10 @@ Devakles is the supreme master of tectonic manipulation and lapidary geomancy. S
 
 ### Aiara (Himora)
 - **Age:** 19 **[PROVISIONAL]**
-- **Kingdom:** **Himora**
-- **Role:** Pragmatic, athletic mercenary archer encountered at the Guild of Vallaris. Skilled in kinetic skirmishing and mineral-reinforced composite bows.
-- **Dynamic:** Provides grounded tactical combat support and streetwise cynicism to the traveling party.
+- **Kingdom:** **Himora** (Free Companies)
+- **Role:** Fiercely pragmatic Himoran archer-scout of the Free Companies. Athletic, sharp-eyed, skilled in kinetic skirmishing and mineral-reinforced composite bows. She enters the **Great Tectonic Crucible of Vallaris** as a Free Company contender seeking a *Praetor* commission—not prophecy, not glory.
+- **Contest Introduction:** Dynamically paired with Aren in Stage III (Grand Chasm Melée). Mid-trial crisis pins her beneath collapsing granite or void assault; Aren's bare-handed dual-cast of Earth and Fire saves her life and exposes him as the Chosen. Extracted with him to the private lapidary archives.
+- **Dynamic:** Provides grounded tactical combat support and streetwise cynicism to the traveling party. Distrusts Great Mage theatrics; trusts deeds. After the Last Mercy, she is the first companion to defend Aren's choice without flinching.
 
 ### Håkon (Thalassia)
 - **Age:** 25 **[PROVISIONAL]**
@@ -154,11 +169,26 @@ Devakles is the supreme master of tectonic manipulation and lapidary geomancy. S
 
 ## 34.8. The High Monarch (The Basileus)
 
-### Dossier Overview
-- **Title:** **Basileus Megas** / **Imperator Foederatus** **[CANON]**
-- **Seat:** **Palace of Aethelon**, Concordia **[CANON]**
-- **Constitutional Mandate:** Elected for life by the seven reigning monarchs under a strict **4-of-7 super-majority vote**. Consecrated by the Chancery of Light using *Veritas* spells.
+### Dossier Overview — Basileus Niketas III
+- **Title:** **Basileus Megas** / **Imperator Foederatus**
+- **Seat:** **Palace of Aethelon**, Concordia
+- **Constitutional Mandate:** Elected for life by the seven reigning monarchs under a **strictly unanimous** vote in the *Conclave Lucis*. Consecrated by the Chancery of Light using *Veritas* spells. (See [§16.4](../04-Government/16-The-High-Monarchy.md#164-election-of-the-basileus).)
+- **Reigning Sovereign (YS 18):** **Basileus Niketas III** of **House Lithodoulos of Himora** — late fifties; stone-stubborn pragmatist elected circa YS 13 after *Valerius VI Tristis*; balances northern trench defence against Himoran stone-cartel resistance; skeptical of mystical panaceas yet tolerates Grannus and Devakles' covert work; secured the Diadem through *Pacta Ministerii* concessions to Thalassian maritime interests.
 - **Current Wartime Role:** Presides over the Supreme War Council (*Consilium Summum Belli*), struggling to maintain political cohesion between the Seven Crowns as shadow casualties mount.
+
+### Landmark High Monarchs (Curated Chronicle)
+
+| Sovereign | Reign | House / Realm | Legacy |
+| --- | --- | --- | --- |
+| **Aurelius I *Fundator*** | EF 1–38 | Aurelius / Hesperia | Mediated the Edict of Perpetual Sovereignty; consecrated the Covenant of Concordia; established the *Codex Foederatus*. |
+| **Aurelius II *Iuridicus*** | EF 142–180 | Aurelius / Hesperia | Codified the *Viae Imperiales*; standardized continental weights and measures. |
+| **Basilissa Morwenna *Silvestris*** | EF 310–385 | Silvanor / Arcadia | First of two Elven High Monarchs; Seventy Years of Growth; botanical memory accords. |
+| **Gregorius *Conciliator*** | EF 410–445 | Lithodoulos / Himora | Compromise candidate ending the Standoff of the Three Conclaves; Lapidary Quota Compact. |
+| **Ardavantes II *Ferreus*** | EF 890–932 | Adar-Rostam / Atropatia | Fortified southern scrubland garrison network; capped the Imperial Praetorian Cohort at 2,000 blades. |
+| **Valerius VI *Tristis*** | EF 1185–YS 13 | Zephyrioi / Anemoria | Sat the throne at the meteor's fall (YS 0); led the emergency coalition; died of war-exhaustion after thirteen years of the Long War. |
+| **Niketas III** | YS 13–present | Lithodoulos / Himora | Reigning wartime Basileus; pragmatic trench-and-stone balancer. |
+
+See also [§16.11](../04-Government/16-The-High-Monarchy.md#1611-royal-houses-and-dynasties).
 
 ---
 
@@ -221,4 +251,4 @@ Each of the Seven Gifts is represented by a preeminent academic and spiritual ma
 | **YS 4** | Northern coalition lines buckle. Baharam relocates forge workshop to southern Cineria plain. Aren begins preliminary combat conditioning and forge chores. | **[CANON]** |
 | **YS 10** | Fall of Fort Caelum in the north. Aren assists Baharam with high-volume blade orders, learning domestic *Ignis* cantrips. | **[CANON]** |
 | **YS 16** | Baharam finishes tuning the custom masterwork quarterstaff with the Anemorian Wind Stone (*Lapis Aeris*). | **[CANON]** |
-| **YS 18** | Shadow patrol rift incursions strike near Portus Calda. Baharam bestows the staff upon Aren. Aren embarks on the voyage to Vallaris to enter the Great Mage Contest. | **[CANON]** |
+| **YS 18** | Shadow patrol rift incursions strike near Portus Calda. Baharam bestows the staff upon Aren. Aren embarks for Vallaris to enter the Great Tectonic Crucible (*Certamen Vallarense*). | **[CANON]** |

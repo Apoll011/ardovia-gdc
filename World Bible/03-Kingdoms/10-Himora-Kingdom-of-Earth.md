@@ -3,7 +3,7 @@
 > **Status:** PROVISIONAL
 > **Last Updated:** v1.0 — October 2026
 > **Source:** `Ardovia_World_Overview_v0.4.md` §3, §6.2 (Himora entry), §7 (Magic summary); `Concentus_World_Bible_Magic.md` §3.3, §5 (Earth row), §7, §9 (Himora ripple row); `World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md` (format reference); `sketches/indexes/World Bible - Proposed Index.md` §10
-> **Canon Note:** All kingdom names, the stone-monopoly rule, the Assembly of Guilds, the Great Mage of Earth (IS WORNG IN THIS DOCUMENT AND ON 11), the name *Himapolis*, the guild city *Vallaris*, Earth branches (*Terra, Metallum, Iter*), *Lapis Terrae*, and the Home-Class Law are **CANON**. Specific provincial sub-divisions, historical events, minor character names, and internal guild politics are **PROVISIONAL** creative extrapolations consistent with confirmed lore.
+> **Canon Note:** All kingdom names, the stone-monopoly rule, the Assembly of Guilds, the Great Mage of Earth (**Devakles** — RQ-08; Grannus is Great Mage of Light), the name *Himapolis*, the guild city *Vallaris*, Earth branches (*Terra, Metallum, Iter*), *Lapis Terrae*, and the Home-Class Law are **CANON**. Specific provincial sub-divisions, historical events, minor character names, and internal guild politics are **PROVISIONAL** creative extrapolations consistent with confirmed lore.
 
 ---
 
@@ -13,7 +13,7 @@
 
 Himora is the **keystone of the continental economy**. Its guilds hold the absolute monopoly on cutting and tuning every *Lapis* — every stone of power — produced by all seven kingdoms. No kingdom can field a mage carrying foreign magic without Himoran stonecraft. No stone leaves a quarry certified for use until Himoran lapidary hands have shaped and attuned it. This single fact — more than any army, treaty, or theology — places Himora at the silent centre of continental power.
 
-**Naming Convention:** All Himoran names follow a Greek-Latin base with a faint Sanskrit tinge: suffixes such as *-deva*, *-kles*, and *-andra*, and prefixes such as *Hima-*, *Giri-* (Sanskrit *giri* = mountain). Canonical named figures include **Devakles** (a guild-master name in the source documents) and the Great Mage of Earth, **Grannus**. Places: **Himapolis** (capital), **Vallaris** (guild city, site of the Great Contest), **Girikaia** (a further named settlement). The Chosen's canonical name **Aren** is referenced here only as the visiting contestant.
+**Naming Convention:** All Himoran names follow a Greek-Latin base with a faint Sanskrit tinge: suffixes such as *-deva*, *-kles*, and *-andra*, and prefixes such as *Hima-*, *Giri-* (Sanskrit *giri* = mountain). Canonical named figures include **Devakles**, Great Mage of Earth and presider of the Contest of Vallaris (**RQ-08**). **Grannus** — Great Mage of Light of Hesperia — appears here only as Devakles's covert partner in the Contest's diagnostic design. Places: **Himapolis** (capital), **Vallaris** (guild city, site of the Great Contest), **Girikaia** (a further named settlement). The Chosen's canonical name **Aren** is referenced here only as the visiting contestant.
 
 ---
 
@@ -48,7 +48,7 @@ Himora's strategic position made it simultaneously the most desirable ally and t
 
 ### The Long War
 
-When the Fallen arrived eighteen years ago, Himora's response was measured and methodical. The Assembly of Guilds convened an emergency session within weeks of the meteor impact and immediately imposed export controls on *Lapides Terrae* destined for disputed front-line territories. Within months, they had established a war-production schedule that tripled the output of cut stones and allocated a standing reserve of Heartstones (*Lapides Cordis*) to the coalition's senior commanders. The mountain passes were sealed and reinforced with *Terra*-magic earthworks of extraordinary depth. The Great Mage of Earth, Grannus, transferred his principal residence from Himapolis to Vallaris to oversee the Contest — which in wartime has taken on a new and desperate urgency.
+When the Fallen arrived eighteen years ago, Himora's response was measured and methodical. The Assembly of Guilds convened an emergency session within weeks of the meteor impact and immediately imposed export controls on *Lapides Terrae* destined for disputed front-line territories. Within months, they had established a war-production schedule that tripled the output of cut stones and allocated a standing reserve of Heartstones (*Lapides Cordis*) to the coalition's senior commanders. The mountain passes were sealed and reinforced with *Terra*-magic earthworks of extraordinary depth. The Great Mage of Earth, **Devakles**, transferred his principal residence from Himapolis to Vallaris to oversee the Contest — which in wartime has taken on a new and desperate urgency.
 
 ---
 
@@ -77,7 +77,7 @@ Himora is governed through a dual structure: a **dynastic crown** seated in Hima
 
 - **The Crown of the Valley Courts (*Corona Vallium*):** The reigning monarch — styled **the Archon of Himora (*Archon Himorensis*)** — presides over the valley courts, represents the kingdom at the Council of the Seven Crowns in Concordia, and exercises executive authority in military, judicial, and diplomatic matters. The throne is hereditary within the dominant royal house, confirmed by a joint assent of the Assembly of Guilds.
 - **The Assembly of Guilds (*Comitia Collegiorum*):** The true centre of Himoran governance on any matter touching stone, metal, or magic. Composed of elected Guild-Masters (*Magistri Collegiorum*) representing the six major guild chapters (Lapidary Cutters, Stone-Tuners, Miners, Engineers, Smiths, and Certifiers), the Assembly votes on all export agreements, stone-production quotas, certification standards, and the terms of foreign lapidary contracts. No new stone-trade treaty between Himora and another kingdom can come into force without Assembly ratification.
-- **The Great Mage of Earth (*Magnus Magus Terrae*):** The supreme Earth-Gift caster, who serves as the Assembly's magical arbiter, chief certifier of all *Lapis Terrae* output, and — most significantly — presides over the **Contest of Vallaris**. The Great Mage's authority is neither royal nor guild in origin; it derives from the Maker's recognition of exceptional Gift mastery and is confirmed by the unanimous acclamation of the Guild-Masters. **Grannus** holds this office in YS 18.
+- **The Great Mage of Earth (*Magnus Magus Terrae*):** The supreme Earth-Gift caster, who serves as the Assembly's magical arbiter, chief certifier of all *Lapis Terrae* output, and — most significantly — presides over the **Contest of Vallaris**. The Great Mage's authority is neither royal nor guild in origin; it derives from the Maker's recognition of exceptional Gift mastery and is confirmed by the unanimous acclamation of the Guild-Masters. **Devakles** holds this office in YS 18.
 - **The Voice at Concordia:** Himora's representative at the Council of the Seven Crowns is the **Archon** personally, or a designated Chancellor (*Cancellarius*) when the Archon cannot travel. Himora casts one vote in the election of the Basileus.
 
 ---
@@ -135,7 +135,7 @@ Himoran culture places profound importance on **patient mastery**. A craftsperso
 
 - **The Cairn Rite (*Ritus Cairni*):** When a Himoran dies, the family builds a **cairn** — a carefully stacked mound of stones selected from the deceased's lifetime quarry and workshop — above the burial site. The highest-status cairns, for senior Guild-Masters and Archons, are constructed by *Terra*-mages who fuse the stones permanently so no element can disturb them. The cairn is considered a living archive: each stone placed represents a moment of craft completed correctly.
 - **Mountain Altars to the Maker (*Altaria Montana*):** Himoran faith is expressed at high-altitude stone altars built on significant passes and summit approaches. Pilgrimage to these altars is a rite of passage for young guild apprentices at the start of their training. The highest altar, at the summit of the Snowcrown's tallest navigable peak, is maintained jointly by the Assembly and the Great Mage.
-- **The Contest of Vallaris (*Certamen Vallarense*):** Held in the fjord city of Vallaris under the authority of the Great Mage of Earth, the Contest selects one apprentice per kingdom — the individual adjudged to demonstrate the most extraordinary latent Gift potential — for personal study under Grannus. In the current story period (YS 18) the Contest carries the additional weight of being the mechanism by which Grannus believes the Chosen of the Maker's Promise may be identified and drawn into preparation for what is coming. The Contest is also, practically, a stone-tuning rite: each contestant undergoes a resonance assessment with a fresh *Lapis* that reveals the nature and depth of their Gift.
+- **The Contest of Vallaris (*Certamen Vallarense* / Great Tectonic Crucible):** Staged in the **Amphitheater of the Chasm (*Amphitheatrum Barathri*)** beneath Vallaris under the authority of **Devakles**, Great Mage of Earth (host and tectonic master of the arena). Publicly a wartime *Praetor* recruitment trial in **three stages** — native-Gift solo proficiency, forced foreign-stone adaptation, and the Grand Chasm Melée — it is covertly a diagnostic sieve engineered with **Grannus**, Great Mage of Light (Hesperia), whose *Veritas*-sight reads the Acoustic Quartz Resonators for multi-Gift *Concentus* without backlash. Full institutional detail: [§24.12](../06-Magic/24-Magical-Institutions.md#2412-the-contest-at-vallaris).
 - **Dress and Food:** Himoran clothing is practical and layered — thick wool tunics, felt over-cloaks in dark mountain colours (greys, deep greens, charcoal), with guild members wearing a woven band in their chapter's colour across the left shoulder. Footwear is heavy mountain-leather. Food is sustaining rather than elaborate: barley porridge, hard cheese, dumplings stuffed with preserved meat or root vegetables, and **butter tea** — the universal drink of the interior valleys, made by churning strong black tea with yak-butter and salt. Fermented grain ale is the social drink of guild chapter meetings.
 
 ---
@@ -149,7 +149,7 @@ Himora observes the common **Faith of the Maker** shared across the continent, e
 - **Stone as the Maker's Memory:** Himoran theology holds that rock is the oldest material the Maker shaped, and that the *Breath* (*Afflatus*) stored in deep stone is the residue of the original creative act — the Maker's exertion, crystallised and preserved. A perfectly tuned *Lapis* is therefore, in Himoran devotional thought, a small piece of the Maker's first breath, re-shaped by human skill into service.
 - **Mountain Altars and the Seventh-Day Rest:** High-altitude altars substitute for the lowland temples of other kingdoms. On the seventh-day rest, guild chapters cease all tuning work — cutting and mining may continue, but the sacred act of resonance-tuning is reserved for working days only, so that the Breath inhaled in that act is freely given, not extracted under the compulsion of economic necessity.
 - **Cairns and the Afterlife:** The cairn-building tradition is theologically grounded in the belief that the soul rests in the Maker's arms — but the stones built over the dead are a mortal acknowledgement of the labour that body performed. The Maker takes the soul; the community takes responsibility for marking the body's achievement. This is why a poorly-built cairn — one with unstable stones or unsorted material — is considered a communal shame.
-- **The Promise and the Contest:** Himoran faith embraces the Maker's Promise with quiet intensity. The Assembly of Guilds and Grannus personally hold the view — based on a reading of the *Bibliotheca Terrae*'s oldest stone-tablet texts — that the Promise will be fulfilled only when the Chosen passes through Vallaris, because it is only there that all seven Gifts can be assessed and confirmed in a single resonance ceremony. This belief is not publicly broadcast, but it is the real engine behind Grannus's extraordinary investment in the Contest.
+- **The Promise and the Contest:** Himoran faith embraces the Maker's Promise with quiet intensity. The Assembly of Guilds and Devakles personally hold the view — based on a reading of the *Bibliotheca Terrae*'s oldest stone-tablet texts — that the Promise will be fulfilled only when the Chosen passes through Vallaris, because it is only there that all seven Gifts can be assessed and confirmed in a single resonance ceremony. This belief is not publicly broadcast, but it is the real engine behind Devakles's extraordinary investment in the Contest, and behind Grannus's secret collaboration from Hesperia.
 
 ---
 
@@ -173,7 +173,7 @@ Himora's elemental Gift is **Earth (*Terra*)** — governing the manipulation of
 |---|---|---|
 | **Stone** | *Terra* | Direct manipulation of rock and earth: raising walls, sealing passages, shaping stone formations, creating earthworks and defensive barriers. The primary combat and engineering branch. |
 | **Ore and Metal** | *Metallum* | Precision manipulation of metallic ore and refined metal: tempering, alloying, thermal shaping without external heat. Used by the Smith chapter and in high-grade weapon production. |
-| **Crystal-Travel** | *Iter* | Travel through and within stone: the ability to move through solid rock as though it were water, emerge from cliff faces, and create short stone-roads allowing a group to traverse solid rock. Grannus uses *Iter* to move his students between workshop levels in Vallaris. |
+| **Crystal-Travel** | *Iter* | Travel through and within stone: the ability to move through solid rock as though it were water, emerge from cliff faces, and create short stone-roads allowing a group to traverse solid rock. Devakles uses *Iter* to move his students between workshop levels in Vallaris. |
 
 Every Himoran mage has one **innate talent branch** that casts at reduced Breath cost. Engineers and quarry-workers favour *Terra*. Smith-Mages favour *Metallum*. Scouts and the Mountain Wardens prize *Iter*.
 
@@ -209,7 +209,7 @@ The Stone-Tuners refuse to explain this further to any outsider. The technique i
 - Stones come in three grades by Breath capacity: **Chip, Stone, Heartstone**.
 - A new mage can fuse one stone; the most accomplished mages can fuse up to three, each locking approximately 10% of their maximum internal mana.
 - An unfused stone can be carried and used as a pure Breath reserve — releasing Breath for the bearer's own Gift on demand. This is standard field practice across all kingdoms.
-- Stones wear with use. A strained stone *hums out of tune*, audible to any nearby mage. Ignored strain can crack the stone; a stone that breaks mid-spell causes **Mana Reflux**, catastrophic and often fatal.
+- Stones wear with use. A strained stone *hums out of tune*, audible to any nearby mage; the third discordant beat warns of escalating backlash. Ignored strain under load yields Harmonic Discord or Acute Backlash; a stone that shatters mid-spell under full channel, or collapses under Fallen Dissonance, can trigger catastrophic *Refluxus Animae Lethalis* (see §23.8).
 - The Himoran guilds offer **re-tuning services** for worn stones — a secondary revenue stream that ensures a returning commercial relationship with every major mage in the continent.
 
 ---
@@ -262,7 +262,7 @@ Himoran architecture is a vernacular of the mountain:
 The **capital of Himora**, occupying the widest granite valley at the confluence of three glacial rivers. A city of broad stone plazas, terraced residential districts rising six and seven tiers above the valley floor, and the monumental civic buildings of the royal and guild administration.
 
 - **The Valley Courts (*Curia Vallium*):** The Archon's administrative palace, built into the north cliff face of the Himapolis valley. A complex of interconnected stone halls connected to the upper city by internal passages.
-- **The Assembly Hall (*Aula Comitiarum*):** A large semi-circular hall on the middle tier, where the six Guild-Masters meet. The seating is arranged by chapter, with the Great Mage's carved stone chair at the centre front — though Grannus rarely uses it for Assembly sessions, preferring to observe from the gallery.
+- **The Assembly Hall (*Aula Comitiarum*):** A large semi-circular hall on the middle tier, where the six Guild-Masters meet. The seating is arranged by chapter, with the Great Mage's carved stone chair at the centre front — though Devakles rarely uses it for Assembly sessions, preferring to observe from the gallery.
 - **The Bibliotheca Terrae:** The primary archive of Himoran history and magical-craft knowledge, maintained by the Certifiers' chapter. Stone tablets rather than parchment; the oldest entries are over a thousand years old and show no deterioration.
 
 ### Vallaris — *The Guild City of the Fjord*
@@ -270,8 +270,8 @@ The **capital of Himora**, occupying the widest granite valley at the confluence
 The lapidary capital and site of the Great Contest. Purpose-built in the fjord valley where Earth Affinity Breath is at its strongest in the kingdom.
 
 - **The Grand Enclave (*Magna Enclava*):** The central lapidary complex, built directly above the fjord bedrock. Multiple levels connected by *Iter*-bored passages. The tuning chambers are in the deepest level, accessible only to Stone-Tuners and their certified apprentices.
-- **The Contest Grounds (*Area Certaminis*):** A broad stone amphitheatre on the waterfront tier, where the public portions of the Great Contest are held. The resonance assessment — the critical component — is conducted in a sealed chamber within the Grand Enclave, witnessed only by Grannus and two senior Guild-Masters.
-- **The Harbour Docks (*Portus Vallaris*):** The tiered stone docks of the fjord harbour, from which certified Lapides depart for the continent. Currently crowded with coalition military transport ships seeking stone supply.
+- **The Amphitheater of the Chasm (*Amphitheatrum Barathri*):** The subterranean Contest arena carved into the granite roots beneath Vallaris — living-stone galleries, Acoustic Tuning Spires (*Stelae Resonantes*), Acoustic Quartz Resonators (*Spirae Resonantiae*) in the floor, and a sand-pit Devakles can reshape mid-trial. Public spectacle fills the fjord galleries above; the true diagnostic work is the three-stage Crucible itself, witnessed by Devakles as host and — when the sieve is active — by Grannus of Light from a veiled gallery (*Veritas*). Private lapidary archives behind *Iter* gates receive extracted contestants under "arena containment."
+- **The Harbour Docks (*Portus Vallaris*):** The tiered stone docks of the fjord harbour, from which certified Lapides depart for the continent. Currently crowded with coalition military transport ships and foreign contestant vessels seeking stone supply and *Praetor* commissions.
 
 ### Girikaia — *The Forge-Town of the Inner Pass*
 
@@ -281,21 +281,16 @@ A significant valley town in the central Snowcrown foothills, specializing in *M
 
 ## 10.17. The Great Mage of Earth
 
-**[CANON — role and identity (Grannus); PROVISIONAL — specific biographical detail]**
+**[CANON — role and identity (Devakles); PROVISIONAL — specific biographical detail]**
 
-**Grannus** (*Magnus Magus Terrae*) is the supreme Earth-Gift caster of his age, holder of the office of Great Mage of Earth, and the presiding authority of the Contest of Vallaris. He is one of the few individuals in the story's present moment who has pieced together enough evidence — from the *Bibliotheca Terrae*'s oldest texts, from the celestial records of the stone-tablet astronomers, and from the resonance readings of recent Contest aspirants — to form a serious conviction that the Chosen of the Maker's Promise is near.
+**Devakles** (*Magnus Magus Terrae*) is the supreme Earth-Gift caster of his age, holder of the office of Great Mage of Earth, and the presiding authority of the Contest of Vallaris (**RQ-08**). He is one of the few individuals in the story's present moment who has pieced together enough evidence — from the *Bibliotheca Terrae*'s oldest texts, from the celestial records of the stone-tablet astronomers, and from the resonance readings of recent Contest aspirants — to form a serious conviction that the Chosen of the Maker's Promise is near.
 
-**Canonical facts about Grannus:**
-- He is an **Earth mage**, using the *Iter* branch — canonically established in `Ardovia_World_Overview_v0.4.md` §6.3 and §6.4.
-- His "teleport" as described in the screenplay is *Iter*: travel through stone, which in the rewritten narrative becomes the ability to create **stone-roads** — brief passages through solid rock that he can extend to carry a small group. He uses this to move between the levels of the Grand Enclave and, narratively, to extract the Contest group from a besieged position.
+**Canonical facts about Devakles:**
+- He is an **Earth mage**, master of the *Iter* branch: travel through stone, creating **stone-roads** — brief passages through solid rock that he can extend to carry a small group. He uses this to move between the levels of the Grand Enclave and, narratively, to extract Contestants from crisis.
 - He **chooses one apprentice per kingdom** from the Contest — and is actually searching, with quiet desperation, for the one named in the Promise.
 - He transferred his principal residence from Himapolis to Vallaris specifically to oversee the Contest in YS 18.
-- His relationship with Devakles — the leading Guild-Master of the Certifiers — is collegial but not without political tension: Grannus's conviction about the Chosen leads him to make requests of the Contest apparatus that the guild bureaucracy finds irregular.
-
-> [!IMPORTANT] **OPEN — AUTHOR TO DECIDE**
-> **Subject:** Grannus's age, personal history, and how he knows about the Chosen
-> **Options:** (A) He is very old — a mage who has served as Great Mage for several Basileus reigns and personally witnessed the meteor impact. (B) He is middle-aged, having taken the office roughly at the start of the Long War, drawn by the same conviction about the Promise. (C) He was the previous Great Mage's final apprentice, inheriting both the office and a private archive of stone-tablet evidence about the Promise.
-> **Impact:** Affects how long he has been searching, how much he knows, and whether he has a personal relationship with any of the other kingdom's Great Mages.
+- His covert partnership with **Grannus**, Great Mage of Light (Hesperia), supplies the Contest's *Veritas*-sight diagnostic layer. The relationship is collegial but not without political tension: Devakles's conviction about the Chosen leads him to expand the Contest apparatus in ways the guild bureaucracy finds irregular, while Grannus's Light interventions from a veiled gallery remain officially deniable.
+- *(Full dossier: [§34.6](../09-People-Places/34-Characters-and-Historical-Figures.md#346-devakles--great-mage-of-earth). Grannus of Light: [§34.5](../09-People-Places/34-Characters-and-Historical-Figures.md#345-grannus--great-mage-of-light).)*
 
 ---
 
@@ -310,7 +305,7 @@ A significant valley town in the central Snowcrown foothills, specializing in *M
 | **Anemoria** | Mutual respect, limited contact | Anemorian clans trade in Vallaris occasionally. The *Lapis Aeris* — produced in Anemorian stone formations — is the rarest of the kingdom stones (the clans do not have guild infrastructure) and commands premium prices in Himoran markets. Baharam's *Lapis Aeris* came through personal ties, not guild channels — a reminder that the stone market has an informal layer. |
 | **Keraunia** | Historical rival | The southern passes that separate Himora and Keraunia have been contested for centuries. During the Long War both kingdoms have cooperated on the Northern Bastion Line earthworks (Himoran engineers, Keraunian weather-artillery), but the underlying territorial tension has not been resolved. |
 | **Arcadia** | Respectful distance | Elves trade for Lapides Silvae certification (the only plant-crystal stone, quarried in the border forest zones) through Himoran channels. Relations are correct but minimal; Himoran guild culture and Arcadian long-deliberation culture have enough in common temperamentally to avoid friction, but not enough warmth to generate genuine alliance. |
-| **Hesperia** | Formal alliance — coalition coordination | Hesperia hosts the Council; Himora supplies it with the stones that make coalition magic possible. The relationship is the deepest structural bond in the confederation: Hesperian Light-mages cannot operate fully without Himoran *Lapides Lucis*, and Himora's position as the military engineer of the coalition is anchored by Hesperian political authority. Grannus has a standing working relationship with the Hesperian Chancery through the certification of *Lapides Lucis*. |
+| **Hesperia** | Formal alliance — coalition coordination | Hesperia hosts the Council; Himora supplies it with the stones that make coalition magic possible. The relationship is the deepest structural bond in the confederation: Hesperian Light-mages cannot operate fully without Himoran *Lapides Lucis*, and Himora's position as the military engineer of the coalition is anchored by Hesperian political authority. Devakles maintains a standing working relationship with **Grannus**, Great Mage of Light, and with the Hesperian Chancery through the certification of *Lapides Lucis*. |
 
 ---
 
@@ -324,19 +319,19 @@ Himora's contribution to the coalition is primarily **logistical and infrastruct
 
 Theologically, Himora frames the Fallen as a **desecration of the Maker's stone** — an interpretation drawn from the Dead Zone phenomenon, where the Fallen drain the Breath from the living rock, leaving it pale and dead. To a Himoran, a Dead Zone is not merely a magical hazard; it is the spiritual equivalent of a cairn whose stones have been pulled apart and scattered. This theological framing produces a cold, quiet fury in Himoran culture toward the Fallen — not the zealous aggression of Atropatia, but a grim, patient determination to hold the line until the stone is ready to push back.
 
-The Contest of Vallaris in YS 18 is, in Grannus's private judgment, not merely a search for apprentices. It is the most urgent strategic act he can take: if the Chosen is near, and if the Contest can identify and begin preparing that person, then Himora's eighteen years of holding the passes will have been the right choice.
+The Contest of Vallaris in YS 18 is, in Devakles's private judgment — shared in secret with Grannus of Light — not merely a search for apprentices. It is the most urgent strategic act he can take: if the Chosen is near, and if the Contest can identify and begin preparing that person, then Himora's eighteen years of holding the passes will have been the right choice.
 
 ---
 
 ## 10.20. Important Historical Figures
 
-**[PROVISIONAL — all historical figures below; CANON — Grannus's name, role, and *Iter* magic]**
+**[PROVISIONAL — all historical figures below; CANON — Devakles as Great Mage of Earth and *Iter* master; Grannus as Great Mage of Light (RQ-08)]**
 
 - **Hima-Andros (AF ~1):** The legendary founder of the first quarry, said to have struck the first *Lapis Terrae* seam and discovered its tuning potential. A figure of near-mythological status in the *Bibliotheca Terrae*'s foundation tablets; his biographical details are theological interpolation.
 - **Archon Devandra the Builder (AF ~900, PROVISIONAL):** The reforming Archon credited with the construction of the first terraced tier-city at Vallaris and the codification of the six-chapter guild structure in its current form. The Assembly Hall in Himapolis bears his name on its foundation stone.
 - **Guild-Master Sunetra the Tuner (EF ~600, PROVISIONAL):** The legendary Stone-Tuner whose innovations in resonance-harmonisation are said to have produced the first *Lapis* capable of holding a non-native Gift without Breath leakage. Her techniques are the foundation of the modern tuning process, though they were never written down — only taught orally within the Stone-Tuners' chapter.
-- **Devakles (*Magnus Magister Signatorum*, YS 18):** The current senior Guild-Master of the Certifiers' chapter. A pragmatic administrator and the primary political interlocutor between the Assembly and Grannus over the Contest's expanded scope in YS 18.
-- **Grannus (*Magnus Magus Terrae*, YS 18):** Great Mage of Earth, *Iter*-branch master, presiding authority of the Contest of Vallaris. *(For complete dossier, see [§34.4](../09-People-Places/34-Characters-and-Historical-Figures.md#344-grannus--great-mage-of-earth).)*
+- **Devakles (*Magnus Magus Terrae*, YS 18):** Great Mage of Earth, *Iter*-branch master, presiding authority of the Contest of Vallaris. *(For complete dossier, see [§34.6](../09-People-Places/34-Characters-and-Historical-Figures.md#346-devakles--great-mage-of-earth).)*
+- **Grannus (*Magnus Magus Lucis*, YS 18):** Great Mage of Light of Hesperia; covert diagnostic partner of Devakles at the Contest. *(See [§34.5](../09-People-Places/34-Characters-and-Historical-Figures.md#345-grannus--great-mage-of-light).)*
 
 ---
 
@@ -347,7 +342,7 @@ The Contest of Vallaris in YS 18 is, in Grannus's private judgment, not merely a
 At the opening of the story (YS 18), Himora is:
 
 - **Holding, and aware of what holding costs.** Eighteen years of maximum stone-production schedules have strained the quarry seams, the tuning workforce, and the physical health of the Stone-Tuner chapter, whose most experienced members show the physical cost of eighteen years of continuous high-demand tuning work. No tuner will say the work is unsustainable. Every tuner knows it is.
-- **Quietly divided over the Contest.** Grannus's insistence that the Contest of Vallaris in YS 18 is uniquely important — that this cohort of aspirants contains the Chosen — has led the Assembly of Guilds to grant him an expanded budget and authority. The Guild-Masters are not all convinced; Devakles and the Miners' chapter Guild-Master have expressed concern that the Contest is being used as a vehicle for theological speculation rather than practical apprentice selection. The tension is polite but real.
+- **Quietly divided over the Contest.** Devakles's insistence that the Contest of Vallaris in YS 18 is uniquely important — that this cohort of aspirants contains the Chosen — has led the Assembly of Guilds to grant him an expanded budget and authority. The Guild-Masters are not all convinced; the Miners' chapter Guild-Master and several Certifiers have expressed concern that the Contest is being used as a vehicle for theological speculation — and for irregular Light-Gift surveillance by Grannus — rather than practical apprentice selection. The tension is polite but real.
 - **Watching Atropatia and Keraunia.** The stone-supply war premium has made Himora extraordinarily wealthy by the standards of the Long War economy. Both Atropatia and Keraunia have separately suggested, through diplomatic channels, that the premium should be renegotiated downward in light of the coalition's shared sacrifice. The Assembly's response has been to point to the cost of eighteen years of reinforced pass defence. The conversation has not ended.
 
 ---

@@ -120,10 +120,45 @@ The Church and the Chancery maintain strict censorship over dangerous esoteric k
 
 ## 24.12. The Contest at Vallaris
 
-### The Contest of Vallaris
-The most pivotal magical event of the contemporary era is the prestigious **Contest of Vallaris**, held in the subterranean granite arenas of Vallaris in Himora:
+### The Great Tectonic Crucible of Vallaris (*Certamen Vallarense*)
 
-- **The Public Façade:** Publicly announced by the High Monarchy and the Assembly of Guilds as an elite martial-magical tournament to recruit promising war-casters, champion gladiators, and siege-mages for the desperate northern defense lines.
-- **The Covert Design:** Engineered in total secrecy by **Great Mage Grannus (Light)** and **Great Mage Devakles (Earth)**. Having deciphered ancient portents regarding the coming of age of the prophesied Chosen eighteen years after the meteor impact, they designed the contest's gauntlets as a **diagnostic sieve**.
-- **The True Purpose:** The tournament trials force contestants into severe, multi-elemental combat pressures where foreign stone usage is mandatory, covertly scanning for the one mortal who can wield multiple Gifts without suffering the agony and destruction of Mana Reflux.
-- **The Entry of Aren:** Guided by his father Baharam and bearing his custom staff, young Aren arrives in Himora to enter the arena, entirely unaware that the tournament was built to reveal him to the world.
+The most pivotal magical event of the contemporary era is the **Great Tectonic Crucible of Vallaris** (*Certamen Vallarense*), celebrated in the fjord guild-city of Vallaris in Himora. What the continent believes to be an elite wartime recruitment trial is, in truth, the finest diagnostic instrument ever built by mortal hands—a sieve designed to catch a single impossible note in the Concentus.
+
+### Venue — The Amphitheater of the Chasm (*Amphitheatrum Barathri*)
+
+The Contest is staged in the **Amphitheater of the Chasm**, a colossal subterranean arena carved into the granite roots beneath Vallaris. Tiered galleries of living stone descend into a central sand-pit floor that can be reshaped by Earth-mages mid-trial. Flanking the arena rise the **Acoustic Tuning Spires** (*Stelae Resonantes*)—tall resonating columns cut from pure quartz and tuned to the Breath of the surrounding mountain. To the public they are instruments of spectacle, amplifying the roar of combat into the fjord city above. To their architects, they are listening posts.
+
+### Public Cover
+
+The Crucible is sponsored jointly by the **Assembly of Guilds** and the **High Monarchy** as an urgent continental coalition trial. Its stated purpose is to identify and commission elite frontline war-casters, awarding lucrative *Praetor* commissions and masterwork attuned conduits to those who endure its three stages. Crowds fill the galleries; foreign envoys keep score; the coalition's desperate northern lines await fresh talent. Every banner, every purse, every official proclamation serves the façade.
+
+### Secret Architects
+
+The true design belongs to **Devakles, Great Mage of Earth**—host and tectonic master of the arena—and **Grannus, Great Mage of Light**, who monitors the trials through *Veritas*-sight from a veiled gallery. Having deciphered portents that the prophesied Chosen was coming of age eighteen years after the meteor fall, they engineered the Crucible as a **diagnostic sieve**: a sequence of pressures that would force multi-Gift conductivity into the open without alerting imperial inquisitors or Shadow infiltrators.
+
+Embedded in the arena floor are **Acoustic Quartz Resonators** (*Spirae Resonantiae*), tuned by Devakles to hum whenever a foreign conduit draws Breath. Ordinary foreign-stone casting produces a thin, discordant murmur of Harmonic Discord. True multi-affinity without any tier of backlash would ring the resonators in unbroken unison—*Concentus*. Grannus alone reads that difference through Light.
+
+### Stage I — The Crucible of the Native Flame (Solo Proficiency)
+
+Competitors navigate shifting granite mazes alone, destroying animated tectonic automatons (*Colossi Lapidei*) and collapsing obstacles using **only their native birthright Gift**. The stage measures raw power, mana economy, and precision under tectonic stress. Provincial forge-apprentice **Aren** passes with unforced grace, weaving Atropatian *Ignis* through the kinetic mechanics of Baharam's quarterstaff—flame and staff-work so tightly joined that veteran observers mistake native craft for academy discipline.
+
+### Stage II — The Trial of the Foreign Stone (Forced Conduit Adaptation)
+
+Survivors receive standardized, unfamiliar Himoran *Lapides* (Water, Air, Earth) and are cast into dual-aspect hostile environments—magma flues flooded by sub-zero mountain melt, pressure chambers of sandstorm and stonefall. Casters must overcome the **10% mana lock** per foreign stone and fight through conduit discord while facing simulated elemental ambushes. Most competitors suffer conduit strain and Tier 1 tremors. Aren, already attuned to the *Lapis Aeris* in his staff, displays seamless Air-weaving that outmaneuvers seasoned veterans, drawing the first quiet attention of the Great Mages above.
+
+### Stage III — The Grand Chasm Melée & The Shadow Breach (Team Survival Climax)
+
+Finalists are deployed into the central sand pits under shifting tectonic terrain and paired dynamically for team survival. Here Aren is matched with **Aiara**, a fiercely pragmatic Himoran archer-scout of the Free Companies—mineral-reinforced composite bow, kinetic skirmish craft, and a soldier's distrust of spectacle. Mid-trial, crisis strikes: either an engineered high-pressure gauntlet sprung by Devakles, or a covert incursion of autonomous Shadow rifts slipping past the outer wards—or both, collapsing into one.
+
+When Aiara is pinned beneath collapsing granite (or a void-creature's grasp), Aren's staff is knocked away. In pure desperation he reaches out bare-handed—channeling foreign **Earth** and raw **Fire** simultaneously. Where any other mortal would meet Concentus refusal, Tier 1 sting, or — if they forced the channel — catastrophic *Refluxus Animae Lethalis*, Aren's veins glow with pure, tranquil prismatic light. The obstacle breaks. The Acoustic Quartz Resonators ring in perfect, unbroken unison. Grannus and Devakles exchange a single glance: the prophecy is real.
+
+Devakles triggers an emergency tectonic gate lockdown under the public pretext of "arena containment," extracting Aren and Aiara through *Iter* stone-roads into the private lapidary archives before the crowd or imperial observers comprehend what they have witnessed.
+
+### Rival Archetypes
+
+Among the field, three figures crystallize the contrast with Aren's provincial humility:
+- An **arrogant Atropatian high-satrap heir**, trained in Obsidian College pyrotechnics and certain the Crucible exists to crown him.
+- A **battle-hardened Thalassian marine-caster**, veteran of coastal blockade fighting, who treats every trial as a boarding action.
+- **Himoran guild champions**, lapidary-bred and stone-sure, defending the honor of the enclaves on home granite.
+
+Against them stands a forge-boy from Cineria, carrying his father's staff and his mother's wind-stone—unaware that the mountain itself was built to listen for him.

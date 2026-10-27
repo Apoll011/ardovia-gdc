@@ -143,10 +143,29 @@ The observance of the seventh day (*Dies Sabbati*) is universal, non-negotiable 
 
 ## 19.14. Pilgrimages
 
-The high water mark of personal devotion is the pilgrimage to **Concordia**:
+The high water mark of personal devotion remains the pilgrimage to **Concordia**—yet eighteen years of the Long War have remade the roads of faith into corridors of risk, requisition, and veiled grief.
 
-- **The High Pilgrimage (*Peregrinatio Maior*):** Held every three years during the intercalary *Dies Foederis*. Hundreds of thousands of believers journey from every corner of Ardovia along paved imperial highways to worship at the Grand Temple and offer prayers for the unity of the Seven Crowns.
-- **The Way of the Stones (*Iter Lapideum*):** A secondary pilgrimage route through the holy caves of Himora, where ascetics meditate upon the endurance of creation.
+### The High Pilgrimage in Peacetime Memory
+
+- **The High Pilgrimage (*Peregrinatio Maior*):** In the centuries before the Scar, every three years during the intercalary *Dies Foederis*, hundreds of thousands of unarmed believers journeyed from every corner of Ardovia along paved imperial highways to worship at the Grand Temple and offer prayers for the unity of the Seven Crowns.
+- **The Way of the Stones (*Iter Lapideum*):** A secondary pilgrimage route through the holy caves of Himora, where ascetics meditated upon the endurance of creation.
+
+### Wartime Reorganization — *Peregrinationes Poenitentiales*
+
+The civilian *Peregrinatio Maior* has not been abolished, but it has been formally reorganized under joint decree of the High Patriarch and the Basileus into militarized penitential convoys (*Peregrinationes Poenitentiales*). Pilgrims travel in numbered columns under Church templars and legionary escorts; waystations along the *Viae Imperiales* are half shrine and half garrison. Unescorted mass migration is forbidden on pain of arrest—both to protect the faithful and to deny Shadow skirmishers soft columns of prey. Numbers are smaller than in peacetime; devotion is sharper.
+
+### Threatened Roads
+
+- **The Via Sacra (Western Hesperia):** The sacred western approach to Concordia is harried by Shadow skirmishers probing behind the Northern Bastion Line and choked by displaced refugee camps that spill across the highway verges. Templar escorts clear the road for penitential convoys; refugees plead for space within the same cordons. Charity and security collide at every milestone.
+- **The Iter Lapideum (Holy Caves of Himora):** The Way of the Stones has been militarized. Sacred caverns once reserved for meditation now serve as forward storage redoubts for tuned *Lapides*, grain caches, and wounded legionaries. Ascetics who still walk the caves pray among stacked crystal crates and under the watch of earth-wardens; the pilgrimage continues, but its silence is broken by logistics.
+
+### The Crisis at the Sanctuary
+
+Those who complete the journey to Concordia confront a harder trial than the road. Within the Grand Temple, the central altar is veiled. Behind that veil—concealed from public liturgy—lies the truth that the Prophecy Rune (*Signum Prophetiae*) shattered into seven shards at the meteor's fall eighteen years ago. Pilgrims arrive expecting the dormant monolith of the Promise; they find incense, veiled bronze, and pastoral silence. The Chancery of Light permits prayer before the veil and forbids inquiry beyond it. Theological distress spreads in whispers: if the stone of the Promise is broken, has the Covenant itself cracked—or has its hour finally begun?
+
+### The Order of Sackcloth (*Ordo Saccorum*)
+
+Outside the escorted convoys wander the *Ordo Saccorum*—fanatical bands of unescorted penitents clad in coarse sackcloth who refuse legion protection and traverse active war zones seeking divine intervention or martyrdom. They preach that only blood freely offered upon blighted ground can compel the Maker's hand. The Church condemns their recklessness as spiritual pride; the War Council condemns them as hazards who draw Shadow attention to soft targets. Villages along the northern approaches report both miracles of consolation and massacres that leave only torn sackcloth in the ash.
 
 ---
 
@@ -200,10 +219,23 @@ The arrival of the Fallen eighteen years ago caused a theological earthquake:
 
 ## 19.20. Religious Divisions and Doctrinal Disputes
 
-While universal orthodoxy prevails, centuries of peace have produced internal debates:
+While universal orthodoxy still claims the continent, eighteen years of catastrophic warfare, creeping Dead Zones, and *Amplexus* corruption have torn open bitter doctrinal rifts beneath the marble calm of Concordia.
 
-- **The Sylvan Ancestor Controversy:** Conservative Hesperian theologians continually dispute the legitimacy of Arcadian Elves communing with their **Ancestor-Trees** (*Arbores Maiorum*). While the Church condemns necromancy, Elves insist their communion is merely botanical resonance with living memory, leading to uneasy theological compromises.
-- **The Literalists vs. The Allegorists:** Theological factions debate whether the *Foedus Promissum* refers to an actual mortal child who will wield all Seven Gifts, or whether the prophecy is an allegorical metaphor for the united cooperation of the Seven Kingdoms. The violent shattering of the Prophecy Rune eighteen years ago decisively vindicated the literalists.
+### Enduring Institutional Frictions
+
+- **The Sylvan Ancestor Controversy:** Conservative Hesperian theologians historically disputed the legitimacy of Arcadian Elves communing with their **Ancestor-Trees** (*Arbores Maiorum*). The matter was settled under the **Edict of Concordia (EF 620 / RQ-24)**: such communion is legally codified as botanical *Vita* memory, not *Mortis* necromancy. The Accord holds; mutual pastoral vigilance continues, and residual suspicion still colours human–Elven ecclesiastical relations.
+- **The Literalists vs. The Allegorists:** Theological factions long debated whether the *Foedus Promissum* refers to an actual mortal who will wield all Seven Gifts, or whether the prophecy is an allegorical metaphor for united cooperation among the Seven Kingdoms. The violent shattering of the Prophecy Rune eighteen years ago decisively vindicated the literalists—even as the veiled altar conceals that vindication from common view.
+
+### Wartime Heresies and Controversies
+
+- **The Silent Maker / Doctrine of Divine Absence (*Auctor Absconditus*):** An insidious despair heresy claiming that the Maker has deliberately abandoned Ardovia as punishment for the mortal hubris of elemental warfare. Its devotees preach self-mortification, pacifist surrender, or silent waiting—anything that might appease a withdrawn Creator. Orthodox preaching names it spiritual suicide dressed as humility.
+- **The Scythe-Purists of Himora (*Puristae Lapidei*):** A fundamentalist current within the Earth priesthood that denounces weapon socketing as an unholy dilution of the soul. Purists demand that coalition forces discard foreign stones and rely solely on raw native prayer and flesh. Frontline marshals call the doctrine a death sentence; Purist hermitages call the marshals idolaters of crystal.
+- **The Cult of the Cleansing Dawn (*Cultus Secundae Auroris*):** A nihilistic sect active in devastated border villages, proclaiming that Umbra is the Maker's fire of ultimate cosmic renewal and that resistance against the Fallen merely prolongs mortal suffering. The Chancery of Light equates the cult with *Cultus Umbrae* in effect, if not always in confessed intent.
+- **The Sanctity of Breath in Dead Zones:** High clerics bitterly debate whether Nature or Light magic applied to reclaim blighted land is holy restitution (*Restauratio*) or dangerous arrogance that risks drawing corrupted Breath back into the Concentus. Arcadian rangers and many Light-healers press for *Restauratio*; stricter Concordian jurists counsel delay. Working mechanical resolution (destroy physical Shadow anchor; optional Nature planting; Breath affinity in restored soil) is recorded in §22.9 and §23.9.
+
+### Regional Ecclesiastical Resistance
+
+Militant Flame-Priests of Adarpolis and contemplative tide-monks of Thalassor increasingly resist the fiscal and dogmatic dictates of the High Patriarch in Concordia—the former over war-tithes and flame-trial autonomy, the latter over maritime pastoral exemptions and the pacing of wartime liturgy. Neither realm renounces orthodoxy; both assert that Concordia's distance from ash and tide has dulled its pastoral judgment.
 
 ---
 

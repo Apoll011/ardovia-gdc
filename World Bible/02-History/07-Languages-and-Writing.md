@@ -194,4 +194,4 @@ Twelve centuries of continental trade have fostered rich loanword exchanges:
 | **Veritas**             | Classical Latin   | Light magic branch; absolute truth, oaths, and vision through deception.                      |
 | **Iter**                | Classical Latin   | Earth magic branch; subterranean travel along geological fault lines.                         |
 | **Spatium**             | Classical Latin   | Air magic branch; spatial repositioning and mark-and-return.                                  |
-| **Refluxus Manae**      | Classical Latin   | Mana Reflux; physiological destruction caused by casting foreign magic without a tuned Lapis. |
+| **Refluxus Animae**      | Classical Latin   | Mana backlash continuum: Tier 1 *Discordia Concentus*, Tier 2 *Violatio Canalium*, Tier 3 lethal *Refluxus Animae Lethalis*. |

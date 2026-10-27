@@ -91,12 +91,26 @@ The Church maintains theological unity while accommodating regional cultural exp
 
 ## 20.9. Religious Conflicts and Controversies
 
-Beneath institutional unity lie real historical frictions:
+Beneath institutional unity lie enduring frictions—and, in the eighteenth year of the Scar, wartime heresies that strain orthodoxy across every realm.
+
+### Baseline Institutional Friction
 
 - **The Ancestor-Tree Accord:**
   - Zealous human orthodox theologians from Concordia and Adarpolis historically accused Arcadian Elves of practicing subtle necromancy and spirit-worship beneath their ancestor-trees.
-  - The dispute was formally codified under the **Edict of Concordia (EF 620)**: the Chancery of Light officially recognized the groves as biological sanctuaries (*Sanctuaria Vitalia*) functioning under natural *Vita* memory rather than forbidden *Mortis* reanimation. Regular joint pastoral delegations maintain mutual respect and verify that no dark rites occur.
-- **The Stone-Tithe Resistance:** Peripheral kingdoms often grumble that local parish collections send substantial silver bullion directly to the Grand Temple in Concordia, arguing that funds should remain in war-torn border villages to support refugees.
+  - The dispute was formally codified under the **Edict of Concordia (EF 620 / RQ-24)**: the Chancery of Light officially recognized the groves as biological sanctuaries (*Sanctuaria Vitalia*) functioning under natural *Vita* memory rather than forbidden *Mortis* reanimation. Regular joint pastoral delegations maintain mutual respect and verify that no dark rites occur. The Accord remains binding; residual suspicion remains pastoral weather.
+- **The Stone-Tithe Resistance:** Peripheral kingdoms continue to grumble that local parish collections send substantial silver bullion directly to the Grand Temple in Concordia, arguing that funds should remain in war-torn border villages to support refugees. Eighteen years of requisition have sharpened the complaint into open parish defiance in several mountain and coastal dioceses.
+
+### Wartime Heresies and Regional Schisms (YS 18)
+
+- **Auctor Absconditus (The Silent Maker):** Despair cults in refugee camps and emptied trench villages teach that the Maker has withdrawn as punishment for elemental hubris. Pacifist surrender and extreme self-mortification spread wherever escorted pilgrimage fails to arrive.
+- **Puristae Lapidei (Scythe-Purists of Himora):** Earth-priesthood fundamentalists denounce socketed weapons as soul-dilution; they clash with War Council quartermasters who cannot fight Dead Zones on naked Breath alone.
+- **Cultus Secundae Auroris (Cleansing Dawn):** Border nihilists reframe Umbra as the Maker's renewal fire. Flame-Priests of Adarpolis demand their burning; tide-monks of Thalassor urge patient disputation before the pyre—itself a regional quarrel over pastoral method.
+- **Restauratio Debate:** Whether healing Dead Zones is holy restitution or arrogant risk to the Concentus divides Arcadian Nature-casters from stricter Concordian jurists (see also §22.9).
+- **Pilgrimage Distress:** Penitential convoys that reach the veiled altar of Concordia return carrying quieter heresies—doubts about the unbroken Promise, fascination with false shard-claims, and sympathy for the unescorted *Ordo Saccorum*.
+
+### Resistance to Concordian Dictates
+
+Militant Flame-Priests of Adarpolis resist fiscal levies and dogmatic pacing imposed by the High Patriarch, insisting that Atropatia's eternal flame and judicial fire-trials require local sovereignty of practice. Contemplative tide-monks of Thalassor likewise push back against Concordian wartime liturgy schedules and maritime tithe assessments, arguing that the sea's pastoral rhythm cannot be dictated from an inland plateau. Neither movement is yet schism; both are open friction the Patriarchate must manage without fracturing the Covenant.
 
 ---
 
