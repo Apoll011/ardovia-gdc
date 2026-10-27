@@ -11,24 +11,17 @@
             "id": "8639e349f513b9cd",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "World Bible/00-Project/Changelog.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
-            }
-          },
-          {
-            "id": "e3742d7050a4d11d",
-            "type": "leaf",
-            "state": {
-              "type": "antigravity-hub-view",
-              "state": {},
-              "icon": "sparkles",
-              "title": "Antigravity hub"
+              "title": "Changelog"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -86,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -209,10 +201,10 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "e3742d7050a4d11d",
+  "active": "8639e349f513b9cd",
   "lastOpenFiles": [
-    "World Bible/08-Nature/31-Fauna-and-Bestiary.md",
     "dist/Ardovia_World_Bible.pdf",
+    "World Bible/08-Nature/31-Fauna-and-Bestiary.md",
     "AI_WORLD_BIBLE_WRITER_PROMPT.md",
     "World Bible/00-Project/Open-Questions.md",
     "AI_WORLD_BIBLE_AUDITOR_PROMPT.md",
@@ -239,7 +231,6 @@
     "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
     "World Bible/05-Religion/21-The-Makers-Promise.md",
     "World Bible/06-Magic/24-Magical-Institutions.md",
-    "sketches/source-drafts/Magic_System_v6.0.md",
     "ARD.zip",
     "World Bible/Ardovia.base",
     "World Bible.base",
