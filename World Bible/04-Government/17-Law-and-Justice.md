@@ -130,7 +130,7 @@ Sentencing balances retributive justice with public safety:
 
 - **Local Magistrates (*Praetores Municipales*):** Preside over daily civil and criminal hearings in towns and regional capitals.
 - **The Imperial Marshals (*Iustitiarii Imperiales*):** Roving crown investigators dispatched by the High Monarch to track inter-kingdom fugitives, bust contraband lapidary rings, and inspect border garrisons.
-- **The Light Chancery Inquisitors (*Quaestores Veritatis*):** Elite jurists from Hesperia equipped with truth-sensing cantrips (*Veritas*), summoned to preside over capital treason trials, diplomatic espionage cases, and royal disputes.
+- **The Light Chancery Inquisitors (*Quaestores Veritatis*):** Elite jurists from Hesperia equipped with lies-sensing cantrips (*Veritas*), summoned to preside over capital treason trials, diplomatic espionage cases, and royal disputes.
 
 ---
 

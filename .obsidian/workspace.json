@@ -4,24 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "265c2db1420bf1f9",
+        "id": "f6a62dcfe3b3a880",
         "type": "tabs",
         "children": [
           {
-            "id": "258e9f146879d99c",
+            "id": "fed71a7892c86601",
             "type": "leaf",
             "state": {
               "type": "split-diff-view",
               "state": {
-                "aFile": "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
-                "bFile": "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
+                "aFile": "World Bible/09-People-Places/33-Factions-and-Organizations.md",
+                "bFile": "World Bible/09-People-Places/33-Factions-and-Organizations.md",
                 "aRef": ""
               },
               "icon": "diff",
-              "title": "Diff: 01-Introduction-to-Ardovia  (Working Tree)"
+              "title": "Diff: 33-Factions-and-Organizations  (Working Tree)"
+            }
+          },
+          {
+            "id": "3a5436fca591358c",
+            "type": "leaf",
+            "state": {
+              "type": "antigravity-hub-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Antigravity hub"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -55,7 +66,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "truth",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,7 +90,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -185,7 +197,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.58984375
+    "width": 202.76171875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,38 +213,38 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "258e9f146879d99c",
+  "active": "ffbe667fcfabd824",
   "lastOpenFiles": [
+    "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
+    "World Bible/09-People-Places/33-Factions-and-Organizations.md",
+    "World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md",
+    "World Bible/05-Religion/20-Regional-Religious-Traditions.md",
+    "World Bible/05-Religion/19-The-Faith-of-the-Maker.md",
+    "World Bible/04-Government/17-Law-and-Justice.md",
+    "World Bible/04-Government/18-Diplomacy-and-International-Relations.md",
+    "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
+    "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md",
+    "World Bible/02-History/07-Languages-and-Writing.md",
+    "World Bible/01-Foundations/02-Cosmology-and-Creation.md",
+    "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
+    "World Bible/07-Society/26-Society-and-Social-Structures.md",
+    "World Bible/07-Society/29-Warfare-and-Military-Organization.md",
+    "World Bible/08-Nature/30-Flora-and-Vegetation.md",
+    "World Bible/08-Nature/31-Fauna-and-Bestiary.md",
+    "sketches/source-drafts/Concentus_World_Bible_Magic.md",
+    "screenplay/The_Kingdoms_Of_Ardovia_v1.fountain.md",
+    "sketches/source-drafts/Magic_System_v6.0.md",
+    "Index.md",
+    "dist/Ardovia_World_Bible.pdf",
     "World Bible/00-Project/Changelog.md",
     "AI_WORLD_BIBLE_AUDITOR_PROMPT.md",
     "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
-    "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
     "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
     "World Bible/00-Project/TODO.md",
     "configs/book-metadata.yaml~",
-    "dist/Ardovia_World_Bible.pdf",
-    "World Bible/08-Nature/31-Fauna-and-Bestiary.md",
     "AI_WORLD_BIBLE_WRITER_PROMPT.md",
-    "World Bible/00-Project/Open-Questions.md",
     "scripts/audit_world_bible.py",
-    "World Bible/00-Index.md",
     "Recording 20261027010121.m4a",
-    "World Bible/07-Society/26-Society-and-Social-Structures.md",
-    "World Bible/07-Society/29-Warfare-and-Military-Organization.md",
-    "World Bible/07-Society/28-Economy-and-Trade.md",
-    "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md",
-    "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md",
-    "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md",
-    "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md",
-    "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md",
-    "World Bible/02-History/05-History-of-Ardovia.md",
-    "World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md",
-    "World Bible/01-Foundations/03-Geography-of-Ardovia.md",
-    "World Bible/01-Foundations/02-Cosmology-and-Creation.md",
-    "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
-    "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
-    "World Bible/05-Religion/21-The-Makers-Promise.md",
-    "World Bible/06-Magic/24-Magical-Institutions.md",
     "ARD.zip",
     "World Bible/Ardovia.base",
     "World Bible.base",

@@ -64,7 +64,7 @@ The **Seven Gifts** represent the fundamental primordial manifestations of magic
 4. **Air (*Aeris* — Anemoria):** The magic of kinetic atmospheric force, sonic resonance, and concealment. Branches: *Aeris* (wind shear, levitation), *Vox* (far-speech, sonic relay), *Velum* (veil, camouflage, mark-and-return displacement).
 5. **Weather (*Fulgur* — Keraunia):** The magic of atmospheric ionization, condensation, and tempest. Branches: *Fulgur* (lightning), *Nimbus* (cloud banks, localized downpour), *Tempestas* (hail, gale, battlefield artillery).
 6. **Nature (*Vita* — Arcadia):** The magic of organic growth, botanical synthesis, and animal communion. Branches: *Silva* (living-wood shaping, briar barriers), *Fauna* (beast-speech, ecological empathy), *Herba* (remedy, soil purification, antitoxin distillation).
-7. **Light (*Lux* — Hesperia):** The magic of radiance, purification, oath-warding, and revelation. Branches: *Lux* (anti-Umbra illumination), *Sanatio* (cleansing, cellular healing), *Veritas* (sight through illusion, binding oaths, detection of truth).
+7. **Light (*Lux* — Hesperia):** The magic of radiance, purification, oath-warding, and revelation. Branches: *Lux* (anti-Umbra illumination), *Sanatio* (cleansing, cellular healing), *Veritas* (sight through illusion, binding oaths, detection of lies).
 
 ---
 

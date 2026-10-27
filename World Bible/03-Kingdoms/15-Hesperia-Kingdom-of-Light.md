@@ -128,11 +128,11 @@ Hesperia's elemental Gift is **Light (*Lux*)** — the seventh of the Seven Gift
 
 ### The Three Branches of Light
 
-| Branch | Ardovian Name | Domain |
-|---|---|---|
-| **Radiance** | *Lux* | Photokinesis: beams that pierce darkness and burn Shadow constructs; sustained radiance against the Fallen. |
-| **Healing** | *Sanatio* | Cellular healing, mending flesh and bone, purging venom; **cannot resurrect**; cleanses curses and Dead-Zone corruption. |
-| **Truth** | *Veritas* | Unmasking illusions, exposing deceit under oath, **detecting void corruption** in mortal souls. Detects whether a speaker **consciously believes their own words to be false** — not what the truth is (full rule: [§23.7.7](../06-Magic/23-The-Seven-Gifts-Magic-System.md#2377-light--lux-sanatio-veritas-hesperia)). |
+| Branch       | Ardovian Name | Domain                                                                                                                                                                                                                                                                                    |
+| ------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Radiance** | *Lux*         | Photokinesis: beams that pierce darkness and burn Shadow constructs; sustained radiance against the Fallen.                                                                                                                                                                               |
+| **Healing**  | *Sanatio*     | Cellular healing, mending flesh and bone, purging venom; **cannot resurrect**; cleanses curses and Dead-Zone corruption.                                                                                                                                                                  |
+| **Truth**    | *Veritas*     | Unmasking illusions, exposing deceit under oath, **detecting void corruption** in mortal souls. Detects whether a speaker **consciously believes their own words to be false** (See: [§23.7.7](../06-Magic/23-The-Seven-Gifts-Magic-System.md#2377-light--lux-sanatio-veritas-hesperia)). |
 
 Every mage has one innate talent branch. Battle-casters favour *Lux*. Field hospitals run on *Sanatio*. The Chancery's inquisitors live in *Veritas*.
 
