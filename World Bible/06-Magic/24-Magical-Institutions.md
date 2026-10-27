@@ -27,19 +27,19 @@ Each sovereign realm boasts a preeminent imperial academy dedicated to its nativ
 ### The Seven Great Mages of the Realm
 The magical mastery and academic authority of Ardovia are anchored by the **Seven Great Mages**, each representing the living zenith of their respective elemental Gift. While monarchs hold political sovereignty, the Great Mages serve as the supreme magical guardians of the realm and sit as ex-officio high counselors to the Council of Seven Crowns:
 
-1. **Great Mage of Light (Hesperia): Grannus** *(Confirmed CANON)*
+1. **Great Mage of Light (Hesperia): Grannus**
    - Senior advisor to the Council of Crowns; keeper of the Light Chancery. On the night of the impact eighteen years ago, while the other Great Mages could not identify the strike coordinates in the darkness, Grannus alone pinpointed the northwest impact zone and rode directly to the crater rim to confront the Fallen.
-2. **Great Mage of Earth (Himora): Devakles** *(Confirmed CANON)*
+2. **Great Mage of Earth (Himora): Devakles**
    - Supreme master of stonecraft, geometric wards, and lapidary resonance. Organizes and presides over the martial-magical **Contest of Vallaris**.
-3. **Great Mage of Fire (Atropatia): Ardavantes** *(Proposed)*
+3. **Great Mage of Fire (Atropatia): Ardavantes**
    - Master of pyromantic warfare, furnace thermodynamics, and metallurgical defenses.
-4. **Great Mage of Water (Thalassia): Thalessa of the Deep Current (*Thalessa Aestūs* / *Magna Maga Aquae*)** *(Confirmed CANON)*
+4. **Great Mage of Water (Thalassia): Thalessa of the Deep Current (*Thalessa Aestūs* / *Magna Maga Aquae*)**
    - Living zenith of the Water Gift in YS 18; high counsel on hydrokinesis, tidal breakwaters, and ocean currents. Distinct from the historical Admiral Nereon the Far-Voyager (AF ~700).
-5. **Great Mage of Air (Anemoria): Boreon** *(Proposed)*
+5. **Great Mage of Air (Anemoria): Boreon**
    - Elder of the sky-weavers; guardian of high pass communications and wind-current relays.
-6. **Great Mage of Weather (Keraunia): Keraunes** *(Proposed)*
+6. **Great Mage of Weather (Keraunia): Keraunes**
    - Master of electrical storms, lightning dispersion, and atmospheric equilibrium.
-7. **Great Mage of Nature (Arcadia): Sylvandros** *(Proposed)*
+7. **Great Mage of Nature (Arcadia): Sylvandros**
    - Preserver of the Verdant Balance, botanical warding, and ecological mana flow.
 
 ---
