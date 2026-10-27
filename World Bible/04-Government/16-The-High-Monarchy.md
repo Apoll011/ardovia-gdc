@@ -12,7 +12,7 @@ There, in the year EF 1 (the inaugural year of the *Aevum Foederis*), the leader
 
 The political foundation of the realm rests upon the absolute equality and mutual recognition of the **Seven Crowns (*Septem Coronae*)**. In YS 18 the seated electors are:
 
-1. **The Crown of Fire (*Corona Ignis* — Atropatia):** Borne by the sovereign Satrap or King of Adarpolis (House Adar-Rostam).
+1. **The Crown of Fire (*Corona Ignis* — Atropatia):** Borne by **High Satrap Artaxias Ardavantes** (*Artaxias Ardavantēs*) of House Ardavantes — Flame Crown vote at Concordia.
 2. **The Crown of Earth (*Corona Terrae* — Himora):** Borne by **Basileus Niketas III** of House Lithodoulos as Archon of Himora, with a *Prorex* holding the Valley Courts in his imperial absence.
 3. **The Crown of Water (*Corona Aquae* — Thalassia):** Borne by **Regina Electa Melissanthe** of House Kymona, elected by the Assembly of Captains.
 4. **The Crown of Air (*Corona Aeris* — Anemoria):** Borne by **Sovereign Aerion Zephyrides** of House Zephyrioi.

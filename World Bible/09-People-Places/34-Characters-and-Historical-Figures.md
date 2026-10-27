@@ -206,7 +206,11 @@ See also [§16.11](../04-Government/16-The-High-Monarchy.md#1611-royal-houses-an
 | **Keraunia** | **Thoas Molossander** (*Thoas Tonitruārius*) | War-King since YS 0; age 51; scarred pragmatist; fourth-omen doctrine binds him. |
 | **Thalassia** | **Regina Electa Melissanthe**, House Kymona | Coastal Traders compromise; reign since YS 6; brokered shadow-risk tariff. |
 | **Himora** | *(see Basileus Niketas III above)* | Diadem held by House Lithodoulos; Himoran domestic crown follows Guild-Archon custom. |
-| **Atropatia** | *(see kingdom dossier)* | Flame Crown; not redefined by RQ-34–RQ-39. |
+| **Atropatia** | **High Satrap Artaxias Ardavantes** (*Artaxias Ardavantēs*) | House Ardavantes; mid-fifties; Contest-cynical Flame Crown vote. Distinct from Great Mage **Ardavantes**. |
+
+### Coalition High Command (YS 18)
+
+- ***Imperator Belli* Heliodorus of House Manilius** (*Heliodorus Manilius*): Hesperian trench marshal appointed by **Basileus Niketas III** circa YS 14 to coordinate northern-front strategy. Holds the supreme Coalition field command as a **separate person from the Basileus**; quarrels with Queen **Larentia II** over levy timing and with satrapic marshals over stone and escort priority (see [§29.4](../07-Society/29-Warfare-and-Military-Organization.md)).
 
 ---
 

@@ -21,7 +21,7 @@ The continent of Ardovia is a confederated commonwealth under the **Covenant of 
                                [SOUTH]
 ```
 
-1. **Atropatia (Kingdom of Fire):** The vast central-eastern arid empire of red sandstone, petroleum seeps, and basalt canyons. Sovereign capital: **Adarpolis**.
+1. **Atropatia (Kingdom of Fire):** The vast central-eastern arid empire of red sandstone, petroleum seeps, and basalt canyons. Sovereign capital: **Adarpolis**. Reigning High Satrap: **Artaxias Ardavantes** (*Artaxias Ardavantēs*).
 2. **Himora (Kingdom of Earth):** The glaciated northern cordillera of deep-shaft mine networks, cyclopean stone fortresses, and lapidary cutting guilds. Sovereign capital: **Himapolis**. Reigning High Monarch of the confederation: **Basileus Niketas III** (House Lithodoulos).
 3. **Thalassia (Kingdom of Water):** The great insular maritime realm situated in the eastern expanse of the Mare Ardovium, commanding merchant routes and naval triremes. Sovereign capital: **Thalassor**. Reigning elected monarch: **Regina Electa Melissanthe** of House Kymona.
 4. **Anemoria (Kingdom of Air):** The boundless southern sea of undulating feather-grass and mobile horse-clans. Sovereign capital: **Zephyra**. Reigning Sovereign of Zephyra: **Aerion Zephyrides** of House Zephyrioi.

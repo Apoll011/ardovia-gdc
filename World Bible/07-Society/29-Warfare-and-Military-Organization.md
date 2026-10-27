@@ -34,7 +34,7 @@ Each realm maintains its native military establishment tuned to its elemental Gi
 
 ## 29.4. Military Ranks and Command
 
-- **Imperator Belli (Supreme Commander):** Appointed by the Basileus to coordinate coalition strategy on the northern front.
+- **Imperator Belli (Supreme Commander):** Appointed by the Basileus to coordinate coalition strategy on the northern front. In YS 18 the office is held by **Heliodorus of House Manilius** (*Heliodorus Manilius*) — a Hesperian trench marshal named by **Niketas III** circa YS 14. The Basileus does not wear this title in personal capacity; Heliodorus answers to the Diadem while quarreling with Queen **Larentia II** over levy timing and with satrapic marshals over stone and escort priority.
 - **Legatus Legionis:** General commanding a provincial combined legion.
 - **Centurio Magorum:** Senior battle-caster directing localized elemental artillery salvos — under standing orders to husband high-tier casts.
 - **Optio & Decurio:** Squad and file leaders coordinating frontline melee combat in trench mud and stone dust.

@@ -2,6 +2,18 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v1.8 — Loop 08: Nature Expansion (Parts §30–§31) + RQ-40/41
+
+**Date:** October 2026
+**Type:** Folder polish — Part VIII Nature; author-licensed OQ closure
+
+**Summary:**
+- §30 Flora heavily expanded (+21 named species): regional biomes, Lumen flora for *Potio Luminis*, anti-blight Arcadian trade herbs, Dead Zone ash ecology.
+- §31 Fauna/Bestiary expanded (+25 native; +10 Umbra aberrations): ASCII art removed; *Fera* → *Fauna*; living shadow beasts only (no undead).
+- **RQ-40:** High Satrap **Artaxias Ardavantes**. **RQ-41:** *Imperator Belli* **Heliodorus Manilius** (not Niketas).
+
+---
+
 ## v1.7 — Loop 07: Society Polish (Parts §26–§29)
 
 **Date:** October 2026
