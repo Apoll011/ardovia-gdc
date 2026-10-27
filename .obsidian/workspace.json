@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "055d7be81a95b05f",
+        "id": "e3f5b25f75b31ba1",
         "type": "tabs",
         "children": [
           {
-            "id": "22a6b3d261a6cfec",
+            "id": "d12456eca0bf9b8a",
             "type": "leaf",
             "state": {
               "type": "split-diff-view",
               "state": {
-                "aFile": "World Bible/00-Project/Canon-Rules.md",
-                "bFile": "World Bible/00-Project/Canon-Rules.md",
+                "aFile": "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
+                "bFile": "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
                 "aRef": ""
               },
               "icon": "diff",
-              "title": "Diff: Canon-Rules  (Working Tree)"
+              "title": "Diff: 14-Arcadia-Kingdom-of-Nature  (Working Tree)"
             }
           }
         ]
@@ -189,9 +189,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "switcher:Open quick switcher": false,
       "audio-recorder:Start/stop recording": false,
       "antigravity:Antigravity": false,
-      "switcher:Open quick switcher": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
@@ -201,8 +201,12 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "22a6b3d261a6cfec",
+  "active": "d12456eca0bf9b8a",
   "lastOpenFiles": [
+    "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
+    "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
+    "World Bible/00-Project/TODO.md",
+    "configs/book-metadata.yaml~",
     "dist/Ardovia_World_Bible.pdf",
     "World Bible/00-Project/Changelog.md",
     "World Bible/08-Nature/31-Fauna-and-Bestiary.md",
@@ -215,7 +219,6 @@
     "World Bible/07-Society/26-Society-and-Social-Structures.md",
     "World Bible/07-Society/29-Warfare-and-Military-Organization.md",
     "World Bible/07-Society/28-Economy-and-Trade.md",
-    "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
     "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md",
     "World Bible/03-Kingdoms/13-Keraunia-Kingdom-of-Weather.md",
     "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md",
@@ -225,9 +228,7 @@
     "World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md",
     "World Bible/01-Foundations/03-Geography-of-Ardovia.md",
     "World Bible/01-Foundations/02-Cosmology-and-Creation.md",
-    "World Bible/00-Project/TODO.md",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
-    "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
     "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
     "World Bible/05-Religion/21-The-Makers-Promise.md",
     "World Bible/06-Magic/24-Magical-Institutions.md",
@@ -239,7 +240,6 @@
     "sketches/maps/mapa.jpeg",
     "Untitled.canvas",
     "Excalidraw",
-    "Recording 20261013164021.m4a",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",
