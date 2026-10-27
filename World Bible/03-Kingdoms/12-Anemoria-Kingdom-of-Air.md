@@ -49,7 +49,7 @@ Eighteen years ago the Fallen arrived and the southern scrublands, once peaceful
 
 The steppe's wartime posture in YS 18 is grinding and domestic as much as heroic. Youth and remounts bleed north to the Bastion Line; pastoral commons along the Keraunian marches have been scorched by Shadow fire and by the competing trampling of refugee herds and garrison herds; rationing disputes with Keraunia escalate into armed border skirmishes where neither crown will admit it closed a pass too late — or too soon. Peripheral banners complain that their wealth is being spent to defend northern trenches while their own grass burns.
 
-House **Zephyrioi** carried a heavier continental burden still: **Valerius VI *Tristis***, of that Anemorian house, sat the Diadem at the meteor's fall (YS 0), led the emergency coalition, and died of war-exhaustion in YS 13. The plains appointed a *Prorex* for the years of his Basileate, as Covenant law requires when an Anemorian holds the High Monarchy. **Basileus Niketas III** of Himora was elected unanimously thereafter and reigns in YS 18.
+House **Zephyrioi** carried a heavier continental burden still: **Valerius VI *Tristis***, of that Anemorian house, sat the Diadem at the meteor's fall (YS 0), led the emergency coalition, and died of war-exhaustion in YS 13. The plains appointed a *Prorex* for the years of his Basileate, as Covenant law requires when an Anemorian holds the High Monarchy. After his death the Gathering acclaimed **Aerion Zephyrides** as Sovereign of Zephyra — a plains crown that was not also the Diadem — and **Basileus Niketas III** of Himora was elected unanimously thereafter; both reign in YS 18.
 
 ---
 
