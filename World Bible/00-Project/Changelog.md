@@ -2,6 +2,19 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v1.3 — Loop 03: Kingdoms Polish (Parts §08–§15)
+
+**Date:** October 2026
+**Type:** Folder polish — Part III Kingdoms
+
+**Summary:**
+- Light polish of §08 Political Geography and gold-standard §09 Atropatia (Edict AF 1450 / EF 1; unanimous Basileus; *Insula Sanctuarii* Light shard; Vallaris Contest nomenclature).
+- Full publication rewrites of sketch kingdoms §10–§15 (Himora, Thalassia, Anemoria, Keraunia, Arcadia, Hesperia) to Atropatia depth; status callouts stripped.
+- Canon locks enforced: Grannus = Light / Devakles = Earth + Contest host; House Lithodoulos + Prorex under Niketas III; Nature Gift = *Vita*; *Fulgur* for Keraunia; Auraea (mother) ≠ Auraea Zephyris (founder); Valerius VI → Niketas succession; no undead/Chronos; tiered Mana Reflux; *Dies Foederis* = 2 days.
+- Quarantined sovereign dossiers as **OQ-25–OQ-30** (Arcadia, Hesperia, Anemoria, Keraunia, Thalassia monarch, Great Mage of Water).
+
+---
+
 ## v1.2 — Loop 02: History Polish (Parts §05–§07)
 
 **Date:** October 2026

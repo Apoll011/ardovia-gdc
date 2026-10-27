@@ -6,13 +6,11 @@
 
 Atropatia is the **hearth of the continent**: the forge from which the war-steel that equips every allied army flows, the birthplace of the oldest pyromantic traditions, and — though it does not yet know it — the homeland of the prophesied **Chosen of the Maker's Promise**.
 
-**Naming Convention:** All names follow the Atropatian linguistic palette — Greek-Latin core with a faint Persian tinge. The Chosen\'s canonical Atropatian name is **Aren** **[CANON]**, son of Baharam the smith. The name is terse and functional, fitting his upbringing: not aristocratic, not priestly. It suits a village forge.
+**Naming Convention:** All names follow the Atropatian linguistic palette — Greek-Latin core with a faint Persian tinge. The Chosen's canonical Atropatian name is **Aren**, son of Baharam the smith. The name is terse and functional, fitting his upbringing: not aristocratic, not priestly. It suits a village forge.
 
 ---
 
 ## 9.2. Geography and Climate
-
-**[PROVISIONAL]**
 
 Atropatia is a kingdom of extremes compressed into a single realm:
 
@@ -26,8 +24,6 @@ The climate is **arid and continental**: searing summers, mild winters, with alm
 ---
 
 ## 9.3. Historical Development
-
-**[PROVISIONAL]**
 
 ### The Foundation
 
@@ -47,8 +43,6 @@ Eighteen years ago, the arrival of the Fallen ended Atropatia's long peace econo
 
 ## 9.4. Population and Demographics
 
-**[PROVISIONAL]**
-
 Atropatia is a predominantly human realm. The population concentrates in three zones:
 
 1. **The city of Adarpolis** — the continental-scale capital, home to the College, the Great Flame Sanctuary, the Satrap's Court, and a dense mercantile population.
@@ -63,21 +57,17 @@ The Atropatian people are described across all source documents as **formal, hos
 
 ## 9.5. Government and Political Institutions
 
-**[PROVISIONAL]**
-
 Atropatia is governed through a **satrap system** (*Satrapia*), directly inspired by the ancient Persian administrative model that gave the kingdom its name:
 
 - **The College of Flame-Priests (*Collegium Ignipotentum*):** A council of the most senior pyromantic magisters, combining religious authority (custodians of the Eternal Witness) with judicial and administrative power. The College sits in the Great Flame Sanctuary of Adarpolis and appoints or confirms the satraps of each province.
 - **The Satraps (*Satrapes*):** Provincial governors who administer the kingdom's administrative regions, collect war-levies, organize conscription and forge-output quotas, and report to the College. Satrapships are nominally earned by merit within the fire-casting elite, but in practice they have become increasingly hereditary over the Long War as the College has no bandwidth for review.
 - **The Voice at Concordia:** Atropatia's representative at the **Council of the Seven Crowns** is the **High Satrap (*Satrapes Magnus*)** — the presiding figure of the College, who casts Atropatia's one vote in the election of the Basileus.
 
-- **The High Satrap's Stance on the Chosen:** **[CANON]** The ruling establishment of Atropatia takes a complex, divided stance toward the emergence of the Chosen. On one hand, the **College of Flame-Priests** experiences fervent theological pride (**Option B**): the prophesied *Vindex* was born on Atropatian soil in Cineria, proving that the First Flame remains the sacred crucible of continental salvation. On the other hand, the **High Satrap and the satrapic war-administrators** (principally the House of Ardavantes) view the situation with deep political cynicism (**Option C**): they distrust the Contest of Vallaris as a cynical maneuver engineered by Hesperian theologians (Grannus) and Himoran guilds (Devakles) to wrest control of the Chosen away from Atropatia and subjugate the boy to foreign imperial strategy. This split creates an internal tension between religious celebration and geopolitical defiance.
+- **The High Satrap's Stance on the Chosen:** The ruling establishment of Atropatia takes a complex, divided stance toward the emergence of the Chosen. On one hand, the **College of Flame-Priests** experiences fervent theological pride : the prophesied *Vindex* was born on Atropatian soil in Cineria, proving that the First Flame remains the sacred crucible of continental salvation. On the other hand, the **High Satrap and the satrapic war-administrators** (principally the House of Ardavantes) view the situation with deep political cynicism : they distrust the Contest of Vallaris as a cynical maneuver engineered by Hesperian theologians (Grannus) and Himoran guilds (Devakles) to wrest control of the Chosen away from Atropatia and subjugate the boy to foreign imperial strategy. This split creates an internal tension between religious celebration and geopolitical defiance.
 
 ---
 
 ## 9.6. Royal House and Succession
-
-**[PROVISIONAL]**
 
 Atropatia does not have a traditional hereditary monarchy in the sense of the other Six Kingdoms. The **High Satrap** is the equivalent of its sovereign representative, and the position is nominally meritocratic (confirmed by the College). In practice, however, a handful of ancient fire-casting dynasties have rotated through the office for centuries.
 
@@ -89,8 +79,6 @@ The most prominent of these houses — by creative license for this entry — ar
 ---
 
 ## 9.7. Satraps and Provincial Administration
-
-**[PROVISIONAL]**
 
 The kingdom is divided into **five provinces (*Satrapiae*)**, each administered by a Satrap who answers to the College:
 
@@ -106,8 +94,6 @@ The kingdom is divided into **five provinces (*Satrapiae*)**, each administered 
 
 ## 9.8. Society and Social Hierarchy
 
-**[PROVISIONAL]**
-
 Atropatian society is stratified along the lines of magical attainment and oath-honour:
 
 1. **The Flame-Priests (*Ignipotentes*):** The fire-casting elite, combining martial and priestly functions. Judges in legal disputes, commanders in war, keepers of sacred fires.
@@ -121,8 +107,6 @@ Atropatian culture places profound importance on **oaths sworn before flame**. A
 
 ## 9.9. Culture and Traditions
 
-**[PROVISIONAL]**
-
 - **The Eternal Witness (*Flamma Aeterna*):** Every Atropatian town maintains a **never-quenched flame** — the physical witness to all oaths sworn in that town. Extinguishing such a flame is among the gravest taboos; it is considered an act of war in some provincial codes.
 - **The New-Year Fire Festival (*Festum Novae Flammae*):** Held at the spring equinox, this festival — drawn from the real-world Nowruz tradition — marks the renewal of the year. Communities ceremonially re-light their town flames from the procession torch carried from Adarpolis, affirming continuity of the covenant. Under the Long War the festival is subdued but not cancelled; it has become a sombre renewal of commitment to the war effort.
 - **Hospitality as Honour:** Guests in an Atropatian home may not be turned away from the fire. The host who refuses shelter on a cold night is considered to have violated the Maker's law. This hospitality extends even to strangers — though it does not obligate the host to trust them.
@@ -133,8 +117,6 @@ Atropatian culture places profound importance on **oaths sworn before flame**. A
 
 ## 9.10. Religion and Religious Practices
 
-**[PROVISIONAL]**
-
 Atropatia observes the common **Faith of the Maker** shared across the continent, but its expressions carry the distinctive character of fire-theology:
 
 - **Fire as Sacred Witness, Not an Object of Worship:** Atropatian priests are careful to distinguish their tradition from fire-worship (a charge levelled at them by orthodox Hesperian theologians). Fire is the *witness* to oaths — the Maker's presence made visible. Fire does not receive prayer; the Maker does.
@@ -144,8 +126,6 @@ Atropatia observes the common **Faith of the Maker** shared across the continent
 ---
 
 ## 9.11. Fire Magic and Magical Institutions
-
-**[CANON]**
 
 ### The Gift of Fire and the Concentus
 
@@ -188,8 +168,6 @@ Atropatia's native stone is the **Lapis Ignis** — a deep-red crystalline miner
 
 ## 9.12. Economy, Industry and Trade
 
-**[CANON — Long War economy; PROVISIONAL — specific trade details]**
-
 Atropatia's economy is defined by **metallurgy and fire-forged manufacture**:
 
 - **Damascus Steel (*Acies Damascena*):** Atropatia's signature export. The *Fornax* branch allows master smiths to fold and temper steel at molecular precision, producing blades that hold an edge far longer than ordinary iron. Every coalition army officer carries Atropatian steel.
@@ -201,8 +179,6 @@ Atropatia's economy is defined by **metallurgy and fire-forged manufacture**:
 ---
 
 ## 9.13. Military Organization and Warfare
-
-**[PROVISIONAL]**
 
 Atropatia's military is organized around the **Satrapic Legions (*Legiones Satrapiarum*)** — standing armies answerable to each provincial satrap, with the High Satrap commanding the combined force in wartime. The legions are subdivided into:
 
@@ -216,8 +192,6 @@ Atropatia's traditional military doctrine is **aggressive and fast-moving** — 
 
 ## 9.14. Architecture and Settlements
 
-**[PROVISIONAL]**
-
 Atropatian architecture is a vernacular of the desert:
 
 - **Domed mud-brick:** The primary construction material, designed to hold the cool of predawn through the blazing afternoon. Walls are thick; windows are narrow; interiors are tiled with geometric patterns in blue, white, and terracotta.
@@ -228,8 +202,6 @@ Atropatian architecture is a vernacular of the desert:
 ---
 
 ## 9.15. Major Cities and Locations
-
-**[CANON — city names; PROVISIONAL — descriptions]**
 
 ### Adarpolis — *The City of Eternal Flame*
 
@@ -264,8 +236,6 @@ The administrative capital of the Satrapia Rubra, built into the junction of thr
 
 ## 9.16. Relations with Other Kingdoms
 
-**[PROVISIONAL]**
-
 | Kingdom | Relationship | Notes |
 |---|---|---|
 | **Himora** | Complex partner — economic interdependence, historical rivalry | Atropatia quarries the *Lapis Ignis*; Himora cuts it. Mutual need drives cooperation despite centuries of border tension over the mountain mineral ridges. |
@@ -279,13 +249,11 @@ The administrative capital of the Satrapia Rubra, built into the junction of thr
 
 ## 9.17. Response to the Fallen
 
-**[CANON — wartime mobilization; PROVISIONAL — theological framing]**
-
 Atropatia's response to the arrival of the Fallen eighteen years ago was the fastest and most aggressive of any kingdom. Within a month of the meteor impact, the High Satrap had mobilized the Satrapic Legions and dispatched vanguards northward.
 
 The theological interpretation of the Fallen in Atropatia frames them as **impurity (*Nequitia*)** — a concept from the kingdom's deepest fire-theology. Fire burns away impurity. Yet the Fallen and their servants do not yield to fire the way impurity should. This failure is the source of the **Theological Crisis** noted in §9.10.
 
-Practically, Atropatia has adopted a doctrine of **fast mobilization with zealous aggression** that has produced both heroic successes and catastrophic overextensions. The Battle of the Ash Dune (YS 4, PROVISIONAL) saw an Atropatian fire-vanguard annihilate a Shadow column but draw a rift-counterattack that collapsed the entire engagement.
+Practically, Atropatia has adopted a doctrine of **fast mobilization with zealous aggression** that has produced both heroic successes and catastrophic overextensions. The Battle of the Ash Dune (YS 4) saw an Atropatian fire-vanguard annihilate a Shadow column but draw a rift-counterattack that collapsed the entire engagement.
 
 In YS 18, **Shadow patrol rifts have penetrated as far as Portus Calda** — a fact the High Satrap has not publicly acknowledged but which the coastal garrison commanders know. This is what gives urgency to Aren's departure from Portus Calda in the story's opening: even the home port is no longer safe.
 
@@ -293,11 +261,11 @@ In YS 18, **Shadow patrol rifts have penetrated as far as Portus Calda** — a f
 
 ## 9.18. Important Historical Figures
 
-**[PROVISIONAL — all historical figures below; CANON (Baharam's affinity, Aren's origin and identity) — see master dossier in [34. Characters and Historical Figures](../09-People-Places/34-Characters-and-Historical-Figures.md)]**
+*(Master dossiers for Aren, Baharam, and related figures: [§34](../09-People-Places/34-Characters-and-Historical-Figures.md).)*
 
 - **Satrap Adarkhan (AF ~1):** The legendary founder of Adarpolis. A figure of near-mythological status whose historical existence is widely accepted but whose biographical details are theological interpolation. Said to have sworn the first oath over the Eternal Witness.
-- **High Satrap Ardavantes the Elder (EF ~780, PROVISIONAL):** A reforming administrator who codified the satrap appointment process and established the College of Flame-Priests' judicial authority. Widely regarded as the architect of modern Atropatian governance.
-- **Great Mage of Fire — Ardavantes (*Magnus Magus Ignis*):** **[PROVISIONAL]** The current supreme fire-caster, bearing the name of the great reformer by tradition. Senior war-advisor to the southern defense garrisons and the Northern Bastion Line. Presides over the Obsidian College. His relationship with the Contest of Vallaris and his knowledge of the Chosen is **OPEN**.
+- **High Satrap Ardavantes the Elder (EF ~780):** A reforming administrator who codified the satrap appointment process and established the College of Flame-Priests' judicial authority. Widely regarded as the architect of modern Atropatian governance.
+- **Great Mage of Fire — Ardavantes (*Magnus Magus Ignis*):** The current supreme fire-caster, bearing the name of the great reformer by tradition. Senior war-advisor to the southern defense garrisons and the Northern Bastion Line. Presides over the Obsidian College. His public stance on the Contest of Vallaris remains carefully opaque; whether he has privately identified Aren is unknown even to the High Satrap.
 - **Baharam:** Master blacksmith of Cineria, native Fire-mage (*Fornax*), father and martial mentor of Aren. Sole mortal witness to the miraculous birth sign. *(For complete dossier, see [§34.3](../09-People-Places/34-Characters-and-Historical-Figures.md#343-baharam--the-veteran-smith-mage).)*
 - **Aren:** Native son of Cineria, born of Atropatian soil with native Fire (*Ignis*) and Anemorian maternal heritage (son of the late Auraea); the prophesied Chosen (*Vindex*) of the Maker's Promise. *(For complete master dossier, personality, magical breakdown, and chronology, see [§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex).)*
 
@@ -319,8 +287,6 @@ Within Atropatia's domestic records and military logistics, Aren is recorded str
 
 ## 9.19. Current Political and Social Situation
 
-**[CANON — Long War facts; PROVISIONAL — political specifics]**
-
 At the opening of the story (YS 18), Atropatia is:
 
 - **Exhausted but operational.** Eighteen years of war-levy contracts, conscription, and shadow-rift incursions have ground the kingdom's civilian economy to a wartime minimum. But the forge-culture is resilient; Atropatians do not stop working.
@@ -331,7 +297,7 @@ At the opening of the story (YS 18), Atropatia is:
 
 ## 9.20. Maps and Visual References
 
-### [OPEN — MAPS TO BE COMMISSIONED]
+### Maps to Be Commissioned
 - **Subject:** Detailed map of Atropatia including provincial borders, canyon systems, and key settlement positions.
 - **Required:** A kingdom-scale map locating Adarpolis (interior), Portus Calda (coast), Cineria (coastal plain south of Portus Calda), Vallum Rubrum (canyon province), and the northern foothills border with Arcadia.
 - **Reference:** The template map used in World Overview v0.4 establishes Atropatia as the central-east region with the east coast. Cineria is south of Portus Calda.

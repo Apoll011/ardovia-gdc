@@ -2,7 +2,7 @@
 
 ## 8.1. Overview of the Seven Kingdoms
 
-The continent of Ardovia is politically organized as a confederated grand commonwealth governed by the **Covenant of Concordia (*Foedus Concordiae*)**. Under this constitutional pact, ratified twelve centuries ago following the Wars of the First Crowns (*Bella Primarum Coronarum*), seven historically sovereign kingdoms recognize a single supreme elected High Monarch (**Basileus**) while preserving complete internal legislative, legal, and cultural sovereignty:
+The continent of Ardovia is a confederated commonwealth under the **Covenant of Concordia (*Foedus Concordiae*)**. Ratified twelve centuries ago after the Wars of the First Crowns (*Bella Primarum Coronarum*), seven sovereign kingdoms recognize a single High Monarch (**Basileus**) elected for life by **strictly unanimous** vote of the Seven Crowns, while preserving complete internal legislative, legal, and cultural sovereignty. In YS 18 the Diadem is worn by **Basileus Niketas III** of Himora.
 
 ```
                           [NORTH / NORTHWEST]
@@ -33,7 +33,7 @@ The continent of Ardovia is politically organized as a confederated grand common
 
 ## 8.2. Political Map of Ardovia
 
-The territorial borders of Ardovia reflect a balance between physical geography (mountain spines, deep rivers, and maritime gulfs) and ancient treaty lines formalized in the **Edict of Perpetual Sovereignty (EF 1)**:
+The territorial borders of Ardovia reflect a balance between physical geography (mountain spines, deep rivers, and maritime gulfs) and ancient treaty lines formalized in the **Edict of Perpetual Sovereignty (AF 1450)** and confirmed under the Covenant (**EF 1**):
 
 - **The Northern Frontier:** Dominated by the sub-zero peaks and glacial valleys of Himora. However, the northwest mountain corner—formerly northernmost Hesperia and western Himora—is now severingly excised by the blackened, smoking chasm of the **Umbrath Scar** and its surrounding mana-starved **Dead Zones**.
 - **The Central Continental Spine:** The colossal cordillera known as **The Dragon's Teeth (*Montes Serrati*)** serves as the natural physical and political divide between east and west. It partitions the rain-shadow deserts of Atropatia from the lush rain-canopies of Arcadia and the limestone plateaus of Hesperia.
@@ -105,10 +105,9 @@ The political and spiritual heart of Ardovia, situated upon a neutral, elevated 
 - **Key Institutions:** Contains the **Palace of Aethelon**, the **Hall of the Seven Gifts**, the resident embassies of the Seven Kingdoms (*Legationes Septem*), and the cyclopean **Grand Temple of the Maker**.
 
 ### 2. The Holy Sanctuary Isle (*Insula Sanctuarii*)
-**[CANON — Q1-A Resolution]**
 A solitary, cliff-bound granite island in the far northeastern sea, northeast of Thalassia.
-- **Legal Status:** Extraterritorial holy sanctuary (*Acyllum Sacrum*). Under imperial charter, no sovereign crown may station troops, construct naval docks, or collect taxes on its shores.
-- **Governance:** Ruled by an unbroken order of contemplative monastics who maintain the ancient pre-Covenant astronomical libraries and guard the sacred altar-groves where one of the Seven Shards of the Prophecy Rune is believed to reside.
+- **Legal Status:** Extraterritorial holy sanctuary (*Asylum Sacrum*). Under imperial charter, no sovereign crown may station troops, construct naval docks, or collect taxes on its shores.
+- **Governance:** Ruled by an unbroken order of contemplative monastics who maintain the ancient pre-Covenant astronomical libraries and guard the sacred altar-groves — working resting place of the **Light shard** of the shattered Prophecy Rune.
 
 ### 3. The Northern Blighted Marches (*Marciae Umbraticae*)
 The former northwestern agrarian provinces bordering the Umbrath Scar.
@@ -140,7 +139,7 @@ Control of key geographic arteries dictates continental trade and military survi
 
 - **The Granite Sluices (*Clusae Saxi*):** The only low-altitude mountain pass piercing the *Montes Serrati* from Concordia into the mining valleys of Himora. A single fortress gatehouse controls all heavy mineral transport across the continental divide.
 - **Portus Calda:** The southern deep-water jewel of eastern Atropatia. Because its volcanic geothermal springs prevent coastal freezing year-round, it serves as the irreplaceable naval entry point for merchant fleets shipping Thalassian grain, Atropatian weapon-steel, and Himoran lapides to the southern realms.
-- **Vallaris (The Lapidary Gate):** A fortified subterranean and alpine fjord gateway nestled in the foothills of Himora. It controls the exclusive supply chain of attuned elemental lapides required by every non-native mage on the continent.
+- **Vallaris (The Lapidary Gate):** A fortified subterranean alpine fjord city in Himora's foothills. It controls the exclusive supply chain of attuned *Lapides* — and, in YS 18, hosts the **Great Tectonic Crucible** in the Amphitheater of the Chasm.
 - **The Ironwood Narrows (*Angustiae Sideroxyli*):** The primary overland trading route cutting through the eastern verge of Arcadia, linking the inland grain valleys of Hesperia to the desert markets of Atropatia.
 - **Fort Caelum (*Castellum Caelum* - Fallen):** The former keystone bastion guarding the high northern mountain passes into Hesperia. Its tragic collapse in YS 10—when Fallen Basilisks breached its subterranean granite foundations—shattered the coalition's northern defensive perimeter, forcing the creation of the present desperate trench-line.
 
