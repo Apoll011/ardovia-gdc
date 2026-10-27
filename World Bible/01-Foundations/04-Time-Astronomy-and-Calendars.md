@@ -107,7 +107,7 @@ Civil, military, and religious life across the seven realms is synchronized unde
 12. **Requies (The Deep Stillness):** Winter solstice; shortest days; hearthfires are vigilantly tended.
 
 ### The Intercalary Festival: *Dies Foederis* (Days of the Covenant)
-- The **two** uncounted days between *Requies* and *Ianuarius* (calendar arithmetic of the 350-day *Annus Coronae*). Liturgical descriptions elsewhere that speak of four intercalary days await harmonization in the Religion loop.
+- The **two** uncounted days between *Requies* and *Ianuarius* (calendar arithmetic of the 350-day *Annus Coronae*).
 - **Solemn Treaty Law:** By imperial edict, no monarch may declare war, deploy expeditionary forces, or levy toll tariffs during these days. The Basileus hosts ambassadorial feasts at Aethelon, and public debts under five silver solidi are traditionally forgiven. In peacetime the *Peregrinatio Maior* timed itself to these days; in YS 18 pilgrim columns travel as escorted *Peregrinationes Poenitentiales*.
 
 ### Civil Measurement of the Day

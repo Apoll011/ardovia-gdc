@@ -171,7 +171,7 @@ Outside the escorted convoys wander the *Ordo Saccorum*—fanatical bands of une
 
 ## 19.15. Religious Festivals and Holidays
 
-- **Dies Foederis (The Feast of the Covenant):** The four intercalary days closing the solar year; celebrated with universal feasting, forgiveness of small debts, and musical concerts.
+- **Dies Foederis (The Feast of the Covenant):** The **two** intercalary days closing the solar year (*Annus Coronae*); celebrated with universal feasting, forgiveness of small debts, and musical concerts.
 - **Festum Lucis Novae (The Feast of New Light):** Celebrated at the winter solstice; lamps and candles are kept burning through the longest night to signify the triumph of light over darkness.
 - **Festum Primitiae (The Feast of Firstfruits):** Celebrated in early autumn; farmers present the first sheaves of grain to temple storehouses to be distributed to the poor.
 

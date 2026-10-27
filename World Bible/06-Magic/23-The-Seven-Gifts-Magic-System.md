@@ -77,7 +77,7 @@ The magic system is divided into seven elemental disciplines, each granted to on
 | **Water (*Aqua*)** | Thalassia | Water | Fluid dynamics, tide, ice | Coasts, lakes, wetlands, open sea |
 | **Air (*Aeris*)** | Anemoria | Air | Kinetic winds, acoustics, veiling | High plains, plateaus, open sky |
 | **Weather (*Fulgur*)** | Keraunia | Weather | Atmospheric electricity, storms | Storm coasts, highlands, under the cloud bank |
-| **Nature (*Silva*)** | Arcadia | Nature | Botanical growth, beast-bond, remedy | Forests, rivers, meadows |
+| **Nature (*Vita*)** | Arcadia | Nature | Botanical growth, beast-bond, remedy | Forests, rivers, meadows |
 | **Light (*Lux*)** | Hesperia | Light | Photokinesis, healing, truth | Temples, misty heights, dawn |
 
 ---
