@@ -16,7 +16,13 @@ Ardovia's narrative centers on key figures spanning the mortal kingdoms, religio
 | **Aiara**        | Himora / Free Company      | Ranged combat / Archer                         | Companion encountered in Vallaris                                     | **[PROVISIONAL]** |
 | **Håkon**        | Thalassia / Merchant Navy  | Seamanship / Navigation                        | Captain of transport ship *Caelum Caldum*                             | **[PROVISIONAL]** |
 | **Ardavantes**   | Atropatia                  | Fire (*Ignis, Fornax*)                         | Great Mage of Fire; head of Obsidian College                          | **[PROVISIONAL]** |
+| **Thalessa**     | Thalassia                  | Water (*Aqua, Glacies, Aestus*)                | Great Mage of Water (*Thalessa Aestūs*); Deep Current                 | **[CANON]**       |
 | **Niketas III**  | Concordia / House Lithodoulos (Himora) | Imperial Arbiter / Elected Basileus | Reigning High Monarch (YS 13–present)                                 | **[CANON]**       |
+| **Larentia II**  | Hesperia / House Aurelius  | Keeper of the Seat (*Custos Sedis*)            | Queen of Hesperia; stern jurist-turned-war-host                       | **[CANON]**       |
+| **Melanthē**     | Arcadia / House Silvanor   | Wood-Monarch (*Corona Vitae*)                  | Isolationist Wood-Monarch since EF 1120                               | **[CANON]**       |
+| **Aerion**       | Anemoria / House Zephyrioi | Sovereign of Zephyra                           | Laconic courier-minded Sovereign; acclaimed after Valerius VI         | **[CANON]**       |
+| **Thoas**        | Keraunia / House Molossander | War-King (*Rex Bellator*)                    | Continuous War-King since YS 0; mercenary-contract broker             | **[CANON]**       |
+| **Melissanthe**  | Thalassia / House Kymona   | Regina Electa                                  | Coastal Traders compromise monarch since YS 6                         | **[CANON]**       |
 
 ---
 
@@ -190,21 +196,35 @@ Devakles is the supreme master of tectonic manipulation and lapidary geomancy. S
 
 See also [§16.11](../04-Government/16-The-High-Monarchy.md#1611-royal-houses-and-dynasties).
 
+### Reigning Sovereigns of the Seven Crowns (YS 18)
+
+| Realm | Sovereign | Notes |
+| --- | --- | --- |
+| **Hesperia** | **Queen Larentia II** (*Larentia Lucifera*), House Aurelius | Keeper of the Seat; age 54; widow; pro-levy, anti-profiteering; protects Concordia neutrality. |
+| **Arcadia** | **Melanthē of House Silvanor** (*Melanthē Radicicorona*) | Wood-Monarch since EF 1120; ~310 years; isolationist; sealed canopy; *Pacta* against camps in living wood. |
+| **Anemoria** | **Aerion Zephyrides**, House Zephyrioi | Sovereign of Zephyra; age 47; courier-minded pragmatist; wait-and-weigh Chosen politics. |
+| **Keraunia** | **Thoas Molossander** (*Thoas Tonitruārius*) | War-King since YS 0; age 51; scarred pragmatist; fourth-omen doctrine binds him. |
+| **Thalassia** | **Regina Electa Melissanthe**, House Kymona | Coastal Traders compromise; reign since YS 6; brokered shadow-risk tariff. |
+| **Himora** | *(see Basileus Niketas III above)* | Diadem held by House Lithodoulos; Himoran domestic crown follows Guild-Archon custom. |
+| **Atropatia** | *(see kingdom dossier)* | Flame Crown; not redefined by RQ-34–RQ-39. |
+
 ---
 
 ## 34.9. The Roster of the Seven Great Mages
 
 Each of the Seven Gifts is represented by a preeminent academic and spiritual master (*Magnus Magus*):
 
-| Element | Realm | Great Mage | Primary Discipline | Status |
-|---|---|---|---|---|
-| **Light (*Lux*)** | Hesperia | **Grannus** | *Lux / Sanatio / Veritas* | **[CANON]** |
-| **Earth (*Terra*)** | Himora | **Devakles** | *Terra / Metallum / Iter* | **[CANON]** |
-| **Fire (*Ignis*)** | Atropatia | **Ardavantes** | *Ignis / Fornax / Cinis* | **[PROVISIONAL]** |
-| **Water (*Aqua*)** | Thalassia | **Nereon** | *Aqua / Glacies* | **[PROVISIONAL]** |
-| **Air (*Aer*)** | Anemoria | **Boreon** | *Aeris / Vox / Spatium* | **[PROVISIONAL]** |
-| **Weather (*Fulgor*)** | Keraunia | **Keraunes** | *Fulgur / Nimbus / Tempestas* | **[PROVISIONAL]** |
-| **Nature (*Vita*)** | Arcadia | **Sylvandros** | *Vita / Silva / Fera* | **[PROVISIONAL]** |
+| Element | Realm | Great Mage | Primary Discipline |
+|---|---|---|---|
+| **Light (*Lux*)** | Hesperia | **Grannus** | *Lux / Sanatio / Veritas* |
+| **Earth (*Terra*)** | Himora | **Devakles** | *Terra / Metallum / Crystallum* (*Iter* technique) |
+| **Fire (*Ignis*)** | Atropatia | **Ardavantes** | *Ignis / Fornax / Cinis* |
+| **Water (*Aqua*)** | Thalassia | **Thalessa of the Deep Current** | *Aqua / Glacies / Aestus* |
+| **Air (*Aeris*)** | Anemoria | **Boreon** | *Aeris / Vox / Velum* |
+| **Weather (*Fulgur*)** | Keraunia | **Keraunes** | *Fulgur / Nimbus / Tempestas* |
+| **Nature (*Vita*)** | Arcadia | **Sylvandros** | *Silva / Fauna / Herba* |
+
+**Thalessa of the Deep Current (*Thalessa Aestūs* / *Magna Maga Aquae*):** Living Great Mage of Water in YS 18. High counsel on hydrokinesis, tidal breakwaters, and ocean currents. **Admiral Nereon the Far-Voyager** (AF ~700) remains a historical circumnavigator only — do not conflate the two.
 
 ---
 

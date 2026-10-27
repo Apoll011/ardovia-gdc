@@ -2,6 +2,18 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v1.4 — Loop 04: Government Polish + Sovereign Dossiers (RQ-34–39)
+
+**Date:** October 2026
+**Type:** Folder polish — Part IV Government; author-licensed OQ closure
+
+**Summary:**
+- Polish §16–§18: named YS 18 electors; Keeper **Larentia II**; Praetorian ≠ Aegis; Chronos purge in law; wartime *Lex Defensionis* friction; penitential pilgrimage diplomacy.
+- Author creative license closed **OQ-25–OQ-30** as **RQ-34–RQ-39**: Melanthē, Larentia II, Aerion, Thoas, Melissanthe, Thalessa (Nereon historical only).
+- Cross-links in §08, kingdom dossiers, §24 Water Mage, §34 Great Mage roster (status column pruned; branch Latin corrected).
+
+---
+
 ## v1.3 — Loop 03: Kingdoms Polish (Parts §08–§15)
 
 **Date:** October 2026
@@ -11,7 +23,7 @@ This document records the version history of the Ardovia World Bible. Each entry
 - Light polish of §08 Political Geography and gold-standard §09 Atropatia (Edict AF 1450 / EF 1; unanimous Basileus; *Insula Sanctuarii* Light shard; Vallaris Contest nomenclature).
 - Full publication rewrites of sketch kingdoms §10–§15 (Himora, Thalassia, Anemoria, Keraunia, Arcadia, Hesperia) to Atropatia depth; status callouts stripped.
 - Canon locks enforced: Grannus = Light / Devakles = Earth + Contest host; House Lithodoulos + Prorex under Niketas III; Nature Gift = *Vita*; *Fulgur* for Keraunia; Auraea (mother) ≠ Auraea Zephyris (founder); Valerius VI → Niketas succession; no undead/Chronos; tiered Mana Reflux; *Dies Foederis* = 2 days.
-- Quarantined sovereign dossiers as **OQ-25–OQ-30** (Arcadia, Hesperia, Anemoria, Keraunia, Thalassia monarch, Great Mage of Water).
+- Sovereign dossiers initially quarantined as OQ-25–30; resolved in v1.4 under author license.
 
 ---
 

@@ -22,12 +22,12 @@ The continent of Ardovia is a confederated commonwealth under the **Covenant of 
 ```
 
 1. **Atropatia (Kingdom of Fire):** The vast central-eastern arid empire of red sandstone, petroleum seeps, and basalt canyons. Sovereign capital: **Adarpolis**.
-2. **Himora (Kingdom of Earth):** The glaciated northern cordillera of deep-shaft mine networks, cyclopean stone fortresses, and lapidary cutting guilds. Sovereign capital: **Himapolis**.
-3. **Thalassia (Kingdom of Water):** The great insular maritime realm situated in the eastern expanse of the Mare Ardovium, commanding merchant routes and naval triremes. Sovereign capital: **Thalassor**.
-4. **Anemoria (Kingdom of Air):** The boundless southern sea of undulating feather-grass and mobile horse-clans. Sovereign capital: **Zephyra**.
-5. **Keraunia (Kingdom of Weather):** The storm-lashed volcanic highlands and crag-fortresses of the southwest. Sovereign capital: **Nimbara**.
-6. **Arcadia (Kingdom of Nature):** The primeval temperate rainforest and living-wood groves of the center-west, sovereign homeland of the elves. Sovereign capital: **Sylvara**.
-7. **Hesperia (Kingdom of Light):** The fertile western limestone plateaus, terraced olive groves, and seat of the divine Chancery of Light, embracing the extraterritorial federal capital of **Concordia**.
+2. **Himora (Kingdom of Earth):** The glaciated northern cordillera of deep-shaft mine networks, cyclopean stone fortresses, and lapidary cutting guilds. Sovereign capital: **Himapolis**. Reigning High Monarch of the confederation: **Basileus Niketas III** (House Lithodoulos).
+3. **Thalassia (Kingdom of Water):** The great insular maritime realm situated in the eastern expanse of the Mare Ardovium, commanding merchant routes and naval triremes. Sovereign capital: **Thalassor**. Reigning elected monarch: **Regina Electa Melissanthe** of House Kymona.
+4. **Anemoria (Kingdom of Air):** The boundless southern sea of undulating feather-grass and mobile horse-clans. Sovereign capital: **Zephyra**. Reigning Sovereign of Zephyra: **Aerion Zephyrides** of House Zephyrioi.
+5. **Keraunia (Kingdom of Weather):** The storm-lashed volcanic highlands and crag-fortresses of the southwest. Sovereign capital: **Nimbara**. Reigning War-King: **Thoas Molossander** (*Thoas Tonitruārius*).
+6. **Arcadia (Kingdom of Nature):** The primeval temperate rainforest and living-wood groves of the center-west, sovereign homeland of the elves. Sovereign capital: **Sylvara**. Reigning Wood-Monarch: **Melanthē of House Silvanor** (*Melanthē Radicicorona*).
+7. **Hesperia (Kingdom of Light):** The fertile western limestone plateaus, terraced olive groves, and seat of the divine Chancery of Light, embracing the extraterritorial federal capital of **Concordia**. Reigning Sovereign and Keeper of the Seat: **Queen Larentia II** (*Larentia Lucifera*) of House Aurelius.
 
 ---
 
@@ -101,8 +101,8 @@ Beyond the Seven Crowns, several geographic territories exist under special extr
 
 ### 1. Concordia — The Imperial District (*Regio Imperialis Aethelonis*)
 The political and spiritual heart of Ardovia, situated upon a neutral, elevated limestone plateau within the geographic embrace of Hesperia.
-- **Legal Status:** Extraterritorial federal territory completely independent of Hesperian law. The **Basileus** exercises direct executive authority, defended exclusively by the impartial **Imperial Praetorian Cohort**.
-- **Key Institutions:** Contains the **Palace of Aethelon**, the **Hall of the Seven Gifts**, the resident embassies of the Seven Kingdoms (*Legationes Septem*), and the cyclopean **Grand Temple of the Maker**.
+- **Legal Status:** Extraterritorial federal territory completely independent of Hesperian law. The **Basileus** exercises direct executive authority, defended by the impartial **Imperial Praetorian Cohort** (federal Basileus bodyguard). Capital neutrality is kept by the Keeper's **Aegis of Concordia** under Hesperian command — never conflated with the Praetorians.
+- **Key Institutions:** Contains the **Palace of Aethelon**, the **Hall of the Seven Gifts**, the resident embassies of the Seven Kingdoms (*Legationes Septem*), and the cyclopean **Grand Temple of the Maker**. Processional axis: **Via Septem Donorum**; plaza: **Platea Aethelonis**; southern refugee quarter: **Suburbium Spei**.
 
 ### 2. The Holy Sanctuary Isle (*Insula Sanctuarii*)
 A solitary, cliff-bound granite island in the far northeastern sea, northeast of Thalassia.
