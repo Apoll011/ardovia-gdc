@@ -4,35 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "0b9a1f8377b17058",
+        "id": "d18db8176a3c0784",
         "type": "tabs",
         "children": [
           {
-            "id": "c1ec5f36e7e73fd3",
+            "id": "e1fa4f454fe3064c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World Bible/00-Project/TODO.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "TODO"
-            }
-          },
-          {
-            "id": "b4df0a133f183c16",
-            "type": "leaf",
-            "state": {
-              "type": "antigravity-hub-view",
+              "type": "empty",
               "state": {},
-              "icon": "sparkles",
-              "title": "Antigravity hub"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -212,13 +197,13 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "b4df0a133f183c16",
+  "active": "ffbe667fcfabd824",
   "lastOpenFiles": [
+    "World Bible/00-Project/TODO.md",
+    "AI_WORLD_BIBLE_WRITER_PROMPT.md",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
     "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
-    "World Bible/00-Project/TODO.md",
     "World Bible/00-Project/Open-Questions.md",
-    "AI_WORLD_BIBLE_WRITER_PROMPT.md",
     "World Bible/01-Foundations/03-Geography-of-Ardovia.md",
     "World Bible/01-Foundations/02-Cosmology-and-Creation.md",
     "World Bible/01-Foundations/01-Introduction-to-Ardovia.md",
