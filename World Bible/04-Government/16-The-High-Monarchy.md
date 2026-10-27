@@ -10,15 +10,15 @@ There, in the year EF 1 (the inaugural year of the *Aevum Foederis*), the leader
 
 ## 16.2. The Seven Crowns
 
-The political foundation of the realm rests upon the absolute equality and mutual recognition of the **Seven Crowns (*Septem Coronae*)**:
+The political foundation of the realm rests upon the absolute equality and mutual recognition of the **Seven Crowns (*Septem Coronae*)**. In YS 18 the seated electors are:
 
-1. **The Crown of Fire (*Corona Ignis* — Atropatia):** Borne by the sovereign Satrap or King of Adarpolis.
-2. **The Crown of Earth (*Corona Terrae* — Himora):** Borne by the Archon-King of Himapolis.
-3. **The Crown of Water (*Corona Aquae* — Thalassia):** Borne by the High Navarch or Queen of Thalassor.
-4. **The Crown of Air (*Corona Aeris* — Anemoria):** Borne by the Great Khan or Sovereign of Zephyra.
-5. **The Crown of Weather (*Corona Fulguris* — Keraunia):** Borne by the High Warlord or Sovereign of Nimbara.
-6. **The Crown of Nature (*Corona Vitae* — Arcadia):** Borne by the Sylvan Archon or Wood-Monarch of Sylvara.
-7. **The Crown of Light (*Corona Lucis* — Hesperia):** Borne by the Sovereign Prince or Queen of Hesperia.
+1. **The Crown of Fire (*Corona Ignis* — Atropatia):** Borne by the sovereign Satrap or King of Adarpolis (House Adar-Rostam).
+2. **The Crown of Earth (*Corona Terrae* — Himora):** Borne by **Basileus Niketas III** of House Lithodoulos as Archon of Himora, with a *Prorex* holding the Valley Courts in his imperial absence.
+3. **The Crown of Water (*Corona Aquae* — Thalassia):** Borne by **Regina Electa Melissanthe** of House Kymona, elected by the Assembly of Captains.
+4. **The Crown of Air (*Corona Aeris* — Anemoria):** Borne by **Sovereign Aerion Zephyrides** of House Zephyrioi.
+5. **The Crown of Weather (*Corona Fulguris* — Keraunia):** Borne by **War-King Thoas Molossander** (*Thoas Tonitruārius*), acclaimed for the Long War's duration.
+6. **The Crown of Nature (*Corona Vitae* — Arcadia):** Borne by **Wood-Monarch Melanthē** of House Silvanor (*Melanthē Radicicorona*).
+7. **The Crown of Light (*Corona Lucis* — Hesperia):** Borne by **Queen Larentia II** (*Larentia Lucifera*) of House Aurelius, *Custos Sedis*.
 
 Each sovereign exercises total, uninfringed domestic jurisdiction within their native kingdom. The High Monarchy does not govern the internal tax collection, municipal magistrates, or domestic laws of individual realms; rather, it coordinates collective defense, foreign diplomacy, continental road maintenance, and inter-kingdom trade arbitration.
 
@@ -39,7 +39,7 @@ In the eighteenth year of the Scar the Diadem is worn by **Basileus Niketas III*
 - **Person:** A stone-stubborn pragmatist in his late fifties; grey of hair, sparing of ceremony, accustomed to weigh strategy as a mining engineer weighs load-bearing stone. He wears the Diadem over practical tectonic-weave robes rather than courtly splendour.
 - **War Dilemma:** He balances the hunger of the northern trenches against the resistance of Himoran stone cartels, who fight discounted war quotas on combat *Lapides*. Atropatian marshals accuse him of excessive caution; Arcadian envoys of ecological neglect.
 - **Prophecy and Secrecy:** Skeptical of mystical panaceas and inclined to treat the shattered Prophecy Rune as ecclesiastical distraction, he nevertheless tolerates the covert work of **Grannus** and **Devakles**, knowing conventional armies cannot endure another half-decade of attrition.
-- **Election:** His crown was secured only after arduous *Pacta Ministerii* concessions to **Thalassian** maritime interests—an illustration of the unanimous *Conclave Lucis* (see [§16.4](#164-election-of-the-basileus)).
+- **Election:** His crown was secured only after arduous *Pacta Ministerii* concessions to **Thalassian** maritime interests—brokered in practice by then-rising Assembly power **Melissanthe of House Kymona**—an illustration of the unanimous *Conclave Lucis* (see [§16.4](#164-election-of-the-basileus)).
 
 ---
 
@@ -122,9 +122,10 @@ Located within the central keep of the palace of Aethelon, the **Hall of the Sev
 
 A unique constitutional office embedded in the Covenant is the **Keeper of the Seat (*Custos Sedis*)**:
 
-- **Ex-Officio Holder:** The reigning **Sovereign of Hesperia** permanently holds the dignity of *Custos Sedis*.
+- **Ex-Officio Holder:** The reigning **Sovereign of Hesperia** permanently holds the dignity of *Custos Sedis*. In YS 18 that sovereign is **Queen Larentia II** (*Larentia Lucifera*) of House Aurelius — a stern jurist-turned-war-host who demands denser levies from rear realms while defending Concordia's neutrality as tents press its southern walls.
 - **Neutral Custodianship:** Because Concordia is situated within Hesperian geographic borders, the Keeper is sworn to protect the diplomatic immunity of all foreign delegates, ensure the absolute territorial neutrality of the capital, and provision the imperial palace.
 - **Interregnum Regency:** If a reigning Basileus perishes while in office, the Keeper of the Seat assumes interim administrative guardianship (*Interrex*) of Concordia for precisely forty days, during which the new sovereign election must be convened.
+- **Aegis, not Praetorian:** The Keeper commands the **Aegis of Concordia** — Hesperia's civic and temple guard charged with capital neutrality. The **Imperial Praetorian Cohort** (*Cohors Praetoriana*, capped at 2,000) answers to the Basileus through the *Praetor Imperialis* and must not be conflated with the Aegis.
 
 ---
 
@@ -147,10 +148,10 @@ Throughout twelve centuries of Covenant rule, high monarchs have been elected fr
 - **House Aurelius (Hesperia):** Renowned for producing classical jurists, diplomats, and foundational scholars; historically supplied five high monarchs, including *Basileus Aurelius I*, the first High Monarch.
 - **House Adar-Rostam (Atropatia):** A fierce, chivalric lineage of flame-satraps; produced high monarchs famed for martial decisiveness and monumental civic works.
 - **House Lithodoulos (Himora):** Pragmatic, long-lived kings renowned for fiscal discipline, defensive engineering, and codifying lapidary economics; house of *Gregorius Conciliator* and the reigning **Niketas III**.
-- **House Thalassidai (Thalassia):** Maritime rulers who expanded continental trade routes, reformed naval admiralty law, and constructed deep-water breakwaters.
-- **House Zephyrioi (Anemoria):** Sovereign chieftains of the plains who prioritized messenger highways, border fortifications, and swift mobile cavalry; house of *Valerius VI Tristis*.
-- **House Keraunides (Keraunia):** Stern, tactical hill-kings whose reigns were marked by formidable martial preparedness and vigilance.
-- **House Silvanor (Arcadia):** The ancient Elven dynasty. Only twice in twelve centuries has an Elven Archon been elected Basileus, presiding over eras of profound ecological restoration and scholarly flourishing; first among them *Basilissa Morwenna Silvestris*.
+- **House Thalassidai / elective captain houses (Thalassia):** Maritime lineages who expanded continental trade routes and admiralty law. Because Thalassia's crown is elective, the seated monarch need not be Thalassidai — in YS 18 the *Regina Electa* is **Melissanthe of House Kymona** (Coastal Traders origin).
+- **House Zephyrioi (Anemoria):** Sovereign chieftains of the plains who prioritized messenger highways, border fortifications, and swift mobile cavalry; house of *Valerius VI Tristis* and the reigning plains sovereign **Aerion Zephyrides**.
+- **House Molossander / hill-houses (Keraunia):** Wartime authority rests with the acclaimed War-King; **Thoas Molossander** holds that office for the Long War. Older Covenant rolls still list *House Keraunides* among historic Basileus lines.
+- **House Silvanor (Arcadia):** The ancient Elven dynasty. Only twice in twelve centuries has an Elven Archon been elected Basileus; first among them *Basilissa Morwenna Silvestris*. The Living Throne in YS 18 is held by **Wood-Monarch Melanthē**.
 
 ### Landmark High Monarchs
 
@@ -171,10 +172,10 @@ Throughout twelve centuries of Covenant rule, high monarchs have been elected fr
 The Imperial Court at Aethelon is governed by strict classical precedence:
 
 1. **Basileus / Basilissa:** Sovereign High Monarch.
-2. **Custos Sedis:** Keeper of the Seat (Sovereign of Hesperia).
+2. **Custos Sedis:** Keeper of the Seat — **Queen Larentia II** (Sovereign of Hesperia); commands the Aegis of Concordia.
 3. **Rex / Regina Regni:** The six visiting sovereign monarchs of the Seven Crowns.
-4. **Magnus Cancellarius Lucis:** High Chancellor of the Light Chancery; administrator of oaths, treaty archives, and judicial truth-trials.
-5. **Praetor Imperialis:** Commander of the Imperial Praetorian Cohort and military governor of Concordia.
+4. **Magnus Cancellarius Lucis:** High Chancellor of the Light Chancery; administrator of oaths, treaty archives, and judicial truth-trials. **Grannus**, Great Mage of Light, stands as the Chancery's supreme magical authority (not the Chancellor's political deputy).
+5. **Praetor Imperialis:** Commander of the Imperial Praetorian Cohort and federal military governor of Concordia's palace district (distinct from the Keeper's Aegis).
 6. **Legatus Regius:** Resident ambassador representing an absent sovereign at the imperial court.
 7. **Magister Rationum:** High Treasurer of the Federal Quotas; oversees continental mint standards and lapidary valuation tables.
 8. **Archigrammateus:** Imperial Chief Scribe and master of the federal postal relays (*Cursores Imperiales*).
@@ -227,11 +228,11 @@ Under the crushing weight of the eighteen-year Long War, **Basileus Niketas III*
 ### Kingdom Postures in Year of the Scar 18
 
 - **Atropatia:** Provincial satraps denounce continuous conscription quotas that bleed fire-casters and forge-youth northward into Hesperia's trenches while southern coasts—Portus Calda foremost among them—suffer Shadow raids and void-rift breaches. Satrapic assemblies openly call for a defensive withdrawal behind the Red Wall (*Vallum Rubrum*), arguing that Atropatia's steel and naphtha should first secure its own canyons and harbours before another levy marches for Concordia's war banners.
-- **Hesperia:** After nearly two decades holding the northern trenches, the sacred plateaus are exhausted in treasury and manpower. Hesperian ministers accuse southern and western crowns of hoarding grain stores, inflating war-contract prices, and treating the Long War as a distant ledger entry rather than a shared extinction. Every Council session opens with Hesperia's demand for denser levies and ends with recrimination over empty granaries.
-- **Himora:** The Stone Guilds have enacted stringent wartime export quotas on tuned combat *Lapides*, citing depleted high-grade veins and the need to reserve crystals for Himoran fortresses. Coalition marshals on the Northern Bastion Line accuse the guilds of war profiteering; Himoran envoys answer that unfettered export would shatter the lapidary monopoly and leave the mountain realm defenceless when the next rift opens in the fjords.
-- **Thalassia:** Heavy naval losses along coastal trade lanes—compounded by umbral weather that blinds charts and fouls sail—have crippled the island's capacity to move grain and steel. Disputes over transport fees and the cost of armed naval escorts poison every maritime treaty; mainland crowns demand subsidized freight while navarch houses insist that hulls and crews are themselves a war contribution already paid in blood.
-- **Keraunia and Anemoria:** Mountain and steppe borders clash over refugee columns driven south by Dead Zone expansion. Rationing disputes escalate into armed skirmishes where scorched pastoral lands can no longer feed both displaced herds and garrison herds. Each crown blames the other for closing passes too late—or too soon.
-- **Arcadia:** The Wood-Monarch's court has deepened into ecological isolationism. Wood-singers seal ancient forest borders against void beasts and against desperate human refugees alike, arguing that a breached canopy would destroy the continent's richest Breath-source. Human crowns call the sealing a betrayal of the Covenant; Arcadian envoys call it the last fidelity the Living Land still permits.
+- **Hesperia (Queen Larentia II):** After nearly two decades holding the northern trenches, the sacred plateaus are exhausted in treasury and manpower. Larentia personally opens Council sessions demanding denser levies, naming Himoran stone premiums and Thalassian escort fees as profiteering paid in Hesperian blood, while the Aegis holds the line around **Suburbium Spei** outside Concordia's southern walls.
+- **Himora:** The Stone Guilds have enacted stringent wartime export quotas on tuned combat *Lapides*, citing depleted high-grade veins and the need to reserve crystals for Himoran fortresses. Coalition marshals accuse the guilds of war profiteering; Niketas presses quotas from the Diadem while his *Prorex* absorbs the Assembly's fury in Himapolis.
+- **Thalassia (Regina Electa Melissanthe):** Heavy naval losses and umbral weather have crippled grain and steel carriage. Melissanthe — Coastal Trader by origin, tariff broker by necessity — holds the Assembly's Deep-Water and Coastal factions in a brittle truce over escort fees; mainland crowns still call freight a Covenant duty.
+- **Keraunia (War-King Thoas Molossander) and Anemoria (Sovereign Aerion Zephyrides):** Mountain and steppe clash over refugee columns and scorched pasture. Thoas brokers Storm-Host mercenary contracts while watching for a fourth identical storm-call omen; Aerion rides the twelve-banner Gathering and will not reopen sealed steppe corridors without courier-route guarantees.
+- **Arcadia (Wood-Monarch Melanthē):** The Living Throne has deepened into ecological isolationism. Melanthē sealed the canopy after the Northern Silverbark Marches and *Vallis Umbrosa* fell to blight; human crowns call the sealing Covenant betrayal; Arcadian Canopy Speakers call it the last fidelity the wood still permits.
 
 ### The Fragile Council
 

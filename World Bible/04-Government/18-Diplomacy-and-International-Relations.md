@@ -4,12 +4,12 @@
 
 Diplomacy across the continent of Ardovia is defined by a continuous interplay between sovereign pride, elemental interdependence, and the existential solidarity necessitated by the Long War. While the **Covenant of Concordia** established a permanent framework for peaceful dialogue twelve centuries ago, the distinctive geographic, economic, and cultural temperaments of the seven realms create intricate bilateral dynamics:
 
-- **Hesperia:** Functions as the diplomatic pivot and neutral mediator of the continent. Because it hosts the imperial capital of Concordia and commands the Light Chancery, Hesperia strives for absolute neutrality, though peripheral realms occasionally suspect it of patrician condescension.
-- **Atropatia & Himora:** Maintain a tense, transactional balance of power. Atropatia requires Himora's refined lapidary conduits to conduct sophisticated military operations, while Himora requires Atropatia's petroleum fuels and advanced smelting metallurgy.
-- **Thalassia:** The maritime merchant power that views the continent through the lens of sea-lanes and trade balances, maintaining cordial relations with any realm that respects free shipping.
-- **Anemoria:** Fiercely independent and decentralized, interacting with foreign powers primarily through formal treaties negotiated at the annual Gathering of Chieftains.
-- **Keraunia:** Proud, martial, and hyper-vigilant, frequently clashing with neighbors over mountain jurisdictions while providing the finest shock mercenaries to the coalition.
-- **Arcadia:** Distant, self-contained, and ancient; participates in continental diplomacy with dignified reserve under the doctrine of "The Thin Ice."
+- **Hesperia (Queen Larentia II):** Diplomatic pivot and host of Concordia. Larentia's wartime Keepership still swears absolute capital neutrality, yet her Council voice is the sharpest levy-hawk on the continent; rear realms hear patrician condescension when she names their grain stores.
+- **Atropatia & Himora:** Maintain a tense, transactional balance of power. Atropatia requires Himora's refined lapidary conduits; Himora requires Atropatia's petroleum fuels and smelting metallurgy — a bargain Niketas must renegotiate every wartime quota season.
+- **Thalassia (Regina Electa Melissanthe):** Maritime merchant power that meters the continent through sea-lanes, shadow-risk tariffs, and escort schedules. Cordial with any realm that pays; glacial with any that calls freight a free Covenant duty.
+- **Anemoria (Sovereign Aerion Zephyrides):** Fiercely independent; interacts through the annual Gathering of the twelve banners. Aerion's diplomacy is courier-route pragmatism — treaties that can be ridden, not merely sealed.
+- **Keraunia (War-King Thoas Molossander):** Proud, martial, hyper-vigilant; clashes over mountain jurisdictions while brokering the continent's finest Weather-mage mercenaries. Uncomfortable in Concordia's halls; decisive on the ridge.
+- **Arcadia (Wood-Monarch Melanthē):** Distant and sealed; Canopy Speakers still sit at Aethelon under "The Thin Ice," but Melanthē will not reopen living wood to refugee camps.
 
 ---
 
@@ -87,8 +87,9 @@ Commerce serves as the primary instrument of continental stability:
 
 Because the Faith of the Maker is universal, religious envoys play a vital diplomatic role:
 
-- **The Curia Theologica:** Convenes at the Grand Temple of Concordia to harmonize liturgical practices, resolve theological debates, and prevent regional heresies.
-- **Sabbath Truce Envoys:** High priests travel across disputed frontiers to ensure that the sacred peace of the seventh-day Sabbath is strictly honored by military commanders on both sides.
+- **The Curia Theologica:** Convenes at the Grand Temple of Concordia to harmonize liturgical practices, resolve theological debates, and prevent regional heresies. Wartime sessions now also police Promise-pretender cults and *Amplexus* rumor before they become diplomatic crises.
+- **Sabbath Truce Envoys:** High priests travel across disputed frontiers to ensure that the sacred peace of the seventh-day Sabbath is strictly honored by military commanders on both sides — a thin mercy that still holds when grain treaties do not.
+- **Penitential Pilgrimage Diplomacy:** Militarised High Pilgrimage convoys to Concordia's veiled altar (empty of Rune fragment since YS 0) are escorted under joint Chancery and Aegis writ; kingdoms negotiate passage fees and escort duty as fiercely as they negotiate levies.
 
 ---
 
@@ -129,12 +130,12 @@ After eighteen exhausting years of total war, continental diplomacy hangs in fra
 
 ### Diplomatic Fractures by Realm
 
-- **Hesperia vs. the Rear Realms:** Hesperian ambassadors argue that the sacred plateaus alone have absorbed nearly two decades of trench warfare, treasury collapse, and Dead Zone creep, while southern and western crowns hoard grain and inflate war contracts. Every grain-tithe negotiation becomes a morality play; every delayed levy is read as betrayal.
-- **Atropatia's Satrapic Revolt in Council:** Atropatian envoys, pressed by furious provincial satraps, demand recognition that southern coastlines now burn as fiercely as northern trenches. They press for sanctioned withdrawal behind *Vallum Rubrum* and for conscription quotas redirected to coastal defence—proposals Hesperia brands as desertion dressed in strategy.
-- **Himora and the Stone Quotas:** Diplomatic fury surrounds Himora's stringent wartime export limits on tuned combat *Lapides*. Coalition marshals accuse the Stone Guilds of war profiteering; Himoran plenipotentiaries cite depleted veins, treaty monopoly rights, and the necessity of mountain fortresses. No mediation formula has yet restored pre-war stone flows.
-- **Thalassia's Naval Ledger:** Thalassian navarchs present casualty lists of hulls lost to umbral weather and Shadow-haunted sea lanes, then invoice mainland crowns for grain transport fees and armed escort costs. Mainland ministers answer that freight is a Covenant duty, not a marketplace; the dispute stalls food convoys for weeks at a time.
-- **Keraunia–Anemoria Border Diplomacy:** Mountain and steppe envoys trade accusations over closed passes, refugee columns, rationing shortfalls, and scorched pastoral commons. Bilateral truces are signed and broken within a season; imperial mediation yields temporary corridors that neither people trust.
-- **Arcadia's Sealed Borders:** Arcadian diplomacy has withdrawn into ecological isolationism. Wood-singers seal forest marches against void beasts and human refugees alike. Human crowns petition Concordia to compel reopening; Arcadia answers that a breached canopy would gift the Fallen the continent's deepest Breath-well—and that no treaty can survive a dead forest.
+- **Hesperia vs. the Rear Realms:** Queen Larentia II's ambassadors argue that the sacred plateaus alone have absorbed nearly two decades of trench warfare, treasury collapse, and Dead Zone creep, while southern and western crowns hoard grain and inflate war contracts. Every grain-tithe negotiation becomes a morality play; every delayed levy is read as betrayal.
+- **Atropatia's Satrapic Revolt in Council:** Atropatian envoys, pressed by furious provincial satraps, demand recognition that southern coastlines now burn as fiercely as northern trenches. They press for sanctioned withdrawal behind *Vallum Rubrum*—proposals Larentia brands as desertion dressed in strategy.
+- **Himora and the Stone Quotas:** Diplomatic fury surrounds wartime export limits on tuned combat *Lapides*. Coalition marshals accuse the Stone Guilds of war profiteering; Himoran plenipotentiaries cite depleted veins and monopoly rights. Niketas mediates from both sides of the table and satisfies neither.
+- **Thalassia's Naval Ledger:** Regina Melissanthe's Admiralty presents casualty lists of hulls lost to umbral weather, then invoices mainland crowns for escort costs. Mainland ministers answer that freight is a Covenant duty; the dispute stalls food convoys for weeks.
+- **Keraunia–Anemoria Border Diplomacy:** War-King Thoas and Sovereign Aerion trade accusations over closed passes, refugee columns, and scorched pastoral commons. Bilateral truces are signed and broken within a season; imperial mediation yields temporary corridors that neither people trust.
+- **Arcadia's Sealed Borders:** Wood-Monarch Melanthē's Canopy Speakers will not reopen living wood. Human crowns petition Concordia to compel entry; Arcadia answers that a breached canopy would gift the Fallen the continent's deepest Breath-well — and that the Northern Silverbark Marches already proved the cost of delay.
 
 ### Rear-Line Incursions and the End of Southern Safety
 

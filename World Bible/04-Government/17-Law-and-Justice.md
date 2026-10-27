@@ -18,7 +18,7 @@ The *Codex Foederatus* establishes several universal statutes that supersede all
 - **Lex Domicilii Arcana (The Home-Class Statute):** Formally codifies the spiritual law of the Maker. No state, guild, or military body may force a mortal to suppress their native birth-gift or undergo coercive magical alteration.
 - **Lex Meatus Publici (The Free Passage Act):** Guarantees the free travel of merchants, pilgrims, and accredited scholars along imperial roads and international sea-lanes during peacetime, prohibiting regional robber-tolls.
 - **Lex Metallurgica et Lapidaria:** Regulates the continental distribution of attuned *Lapides*, establishing quality inspections and prohibiting contraband hoarding of unrefined conduits.
-- **Lex Defensionis Foederatae:** Obligates every sovereign crown to provide their treaty-bound quota of troops, provisions, and war-mages to the Coalition High Command during existential invasions.
+- **Lex Defensionis Foederatae:** Obligates every sovereign crown to provide their treaty-bound quota of troops, provisions, and war-mages to the Coalition High Command during existential invasions. In YS 18 the statute is cited more often than obeyed — quotas pass the Council only after *Pacta*-style horse-trading, and satrapic assemblies from Adarpolis to Nimbara test how far "existential" can be redefined as "our frontier first."
 
 ---
 
@@ -28,7 +28,7 @@ While bound by federal treaties, each kingdom maintains distinct domestic judici
 
 - **Atropatia (The Satrapal Code):** Based on formal contracts, personal honor, and restitution through fire-trials. Theft of foundry metal carries severe penalties; breach of hospitality is considered a heinous civil crime.
 - **Himora (The Guild Assizes):** Governed by rigorous commercial contracts, mining claims, and geometric safety codes. Disputes are resolved through the **Tribunal of Elders (*Tribunal Seniorum*)**, with penalties paid in refined bullion or forced labor in state quarries.
-- **Thalassia (The Maritime Admiralty):** Administered by the **Assembly of Port Captains**. Maritime law emphasizes salvage rights, shared cargo liability (*Lex Rhodia*), and strict anti-piracy covenants.
+- **Thalassia (The Maritime Admiralty):** Administered by the **Assembly of Captains** under **Regina Electa Melissanthe**. Maritime law emphasizes salvage rights, shared cargo liability (*Lex Rhodia*), escort-fee schedules, and strict anti-piracy covenants.
 - **Anemoria (The Steppe Law / *The Yassa of the Plains*):** Largely unwritten common law based on oaths sworn before clan elders, restitution measured in horses, and exile for tribal treason.
 - **Keraunia (The Highland Blood-Ordinance):** Centered on house loyalty, martial service, and formalized dueling codes (*Ius Provocationis*) to settle land boundary friction between crag houses.
 - **Arcadia (The Sylvan Ordinance):** Administered by the Elven *Gerousia*. Law focuses on botanical ecology, seasonal harvest bans, and the strict protection of living trees. Harming an ancestor-tree carries the punishment of eternal banishment.
@@ -88,7 +88,8 @@ Magical jurisprudence is among the most rigorously enforced branches of Ardovian
 
 - **The Prohibition of Coercive Mental Magic:** Using *Vox* or *Veritas* spells to compel false confessions, override mortal will, or manipulate financial transactions is classified as high magical felony.
 - **Public Casting Ordinances:** Unleashing high-tier destructive spells (such as *Fornax* firestorms or *Tempestas* gales) within municipal city limits without explicit magistrate authorization carries mandatory exile and confiscation of magical foci.
-- **The Absolute Ban on Necromancy (*Proscriptio Mortis*):** Attempting to reanimate animal or mortal corpses, commune with the dead, or experiment with soul-binding magic is an absolute capital crime across all seven kingdoms. Offenders are executed without right of appeal, and their research codices burned to ash.
+- **The Absolute Ban on Necromancy (*Proscriptio Mortis*):** Attempting to reanimate animal or mortal corpses, commune with the dead, or experiment with soul-binding magic is an absolute capital crime across all seven kingdoms. Offenders are executed without right of appeal, and their research codices burned to ash. *Mortis* reanimation is physically impossible — souls return to the Maker — yet the attempt remains treason against divine ordinance.
+- **The Chronos Purge:** Temporal magic (*Chronos*) is not merely forbidden; it is absent from Ardovian physics. No statute licenses time-craft because no Gift branch can produce it. Courts treat any claimed "time relic" as fraud, heresy, or Umbra deception.
 
 ---
 

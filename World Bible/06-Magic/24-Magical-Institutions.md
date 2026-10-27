@@ -33,8 +33,8 @@ The magical mastery and academic authority of Ardovia are anchored by the **Seve
    - Supreme master of stonecraft, geometric wards, and lapidary resonance. Organizes and presides over the martial-magical **Contest of Vallaris**.
 3. **Great Mage of Fire (Atropatia): Ardavantes** *(Proposed)*
    - Master of pyromantic warfare, furnace thermodynamics, and metallurgical defenses.
-4. **Great Mage of Water (Thalassia): Nereon** *(Proposed)*
-   - High admiral of hydrokinesis, tidal breakwaters, and ocean currents.
+4. **Great Mage of Water (Thalassia): Thalessa of the Deep Current (*Thalessa Aestūs* / *Magna Maga Aquae*)** *(Canon)*
+   - Living zenith of the Water Gift in YS 18; high counsel on hydrokinesis, tidal breakwaters, and ocean currents. Distinct from the historical Admiral Nereon the Far-Voyager (AF ~700).
 5. **Great Mage of Air (Anemoria): Boreon** *(Proposed)*
    - Elder of the sky-weavers; guardian of high pass communications and wind-current relays.
 6. **Great Mage of Weather (Keraunia): Keraunes** *(Proposed)*
