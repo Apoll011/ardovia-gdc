@@ -7,12 +7,14 @@ version: "v2.0"
 description: "The Concise Strategic Access Layer: World at a Glance, Seven Sovereigns Matrix, and the Nine Invariable Laws of the Concentus."
 language: "en-US"
 toc: false
+# Short doc — exact A4; 334mm would split cover/parts onto a second page.
+bleed_height: "297mm"
 
 sections:
   - id: "resume-glance"
     title: "Part I — World at a Glance"
     epigraph: "Seven elements he spoke into the deep, and by seven seals the firmament was bound."
-    devider: false
+    divider: false
     files:
       - "resumes/World-at-a-Glance.md"
 

@@ -7,6 +7,8 @@ version: "v2.0"
 description: "The Definitive Canon Guide to the Cosmos, History, Seven Realms, Politics, Faith, Magic, and Civilizations of Ardovia."
 language: "en-US"
 toc_title: "Table of Contents"
+# Headless Chrome shortfall on large docs: cover/part need >297mm to fill A4.
+bleed_height: "334mm"
 
 # Book Structure & Manifest based on the Complete World Bible Master Index
 # As new parts and section files are drafted, uncomment or add their markdown paths below.
@@ -16,6 +18,7 @@ toc_title: "Table of Contents"
 #   divider:  false -> skip the divider page for that Part
 #   accent:   fire|earth|water|air|weather|nature|spirit -> kingdom colour for a Part,
 #             or per file using the {path:, accent:} form
+#   bleed_height: cover/part CSS height (334mm World Bible, 297mm short books)
 # NOTE: the epigraphs below are placeholder in-world lines; rewrite freely.
 sections:
   # =========================================================================

@@ -257,13 +257,21 @@ def build_pdf(config_path, output_pdf, debug_html=False):
         with open(css_path, 'r', encoding='utf-8') as f:
             css_content = f.read()
 
+    # Per-book full-bleed height (World Bible needs ~334mm; resumes stay at 297mm).
+    bleed_height = str(meta.get('bleed_height', '297mm')).strip() or '297mm'
+    if not re.match(r'^\d+(\.\d+)?(mm|cm|in|pt|px)$', bleed_height):
+        print(f"[!] Invalid bleed_height {bleed_height!r}; falling back to 297mm", file=sys.stderr)
+        bleed_height = '297mm'
+    # Append after stylesheet so @import fonts stay first in the CSS file.
+    bleed_vars = f"\n:root {{ --bleed-height: {bleed_height}; }}\n"
+
     full_html = f"""<!DOCTYPE html>
 <html lang="{meta.get('language', 'en')}">
 <head>
     <meta charset="UTF-8">
     <title>{html.escape(meta.get('title', 'World Bible'))}</title>
     <style>
-{css_content}
+{css_content}{bleed_vars}
     </style>
 </head>
 <body>

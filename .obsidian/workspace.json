@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "a9e4abee1411a205",
+        "id": "ece6f9cc05b29169",
         "type": "tabs",
         "children": [
           {
-            "id": "d12eea69ec5ca608",
+            "id": "026f3bedd00d891f",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "pdf",
               "state": {
-                "aFile": "World Bible/06-Magic/25-Science-Technology-and-Education.md",
-                "bFile": "World Bible/06-Magic/25-Science-Technology-and-Education.md",
-                "aRef": ""
+                "file": "dist/Ardovia_World_Bible.pdf"
               },
-              "icon": "diff",
-              "title": "Diff: 25-Science-Technology-and-Education  (Working Tree)"
+              "icon": "lucide-file-text",
+              "title": "Ardovia_World_Bible"
             }
           }
         ]
@@ -203,22 +201,28 @@
       "ardovia-tools:Export Merged Resumes & Canon PDF": false
     }
   },
-  "active": "d12eea69ec5ca608",
+  "active": "026f3bedd00d891f",
   "lastOpenFiles": [
-    "dist/_res_test.pdf",
-    "dist/_wb_test.pdf",
     "dist/Ardovia_Resumes.pdf",
-    "configs/resumes-metadata.yaml~",
     "dist/Ardovia_World_Bible.pdf",
-    "dist/page_test-03.png",
-    "dist/page_test-02.png",
-    "dist/page_test-01.png",
-    "configs/resumes-metadata.yaml",
-    "dist/Ardovia_Resumes_Compendium.pdf",
-    "dist/Ardovia_World_at_a_Glance.pdf",
-    "dist/Ardovia_Canon_Rules_That_Never_Bend.pdf",
-    "resumes.sh",
-    "resume-rules.sh",
+    "dist/_g-01.png",
+    "dist/_g-003.png",
+    "dist/_g-001.png",
+    "dist/_g-1.png",
+    "dist/_final-01.png",
+    "dist/_final-003.png",
+    "dist/_final-001.png",
+    "dist/_f_wb_334.pdf",
+    "dist/_f_res_boxshadow-01.png",
+    "dist/_f_res_boxshadow.pdf",
+    "dist/_bs_res_1-01.png",
+    "dist/_bs_res.pdf",
+    "dist/_bs_res.html",
+    "dist/_bs_wb_3-003.png",
+    "dist/_bs_wb.pdf",
+    "dist/_bs_wb.html",
+    "dist/_f_res_base.pdf",
+    "dist/_f_res_334.pdf",
     "resumes/Canon-Rules-That-Never-Bend.md",
     "resumes/World-at-a-Glance.md",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
@@ -244,11 +248,6 @@
     "World Bible/00-Project/Changelog.md",
     "AI_WORLD_BIBLE_AUDITOR_PROMPT.md",
     "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
-    "sketches/maps/mapa.jpeg",
-    "Untitled.canvas",
-    "p09-09.png",
-    "test_p03-03.png",
-    "test_p-02.png",
-    "test_p-01.png"
+    "Untitled.canvas"
   ]
 }
