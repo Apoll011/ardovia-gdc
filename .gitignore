@@ -1,4 +1,4 @@
 .agents
 skills-lock.json
-.obsidian/*.json
-.obsidian
+.obsidian/
+dist/
