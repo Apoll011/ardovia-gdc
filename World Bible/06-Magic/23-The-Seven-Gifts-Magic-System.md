@@ -395,12 +395,12 @@ Aren is the sole mortal whose Breath pathways (*Canales Animae*) are universally
 | Order | Gift | Catalyst / Context |
 |-------|------|--------------------|
 | 1 | **Fire — Domestic Whispers** | Native cantrips from childhood at Baharam's forge |
-| 2 | **Air — Staff Conduit** | Socketed *Lapis Aeris* in Baharam's quarterstaff; early journey |
+| 2 | **Air — Staff Conduit** | Socketed *Lapis Aeris* in Baharam's quarterstaff; story start |
 | 3 | **Fire — Full Combat *Ignis*** | Unlocked through **exploration and teaching** |
-| 4 | **Earth** | Vallaris Stage III climax — bare-handed Earth + Fire dual-cast saving Aiara |
-| 5 | **Water** | Maritime / coastal trials after Vallaris |
-| 6 | **Weather** | Highland storm fronts and Keraunian conflict |
+| 4 | **Water** | Maritime / coastal trials after Vallaris — first fully foreign native Gift |
+| 5 | **Earth** | Matures after Water; Contest Stage III bare-hand Earth+Fire (saving Aiara) is **foreshadowing**, not the lasting unlock |
+| 6 | **Weather** | Highland storm fronts, Montes Serrati, Keraunian conflict |
 | 7 | **Nature** | Arcadian communion and Dead Zone restoration |
-| 8 | **Light** | Culminating Gift near the Scar and the Promise's fulfilment |
+| 8 | **Light** | Culminating Gift near *Insula Sanctuarii*, the Scar, and the Promise's fulfilment |
 
-Earth is placed after combat Fire because the Contest of Vallaris supplies the dramatically natural first foreign awakening; Water → Weather → Nature → Light follows the author's preferred post-Fire/Air spine.
+Working spine after staff-Air and combat Fire: **Water → Earth → Weather → Nature → Light** (Earth after Water so Contest foreshadowing can mature).

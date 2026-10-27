@@ -155,8 +155,8 @@ The Promise creates immense political tension among the ruling dynasties:
 The Awakening is not an instantaneous flash of divine omnipotence, but an agonizing mortal crucible:
 
 - **Phase I (Birth to Age 18):** Dormant existence; native Fire Gift active at Whisper level since childhood; basic smithing and combat cantrips learned through disciplined labor under Baharam. Air casting available through the *Lapis Aeris* socketed in Baharam's masterwork quarterstaff.
-- **Phase II (The Threshold of Vallaris):** First direct exposure to his nature when foreign Breath flows through him — the discovery that foreign Gifts do not burn or tear his Breath pathways. The remaining five Gifts are latent; they stir as he faces trial.
-- **Phase III (The Shard Conjunction):** Recovering the shattered shards of the Prophecy Rune, unlocking deeper elemental tiers and ancient memories of the Maker's First Word (*Prima Lux*). Each shard harmonically awakens one of the dormant Gifts.
+- **Phase II (The Threshold of Vallaris):** First direct exposure to his nature when foreign Breath flows through him — the discovery that foreign Gifts do not burn or tear his Breath pathways. Stage III bare-hand Earth+Fire (saving Aiara) is **foreshadowing** of multi-Gift conductivity, not the lasting Earth unlock. Full combat *Ignis* opens through exploration and teaching; remaining Gifts then wake in working order **Water → Earth → Weather → Nature → Light** (see §21.3, §34.2, §23.25).
+- **Phase III (The Shard Conjunction):** Recovering the shattered shards of the Prophecy Rune, unlocking deeper elemental tiers and ancient memories of the Maker's First Word (*Prima Lux*). Each shard harmonically deepens one of the awakened Gifts.
 
 ---
 
