@@ -13,10 +13,10 @@ The celestial vault spanning the heavens of Ardovia is illuminated by three prim
    - Its gravitational pull governs the oceanic tides of the Mare Ardovium, the estuaries of Thalassia, and the sap-flow within the giant trees of Arcadia. 
    - In cultural lore, Selene represents steadfast memory, fidelity, maternal protection, and restful slumber. Navigators and night-caravans calculate their journeys by her unwavering countenance.
 
-3. **The Secondary Moon — *Noxis Caerulea* / *Phobos* (The Pale Wanderer / The Twilight Veil):**
-   - A smaller, swifter moon possessing a faint, ethereal violet-blue cast, tracing an eccentric **19-day orbital cycle**.
-   - Because of its faster orbit, Noxis rapidly shifts across the night sky, repeatedly overtaking Selene, dipping beneath the horizon, and producing complex intersecting phases.
-   - Mythologically, Noxis is regarded as the "Watchful Sentinel," sent by the Maker to guard the nocturnal rim while Selene rests. When both Selene and Noxis achieve fullness on the exact same night—an astronomical event termed the **Harmonia Caelestis**, occurring once every five solar years—the atmospheric barrier between elemental currents is believed to thin, enhancing the sensitivity of stone-attuners and seers.
+3. **The Secondary Moon — *Noxis Caerulea* (The Pale Wanderer / The Twilight Veil):**
+   - A smaller, swifter moon of faint violet-blue cast, tracing an eccentric **19-day orbital cycle**. (Earlier drafts nicknamed this moon *Phobos*; that alias is **retired** to avoid collision with **Phobos**, Archon of Dread — Prime Fallen.)
+   - Because of its faster orbit, Noxis shifts rapidly across the night sky, overtaking Selene, dipping beneath the horizon, and producing complex intersecting phases.
+   - Mythologically, Noxis is the Watchful Sentinel, set by the Maker to guard the nocturnal rim while Selene rests. When both moons achieve fullness on the same night — the **Harmonia Caelestis**, once every five solar years — the atmospheric barrier between elemental currents is believed to thin, heightening the sensitivity of stone-attuners and seers.
 
 ---
 
@@ -107,8 +107,8 @@ Civil, military, and religious life across the seven realms is synchronized unde
 12. **Requies (The Deep Stillness):** Winter solstice; shortest days; hearthfires are vigilantly tended.
 
 ### The Intercalary Festival: *Dies Foederis* (Days of the Covenant)
-- The two uncounted days between *Requies* and *Ianuarius*.
-- **Solemn Treaty Law:** By imperial edict, no monarch may declare war, deploy expeditionary forces, or levy toll tariffs during these two days. The High Monarch hosts ambassadorial feasts at Aethelon, and public debts under five silver solidi are traditionally forgiven.
+- The **two** uncounted days between *Requies* and *Ianuarius* (calendar arithmetic of the 350-day *Annus Coronae*). Liturgical descriptions elsewhere that speak of four intercalary days await harmonization in the Religion loop.
+- **Solemn Treaty Law:** By imperial edict, no monarch may declare war, deploy expeditionary forces, or levy toll tariffs during these days. The Basileus hosts ambassadorial feasts at Aethelon, and public debts under five silver solidi are traditionally forgiven. In peacetime the *Peregrinatio Maior* timed itself to these days; in YS 18 pilgrim columns travel as escorted *Peregrinationes Poenitentiales*.
 
 ### Civil Measurement of the Day
 - Each day is partitioned into **21 equal civil hours**, beginning at first civil dawn (*Prima Lux*).
@@ -128,13 +128,13 @@ Ardovian historical chronologies utilize four overarching chronological systems:
 1. **Epoch of the Dawn (*Aevum Primordiale* — AP):**
    - Mythological prehistory. From the shaping of the cosmos and the casting down of the rebel Heralds to the awakening of mortals. Dates are unnumbered and preserved through oral psalmody.
 2. **Epoch of the Foundations (*Aevum Fundationis* — AF):**
-   - Spans approximately two millennia (~AF 1 to AF 2150). Chronicles the distribution of the Seven Gifts, the initial settlement of the regional capitals (Adarpolis, Himapolis, Thalassor, Sylvara, Zephyra, Nimbara, Concordia), and the intermittent Wars of the First Crowns.
+   - Spans from early settlement through the **Wars of the First Crowns** (~AF 1 to AF 1450). Chronicles the distribution of the Seven Gifts, the rise of the regional capitals (Adarpolis, Himapolis, Thalassor, Sylvara, Zephyra, Nimbara, and the later federal seat of Concordia), and the fifty-year elemental wars that forced the Edict of Perpetual Sovereignty.
 3. **Epoch of the Covenant (*Aevum Foederis* — EF):**
-   - The classical golden era lasting **1,200 years** (EF 1 to EF 1200). Initiated with the coronation of the first Basileus at Concordia, the signing of the Seven Crowns Concordat, and the enshrinement of the dormant Prophecy Rune in the Grand Temple.
+   - The classical golden era lasting **1,200 years** (EF 1 to EF 1200 / YS 0). Initiated with the Covenant of Concordia, the coronation of **Basileus Aurelius I**, and the enshrinement of the dormant Prophecy Rune in the Grand Temple.
 4. **The Long War / Year of the Scar (*Bellum Umbrarum* / *Annus Vulneris* — YS):**
-   - The catastrophic contemporary era, beginning eighteen years ago when the meteor breached the sky and struck the northwestern frontier.
-   - **Year 0 of the Scar (YS 0):** The celestial impact, creation of the Umbrath Scar, shattering of the Prophecy Rune, and the birth of Aren in Cineria.
-   - **Year 18 of the Scar (YS 18):** The present year. Grannus and Devakles convene the Contest of Vallaris; Aren sets forth from Portus Calda.
+   - The contemporary era, beginning eighteen years ago when the Fallen breached the sky as a meteor and struck the northwestern frontier.
+   - **Year 0 of the Scar (YS 0):** Impact, Umbrath Scar, shattering of the Prophecy Rune, and Aren's birth in Cineria beneath the seven-constellation portent.
+   - **Year 18 of the Scar (YS 18):** The present year. **Basileus Niketas III** holds the Diadem; Great Mages **Grannus** and **Devakles** convene the **Great Tectonic Crucible of Vallaris**; Aren sets forth from Portus Calda.
 
 ---
 

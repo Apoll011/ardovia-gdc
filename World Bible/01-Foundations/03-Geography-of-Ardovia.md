@@ -22,10 +22,7 @@ Ardovia is characterized by a pronounced ecological and climatic gradient:
 - **The Arid East:** Vast continental rain-shadow deserts, red sandstone mesas, petroleum naphtha springs, and warm coastal shelves facing the eastern sunrise.
 - **The Verdant Heart:** Dense primeval temperate rainforests and deep river valleys in Arcadia, transitioning into the fertile rolling plateaus of Hesperia.
 
-
-
-
-This extreme geographic contrast is reflected in daily travel: travelers voyaging from the warm, sulfurous coastal breeze of Portus Calda to the freezing glacial docks of Vallaris often suffer altitude sickness and thermal shock upon arrival.
+That contrast writes itself into every journey: a merchant leaving the warm, sulfurous coastal breeze of **Portus Calda** for the freezing glacial docks of **Vallaris** often arrives with altitude sickness and thermal shock still in the blood.
 
 ---
 
@@ -37,9 +34,9 @@ The waters of the **Mare Ardovium** cradle several distinct insular landmasses:
 The largest offshore landmass of Ardovia, situated across the sapphire waters of the eastern shelf. Characterized by limestone bays, sheltered deep-water anchorages, and coastal lagoons. It is the sovereign seat of the Water Gift, housing the capital city of **Thalassor** and the mercantile port of **Kymassos**.
 
 ### 2. The Northeast Island — Insula Sanctuarii (*The Holy Sanctuary Isle*)
-A solitary, elevated granite island situated in the northeastern sea, northeast of Thalassia. 
-- **Nature and History:** Long before the ratification of the Covenant, this island served as an ancient pre-Covenant monastic sanctuary (*Sanctuarium Priscum*). Isolated by treacherous tidal currents and sea mists, its cyclopean white-stone cloisters preserve the oldest recorded celestial scrolls in Ardovia.
-- **Prophetic Significance:** Theological annals suspect that one of the **Seven Shards of the Prophecy Rune (*Signum Prophetiae*)**, flung outward during the meteor impact eighteen years ago, landed within the abandoned altar-groves of this island, vibrating in silent harmonic resonance with the sea.
+A solitary, elevated granite island in the northeastern sea, northeast of Thalassia.
+- **Nature and History:** Long before the Covenant, the isle served as a pre-Covenant monastic sanctuary (*Sanctuarium Priscum*). Treacherous tidal currents and sea mists isolate its cyclopean white-stone cloisters, which preserve the oldest celestial scrolls in Ardovia.
+- **Prophetic Significance:** Theologians have long suspected that the **Light shard** of the shattered **Prophecy Rune (*Signum Prophetiae*)** rests among the abandoned altar-groves and veiled crypts of this isle — the culminating recovery site in the working continental shard map (see §21.6).
 
 ### 3. Coastal Islets & Reef Chains
 Small barrier reefs and rocky outcroppings along the western coast of Hesperia and the southern horn of Anemoria, serving as navigation markers and gull-nesting colonies.
@@ -136,9 +133,7 @@ The Ardovian calendar recognizes four standard seasonal quarters:
 
 ## 3.13. Natural Hazards and Environmental Constraints
 
-**[CANON — Q5 Resolution: Minor Natural Hazards]**
-
-Rather than catastrophic supernatural apocalypses, Ardovia's mundane geography presents realistic, manageable environmental hazards that shape local architecture and travel precautions:
+Aside from the supernatural blight of the Dead Zones, Ardovia's mundane geography presents realistic, manageable hazards that shape local architecture and travel:
 
 - **Atropatia:** Seasonal hot dust-squalls (*Ventus Pulvereus*) that reduce visibility along desert roads; minor underground naphtha gas vents that smiths easily identify and vent with chimneys.
 - **Himora:** Localized mountain pass snowdrifts and seasonal spring rock-slips along steep pack-mule paths, monitored and cleared by road-wardens.
@@ -164,9 +159,9 @@ Ardovia is a vast continent operating on a **realistic medieval continental scal
 
 ## 3.15. Geographic Anomalies and Magical Phenomena
 
-- **The Umbrath Scar & Surrounding Dead Zone:** The colossal void impact crater in the far northwestern mountain rim of Hesperia. Within a fifty-league radius, the soil is sterile grey ash, vegetation is petrified, and natural ambient mana is extinguished, creating an expanding **Dead Zone** (*Regio Mortua*).
-- **The Acoustic Echo Caverns:** Deep granite chambers in Himora where sounds spoken at a whisper reverberate with crystalline clarity miles away through mineral resonance.
-- **The Thermal Harbor Springs:** Deep volcanic fissures warming the bay of Portus Calda, keeping its docks ice-free year-round.
+- **The Umbrath Scar & Surrounding Dead Zone:** The void impact crater on the far northwestern mountain rim of Hesperia. Within roughly fifty leagues the soil is sterile grey ash, vegetation petrifies, and ambient Breath is extinguished — an expanding **Dead Zone** (*Regio Mortua*) pinned by physical Shadow anchors.
+- **The Acoustic Echo Caverns:** Deep granite chambers in Himora where a whisper carries miles through mineral resonance — the same acoustic science that underwrites Vallaris's Contest resonators.
+- **The Thermal Harbor Springs:** Volcanic fissures warming the bay of **Portus Calda**, keeping its docks ice-free year-round.
 
 ---
 

@@ -2,6 +2,19 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v1.1 — Loop 01: Foundations Polish (Parts §01–§04)
+
+**Date:** October 2026
+**Type:** Folder polish — Part I Foundations
+
+**Summary:**
+- Corrected typos and canon drift (unanimous Basileus / Niketas III; Grannus Light + Devakles Earth; Promise at EF 1; twelve-century Rune dormancy; AF era end at AF 1450).
+- Retired secondary-moon alias *Phobos* (collision with Archon Phobos).
+- Aligned Nature Gift naming to *Vita* (branches *Silva / Fauna / Herba*); stripped status tags; pruned AI-slop / meta-commentary.
+- Updated Insula Sanctuarii to Light-shard working placement; logged **OQ-24** (2 vs 4 intercalary *Dies Foederis*).
+
+---
+
 ## v1.0 — Phase 0 Project-Wide Baseline Alignment
 
 **Date:** October 2026

@@ -14,9 +14,9 @@ Through this stillness, the Maker spoke the First Word (*Verbum Primum*): *«Pri
 
 At the apex of reality stands the singular creator deity: **The Maker** (classical Ardovian: *Auctor*, also revered colloquially as *Opifex* or *Fabricator*).
 
-- **Nature and Attributes:** The Maker is transcendent, uncreated, omnipotent, omniscient, omnipresent, and fundamentally benevolent. The Maker is not an elemental spirit, a personified force of nature, or an ascended mortal, but the supreme divine architect who designed the metaphysical laws, mathematical harmonies, and elemental matrix of existence.
-- **Analogy and Distinction:** As established in foundational design principles, the Maker functions within the narrative analogous to the God of classical monotheistic theology (Judeo-Christian tradition). However, Ardovian theology features **no martyred redeemer or dying-and-rising deity** who dies for mortal sins. 
-- **Worship:** The Maker does not demand blood sacrifices, self-mortification, or ecstatic frenzy. Worship consists of ethical rectitude, adherence to the holy law, architectural and craft excellence, observance of the sacred seventh-day rest (*Sabbatum*), and the reverent stewardship of the Seven Gifts.
+- **Nature and Attributes:** The Maker is transcendent, uncreated, omnipotent, omniscient, omnipresent, and fundamentally benevolent — not an elemental spirit, personified force of nature, or ascended mortal, but the divine architect of metaphysical law, mathematical harmony, and the elemental matrix.
+- **Distinction:** Ardovian orthodoxy teaches **no martyred redeemer and no dying-and-rising deity**. Salvation is not purchased by divine self-sacrifice; mortals are called to stewardship, courage, and fidelity to the Covenant.
+- **Worship:** The Maker demands neither blood sacrifice, self-mortification, nor ecstatic frenzy. Worship is ethical rectitude, holy law, craft excellence, the seventh-day rest (*Sabbatum*), and reverent stewardship of the Seven Gifts.
 
 ---
 
@@ -26,7 +26,7 @@ In the beginning, when nothing yet existed beyond the boundless stillness of the
 
 1. **The Separation of the Spheres:** The formless dark was ordered. The firmament was arched above, the celestial bodies were hung in the skies, and the waters of the **Mare Ardovium** gathered together to reveal the dry land of the continent of **Ardovia**.
 2. **The Seven Elemental Pillars:** To give enduring stability to the newly created world, the Maker wove seven elemental currents through the tectonic bedrock, the sky, the seas, and the flora.
-3. **The Material Balance:** Unlike chaotic, hostile fantasy worlds where primal elements war endlessly against each other, the natural order of Ardovia was created in perfect geometric and ecological equilibrium.
+3. **The Material Balance:** The natural order of Ardovia was set in geometric and ecological equilibrium — the Concentus — not as warring elemental chaos, but as seven currents held in one chord.
 
 ---
 
@@ -46,9 +46,8 @@ The creation of mortal life is the crowning act of the Maker's physical architec
 
 To administer the divine architecture and serve as intermediaries between transcendent divinity and the physical cosmos, the Maker created the **Heralds** (classical Ardovian: *Angeli*):
 
-- **Nature of the Heralds:** Luminous, non-corporeal spiritual entities composed of pure celestial authority and unmediated divine light. They are immortal, ageless, and endowed with profound cosmic comprehension.
-- **Cosmic Functions:** In the primordial era, the Heralds guided the currents of the firmament, carried the divine decrees across the cosmos, and stood as witnesses when mortal life was brought forth.
-- **Nature of the Heralds:** Orthodox theology establishes that the unfallen Heralds serve collectively as guardians of the divine throne and witnesses of creation.
+- **Nature:** Luminous, non-corporeal spiritual entities of celestial authority and unmediated divine light — immortal, ageless, and endowed with profound cosmic comprehension. They are **collective guardians** of creation, without rigid Gift divisions among themselves.
+- **Cosmic Functions:** In the primordial era they guided the currents of the firmament, carried divine decrees across the cosmos, and stood as witnesses when mortal life was brought forth. Unfallen Heralds remain guardians of the divine throne and witnesses of creation.
 
 ---
 
@@ -72,10 +71,10 @@ As mortal populations expanded across the diverse landscapes of Ardovia, the Mak
 
 Upon the distribution of the Seven Gifts, the Maker established the sacred **Covenant** (*Foedus*) with mortal kind:
 
-1. **The Fundamental Law:** Each kingdom and bloodline must cherish and master its assigned Gift without envy or covetousness toward foreign powers.
-2. **The Prohibition Against Desecration:** Mortal magic must never be turned toward necromantic perversion (*Mortis*).
-3. **The Maker's Promise (*Foedus Promissum*):** At the foundation of the world, the Maker issued a holy prophecy: if ever a supreme darkness should arise to corrupt creation, **one champion shall be born carrying the divine authority to master all Seven Gifts**, ending the catastrophe and restoring the realm.
-4. **The Prophecy Rune (*Signum Prophetiae*):** As a physical testament to this eternal pledge, the Maker placed a sacred inscribed monolith in the Grand Temple of Concordia—the **Prophecy Rune**. Kept dormant and dark for millennia, it stood as silent proof that the Maker would never abandon Ardovia in its darkest hour.
+1. **The Fundamental Law:** Each kingdom and bloodline must cherish and master its assigned Gift without envy or covetousness toward foreign powers — the seed of the later Home-Class Law.
+2. **The Prohibition Against Desecration:** Mortal magic must never be turned toward necromantic perversion (*Mortis*). Time-magic (*Chronos*) has no place in the cosmos; the Maker never granted it.
+3. **The Maker's Promise (*Foedus Promissum*):** At the ratification of the Covenant in Concordia (**EF 1**), the Maker pledged that if supreme darkness rose to corrupt creation, **one champion would be born with authority over all Seven Gifts**, to end the catastrophe and restore the realm.
+4. **The Prophecy Rune (*Signum Prophetiae*):** As physical testament to that pledge, the Maker placed an inscribed monolith upon the bronze altar of the Grand Temple — the **Prophecy Rune**. It lay dormant and dark for **twelve centuries** (EF 1–YS 0), until the meteor's fall shattered it into seven shards.
 
 ---
 
@@ -83,10 +82,10 @@ Upon the distribution of the Seven Gifts, the Maker established the sacred **Cov
 
 In the ancient mythic era, long before the rise of the historical kingdoms, a catastrophic rupture tore through the celestial hierarchy:
 
-- **The Angelic Rebellion:** A faction of the Heralds, driven by spiritual pride, refused to bow before the Maker's cosmic order and rejected their role as servants to frail, clay-born mortals. Rebelled against the Maker, they sought to usurp divine authority and warp creation to their own dominion.
-- **The Expulsion and Stripping of the Gifts:** Led by the proud arch-rebel **Phobos** (**[PROVISIONAL]**), the rebels were defeated by the heavenly host. As divine judgment, the Maker cast them down, irrevocably **stripping them of their holy celestial status and severing them from the Seven Gifts of creation**.
-- **The Dimensional Prison:** Bound in metaphysical chains, the rebel angels—now named **The Fallen** (classical: *Umbrae*)—were banished into a sealed, void-like dimensional abyss completely outside the mortal universe.
-- **The Birth of Umbra:** Starved of the divine light and denied the elemental Gifts of life, the Fallen coalesced into the living antithesis of reality: **Umbra**—the ravenous, parasitic darkness born from the deliberate negation and rejection of Light. For uncounted ages, they festered in the void, their cosmic hunger growing as they plotted their return.
+- **The Angelic Rebellion:** A faction of the Heralds, driven by spiritual pride, refused the Maker's order and rejected service to clay-born mortals. They sought to usurp divine authority and warp creation to their own dominion.
+- **The Expulsion and Stripping of the Gifts:** Led by the arch-rebel **Phobos** (*Archon Tenebrarum* — the Archon of Dread), the rebels were defeated by the heavenly host. The Maker cast them down, **stripping their celestial status and severing them from the Seven Gifts**.
+- **The Dimensional Prison:** Bound in metaphysical chains, the rebels — now **the Fallen** (*Umbrae*) — were banished into a sealed void-abyss outside the mortal universe.
+- **The Birth of Umbra:** Starved of Light and denied the Gifts of life, the Fallen became the living antithesis of reality: **Umbra** — ravenous, parasitic darkness born of the deliberate negation of Light. For uncounted ages they festered there, plotting return.
 
 ---
 
@@ -105,9 +104,9 @@ Mortal existence in Ardovia is fundamentally dualistic:
 The theology of mortality and eternity is central to Ardovian civilization:
 
 - **Resting in the Arms of the Maker:** When an uncorrupted mortal dies, their physical body returns to the clay, while their living breath leaves the material plane to find eternal rest in the transcendent embrace of the Maker (*in brachiis Auctoris requiescere*). In this holy afterlife, all earthly weariness, grief, and warfare are extinguished.
-- **The Strict Prohibition Against Necromancy:** Because departed souls rest in divine peace, **consulting the dead, summoning ghosts, or disturbing graves is universally condemned as a supreme religious sacrilege**. Scriptural doctrine forbids disturbing that which the Maker has gathered to rest (inspired by classical Deuteronomy and Isaiah prohibitions).
-- **The Fate of the Corrupted:** If a mortal embraces **Umbra** through *Amplexus*, their soul becomes tainted and calcified by void energy. Upon physical demise, **the corrupted soul cannot ascend to the Maker's rest**. Denied entry into the divine presence, their hollowed spirits dissolve into the void or are dragged into the thrall of the Fallen.
-- **Absolute Absence of Undead:** In Ardovia, **there are no undead skeletons, walking corpses, or liches**. Death is absolute; once the soul departs, the flesh is purely mundane dust. Even the Fallen cannot resurrect the true dead; their foot soldiers are mutated living cultists or warped extra-dimensional beasts.
+- **The Strict Prohibition Against Necromancy:** Because departed souls rest in divine peace, consulting the dead, summoning ghosts, or disturbing graves is condemned as supreme sacrilege. What the Maker has gathered to rest must not be troubled.
+- **The Fate of the Corrupted:** A soul that embraces **Umbra** through *Amplexus* is tainted by void. Upon death it **cannot ascend to the Maker's rest**; hollowed spirits dissolve into the abyss or are dragged into the thrall of the Fallen.
+- **Absolute Absence of Undead:** There are **no skeletons, walking corpses, vampires, or liches** in Ardovia. Death is absolute; departed flesh is mundane dust. Even the Fallen cannot resurrect the true dead — their armies are living cultists, Embraced apostates, and warped extra-dimensional beasts.
 
 ---
 

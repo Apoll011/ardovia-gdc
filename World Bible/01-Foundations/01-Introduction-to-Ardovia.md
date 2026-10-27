@@ -8,9 +8,9 @@ From that first dawn arose **Ardovia**, a vast, ancient continent bordered on al
 
 For generations, these seven realms existed as separate sovereign crowns that eventually federated into one grand, enduring commonwealth under the **Covenant** (*Foedus*): the **Seven Crowns under One High Monarchy**, convened at the sacred imperial city of **Concordia** in Hesperia.
 
-Eighteen years before the present era, this ancient peace was violently broken. A terrifying cosmic catastrophe, known to the common folk as a cursed celestial falling star, but revealed as the descent of the **Fallen** (*Umbrae*, rebel angelic Heralds), tore into the northwest corner of the continent. Gouging out the colossal crater known as the **Umbrath Scar**, the Fallen established their dark kingdo, spreading blighted, mana-starved **Dead Zones** outward into mortal reality and deploying legions of twisted beasts, Shadow soldiers.
+Eighteen years before the present era, this peace was broken. What common folk name a cursed falling star was, in truth, the descent of the **Fallen** (*Umbrae* — rebel angelic Heralds). Their impact gouged the **Umbrath Scar** into the northwest, from which they spread mana-starved **Dead Zones**, twisted beasts, and Shadow soldiery across mortal ground.
 
-Against this apocalyptic invasion, the realm endures the grueling attrition of the **Long War**. Yet amid the darkness stands the cornerstone of continental faith: **The Maker's Promise** (*Foedus Promissum*), an ancient prophecy declaring that when a great evil threatens to unmake creation, one child shall be born with the divine dispensation to wield not merely one, but **all Seven Gifts of Magic**, acting as the continental champion (*Vindex*) to shatter the darkness.
+The continent endures the eighteenth year of the **Long War**. Against that attrition stands the cornerstone of continental faith: **The Maker's Promise** (*Foedus Promissum*) — that when a darkness rises to unmake creation, one child shall be born with authority over **all Seven Gifts**, the continental champion (*Vindex*) who alone may break the void.
 
 ---
 
@@ -19,22 +19,22 @@ Against this apocalyptic invasion, the realm endures the grueling attrition of t
 Ardovia is characterized by:
 
 1. **A Unified Classical Greco-Latin Aesthetic:** All seven kingdoms share a single Greco-Latin civilizational substrate. Regional identities are differentiated through distinct historical and linguistic filters (such as Persian inflections in the fire deserts of Atropatia, Indic-Sanskrit cadences in the snowy peaks of Himora, and steppe-nomadic echoes in the plains of Anemoria), ensuring the continent feels historically cohesive and discovered rather than arbitrarily invented.
-2. **One Monarchy, Seven Crowns:** The continent is politically organized as an aristocratic commonwealth rather than a fractured patchwork of warring states. The seven kings and queens elect a High Monarch (**Basileus**) for life, deliberating together in the **Hall of the Seven Gifts** at the palace of **Aethelon**.
-3. **Strict Elemental Specialization (The Home-Class Law):** Magic is fundamentally tied to geography and lineage. A mortal possesses innate command only over the specific Gift native to their kingdom of birth. To cast magic outside one's birthright requires specialized mineral conduits (**Lapides**) laboriously cut and tuned by Himoran guild-masters, which lock approximately one-tenth of internal mana reserves per stone. The Concentus resists casual bare foreign casting; forced or fractured channeling escalates through Harmonic Discord and Acute Backlash, and only under catastrophic conditions ends in lethal **Mana Reflux** (*Refluxus Animae Lethalis*).
-4. **Theology:** The dominant religion is monotheistic, centered on the **Maker**, the angelic **Heralds** (*Angeli*), and the **Promise**. It features sacred law, liturgical purity, a seventh-day rest, and continental pilgrimage. The prophesied Chosen is a living champion, protector, and sovereign instrument of justice (*Vindex*).
-5. **The Reality of Attrition:** The story does not begin at the dawn of an invasion, but eighteen years into an exhausting, systemic siege. The Long War has warped continental economies, instituted martial requisitions, depleted noble bloodlines, and cast a weary pall of doubt over ancient religious dogma.
+2. **One Monarchy, Seven Crowns:** An aristocratic commonwealth, not a patchwork of warring states. The seven reigning sovereigns elect a High Monarch (**Basileus**) for life by **strictly unanimous** vote in the *Conclave Lucis*, deliberating in the **Hall of the Seven Gifts** at the palace of **Aethelon**. In YS 18 the Diadem is worn by **Basileus Niketas III** of Himora.
+3. **Strict Elemental Specialization (The Home-Class Law):** Magic is tied to geography and lineage. A mortal commands only the Gift of their birth-kingdom. Foreign casting requires Himoran-tuned mineral conduits (**Lapides**), each locking approximately one-tenth of the caster's mana pool. The Concentus resists casual bare foreign casting; forced or fractured channeling escalates through Harmonic Discord and Acute Backlash, and only under catastrophic conditions ends in lethal **Mana Reflux** (*Refluxus Animae Lethalis*).
+4. **Theology:** Monotheistic faith centered on the **Maker**, the angelic **Heralds** (*Angeli*), and the **Promise**. Sacred law, liturgical purity, seventh-day rest, and — in wartime — militarized penitential pilgrimage to Concordia shape continental devotion. The Chosen is a living champion and instrument of justice (*Vindex*).
+5. **The Reality of Attrition:** The chronicle opens not at invasion's dawn, but eighteen years into a systemic siege. The Long War has warped economies, instituted martial requisitions, depleted noble bloodlines, and cast doubt across ancient dogma.
 
 ---
 
 ## 1.3. Genre, Atmosphere and Themes
 
-- **Genre:** Epic Classical Dark-Fantasy / Action-RPG World.
-- **Tone & Atmosphere:** Majestic, weathered, solemn, and urgent. Architecture is monumental—cyclopean masonry, colonnaded agoras, sun-drenched mud-brick fire temples, grown living-wood spires, and wind-carved steppe kurgans. Visuals balance classical sunlit grandeur with the encroaching, cold, monochromatic blight of the Dead Zones.
+- **Genre:** Epic classical dark fantasy — a lived-in Action-RPG continent.
+- **Tone & Atmosphere:** Majestic, weathered, solemn, urgent. Cyclopean masonry and colonnaded agoras stand beside sun-drenched mud-brick fire temples, living-wood spires, and wind-carved steppe kurgans. Classical sunlit grandeur meets the cold, monochromatic blight of the Dead Zones.
 - **Core Themes:**
-  - **Duty vs. Exhaustion:** The psychological burden borne by soldiers, smiths, scholars, and sovereigns who have lived in a state of unending emergency for nearly two decades.
-  - **Faith in the Absence of Signs:** How societies maintain hope in an ancient divine promise when the skies rain shadow, prayers go visibly unanswered, and false claimants repeatedly fail and perish.
-  - **The Peril of Desperation (The Temptation of Umbra):** When the defensive lines crumble, mortals are tempted to embrace *Amplexus*, taking in the light-consuming void of Umbra to gain immediate, devastating power at the horrific cost of their memories, longevity, and humanity.
-  - **Unity Across Diversity:** The fragile necessity of inter-kingdom cooperation among seven proud, culturally jealous peoples bound by ancient treaty yet separated by political self-interest.
+  - **Duty vs. Exhaustion:** The burden on soldiers, smiths, scholars, and sovereigns who have lived in emergency for nearly two decades.
+  - **Faith Without Signs:** How societies keep hope in an ancient Promise when skies rain shadow, prayers seem unanswered, and false claimants perish.
+  - **The Temptation of Umbra:** When lines crumble, mortals reach for *Amplexus* — immediate void-power bought with memory, lifespan, and Gift.
+  - **Unity Across Diversity:** Seven proud peoples bound by treaty, divided by interest, forced to stand together or fall by realm.
 
 ---
 
@@ -59,12 +59,12 @@ Ardovia is partitioned into seven historic realms, each founded upon the geograp
 The **Seven Gifts** represent the fundamental primordial manifestations of magic granted to mortals by the Maker. Together they form the **Concentus** — one song in seven voices, the harmonic order of the world. Magic in Ardovia is codified through formal spoken words, elemental branches, and the Law of the Breath: *nothing is made, nothing is destroyed — it is only turned.*
 
 1. **Fire (*Ignis* — Atropatia):** The magic of combustion, thermal radiance, and metallurgical transmutation. Branches: *Ignis* (open flame, heat projection), *Fornax* (forge-heat, weapon infusion, thermal hardening), *Cinis* (ash, smoke screens, thermal dissipation).
-2. **Earth (*Terra* — Himora):** The magic of density, structural integrity, mineral resonance, and seismic traversal. Branches: *Terra* (rock manipulation, kinetic density), *Metallum* (ore shaping, magnetism, structural reinforcement), *Crystallum* (crystal-tuning, stone-road travel — *Iter*).
-3. **Water (*Aqua* — Thalassia):** The magic of fluid dynamics, hydraulic pressure, and phase transition. Branches: *Aqua* (liquid currents, tidal barriers, maritime navigation), *Glacies* (frost, ice weaponry, cryogenic stasis), *Aestus* (tidal force, ocean current control, large-scale hydrological manipulation). 
-4. **Air (*Aeris* — Anemoria):** The magic of kinetic atmospheric force, sonic resonance, and concealment. Branches: *Aeris* (wind shear, levitation, kinetic acceleration), *Vox* (long-distance sonic relay, far-speech), *Velum* (veil, camouflage, short-range mark-and-return displacement).
-5. **Weather (*Fulgur* — Keraunia):** The magic of atmospheric ionization, condensation, and localized meteorological tempest. Branches: *Fulgur* (lightning discharge, electrical arc), *Nimbus* (dense cloud banks, localized torrential downpours), *Tempestas* (hail, gale vortices, battlefield artillery).
-6. **Nature (*Silva* — Arcadia):** The magic of organic cellular growth, botanical synthesis, and animal communion. Branches: *Silva* (living-wood shaping, briar barriers), *Fauna* (beast-speech, ecological empathy), *Herba* (herb and remedy, soil purification, antitoxin distillation). 
-7. **Light (*Lux* — Hesperia):** The magic of photon emission, metaphysical purification, oath warding, and visual revelation. Branches: *Lux* (radiant dispelling, anti-Umbra searing illumination), *Sanatio* (metaphysical cleansing, curse neutralisation, cellular healing), *Veritas* (sight through illusions, binding oaths, detection of truth).
+2. **Earth (*Terra* — Himora):** The magic of density, structural integrity, mineral resonance, and seismic traversal. Branches: *Terra* (rock, kinetic density), *Metallum* (ore shaping, structural reinforcement), *Crystallum* (crystal-tuning and stone-road travel — *Iter*).
+3. **Water (*Aqua* — Thalassia):** The magic of fluid dynamics, hydraulic pressure, and phase transition. Branches: *Aqua* (currents, tidal barriers, navigation), *Glacies* (frost, ice weaponry), *Aestus* (tide and ocean-current control).
+4. **Air (*Aeris* — Anemoria):** The magic of kinetic atmospheric force, sonic resonance, and concealment. Branches: *Aeris* (wind shear, levitation), *Vox* (far-speech, sonic relay), *Velum* (veil, camouflage, mark-and-return displacement).
+5. **Weather (*Fulgur* — Keraunia):** The magic of atmospheric ionization, condensation, and tempest. Branches: *Fulgur* (lightning), *Nimbus* (cloud banks, localized downpour), *Tempestas* (hail, gale, battlefield artillery).
+6. **Nature (*Vita* — Arcadia):** The magic of organic growth, botanical synthesis, and animal communion. Branches: *Silva* (living-wood shaping, briar barriers), *Fauna* (beast-speech, ecological empathy), *Herba* (remedy, soil purification, antitoxin distillation).
+7. **Light (*Lux* — Hesperia):** The magic of radiance, purification, oath-warding, and revelation. Branches: *Lux* (anti-Umbra illumination), *Sanatio* (cleansing, cellular healing), *Veritas* (sight through illusion, binding oaths, detection of truth).
 
 ---
 
@@ -72,10 +72,10 @@ The **Seven Gifts** represent the fundamental primordial manifestations of magic
 
 At the opening of the chronicle, Ardovia is in the grip of the **Eighteenth Year of the Long War**:
 
-- **The Expanding Blight:** Corrupted **Dead Zones** expand relentlessly across northwestern Hesperia and border regions. Within these zones, natural mana is siphoned into nothingness, flora withers into calcified bone-grey stalks, and mortal casters suffer sudden suffocation of their magical reserves.
-- **The Strained Coalition:** While the High Monarchy at Concordia maintains formal administrative cohesion, inter-kingdom rivalries simmer beneath the surface. Himora leverages its absolute monopoly on *Lapides* cutting and tuning to demand exorbitant political and trade concessions; Keraunia's mercenary houses grow wealthy and politically bellicose on military contracts; and the insular Elves of Arcadia retreat deeper into their sacred groves.
-- **Rift Incursions:** The Fallen deploy **Shadow Patrols** consisting of void-infused infantry and monstrous Beasts.
-- **Desperation and Heresy:** Across the frontier, commoners and desperate soldiers whisper of **Amplexus**, the forbidden surrender to Umbra. In secret covens, individuals sacrifice their memories, health, and natural Gifts to wield shadow magic.
+- **The Expanding Blight:** **Dead Zones** spread from northwestern Hesperia outward. Within them the Land's Breath is drained; flora calcifies to bone-grey stalk; casters choke on empty wells unless they carry charged *Lapides*. Shadow anchors — physical void-cores — pin the blight to soil.
+- **The Strained Coalition:** Concordia still convenes the Council of Crowns, yet rivalry eats the federation from within: Himoran stone quotas and war-premiums; Hesperian trench exhaustion; Atropatian satraps calling for withdrawal behind the *Vallum Rubrum*; Arcadian wood-singers sealing forest borders against void and refugee alike. Great Mages **Grannus** (Light) and **Devakles** (Earth) have circumvented that paralysis to convene the **Contest of Vallaris**.
+- **Rift Incursions:** The Fallen field **Shadow Patrols** — void-infused infantry and warped beasts — through autonomous rifts that now strike deep behind the Northern Bastion Line.
+- **Desperation and Heresy:** Frontier talk turns to **Amplexus**, the forbidden embrace of Umbra. Despair cults preach the Silent Maker; others name the void a cleansing dawn. Memory, lifespan, and native Gift are the coin of that bargain.
 
 ---
 
@@ -83,6 +83,6 @@ At the opening of the chronicle, Ardovia is in the grip of the **Eighteenth Year
 
 The existential struggle of Ardovia operates on three interlocking levels:
 
-1. **Metaphysical & Cosmic:** The holy creation of the Maker versus the rebel angels (**The Fallen**), who seek to hollow out the mortal sphere into an absolute void of Umbra, consuming the Seven Gifts they were stripped of upon their expulsion.
-2. **Geopolitical & Ideological:** The delicate balance of the Seven Crowns. Can the kingdoms maintain their sacred Covenant under the strain of an unending war, or will logistical bottlenecks, ethnic suspicion between humans and elves, and political paranoia tear the alliance apart before the Fallen are repelled?
-3. **The Personal & Prophetic:** The journey of **Aren**, an unassuming Atropatian blacksmith's apprentice raised in the remote forge-village of Cineria. Wielding only modest Fire cantrips and an attuned wind staff given to him by his father Baharam, Aren travels north to the proving grounds of Vallaris seeking only to serve the coalition. Unbeknownst to him, he carries the celestial birthmark of the **Maker's Promise**, destined to awaken all Seven Gifts, mend the shattered shards of the **Prophecy Rune** (*Signum Prophetiae*), and bear the impossible mantle of continental champion.  
+1. **Metaphysical & Cosmic:** The Maker's creation against the rebel Heralds (**the Fallen**), who would hollow the mortal sphere into Umbra and devour the Seven Gifts stripped from them at their expulsion — led by **Phobos**, Archon of Dread.
+2. **Geopolitical & Ideological:** Whether the Seven Crowns can keep the Covenant under endless war, or whether stone-quotas, conscription fury, human–Elven suspicion, and *Amplexus* paranoia will fracture the alliance before the Scar is sealed.
+3. **The Personal & Prophetic:** The journey of **Aren**, Atropatian forge-apprentice of Cineria — native Fire Whispers, Anemorian wind-staff from his father **Baharam** — traveling to the **Great Tectonic Crucible of Vallaris**. He does not yet know he is the child of the **Maker's Promise**, born to awaken all Seven Gifts, gather the shattered shards of the **Prophecy Rune** (*Signum Prophetiae*), and bear the mantle of *Vindex*. 
