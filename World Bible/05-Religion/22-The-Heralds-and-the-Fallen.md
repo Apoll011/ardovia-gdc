@@ -11,7 +11,7 @@ Before the material foundation of Ardovia was spoken into existence, the Maker c
 
 ## 22.2. The Heralds' Relationship with the Maker
 
-In the primordial dawn, the Heralds existed in joyful, harmonious communion with the Maker. They were not autonomous creator gods, but ministers of divine grace. They rejoiced when the Maker shaped the earth, carved the river basins, and breathed life into mortal clay, rejoicing that rational beings had been placed to cultivate the physical world.
+In the primordial dawn, the Heralds existed in joyful, harmonious communion with the Maker. They were not autonomous creator gods, but ministers of divine grace. They rejoiced when the Maker shaped the earth, carved the river basins, and breathed life into mortal clay — rejoicing that rational beings had been placed to cultivate the physical world.
 
 ---
 
@@ -19,7 +19,7 @@ In the primordial dawn, the Heralds existed in joyful, harmonious communion with
 
 Cosmic tragedy unfolded when a contingent of Heralds succumbed to spiritual pride (*Superbia Primordialis*):
 
-- **The Root of Rebellion:** Led by the preeminent archon **Phobos** (**[PROVISIONAL]**), a faction of Heralds looked upon mortals with bitter envy and contempt. They resented that fragile creatures of clay should be granted stewardship over the material cosmos and the Seven Gifts of creation.
+- **The Root of Rebellion:** Led by the preeminent archon **Phobos**, a faction of Heralds looked upon mortals with bitter envy and contempt. They resented that fragile creatures of clay should be granted stewardship over the material cosmos and the Seven Gifts of creation.
 - **The Usurpation:** Demanding absolute sovereignty over the physical universe, Phobos and his rebel host attempted to overthrow the Maker's divine order, seeking to reshape creation according to their own sterile, autocratic will.
 
 ---
@@ -46,8 +46,8 @@ Imprisoned in the outer dark for millennia, the nature of the rebel Heralds unde
 
 Within the void of the Scar, the Fallen operate under a despotic, militarized hierarchy:
 
-1. **The Prime Fallen — Phobos (*Archon Tenebrarum* / The Archon of Dread) [PROVISIONAL]:** The primordial rebel archon who led the ancient insurrection; the dark intellect directing the invasion of Ardovia from the depths of the Scar.
-2. **The Seven Corruptors (*Septem Vastatores*):** High Fallen princes, each tasked with corrupting and inverting one of the Seven Gifts of creation (inverting Light into Umbra, Fire into ash-frost, Water into stagnant bile, etc.).
+1. **The Prime Fallen — Phobos (*Archon Tenebrarum* / The Archon of Dread):** The primordial rebel archon who led the ancient insurrection; the dark intellect directing the invasion of Ardovia from the depths of the Scar. **Phobos is Archon of the Fallen.**
+2. **The Seven Corruptors (*Septem Vastatores*):** High Fallen princes, each tasked with corrupting and inverting one of the Seven Gifts of creation (inverting Light into Umbra, Fire into ash-frost, Water into stagnant bile, Nature's *Vita* into sterile hush, etc.).
 3. **The Shadow Sentinels (*Custodes Umbrales*):** Towering, winged commanders who lead shadow legions on the northern front.
 4. **The Subjugated Hosts:** Mortals transformed through *Amplexus*, void-constructs, and mutated beasts.
 
@@ -56,11 +56,11 @@ Within the void of the Scar, the Fallen operate under a despotic, militarized hi
 ## 22.7. The Meteor and Its Arrival
 
 ### The Dimensional Escape
-Eighteen years ago, the dimensional wards holding the Fallen weakened. 
+Eighteen years ago, the dimensional wards holding the Fallen weakened.
 
 - **The Celestial Breakout:** The Fallen gathered their collective metaphysical power and violently shattered the fabric of their prison. Their exit into the material world manifested as a titanic, burning meteor streaking across the midnight heavens of northwestern Ardovia.
-- **The Impact Shockwave:** The meteor smashed into the northwestern frontier near Hesperia, detonating with catastrophic kinetic and magical violence. The physical tremor was felt across all seven kingdoms, and the shockwave shattered the ancient Prophecy Rune in Concordia into seven shards.
-- **Grannus at the Rim:** Convened nearby at Aethelon, only **Grannus, Great Mage of Light**, mounted his steed and galloped directly to the impact rim with an elite company. Confronting the emerging void-terrors, Grannus was severely wounded and his men butchered before he barely escaped through subterranean stone-ways (*Iter*).
+- **The Impact Shockwave:** The meteor smashed into the northwestern frontier near Hesperia, detonating with catastrophic kinetic and magical violence. The physical tremor was felt across all seven kingdoms, and the shockwave shattered the ancient Prophecy Rune in Concordia into seven shards — leaving the Grand Temple's bronze altar under empty veiled vigil (see [§21.5–21.6](21-The-Makers-Promise.md#215-the-prophecy-rune-signum-prophetiae)).
+- **Grannus at the Rim:** Convened nearby at Aethelon, only **Grannus, Great Mage of Light**, mounted his steed and galloped directly to the impact rim with an elite company. Confronting the emerging void-terrors, Grannus was severely wounded and his men butchered before he barely escaped through subterranean stone-ways (*Iter*) — Earth pathways later associated with Contest and Himoran craft under **Devakles**.
 
 ---
 
@@ -68,31 +68,32 @@ Eighteen years ago, the dimensional wards holding the Fallen weakened.
 
 The impact point gouged out a titanic, smoking abyss in northwestern Ardovia, known as the **Umbrath Scar**:
 
-- **The Void Citadel:** A jagged chasm leagues wide, plunged in perpetual, unnerving gloom. At its bottom lies the shattered celestial core of the meteor, transformed by the Fallen into their supreme continental citadel.
+- **The Void Citadel:** A jagged chasm leagues wide, plunged in perpetual, unnerving gloom. At its bottom lies the shattered celestial core of the meteor, transformed by the Fallen into their supreme continental citadel. Ash grit coats the teeth; cold violet haze replaces weather.
 - **The Siphon Towers:** The Fallen erected cyclopean spires of dark basalt around the crater rim, siphoning the **Breath (*Afflatus*)** of the surrounding continent into the depths of the abyss to fuel their armies and expand the Dead Zones.
 
 ---
 
 ## 22.9. The Dead Zones (*Regiones Mortuae*)
 
-Expanding continuously outward from the Umbrath Scar are the terrifying **Dead Zones**:
+Expanding continuously outward from the Umbrath Scar are the **Dead Zones**:
 
-- **The Devoured Breath:** In these blighted lands, the Fallen continuously drain the **Breath (*Afflatus*)** — the raw spiritual-elemental energy that sustains all life and magic — from the land itself. Soil becomes sterile grey dust, vegetation withers into petrified ash, and rivers dry up into brackish channels. The land grows pale and silent, and even sound seems to die.
+- **The Devoured Breath:** In these blighted lands, the Fallen continuously drain the **Breath (*Afflatus*)** — the raw spiritual-elemental energy that sustains all life and magic — from the land itself. Soil becomes sterile grey dust, vegetation withers into petrified ash, and rivers dry up into brackish channels. The land grows pale and silent, and even sound seems to die. No birds; no insect drone; only the dry rasp of grit under boot.
 - **The Failure of Magic:** Within a Dead Zone, **Land-sourced casting becomes impossible**. The Land offers nothing. A mage has only their Breath-well — enough for Whispers alone — unless they carry a **charged *Lapis***. Standard combat spells cannot be sustained; mages suffer crippling headaches and nausea as the ambient Breath is consumed around them. The Gift itself is not withdrawn from the mage; it is the fuel for that Gift that is gone.
 - **The Occluded Sky:** Above a Dead Zone, neither the sun nor the stars can be seen. A permanent, light-eating pall of violet-grey smog covers the sky, plunging the landscape into perpetual twilight.
 - **The Strategic Threat:** The Fallen do not need to kill a mage directly — they need only to out-drain them. An army marching through a Dead Zone fights nearly blind, their greatest weapons silenced.
-- **Shadow Anchors (*Ancorae Umbrarum*) [WORKING — OQ-21]:** The drain-source of a Dead Zone is a **physical object** — typically an **obsidian drain-spire** rising from blighted soil, or a **void-heart crystal** planted as a land-nail beneath it. Anchors can be shattered, uprooted, or ritually unmade; they are not abstract curses or free-floating spirits.
-- **Healing a Dead Zone [WORKING — OQ-21]:** Destroy the Shadow anchor first. Breath then returns slowly if life is carried back: planting, animal return, and **Nature magic (*Silva* / *Herba*)** accelerate regrowth but are **not essential**. A cutscene or time-skip of seasons/years is equally valid. Player characters and allies may participate in the rite; the land heals without them, only more slowly. Full mechanics: [§23.9](../06-Magic/23-The-Seven-Gifts-Magic-System.md#239-the-fallen-dead-zones-and-the-breath).
-- **Breath Affinity Advantage:** A restored zone grants lasting Breath affinity advantages in the reclaimed area — casters of the Gift most used in the restoration (and Aren once he has walked the restored soil) draw more cleanly there. This makes Arcadia's rangers strategically vital and gives the Wood-Monarch quiet leverage over the war council.
+- **Shadow Anchors (*Ancorae Umbrarum*):** The drain-source of a Dead Zone is a **physical object** — typically an **obsidian drain-spire** rising from blighted soil, or a **void-heart crystal** planted as a land-nail beneath it. Anchors can be shattered, uprooted, or ritually unmade; they are not abstract curses or free-floating spirits.
+- **Healing a Dead Zone — Nature Reclaim after Anchor Destruction:** Destroy the Shadow anchor first. Breath then returns slowly if life is carried back: planting, animal return (*Fauna*), and **Nature magic (*Vita* — especially *Silva* and *Herba*)** accelerate regrowth but are **not essential**. Untreated land recovers over seasons or years through natural encroachment; a cutscene or time-skip of seasons/years is equally valid. Assisted healing compresses the span and yields a denser restored Concentus. Player characters and allies may participate in the rite; the land heals without them, only more slowly. Full mechanics: [§23.9](../06-Magic/23-The-Seven-Gifts-Magic-System.md#239-the-fallen-dead-zones-and-the-breath).
+- **Breath Affinity Advantage:** A restored zone grants lasting Breath affinity advantages in the reclaimed area — casters of the Gift most used in the restoration (and Aren once he has walked the restored soil) draw more cleanly there. This makes Arcadia's rangers strategically vital and gives Wood-Monarch **Melanthē** quiet leverage over the war council — even while her sealed canopy refuses refugee camps inside living wood.
+- **No Undead in the Ash:** Dead Zones produce blight and void-parasites, not reanimated corpses. *Mortis* remains impossible; bodies in the dust are clay, not soldiers (see [§19.17](19-The-Faith-of-the-Maker.md#1917-death-burial-and-the-afterlife)).
 
 ### Wartime Heresies Concerning Umbra and the Dead Zones
 
-Eighteen years of blight have bred doctrines that twist the terror of Umbra into theology (see also §19.20, §20.9):
+Eighteen years of blight have bred doctrines that twist the terror of Umbra into theology (see also [§19.20](19-The-Faith-of-the-Maker.md#1920-religious-divisions-and-doctrinal-disputes), [§20.9](20-Regional-Religious-Traditions.md#209-religious-conflicts-and-controversies)):
 
 - **Auctor Absconditus (Silent Maker):** Despair teachers claim the expanding Dead Zones prove the Maker's deliberate absence—that creation is being unmade because Heaven has turned away. Orthodoxy answers that Umbra is the work of the Fallen, not divine abandonment.
 - **Cultus Secundae Auroris (Cleansing Dawn):** Cleansing Dawn preachers walk the ash-margins proclaiming Umbra the Maker's second dawn—a purifying fire that must finish its work. They counsel villages to open gates rather than resist. The Chancery of Light treats the cult as functional *Cultus Umbrae*.
-- **The Restauratio Controversy (Sanctity of Breath):** Clerics and war-mages dispute whether reclaiming Dead Zone Breath through Nature or Light is holy restitution (*Restauratio*) or prideful arrogance that may draw corrupted Afflatus back into the Concentus. Formal dogma remains unsettled; field practice already divides Arcadian healers from Concordian cautioners. Working healing rules above treat *Restauratio* as possible and strategically valuable without resolving the theological quarrel.
-- **Puristae Lapidei at the Blight-Edge (Scythe-Purists):** Scythe-Purists forbid socketed stones even in Dead Zones, where Land-sourced casting already fails and charged *Lapides* are often the only combat fuel remaining. Coalition commanders regard the prohibition as battlefield sabotage clothed in piety.
+- **The Restauratio Controversy (Sanctity of Breath):** Clerics and war-mages dispute whether reclaiming Dead Zone Breath through Nature or Light is holy restitution (*Restauratio*) or prideful arrogance that may draw corrupted Afflatus back into the Concentus. Formal dogma remains unsettled; field practice already divides Arcadian healers from Concordian cautioners. Healing rules above treat *Restauratio* as possible and strategically valuable without resolving the theological quarrel.
+- **Puristae Lapidei at the Blight-Edge (Scythe-Purists):** Scythe-Purists forbid socketed stones even in Dead Zones, where Land-sourced casting already fails and charged *Lapides* are often the only combat fuel remaining. Coalition commanders — pressed by **Niketas III**'s trench calculus and Himoran quotas — regard the prohibition as battlefield sabotage clothed in piety.
 
 ---
 
@@ -102,7 +103,7 @@ The ground forces of the Fallen are categorized into three distinct varieties:
 
 1. **Constructs of Pure Umbra (*Umbrales Purae*):** Faceless, silent soldiers sculpted directly from condensed void. Immune to non-magical slashing weapons; dispersed only by concentrated Light, fire, or focused elemental attacks.
 2. **The Embraced (*Conersi per Amplexum*):** Mortals who surrendered to the Fallen, armed with jagged obsidian blades and dark void-sorcery.
-3. **Void Parasites (*Larvae*):** Small, scuttling shadow creatures that swarm over the fallen wounded, siphoning lingering mana and dragging bodies into the chasm.
+3. **Void Parasites (*Larvae*):** Small, scuttling shadow creatures that swarm over the fallen wounded, siphoning lingering mana and dragging bodies into the chasm — scavengers of Breath, not raisers of the dead.
 
 ---
 
@@ -112,8 +113,8 @@ The Fallen have mutated native fauna into terrifying war-beasts:
 
 - **The Basilisks (*Basilisci Umbrae*):**
   - Titanic, multi-legged reptilian behemoths whose skin is encrusted with jagged obsidian scales.
-  - **The Petro-Gaze ("Don't Look at Its Eyes"):** A terrifying gaze attack that instantly petrifies living flesh and bone into brittle, black stone. Coalition fighters are trained to fight Basilisks using polished bronze mirror-shields or sound-cantrips.
-- **Void-Hounds (*Canes Caeci*):** Blind, quadrupeds that track the scent of active mortal mana across vast distances.
+  - **The Petro-Gaze ("Don't Look at Its Eyes"):** A gaze attack that instantly petrifies living flesh and bone into brittle, black stone. Coalition fighters are trained to fight Basilisks using polished bronze mirror-shields or sound-cantrips.
+- **Void-Hounds (*Canes Caeci*):** Blind quadrupeds that track the scent of active mortal mana across vast distances.
 - **Blight-Drakes (*Dracones Cinericii*):** Winged horrors that exhale clouds of corrosive, light-extinguishing ash over coalition siege lines.
 
 ---
@@ -121,7 +122,7 @@ The Fallen have mutated native fauna into terrifying war-beasts:
 ## 22.12. The Nature of Umbra (The Three Darknesses)
 
 ### The Three Darknesses
-World Bible documents must clearly distinguish between the three forms of darkness:
+World Bible documents clearly distinguish between the three forms of darkness:
 1. **The Primordial Darkness (*Tenebrae Primordiales*):** The neutral pre-creation state of "nothing yet." Not evil; raw potential.
 2. **Natural Shadow (*Umbra Naturalis*):** The ordinary, mundane absence of physical light (cast by trees, buildings, night). A healthy part of the Maker's created order.
 3. **Umbra (*Umbra Corruptrix*):** The active, malignant anti-light of the Fallen. It does not merely obscure; it **eats** light, dissolves mana, and erases memory.
@@ -139,9 +140,10 @@ The most insidious weapon of the Fallen is not physical force, but **The Embrace
   - **Loss of Lifespan:** The subject's vital lifespan is drastically shortened; their skin turns chalk-white, veins turn black, and eyes become hollow voids.
 
 ### Umbra as an Independent Act
-A living mage may also attempt to access Umbra outside of the full Embrace — not through the formal ritual of Amplexus, but by deliberately opening themselves to the corruption and **taking it in**. The price is the same: **years of life and memories consumed**. The corruption is visible in the body, though powerful mages can temporarily conceal it with elemental masking.
+A living mage may also attempt to access Umbra outside of the full Embrace — not through the formal ritual of Amplexus, but by deliberately opening themselves to the corruption and **taking it in**. The price is the same: **years of life and memories consumed**. The corruption is visible in the body, though powerful mages can temporarily conceal it with elemental masking. Narrative beats for temporary purge (*Lumen Draught* / *Potio Luminis*) and later Last Mercy costs on the Chosen are tracked in character dossiers ([§34.2](../09-People-Places/34-Characters-and-Historical-Figures.md#342-aren--the-chosen-vindex)); they do not alter the metaphysical price named here.
 
 **The Fallen still sense it.** A mortal casting Umbra strikes a different note in the Concentus — the discordant voice of the Shadows — but the Fallen hear it exactly like any other cast. It grants no stealth from them.
+
 ---
 
 ## 22.14. Corruption and Its Effects
@@ -176,9 +178,9 @@ Each Shadow notices magic **individually**, sensing the Concentus as an intrusio
 
 The strategic objectives of the Fallen in the Long War are absolute:
 
-1. **Destroy the High Monarchy:** Topple Concordia and extinguish the political and military federation of mortals.
+1. **Destroy the High Monarchy:** Topple Concordia and extinguish the political and military federation of mortals — including the Dual Swords of Basileus and Patriarch (see [§16](../04-Government/16-The-High-Monarchy.md); [§19.21](19-The-Faith-of-the-Maker.md#1921-religion-and-political-authority)).
 2. **Devour the Continental Mana Lattice:** Expand the Dead Zones until every square league of Ardovia is sterile ash, severing mortal kind from the Maker's light.
-3. **Hunt Down the Prophecy Shards:** Locate and destroy the seven scattered shards of the Prophecy Rune to ensure that the Chosen can never awaken to challenge their dominion.
+3. **Hunt Down the Prophecy Shards:** Locate and destroy the seven scattered shards of the Prophecy Rune — including the Light fragment's working rest at *Insula Sanctuarii* — to ensure that the Chosen can never awaken to challenge their dominion. Concordia's empty altar is already a wound; the shards still at large are the remaining hope they mean to erase.
 
 ---
 
@@ -195,15 +197,15 @@ Even far behind the front lines, the shadow of the Long War corrodes society:
 
 The civilized realm has responded with total, unrelenting martial mobilization:
 
-- **The Grand Inquisition of Light (*Inquisitio Lucis*):** High inquisitors dispatched from Aethelon use *Veritas* spells to screen municipal garrisons, merchants, and nobility for traces of void corruption.
-- **The Covenant War Levy:** Every sovereign kingdom operates under permanent wartime requisition, funneling food, steel, and young conscripts to the northern trenches.
+- **The Grand Inquisition of Light (*Inquisitio Lucis*):** High inquisitors dispatched from Aethelon use *Veritas* spells to screen municipal garrisons, merchants, and nobility for traces of void corruption — under Chancery authority associated with **Grannus** and Keeper **Larentia II**'s capital-neutrality charge.
+- **The Covenant War Levy:** Every sovereign kingdom operates under permanent wartime requisition, funneling food, steel, and young conscripts to the northern trenches under **Basileus Niketas III**'s coalition pressure and Council veto politics.
 
 ---
 
 ## 22.19. The Shadow War (The Eighteenth Year)
 
-As the Long War enters its eighteenth year, the conflict reaches its critical boiling point:
+As the Long War enters its eighteenth year, the conflict presses toward metaphysical exhaustion:
 
-- **The Perimeter Cracks:** The Northern Bastion Line in Hesperia is held together by sheer desperation, with coalition casualties mounting by the thousands each month.
+- **The Perimeter Cracks:** The Northern Bastion Line in Hesperia is held together by sheer desperation, with coalition casualties mounting by the thousands each month. Larentia demands denser levies; rear crowns answer with grain and escort recrimination.
 - **The Deep Portal Incursions:** The Fallen have perfected autonomous portal rifts that bypass the northern bastions entirely, unleashing death squads and Basilisks deep into the southern rear—such as the sudden breach at **Portus Calda**.
-- **The Looming Eclipse:** Astrologers calculate that the Dead Zones have consumed nearly one-seventh of the continent's arable land. If the prophesied Chosen does not awaken soon, Ardovia will cross the point of metaphysical no return, falling forever into the silence of Umbra.
+- **The Looming Eclipse:** Astrologers calculate that the Dead Zones have consumed nearly one-seventh of the continent's arable land. If the prophesied Chosen does not awaken soon, Ardovia will cross the point of metaphysical no return, falling forever into the silence of Umbra. Peleia's omen-count, Melanthē's sealed canopy, and Concordia's empty veiled vigil are three faces of the same hour.

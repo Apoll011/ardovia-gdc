@@ -2,6 +2,19 @@
 
 This document records the version history of the Ardovia World Bible. Each entry describes the version, its approximate date (where known), the major changes introduced, and which sections or documents were affected. This file should be updated whenever a new version is issued.
 
+## v1.5 — Loop 05: Religion Polish (Parts §19–§22)
+
+**Date:** October 2026
+**Type:** Folder polish — Part V Religion
+
+**Summary:**
+- §19 Faith: empty veiled vigil; *Dies Foederis* = 2; *Insula Sanctuarii* Light shard; Niketas / Larentia dual-sword wartime texture; Nature = *Vita*.
+- §20 Regional traditions: named sovereigns (Melissanthe, Thalessa, Thoas fourth-omen, Melanthē sealed canopy, Larentia Aegis); Edict of Concordia without RQ meta.
+- §21 Promise: Promise ≠ Rune; shard map + empty Concordia altar; Elven Root-Song clean; Aerion / Larentia claimant protocol.
+- §22 Heralds & Fallen: Phobos tags stripped; Dead Zone anchor reclaim; no *Mortis*/Chronos; YS 18 political responses named.
+
+---
+
 ## v1.4 — Loop 04: Government Polish + Sovereign Dossiers (RQ-34–39)
 
 **Date:** October 2026
