@@ -4,24 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "5bb5d9fa9394dcc1",
+        "id": "c1c3dbe14eced3e3",
         "type": "tabs",
         "children": [
           {
-            "id": "76bee63e9afc5c5f",
+            "id": "8639e349f513b9cd",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": "World Bible/04-Government/16-The-High-Monarchy.md",
-                "bFile": "World Bible/04-Government/16-The-High-Monarchy.md",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: 16-The-High-Monarchy  (Working Tree)"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "e3742d7050a4d11d",
+            "type": "leaf",
+            "state": {
+              "type": "antigravity-hub-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Antigravity hub"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -79,7 +86,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -201,9 +209,19 @@
       "ardovia-tools:Compile Screenplay": false
     }
   },
-  "active": "76bee63e9afc5c5f",
+  "active": "e3742d7050a4d11d",
   "lastOpenFiles": [
+    "World Bible/08-Nature/31-Fauna-and-Bestiary.md",
+    "dist/Ardovia_World_Bible.pdf",
+    "AI_WORLD_BIBLE_WRITER_PROMPT.md",
     "World Bible/00-Project/Open-Questions.md",
+    "AI_WORLD_BIBLE_AUDITOR_PROMPT.md",
+    "scripts/audit_world_bible.py",
+    "World Bible/00-Index.md",
+    "Recording 20261027010121.m4a",
+    "World Bible/07-Society/26-Society-and-Social-Structures.md",
+    "World Bible/07-Society/29-Warfare-and-Military-Organization.md",
+    "World Bible/07-Society/28-Economy-and-Trade.md",
     "World Bible/00-Project/Changelog.md",
     "World Bible/03-Kingdoms/14-Arcadia-Kingdom-of-Nature.md",
     "World Bible/03-Kingdoms/15-Hesperia-Kingdom-of-Light.md",
@@ -211,12 +229,10 @@
     "World Bible/03-Kingdoms/12-Anemoria-Kingdom-of-Air.md",
     "World Bible/03-Kingdoms/11-Thalassia-Kingdom-of-Water.md",
     "World Bible/03-Kingdoms/10-Himora-Kingdom-of-Earth.md",
-    "dist/Ardovia_World_Bible.pdf",
     "World Bible/02-History/05-History-of-Ardovia.md",
     "World Bible/01-Foundations/04-Time-Astronomy-and-Calendars.md",
     "World Bible/01-Foundations/03-Geography-of-Ardovia.md",
     "World Bible/01-Foundations/02-Cosmology-and-Creation.md",
-    "AI_WORLD_BIBLE_WRITER_PROMPT.md",
     "World Bible/00-Project/TODO.md",
     "World Bible/09-People-Places/34-Characters-and-Historical-Figures.md",
     "World Bible/06-Magic/23-The-Seven-Gifts-Magic-System.md",
@@ -224,12 +240,6 @@
     "World Bible/05-Religion/21-The-Makers-Promise.md",
     "World Bible/06-Magic/24-Magical-Institutions.md",
     "sketches/source-drafts/Magic_System_v6.0.md",
-    "sketches/source-drafts/Concentus_World_Bible_Magic.md",
-    "World Bible/03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md",
-    "World Bible/09-People-Places/32-Cities-Settlements-and-Landmarks.md",
-    "World Bible/09-People-Places/33-Factions-and-Organizations.md",
-    "Index.md",
-    "CLAUDE_PROMPT.md",
     "ARD.zip",
     "World Bible/Ardovia.base",
     "World Bible.base",
@@ -239,8 +249,6 @@
     "Untitled.canvas",
     "Excalidraw",
     "Recording 20261013164021.m4a",
-    "Untitled",
-    "dist/Ardovia_World_Bible0.pdf",
     "p09-09.png",
     "test_p03-03.png",
     "test_p-02.png",
