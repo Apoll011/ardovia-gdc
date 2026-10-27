@@ -1,9 +1,0 @@
-{
-  "alwaysUpdateLinks": true,
-  "userIgnoreFilters": [
-    "configs/",
-    "docs/",
-    "scripts/"
-  ],
-  "settingsPopoutWindow": true
-}
