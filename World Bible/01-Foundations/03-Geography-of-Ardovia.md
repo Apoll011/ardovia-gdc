@@ -2,7 +2,7 @@
 
 ## 3.1. Geographic Overview
 
-**Ardovia** is a singular, colossal landmass rising from the boundless expanses of the **Mare Ardovium**. Positioned within the temperate and subtropical latitudes of its planetary sphere, the continent spans roughly **1,800 to 2,000 kilometers** from the glaciated northern fjords of Himora to the wind-swept southern steppes of Anemoria, and approximately **1,600 kilometers** from the western misty plateaus of Hesperia to the warm eastern shores of Atropatia.
+**Ardovia** is a singular, colossal landmass rising from the boundless expanses of the **Mare Ardovium**. Positioned within the temperate and subtropical latitudes of its planetary sphere, the continent spans roughly **80 to 96 kilometers** from the glaciated northern fjords of Himora to the wind-swept southern steppes of Anemoria, and approximately **60 kilometers** from the western misty plateaus of Hesperia to the warm eastern shores of Atropatia.
 
 Geologically and spiritually, Ardovia is partitioned into seven distinct realms, each fundamentally attuned to one of the Seven Primordial Currents (*Substantia Primigenia*) spoken into creation by the Maker:
 - **North / Northwest:** **Himora** (The Glaciated Ring of Earth)

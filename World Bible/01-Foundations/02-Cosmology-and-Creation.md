@@ -72,7 +72,7 @@ As mortal populations expanded across the diverse landscapes of Ardovia, the Mak
 Upon the distribution of the Seven Gifts, the Maker established the sacred **Covenant** (*Foedus*) with mortal kind:
 
 1. **The Fundamental Law:** Each kingdom and bloodline must cherish and master its assigned Gift without envy or covetousness toward foreign powers — the seed of the later Home-Class Law.
-2. **The Prohibition Against Desecration:** Mortal magic must never be turned toward necromantic perversion (*Mortis*). Time-magic (*Chronos*) has no place in the cosmos; the Maker never granted it.
+2. **The Prohibition Against Desecration:** Mortal magic must never be turned toward necromantic perversion (*Mortis*).
 3. **The Maker's Promise (*Foedus Promissum*):** At the ratification of the Covenant in Concordia (**EF 1**), the Maker pledged that if supreme darkness rose to corrupt creation, **one champion would be born with authority over all Seven Gifts**, to end the catastrophe and restore the realm.
 4. **The Prophecy Rune (*Signum Prophetiae*):** As the physical seal of that pledge, the Maker placed an inscribed monolith upon the bronze altar of the Grand Temple — the **Prophecy Rune**. It lay dormant and dark for **twelve centuries** (EF 1–YS 0), until the meteor's fall shattered it into seven shards.
 
@@ -106,7 +106,6 @@ The theology of mortality and eternity is central to Ardovian civilization:
 - **Resting in the Arms of the Maker:** When an uncorrupted mortal dies, their physical body returns to the clay, while their living breath leaves the material plane to find eternal rest in the transcendent embrace of the Maker (*in brachiis Auctoris requiescere*). In this holy afterlife, all earthly weariness, grief, and warfare are extinguished.
 - **The Strict Prohibition Against Necromancy:** Because departed souls rest in divine peace, consulting the dead, summoning ghosts, or disturbing graves is condemned as supreme sacrilege. What the Maker has gathered to rest must not be troubled.
 - **The Fate of the Corrupted:** A soul that embraces **Umbra** through *Amplexus* is tainted by void. Upon death it **cannot ascend to the Maker's rest**; hollowed spirits dissolve into the abyss or are dragged into the thrall of the Fallen.
-- **Absolute Absence of Undead:** There are **no skeletons, walking corpses, vampires, or liches** in Ardovia. Death is absolute; departed flesh is mundane dust. Even the Fallen cannot resurrect the true dead — their armies are living cultists, Embraced apostates, and warped extra-dimensional beasts.
 
 ---
 
