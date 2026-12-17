@@ -1,0 +1,83 @@
+# Open Questions Register — The Kingdoms of Ardovia
+
+This document serves as the central project register for unresolved lore dilemmas, creative options, and design decisions across the **Ardovia World Bible**. Per [`Canon-Rules.md`](Canon-Rules.md), open questions are catalogued here to preserve project clarity, prevent silent contradictions, and provide the project owner with clear candidate options.
+
+---
+
+## 1. Active Open Questions (Awaiting Author Resolution)
+
+The following questions remain open. **Do not invent silent answers** during folder loops — raise them when that folder is under review.
+
+---
+
+### OQ-01: Cartography & Architectural Production Assets
+- **Location in World Bible:** [§09.20](../03-Kingdoms/09-Atropatia-Kingdom-of-Fire.md#open--maps-to-be-commissioned), [§32.20](../09-People-Places/32-Cities-Settlements-and-Landmarks.md#open--cartography-assets)
+- **Subject:** Detailed regional and tactical cartography assets.
+- **Scope:**
+  1. Kingdom map of Atropatia locating Adarpolis (interior), Portus Calda (coast), Cineria (coastal plain south of Portus Calda), Vallum Rubrum (canyon province), and the northern border with Arcadia.
+  2. High-resolution architectural maps for the Palace of Aethelon, the arena district of Vallaris, the harbour of Portus Calda, and the continental transit corridors.
+- **Impact:** Prerequisite for final route itineraries, travel durations, and the companion Art Bible.
+- **Author note:** To be done. **Quarantined** — no invented maps in Phase 0.
+
+---
+
+### OQ-03: Secondary Character & Settlement Greek–Latin Palettes
+- **Location in World Bible:** [§07.12](../02-History/07-Languages-and-Writing.md#712-anthroponymy-and-personal-naming)
+- **Subject:** Re-anchoring working draft names into formal regional linguistic palettes.
+- **Candidates:**
+  - *Baharam* (Atropatian veteran smith — Baharam approved; alternate formal: *Ardaspes* / *Vardanes*).
+  - *Håkon* (Thalassian sea captain — candidates: *Nereus* / *Pelagios* / *Hako-*).
+  - *Reina* (Arcadian companion — candidates: *Melia* / *Daphnaea*).
+  - Secondary provincial towns across Thalassia, Anemoria, and Keraunia.
+- **Impact:** Ensures phonetic and cultural consistency across screenplays and dialogue bibles.
+- **Author note:** To be decided — wait. **Quarantined** — names left as working drafts.
+
+---
+
+## 2. Resolved Questions (Codified Canon)
+
+The following decisions have been reviewed, approved by the project owner, and codified as binding across all documents:
+
+| #         | Question / Topic              | Canonical Resolution                                                                                                                                                                                                                  | Authority Reference                          |
+| --------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| **RQ-01** | Protagonist Name              | **Aren** is the canonical Atropatian name. The previous draft placeholder "Blade" is completely retired as a character name.                                                                                                          | Author Decision (Oct 2026), Changelog v0.6   |
+| **RQ-02** | Aren's Native Gift            | **Fire (*Ignis*)** by biological birthright under the Home-Class Law; innate talent branch is **Ignis**. Basic utility cantrips active since childhood.                                                                               | Screenplay WB-020, Changelog v0.6            |
+| **RQ-03** | Mother's Status & Origin      | Confirmed **deceased** during early childhood; confirmed **Anemorian** origin, explaining Aren's resonance with the wind-stone staff. Named **Auraea**.                                                                               | Screenplay WB-023, Changelog v0.6            |
+| **RQ-04** | Birth-Night Celestial Portent | Locked as **Option A**: simultaneous prismatic flare of all seven elemental constellations for seven heartbeats with golden halo around *Selene*.                                                                                     | Screenplay WB-019, Changelog v0.6            |
+| **RQ-05** | Solitary Witness to Portent   | **Baharam** witnessed the sign alone at Cineria and swore an oath of total silence, concealing the truth from inquisitors, Shadows, and Aren himself.                                                                                 | Screenplay WB-019, Changelog v0.6            |
+| **RQ-06** | Promise vs Prophecy Rune      | **The Promise (*Foedus*)** is the theological covenant; **The Prophecy Rune (*Signum Prophetiae*)** is the physical stone in Concordia that shattered into seven shards.                                                              | Canon-Rules §5, Changelog v0.5               |
+| **RQ-07** | Nature of the Meteor          | The physical breach of the **Fallen** escaping their cosmic imprisonment (YS 0), forming the Umbrath Scar.                                                                                                                            | Screenplay WB-002, Changelog v0.5            |
+| **RQ-08** | Great Mages Identities        | **Grannus** is Great Mage of Light (Hesperia); **Devakles** is Great Mage of Earth (Himora) and presides over the Contest of Vallaris.                                                                                                | Changelog v0.5                               |
+| **RQ-09** | Three Darknesses              | Strict distinction: **Primordial Dark** (neutral pre-creation), **Natural Shadow** (mundane absence of light), and **Umbra** (active corruption of the Fallen).                                                                       | Screenplay WB-011, Canon-Rules §1            |
+| **RQ-10** | Absence of Undead             | Absolute absence of undead, zombies, skeletons, or liches. Souls return to the Maker; *Mortis* reanimation is impossible.                                                                                                             | Magic System v6.0 §4.3                       |
+| **RQ-11** | Long War Duration             | Locked as **18 continuous years** (Year of the Scar 18 / story present), aligning with Aren's age.                                                                                                                                    | Screenplay WB-017, Changelog v0.5            |
+| **RQ-12** | Himoran Stone Monopoly        | **Himora** holds an absolute continental monopoly on cutting, faceting, and tuning all elemental *Lapides*.                                                                                                                           | Magic System v6.0 §9, Changelog v0.5         |
+| **RQ-13** | Macro-Geography               | Continental spine: **Montes Serrati**; Northeast Island: **Insula Sanctuarii**; River network: **Twin Fluvii**; Continental scale: ~2,000 km across.                                                                                  | Changelog v0.8                               |
+| **RQ-14** | Atropatian Response to Aren   | Split response (**B + C**): theological pride from the College of Flame-Priests vs political suspicion of foreign manipulation from House of Ardavantes.                                                                              | Author Decision (Oct 2026), Changelog v0.6   |
+| **RQ-15** | Ending Cameo Meaning          | Deliberately ambiguous by design; leaves player to wonder if the old man is literally the Maker walking among mortals.                                                                                                                | Author Note (WB-027)                         |
+| **RQ-16** | Mixed-Origin Inheritance      | **Option B (Lineage Resonance):** Birthplace strictly dictates sole native Gift, but parental bloodline grants lower conduit resistance and harmonic stability when socketing a foreign stone of that lineage.                        | Author Decision (Oct 2026), OQ-06 Resolution |
+| **RQ-17** | Heralds & Rebel Leader        | Heralds are **collective cosmic guardians** of creation without rigid Gift divisions. The Prime Fallen is **Phobos (*Archon Tenebrarum* / Archon of Dread)**.                                                                         | Author Decision (Oct 2026), OQ-09 Resolution |
+| **RQ-18** | Magic Numerical Tuning        | Foreign stone socketing locks exactly **10%** of channeling capacity per active stone; over-channeling incurs accelerated micro-fracturing; Reflux warning manifests at third discordant beat.                                            | Author Decision (Oct 2026), OQ-10 Resolution |
+| **RQ-19** | Chronos Purge                 | **Chronos (time magic / temporal relics) completely eliminated** from canon and universe law. Only *Mortis* remains as the supreme natural prohibition.                                                                               | Author Decision (Oct 2026), OQ-12 Resolution |
+| **RQ-20** | Aren's Mother — Name & Death  | Named **Auraea**; slain by **Shadow scouts** during Aren's early childhood. Her death is Aren's core personal motivation for entering the Contest of Vallaris.                                                                        | Author Decision (Oct 2026), OQ-13 Resolution |
+| **RQ-21** | Elven Promise Liturgy         | Arcadian Elven botanical liturgical verse added (*Cum cortex flectitur, et arbor gemit...*) expressing botanical memory, root cycles, and canopy renewal.                                                                             | Author Decision (Oct 2026), OQ-16 Resolution |
+| **RQ-22** | Baharam's Quarterstaff        | Single, unique masterwork staff forged by Baharam; all references to a "twin" or second staff are completely removed.                                                                                                                 | Author Decision (Oct 2026), OQ-18 Resolution |
+| **RQ-23** | Great Mages at Meteor Fall    | All seven Great Mages observed the celestial descent, but only **Grannus** possessed Light-sight to identify the exact coordinates and teleport there via *Iter*; preserved in-universe as mysterious without excessive exposition.   | Author Decision (Oct 2026), OQ-21 Resolution |
+| **RQ-24** | Ancestor-Trees Accord         | **Edict of Concordia (EF 620):** Communion with *Arbores Maiorum* is legally codified as botanical *Vita* memory, not *Mortis* necromancy, settling the inter-species theological dispute.                                            | Author Decision (Oct 2026), OQ-22 Resolution |
+| **RQ-25** | Cinematic Ending Ambiguity    | Confirmed deliberately ambiguous: the mysterious old man showing the seven lights of creation remains open to interpretation without explicit in-universe revelation.                                                                 | Author Decision (Oct 2026), OQ-23 Resolution |
+| **RQ-26** | The First Word of Creation    | Confirmed **«Prima Lux»** (*First Light*) as the canonical First Word (*Verbum Primum*) spoken by the Maker (*Auctor*) into the Primordial Darkness to awaken the cosmos. Embedded as the opening sentence of the World Bible (§1.1). | Author Decision (Oct 2026), Changelog v0.9   |
+| **RQ-27** | Gift Awakening Sequence       | Working order: Fire Whispers → Air (staff) → full combat Ignis (exploration/teaching) → **Water → Earth → Weather → Nature → Light**. Contest Stage III bare-hand Earth is foreshadowing, not lasting unlock. Implemented §34.2 / §23.16 / §21.3. | Author license (OQ-07), Phase 0 Baseline     |
+| **RQ-28** | Seven Shard Placements        | Working recovery map: Obsidian Ember Crypts (Atropatia); Lapidary Seal under Amphitheater (Himora); Deep Harbour Shrine (Thalassia); Sky-Cairn of Zephyra; Scarred Peak Shrine / Montes Serrati (Keraunia); Heartwood of Sylvara's Grove; *Insula Sanctuarii* (Light). See §21.6. Subject to cartography (OQ-01). | Author license (OQ-15), Phase 0 Baseline     |
+| **RQ-29** | Lumen Draught & Last Mercy    | Infection via void-barb / Shadow-anchor wound; *Potio Luminis* from Hesperian Light-mutated flora (temporary purge + exhaustion); Last Mercy Umbra cast saves **Aiara**; permanent silvered scar + partial childhood memory loss + companions' trust fracture. Profiled in §34.2. | Author license (OQ-20), Phase 0 Baseline     |
+| **RQ-30** | Dead Zone Healing             | Shadow anchors are physical objects; Nature planting optional not essential; restored zones grant Breath affinity advantage. Codified §22.9 / §23.9.                                                                                  | Author answers (OQ-21), Phase 0 Baseline     |
+| **RQ-31** | Named Harmony Spells          | Working lexicon of named *Harmoniae Nominatae* (e.g. *Tempestas Ignea*, *Vapor Fervens*) under Law of the Breath. Codified §23.6.                                                                                                     | Author license (OQ-22), Phase 0 Baseline     |
+| **RQ-32** | *Dies Foederis* Length        | Locked at **two** intercalary days (12×29 + 2 = 350-day *Annus Coronae*). Earlier four-day liturgy retired as too long.                                                                                                              | Author Decision (Oct 2026), Loop 01          |
+| **RQ-33** | Nature Gift Name              | Gift name locked as **Nature (*Vita*)**; branches remain *Silva / Fauna / Herba*.                                                                                                                                                     | Author Decision (Oct 2026), Loop 01          |
+| **RQ-34** | Arcadian Wood-Monarch         | **Melanthē of House Silvanor** (*Melanthē Radicicorona*), Elven, ~310, reigning since EF 1120. Fluid grove Circles; *Custodes Silvae* (~4,000); Elatheon = sacred heart-grove; blighted: Northern Silverbark Marches + *Vallis Umbrosa*. | Author license (OQ-25), Loop 03/04           |
+| **RQ-35** | Hesperian Keeper              | **Queen Larentia II** (*Larentia Lucifera*), 54. Pop. ~2.8M; *Legiones Lucis* (3 legions); *Suburbium Spei*; empty veiled Rune vigil; Praetorian (federal) ≠ Aegis of Concordia (Keeper).                                              | Author license (OQ-26), Loop 03/04           |
+| **RQ-36** | Anemorian Sovereign           | **Aerion Zephyrides** (House Zephyrioi), 47. Twelve banners; Zephyrion = singing wind-spire; *Lapis Aeris* under Banner of the High Pass; Whispering Delta SE wetlands; *Dies Ventorum*; wait-and-weigh Chosen politics.               | Author license (OQ-27), Loop 03/04           |
+| **RQ-37** | Keraunian War-King            | **Thoas Molossander** (*Thoas Tonitruārius*), 51, YS 0–present. Fourth identical storm-call omen mandates full Storm-Host to Bastion + oracle embassy to Concordia. Southern Pass = high saddle (map OQ-01).                            | Author license (OQ-28), Loop 03/04           |
+| **RQ-38** | Thalassian Monarch            | **Regina Electa Melissanthe of House Kymona**, Coastal Traders origin, reign since YS 6; broker of shadow-risk tariff / Niketas *Pacta*.                                                                                              | Author license (OQ-29), Loop 03/04           |
+| **RQ-39** | Great Mage of Water           | Living incumbent **Thalessa of the Deep Current** (*Thalessa Aestūs*). Historical **Nereon the Far-Voyager** (AF ~700) remains historical only.                                                                                        | Author license (OQ-30), Loop 03/04           |
+| **RQ-40** | Atropatian High Satrap        | YS 18 High Satrap = **Artaxias Ardavantes** (*Artaxias Ardavantēs*), House of Ardavantes; mid-fifties; Contest-cynical; Flame Crown vote at Concordia. Distinct from Great Mage of Fire **Ardavantes**.                               | Author license (OQ-31), Loop 08              |
+| **RQ-41** | Imperator Belli               | YS 18 *Imperator Belli* = **Heliodorus of House Manilius** (*Heliodorus Manilius*), Hesperian trench marshal appointed by Niketas (YS ~14). Office held by another person — not the Basileus in personal capacity.                    | Author license (OQ-32), Loop 08              |
